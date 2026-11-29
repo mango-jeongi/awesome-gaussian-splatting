@@ -47,7 +47,7 @@
           }
         ],
         "githubRepo": "https://github.com/Newiz430/cmHC",
-        "githubStars": 1,
+        "githubStars": 2,
         "id": "2611.27193",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -56,7 +56,7 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Manifold-constrained Hyper-Connections (mHC) extends residual connections to multiple streams and stabilizes residual propagation by constraining stream-mixing residual matrices to the Birkhoff polytope, the set of doubly stochastic matrices. In this work, we investigate how to effectively mix residual streams within the Birkhoff polytope. We reveal a mixing trade-off: when under-mixed residual matrices stay close to the vertices of the Birkhoff polytope, hyper-connections will degenerate into a set of nearly independent streams; when over-mixed residual matrices are concentrated around the uniform barycenter of the polytope, streams will become less distinguishable from each other. We theoretically validate our findings by bounding the cumulative residual mixing, stream difference and gradient difference of mixing coefficients across layers. Motivated by these findings, we propose Contraction for Manifold-Constrained Hyper-Connections (cmHC), an exact doubly stochastic method which geometrically contracts the Birkhoff polytope toward its interior. This contraction mitigates under-mixing by forcing the residual matrices to explore deeper into the polytope, with a provable stream mixing bound and no new parameterization. Moreover, we apply a moderate contraction at the shallow layers to prevent over-mixing, enabling stable gradient propagation on extremely large-scale model pretraining. Extensive experiments across dense and mixture-of-experts models at various parameter scales demonstrate the effectiveness and scalability of cmHC. We also develop fused operators for cmHC on Ascend NPUs, reducing hyper-connection execution latency by up to 44.8%.",
         "title": "cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction",
-        "upvotes": 94
+        "upvotes": 95
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
     },
@@ -81,7 +81,7 @@
           }
         ],
         "githubRepo": "https://github.com/yuhangdai427/NoPeWorld",
-        "githubStars": 73,
+        "githubStars": 84,
         "id": "2611.27963",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -186,7 +186,7 @@
           }
         ],
         "githubRepo": "https://github.com/Clare-Nie/MemOnce",
-        "githubStars": 39,
+        "githubStars": 40,
         "id": "2611.27973",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -195,7 +195,7 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Deploying large language models (LLMs) in long-horizon and continual interactions requires maintaining reusable memory states for future inference, posing challenges for existing architectures. Standard Transformers accumulate layer-wise, token-level KV caches, incurring linear GPU memory growth and quadratic computational complexity as the context expands. In contrast, linear-time architectures compress history into fixed-size states, but struggle to retain fine-grained details. We introduce MemOnce, a foundation architecture that learns scalable memory states for language models. MemOnce is based on two core designs: (a) Memory encoder-decoder: it caches only a small subset of final-layer hidden states as compact memory representations and dynamically decodes them back into KV caches for attention layers; (b) Memory sparse attention: for each continual input, MemOnce adaptively retrieves relevant memory representations, with the sparse indices computed only once across layers. Coupling these two designs enables efficient on-the-fly memory loading and KV cache decoding, drastically reducing the GPU memory footprint and achieving linear-time complexity. We conduct extensive experiments to show that MemOnce outperforms Transformers and other architectures across varying model sizes, context lengths, and training paradigms (pretraining and post-training adaptation). In particular, adapting Qwen3.5-4B with MemOnce reduces memory state cache by 1313times and prefill latency by 6.9times at 1M context, and improves throughput by 3.5times and overall memory performance by +5.77%. Finally, MemOnce generalizes zero-shot to downstream representation tasks, achieving competitive results against specialized models.",
         "title": "MemOnce: A Scalable Memory Architecture for Large Language Models",
-        "upvotes": 30
+        "upvotes": 31
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
     },
@@ -281,7 +281,7 @@
           }
         ],
         "githubRepo": "https://github.com/cyChen2003/duopra",
-        "githubStars": 152,
+        "githubStars": 163,
         "id": "2611.25773",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -315,7 +315,7 @@
           }
         ],
         "githubRepo": "https://github.com/davidegardenal/TIPO",
-        "githubStars": 16,
+        "githubStars": 19,
         "id": "2611.27398",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -521,40 +521,34 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Shiwei Wu"
+            "name": "Kaustubh Ponkshe"
           },
           {
-            "name": "Yuwen Pan"
+            "name": "Gyung Hyun Je"
           },
           {
-            "name": "Zhi Li"
+            "name": "Stefan Taga"
           },
           {
-            "name": "Yaowen Li"
+            "name": "Colin Raffel"
           },
           {
-            "name": "Yan Zhou"
-          },
-          {
-            "name": "Xuemiao Xu"
-          },
-          {
-            "name": "Yu Liu"
+            "name": "Martin Jaggi"
           }
         ],
-        "githubRepo": "https://github.com/starsholic/AeroRSI",
-        "githubStars": 20,
-        "id": "2611.24077",
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.26809",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://starsholic.github.io/AeroRSI/",
-        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "projectPage": null,
+        "publishedAt": "2026-11-19T00:00:00.000Z",
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
-        "summary": "Vision-language-action (VLA) models enable unmanned aerial vehicles (UAVs) to follow natural-language instructions, yet still fail frequently in closed-loop flight. Correcting these failures requires repairs, i.e., actions that avoid them at the states the policy itself reaches, which human pilots cannot label at scale and rule-based planners cannot supply reliably. In this paper, we present AeroRSI, a recursive self-improvement framework in which an aerial navigation policy iteratively learns from its own failures. Our key insight is that a failing policy should judge its own repairs by flying on from them. Judged in this way, its sampled actions and even rule-based proposals that hurt it when imitated directly become reliable supervision. Moreover, an episode terminates at its first failure, concealing subsequent failures until the earlier ones are repaired. AeroRSI thus renews its supervision in every round, anchoring the failures of the current policy, verifying repairs by its continuation, and distilling them while keeping its behavior elsewhere. On TravelUAV, three rounds raise the success rate of a supervised 2B-parameter policy from 46.4% to 67.5% and reduce collisions by half, surpassing the previous state of the art by 10.6 points from the same initialization without extra human labels or inference cost. Code and models are available at https://github.com/starsholic/AeroRSI.",
-        "title": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation",
+        "summary": "Modern language models (LMs) are increasingly deployed with access to search tools at inference. Yet pretraining remains predominantly focused on predicting static text, with search capabilities typically introduced during post-training. We propose Search-Native Pretraining as a practical route to teach search capability during pretraining from ordinary text corpora. Specifically, we augment pretraining corpus at scale with web-search queries and retrieve web response using a local index. Training on this augmented corpus teaches models to generate search calls and incorporate retrieved evidence during language modeling. Across Wikipedia and DCLM-Edu corpora and 360M to 3.3B parameter scales, search-pretrained models (\"QueryLM\") show improved performance on knowledge-intensive tasks and higher steerability toward the retrieved evidence. Crucially, their advantage persists after supervised fine-tuning of both search-pretrained and conventionally pretrained models, indicating that the tested post-training procedures do not fully recover the capabilities developed during pretraining. Throughout our experiments, we find that a 1.4B QueryLM consistently beats or matches the performance of a FLOP-matched 3.3B baseline model across all knowledge intensive tasks. These results establish search-pretraining as a practical way to develop foundational search capabilities during pretraining. We release the training artifacts, including model checkpoints and data.",
+        "title": "Search From the Start: Search-Native Pretraining for Language Models",
         "upvotes": 8
       },
-      "publishedAt": "2026-11-17T19:00:00.000Z"
+      "publishedAt": "2026-11-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -601,9 +595,49 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Frontier multimodal language agents such as GPT-6 Astra have demonstrated strong capabilities in controlling robots directly via low-level numerical actions without high-level primitives. However, existing benchmarks report only episode-level success rates, which show neither how these agents succeed nor where they fail. In this paper, we present a systematic action-level analysis of frontier agents on direct robot control across 12 manipulation benchmarks. We introduce AgentRoboCritic, an intent-grounded critique framework in which the policy agent states a local intent alongside each action, and a critic evaluates the action's outcome and failure mode against this intent. Our action-level analysis demonstrates the promising capabilities of frontier agents on direct robot control, including closed-loop recovery from local execution failures, reliable semantic grounding across diverse scenes, and strong zero-shot manipulation without task-specific adaptation. It also identifies their current limitations, including task-relevant physical execution bottlenecks such as grasping and alignment, and uneven recovery across failure modes. Finally, we validate our critic on a 400-action human-annotated benchmark and release a dataset of 12,844 annotated actions alongside a fine-tuned open-source critic, Muse-Glimmer-30B, whose failure-mode accuracy rises from 32.58% to 74.24%, enabling low-cost action-level analysis.",
         "title": "AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control",
-        "upvotes": 7
+        "upvotes": 8
       },
       "publishedAt": "2026-11-18T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Shiwei Wu"
+          },
+          {
+            "name": "Yuwen Pan"
+          },
+          {
+            "name": "Zhi Li"
+          },
+          {
+            "name": "Yaowen Li"
+          },
+          {
+            "name": "Yan Zhou"
+          },
+          {
+            "name": "Xuemiao Xu"
+          },
+          {
+            "name": "Yu Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/starsholic/AeroRSI",
+        "githubStars": 20,
+        "id": "2611.24077",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://starsholic.github.io/AeroRSI/",
+        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
+        "summary": "Vision-language-action (VLA) models enable unmanned aerial vehicles (UAVs) to follow natural-language instructions, yet still fail frequently in closed-loop flight. Correcting these failures requires repairs, i.e., actions that avoid them at the states the policy itself reaches, which human pilots cannot label at scale and rule-based planners cannot supply reliably. In this paper, we present AeroRSI, a recursive self-improvement framework in which an aerial navigation policy iteratively learns from its own failures. Our key insight is that a failing policy should judge its own repairs by flying on from them. Judged in this way, its sampled actions and even rule-based proposals that hurt it when imitated directly become reliable supervision. Moreover, an episode terminates at its first failure, concealing subsequent failures until the earlier ones are repaired. AeroRSI thus renews its supervision in every round, anchoring the failures of the current policy, verifying repairs by its continuation, and distilling them while keeping its behavior elsewhere. On TravelUAV, three rounds raise the success rate of a supervised 2B-parameter policy from 46.4% to 67.5% and reduce collisions by half, surpassing the previous state of the art by 10.6 points from the same initialization without extra human labels or inference cost. Code and models are available at https://github.com/starsholic/AeroRSI.",
+        "title": "AeroRSI: Recursive Self-Improvement for Aerial Vision-Language Navigation",
+        "upvotes": 8
+      },
+      "publishedAt": "2026-11-17T19:00:00.000Z"
     },
     {
       "paper": {
@@ -632,43 +666,9 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Identity matching asks whether two records denote the same identity, yet the answer depends on the target granularity. Two records may match at the base level but not at the variant level: they share an underlying design while differing in attributes such as color or size. Final matching accuracy does not separately characterize the capabilities involved. To study this problem, we use e-commerce as a challenging real-world domain. We introduce PURE, a diagnostic benchmark for multi-granularity multimodal identity matching covering four capability dimensions: Perception, Understanding, Reasoning, and Evidence-grounded Judgment. The benchmark comprises 1,457 multiple-choice questions across 14 tasks, derived from real-world matching pairs and verified by two domain experts. Across ten recent MLLMs, overall scores range from 47.1% to 86.0%. Understanding receives the highest mean score and Judgment the lowest, with weaknesses in visual difference localization and variant-level rule judgment. Modality ablations show that models benefit from multimodal evidence but can incorrectly identify conflicts between matching records. In direct matching, most models recognize matching pairs more reliably than non-matching pairs at the base level, whereas the reverse holds at the variant level. PURE therefore reveals what aggregate matching accuracy hides: not only whether models judge a pair correctly, but where they struggle to interpret evidence and apply matching criteria.",
         "title": "PURE: A Diagnostic Benchmark for Multi-Granularity Multimodal Identity Matching",
-        "upvotes": 7
+        "upvotes": 8
       },
       "publishedAt": "2026-11-16T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Kaustubh Ponkshe"
-          },
-          {
-            "name": "Gyung Hyun Je"
-          },
-          {
-            "name": "Stefan Taga"
-          },
-          {
-            "name": "Colin Raffel"
-          },
-          {
-            "name": "Martin Jaggi"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.26809",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-19T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
-        "summary": "Modern language models (LMs) are increasingly deployed with access to search tools at inference. Yet pretraining remains predominantly focused on predicting static text, with search capabilities typically introduced during post-training. We propose Search-Native Pretraining as a practical route to teach search capability during pretraining from ordinary text corpora. Specifically, we augment pretraining corpus at scale with web-search queries and retrieve web response using a local index. Training on this augmented corpus teaches models to generate search calls and incorporate retrieved evidence during language modeling. Across Wikipedia and DCLM-Edu corpora and 360M to 3.3B parameter scales, search-pretrained models (\"QueryLM\") show improved performance on knowledge-intensive tasks and higher steerability toward the retrieved evidence. Crucially, their advantage persists after supervised fine-tuning of both search-pretrained and conventionally pretrained models, indicating that the tested post-training procedures do not fully recover the capabilities developed during pretraining. Throughout our experiments, we find that a 1.4B QueryLM consistently beats or matches the performance of a FLOP-matched 3.3B baseline model across all knowledge intensive tasks. These results establish search-pretraining as a practical way to develop foundational search capabilities during pretraining. We release the training artifacts, including model checkpoints and data.",
-        "title": "Search From the Start: Search-Native Pretraining for Language Models",
-        "upvotes": 6
-      },
-      "publishedAt": "2026-11-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -703,34 +703,9 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Agent skills are documents in which experts write down procedural knowledge, and models increasingly maintain them by rewriting them without feedback. Such rewriting could adapt a skill to the model that uses it or erode the expert knowledge that makes it useful, yet how skills evolve under this feedback-free self-evolution has not been studied. We let models rewrite expert skills round after round without any task, run or judgment and run agents built on the same models with the rewritten skills. Our experiments show that the skills lose value rather than improve, as every model we test performs worse with them on every benchmark, by 15 points on average on SkillsBench after thirty rounds. Sampling each model's prior with skills it writes from the topic alone, we find that rewriting pulls skills toward this prior and gives up first the knowledge outside it. Putting this knowledge back recovers much of the lost pass rate, so an expert's skill is valuable largely for what the model does not write on its own. Building on this insight, SkillDiff marks this knowledge in place and raises the pass rate on SkillsBench by 4.8 points on average without feedback or any change to the skill's text. Project repository: https://github.com/LitaoGuo/How-Self-Evolution-Reshapes-Skills.",
         "title": "How Feedback-Free Self-Evolution Reshapes Agent Skills: A Systematic Study",
-        "upvotes": 4
+        "upvotes": 5
       },
       "publishedAt": "2026-11-18T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Cédric Bonhomme"
-          },
-          {
-            "name": "Alexandre Dulaunoy"
-          }
-        ],
-        "githubRepo": "https://github.com/vulnerability-lookup/exploitation-patch-timeline-paper",
-        "githubStars": 2,
-        "id": "2611.22479",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://github.com/vulnerability-lookup/exploitation-patch-timeline-paper",
-        "publishedAt": "2026-11-17T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
-        "summary": "-05-X-03), Known Exploited Vulnerabilities (KEV) catalogs, and exploitation sightings.\n  We introduce an evidence model implemented in Vulnerability-Lookup that selects the earliest evidence for each lifecycle event, distinguishes vulnerability-specific records, preserves date precision, and ensures traceability to original sources.\n  Among 3,758 vulnerability identifiers with exploitation evidence, 98% have disclosure dates, while only 15.7% have patch evidence. Vendor-side dates required by VTEM are entirely absent. Most exploitation dates originate from catalog listings, including 1,041 entries associated with bulk catalog imports. After excluding these entries and ambiguous same-day observations, 59 vulnerabilities exhibit patch evidence following exploitation evidence, with a median interval of 7.6 days, predominantly between catalog listings and distributor fixes.\n  Evidence traceability also exposes systematic measurement errors: one collector incorrectly classified exploit publications as active exploitation, accounting for 40% of initial exploitation dates, while another catalog assigned vulnerability publication timestamps to 11% of its listings.\n  Our findings demonstrate that exploitation-to-patch intervals are computationally measurable, but their reliability depends on the availability, precision, and provenance of published evidence. We identify the additional disclosure, exploitation observation, and patch availability timestamps needed to improve vulnerability lifecycle measurements.",
-        "title": "Exploited Before It Was Fixed? Vulnerability Timelines from Open, Machine-Readable Evidence",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-11-16T19:00:00.000Z"
     },
     {
       "paper": {
@@ -756,7 +731,7 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Coding agents built on large language models (LLMs) now help develop many models published as general solutions. Should generality instead reside in the agent that builds a model for each new task? We examine this question in prognostics and health management (PHM), where every model must work on unseen equipment. Our deployment-style benchmark, NextUnit-Bench, covers 24 public datasets split into 58 folds that hold out units or operating conditions; each agent has two hours to deliver an executable predictor, then run on the hidden units. First, frontier agents outperform AutoML, which reaches less than half the best agent's score, and faithful implementations of published methods on four datasets, of which only 6 of 30 beat the strongest agent's own design; published accuracies, where reproducible, rest on the papers' own conventions, and a single convention, capping the remaining life of test engines, can halve the reported error. Second, the agents' advantage is a design made on each machine's data; once made, a plain-text plan of a few hundred words carries most of the gap between two frontier agents, and given a weaker agent's plan, the strongest agent falls to that agent's level, often to identical predictions. Before touching the data, however, it matters little whose plan an agent carries out, and domain toolkits appear to help neither: what sets the strongest apart is how much it learns from the data. Third, such designs reach only implementers that can execute them: given the strongest agent's designs, a locally deployable open-weight model delivers half as often, even when they are lightened, and scores no higher than without them. Generality, we argue, is not disappearing but moving, from the model to the modeler.",
         "title": "Moving Generality from Model to Modeler: LLM Agents for PHM on a Deployment-Style Benchmark",
-        "upvotes": 4
+        "upvotes": 5
       },
       "publishedAt": "2026-11-17T19:00:00.000Z"
     },
@@ -787,7 +762,7 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Intent contracts are an authorization interface for tool-using LLM agents in which the planning model holds no tools. For each step it submits a short logged contract: a goal, a verbatim quotation of the user, and scope fields. Code validates the contract, and a small trusted model checks it against the user's words and writes the tool call itself. Provided the validation and dispatch code is correct, every executed call is written by the trusted model, the planner's influence on a call is confined to a contract logged before it, and the trusted side decides how much of a request to carry out. We compare contracts with two reviewers of planner-written commands: one sees only the user's words and the command, the information boundary of a reasoning-blind permission classifier, and one also sees the planner's goal and a checked quotation. With gpt-6.1-terra as planner and GLM-5.3-Flash as the trusted model on three AmPermBench task families, every object changed under contracts is named in the goal of the contract that produced the change; under review the planner names objects in its commands and rarely in its goals. When the planner adds work the user never asked for, contracts complete the user's task in 27/30 runs and the intent-visible reviewer in 16/30, because a reviewer can only refuse a whole command. Contracts do not reduce unauthorized actions. They are indistinguishable from blind review, and once the benchmark's environment terms are clarified, every condition that changes state hits a wrong target in 40-49% of those runs. That error is the planner's choice of objects for an ambiguous reference, which no trusted model here can see the environment to check; telling the executor to decline when unsure does not change it. We evaluate benign over-reach with one pair of models, not adversarial planners. We release the plugin and run records.",
         "title": "Intent Contracts: Taking Tools Away from Agents",
-        "upvotes": 4
+        "upvotes": 5
       },
       "publishedAt": "2026-11-17T19:00:00.000Z"
     },
@@ -869,9 +844,34 @@
         "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
         "summary": "Personalized long-form generation asks a language model to write new text the way a specific user would. The standard recipe, retrieval-augmented generation, places a few of the user's past texts in the prompt but leaves the model to decide what to take from them. We introduce StylePrism, a taxonomy of 28 stylistic aspects in seven categories, and SP-Refine, an inference-time method that makes style extraction an explicit step: the model first fills StylePrism with the user's patterns, quoted evidence, and habits to avoid, then drafts from the user's samples and revises the draft twice against this profile, guided by its own style scores. On the three long-form tasks of LongLaMP with three LLMs, SP-Refine outperforms LongLaMP's retrieval-augmented baseline in 25 of 27 ROUGE and METEOR comparisons, by 10.2% on average and by up to 35.8%. Annotating users' own texts with the extracted profiles shows that StylePrism captures concrete, checkable habits, from the order of rhetorical moves to a reviewer's sign-off. Ablations show that the profile helps as revision guidance, not as a replacement for the samples: writing from the profile alone is worse in all 27 comparisons, while a single implicit-inference call is a cheaper alternative that comes close. Oracle variants that let the reviser see the reference, together with reference-free controls, show that larger refinement gains require information unavailable at inference time.",
         "title": "Explicit Style Extraction for Personalized Long-Form Text Generation",
-        "upvotes": 4
+        "upvotes": 5
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Cédric Bonhomme"
+          },
+          {
+            "name": "Alexandre Dulaunoy"
+          }
+        ],
+        "githubRepo": "https://github.com/vulnerability-lookup/exploitation-patch-timeline-paper",
+        "githubStars": 2,
+        "id": "2611.22479",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/vulnerability-lookup/exploitation-patch-timeline-paper",
+        "publishedAt": "2026-11-17T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-23T00:00:00.000Z",
+        "summary": "-05-X-03), Known Exploited Vulnerabilities (KEV) catalogs, and exploitation sightings.\n  We introduce an evidence model implemented in Vulnerability-Lookup that selects the earliest evidence for each lifecycle event, distinguishes vulnerability-specific records, preserves date precision, and ensures traceability to original sources.\n  Among 3,758 vulnerability identifiers with exploitation evidence, 98% have disclosure dates, while only 15.7% have patch evidence. Vendor-side dates required by VTEM are entirely absent. Most exploitation dates originate from catalog listings, including 1,041 entries associated with bulk catalog imports. After excluding these entries and ambiguous same-day observations, 59 vulnerabilities exhibit patch evidence following exploitation evidence, with a median interval of 7.6 days, predominantly between catalog listings and distributor fixes.\n  Evidence traceability also exposes systematic measurement errors: one collector incorrectly classified exploit publications as active exploitation, accounting for 40% of initial exploitation dates, while another catalog assigned vulnerability publication timestamps to 11% of its listings.\n  Our findings demonstrate that exploitation-to-patch intervals are computationally measurable, but their reliability depends on the availability, precision, and provenance of published evidence. We identify the additional disclosure, exploitation observation, and patch availability timestamps needed to improve vulnerability lifecycle measurements.",
+        "title": "Exploited Before It Was Fixed? Vulnerability Timelines from Open, Machine-Readable Evidence",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-11-16T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1037,6 +1037,6 @@
       "publishedAt": "2026-11-16T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-11-28T12:51:39.281641+00:00",
+  "fetched_at": "2026-11-29T13:11:07.829661+00:00",
   "limit": 100
 }
