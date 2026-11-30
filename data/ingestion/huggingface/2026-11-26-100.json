@@ -332,7 +332,7 @@
           }
         ],
         "githubRepo": "https://github.com/Sage-Med/Sage-Med-Preview",
-        "githubStars": 29,
+        "githubStars": 34,
         "id": "2611.34575",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -341,7 +341,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Establishing effective scaling laws for medical multimodal large language models (MLLMs) remains a persistent and fundamental challenge. Our systematic evaluation shows that existing medical MLLMs tend to underperform frontier general-purpose MLLMs across a range of medical tasks, while scaling model size primarily improves text capabilities rather than multimodal perception, and enabling reasoning modes fails to close this visual gap. To investigate how medical multimodal intelligence scales in practice, we introduce Sage-Med-Preview, a 35B-parameter medical multimodal model with 3B activated parameters, built by combining stage-specific curation over 322.7 million candidate records with a progressive training curriculum spanning medical pretraining, staged supervised fine-tuning, and adaptive reinforcement learning. Across this curriculum, progressive supervised refinement and adaptive reinforcement learning yield consistent stage-wise gains, substantially advancing both specialized visual understanding and medical language capabilities. Evaluated against 77 competing models across 238 clinical tasks spanning 61 public and 13 private multi-center benchmarks in more than 40 modalities, Sage-Med-Preview achieves an average score of 58.26% on the 31 public multimodal benchmarks. It outperforms the state-of-the-art open-source medical model Hulu-Med-235B-A22B at 50.99% and the general scientific model Intern-S2-Preview at 52.24%, and approaches the advanced proprietary model GPT-6.2-Sol across multiple tasks such as comprehensive multimodal understanding, report generation, and visual grounding. Although substantial challenges remain in complex medical reasoning and multi-step clinical workflows, this report provides empirical evidence, actionable data and training recipes, and a rigorous benchmark toward scalable clinical multimodal intelligence.",
         "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
-        "upvotes": 85
+        "upvotes": 87
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -369,7 +369,7 @@
           }
         ],
         "githubRepo": "https://github.com/hustvl/MoLT",
-        "githubStars": 119,
+        "githubStars": 147,
         "id": "2611.34923",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -378,7 +378,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Looped Transformers boost expressivity by reusing shared layers across loops, yet at the cost of efficiency. Pushing their expressivity-efficiency frontier requires rethinking the core mechanism connecting adjacent loops: What should be passed as a Transformer loops? We introduce Mixture-of-Loops Transformer (MoLT), whose Mixture-of-Loops Attention (MoLA) uses keys and values (KV) as memory for selective reuse across depths and loops. Under loop residual, MoLT-R retains the residual stream and reads local KV across loops for expressivity. Under loop KV, MoLT-KV instead restarts from embeddings and reads current-loop local KV with preceding-loop memory KV at earlier positions for efficiency. MoLT-KV eliminates same-position cross-loop dependence and, paired with loop forcing for parallel training, unlocks single-traversal Mixture-of-Loops (MoL) decoding beyond the training loop horizon. To balance efficiency and quality, we introduce U-shaped MoLT (U-MoLT), which separates memory construction from prediction readout and skips unused decoder traversals without changing predictions. In 400B-token pretraining, U-MoLT outperforms OLMo3 across 700M/1.5B dense and 3B MoE models, achieving 1.7x validation cross-entropy (CE) token efficiency at 700M while improving 3B MoE 10-domain perplexity by 0.75 and 10-task accuracy by 2.1 percentage points. In 100B-token continued pretraining of Qwen3.5-0.8B-Base, our U-MoLT adaptation lowers CE on all 11 domains over the matched baseline with 1.4x mean token efficiency. At inference, U-MoLT with MoL-Hybrid-2 matches non-looped OLMo3 latency at 996.6 vs. 1,000.6 ms on S-size (~113M) models. Code is available at https://github.com/hustvl/MoLT",
         "title": "Mixture-of-Loops Transformer",
-        "upvotes": 78
+        "upvotes": 86
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -400,7 +400,7 @@
           }
         ],
         "githubRepo": "https://github.com/OneBoxCream/DyLoMo-DiT",
-        "githubStars": 63,
+        "githubStars": 78,
         "id": "2611.30844",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -409,7 +409,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Diffusion Transformers (DiTs) scale model capacity by increasing both parameter count and computation. Mixture-of-Experts (MoE) variants expand parameter capacity while keeping per-token computation roughly fixed, but still require substantial parameter storage. In this paper, we propose Dynamic Looped MoE DiT (DyLoMo-DiT), which reuses parameters rather than adding them: a weight-shared loop repeatedly applies the middle layers, while sparse experts allocate parameter capacity across tokens. This design deepens the network without adding parameters, freeing the parameter budget for other uses, such as more experts or more distinct layers. It also allocates compute dynamically, varying the number of passes across noise levels. Experiments show that DyLoMo-DiT makes more effective use of parameter and compute budgets, with further gains from assigning more passes to low-noise steps. On ImageNet 256times256, DyLoMo-DiT reduces FID by 11-24% relative to DiT and 36-56% relative to DiT-MoE at matched parameter and compute budgets. For text-to-image generation, a scaled DyLoMo-DiT achieves a higher GenEval score than FLUX.1 (0.714 vs. 0.673), with less than one tenth of its active parameters (1.05B vs. 12B).",
         "title": "DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers",
-        "upvotes": 76
+        "upvotes": 77
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -455,7 +455,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Code-driven video generation asks a coding agent to write and run rendering programs. This gives exact control over typography, data visualizations, synchronized audio, and multi-shot scenes, and it leaves an editable project behind. A program that exits cleanly can still render overlapping labels, a camera aimed away from its subject, broken object interactions, or narration that drifts out of sync, and none of these raise a runtime error. Feeding rendered frames and audio back into the coding session bloats its long-horizon context, while critiquing only the finished full-resolution render turns early design mistakes into costly rewrites. We introduce VibeVideoAgent, a training-free framework that lets coding agents inspect their drafts throughout production. Multimodal perception runs in short-lived contexts kept apart from the coder and returns compact, grounded Findings. Seven primitives operate on a unified multi-clock representation of assets and drafts: they explore media from coarse to fine, verify quoted requirements with evidence from every required modality, compare a draft with a reference or an earlier revision on separate clocks, and measure stream signals locally. A lightweight staged protocol has the agent test its riskiest decision on a minimal preview first. On all 239 VibeVideoBench tasks, with matched agent runtimes and a fixed perception model, VibeVideoAgent improves holistic audiovisual quality (L3) for Claude Opus 5.5 (4.03 -> 4.43, while L2 rubric compliance rises from 98.87% to 99.35%), GPT-6 Astra (4.03 -> 4.27), and Claude Sonnet 5.5 (3.97 -> 4.10), with the largest gains in audio-visual synchronization (up to +0.56). Controlled ablations show that each component contributes, and trajectory audits show that the granularity of code edits governs the trade-off between rubric adherence and perceptual quality.",
         "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
-        "upvotes": 58
+        "upvotes": 60
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -486,7 +486,7 @@
           }
         ],
         "githubRepo": "https://github.com/HorizonWind2004/i2v-transfer",
-        "githubStars": 51,
+        "githubStars": 53,
         "id": "2611.34941",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -495,7 +495,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Image editing models can follow a wide range of instructions, but video editing models still lag behind, limited in part by the difficulty of collecting paired source and edited videos. Is it possible to transfer advanced image editing capabilities to video editors without new paired videos? We introduce Image-to-Video Transfer (I2VT), which improves pretrained video editors and expands them to new editing tasks using an image editor. It enables efficient post-training with no architectural changes and no new videos, using only individual images. Our key idea is to let the video editor role-play as an image editor: it edits an image as a one-frame video, with the image editor guiding the video editor's predictions at each denoising step. Although the video editor sees only single images during training, at test time it applies the improved and expanded capabilities to whole video clips while preserving temporal consistency. To push the boundaries of video editing, we introduce OpenVE++, an extension of OpenVE-Bench that adds four new editing tasks useful for video production, including action changes, expression changes, body movements, and scene relighting. Our experiments across three different video editors show that I2VT improves existing editing capabilities and expands them to new tasks, and our models achieve state-of-the-art (SOTA) performance on both OpenVE-Bench and OpenVE++.",
         "title": "Improving and Expanding Video Editing Capabilities Without Videos",
-        "upvotes": 48
+        "upvotes": 49
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -623,7 +623,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "In-context learning (ICL) enables foundation models to perform unseen tasks from context without parameter updates. In robotic manipulation, a human video provides the context that specifies how a task should be performed. However, scaling human-video ICL on world-action models (WAMs) faces two challenges: task-level human-robot pairs are not temporally aligned with robot actions, and standard action losses allow policies to rely on initial-scene or task-identity shortcuts rather than tracking the context. We present Entangle, an in-context world-action model that maps a single human video and current robot observations to future visual states and executable actions. To scale temporally aligned training data, we convert recorded robot videos into matched human contexts via video-to-video generation, supplemented by real paired recordings. For model training, we combine variable-length video windows with an intra-task contrastive objective that distinguishes the paired action trajectory from other executions of the same task, preventing task-identity shortcuts. Without task-specific fine-tuning, Entangle improves steadily as aligned training data scales, reaching an average score of 83.5/100 across six unseen tasks on an Astribot S1 robot, and achieves a 69.5% average success rate on seven unseen RoboTwin tasks, outperforming Zero-WAM by 22.6 percentage points. Under Context-OOD, although trained only on scene-aligned pairs, Entangle transfers context-specified behaviors across rearranged layouts and substituted tools. Project page at https://entangle-robotics.github.io/",
         "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-        "upvotes": 34
+        "upvotes": 35
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -648,7 +648,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Multi-page document vision-language models encode each page independently, creating a feature-level discontinuity at page boundaries: visual tokens are formed without access to content on adjacent pages, and the language model must reason over these page representations formed in isolation. We introduce DocSEAM (Document Selective Enrichment via Anchored Masking), a lightweight module inserted between a pretrained vision encoder and the language model that injects the inductive bias of local cross-page context into visual representations. For each page, DocSEAM forms a local triplet with its two neighbors, applies center-anchored masked self-attention with directional salience gates to fuse information from neighbor pages, and returns only the enriched center-page tokens, leaving the visual token count unchanged. After a supervised cross-page warm-up and multi-page fine-tuning with DocSEAM frozen, our 9B-parameter model achieves state-of-the-art results among the evaluated open-weight models of up to 10B parameters on five multi-page document VQA benchmarks. We further show that under controlled re-pagination, DocSEAM reduces sensitivity to boundary placement and improves cross-page span localization",
         "title": "DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
-        "upvotes": 29
+        "upvotes": 30
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -676,7 +676,7 @@
           }
         ],
         "githubRepo": "https://github.com/NVlabs/LongLive",
-        "githubStars": 2940,
+        "githubStars": 2947,
         "id": "2611.34907",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -722,7 +722,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Coding agents can generate runnable games from natural-language descriptions. However, a runnable game does not guarantee an excellent gameplay experience for players. In our view, a playful game should provide 1) reliable core functionality, 2) appealing visual design and assets, and 3) rich gameplay that supports exploration and progression. How agents can improve these aspects of playfulness remains underexplored. In our work, we propose Play2Evolve, a recursive game development framework with three stages: Initialization, Refinement, and Evolution. Using playfulness as feedback, agents playtest the game and diagnose issues in its functionality, visual presentation, and gameplay. Their feedback guides bug fixes and asset improvements. It also helps agents propose new gameplay and aesthetic goals for continued game evolution. To enrich game materials, we combine a video generation model with code to create appealing static and dynamic assets and integrate them into interactive gameplay. Finally, Play2Evolve achieves state-of-the-art performance among the evaluated methods, scoring 60.05 on GameCraft-Bench compared with 50.81 after Game Initialization and 52.46 for Play2Code. Human overall-quality ratings reach 3.67, compared with 2.38 and 2.43, respectively. Our code will be released at https://github.com/showlab/Play2Evolve.",
         "title": "Playfulness as Feedback for Agentic Game Development",
-        "upvotes": 23
+        "upvotes": 24
       },
       "publishedAt": "2026-11-23T19:00:00.000Z"
     },
@@ -765,7 +765,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "World-action models jointly predict future observations and actions, yet visual corruption can disrupt the resulting policies. We introduce HOG-WAM, which adds future Histograms of Oriented Gradients (HOG) as structural supervision derived directly from demonstration images. An auxiliary HOG diffusion transformer (DiT) module reads RGB features through asymmetric attention, allowing its objective to shape the visual representation used for control. The module is used only during training and removed at inference, preserving FastWAM's RGB-to-action architecture. We evaluate four controlled observation corruptions through a visual-corruption extension of RoboTwin, termed RoboTwin-Plus; HOG-WAM achieves the highest success among the compared policies under all four. Mixed-noise success increases from 78.86% to 82.86% relative to FastWAM, with comparable performance on clean scenes. On LIBERO Plus, overall success increases from 74.49% to 75.26%, with the largest gain under sensor noise, from 74.14% to 78.89%. Across four Franka tasks, average success increases from 40% to 59% under clean observations and from 17% to 24% under noisy observations. A representation ablation favors combining RGB observations with auxiliary HOG prediction over replacing RGB with HOG. These findings support future-gradient prediction as complementary supervision for visually robust control, with larger absolute gains on physical tasks than in simulation. Code is available at https://github.com/iPPLab/HOG-WAM.",
         "title": "HOG-WAM: Improving Visual Robustness through Future Gradient Prediction",
-        "upvotes": 23
+        "upvotes": 24
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -799,7 +799,7 @@
           }
         ],
         "githubRepo": "https://github.com/White-YC/pixelmatte",
-        "githubStars": 72,
+        "githubStars": 108,
         "id": "2611.34929",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -808,7 +808,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Diffusion models have shown strong potential for image matting by transferring generative priors learned from large-scale pretraining. However, existing approaches largely rely on latent diffusion models, whose compressed representations and VAE-based reconstruction introduce a mismatch with the high-frequency precision required for matting. We present PixelMatte, a framework that adapts pretrained pixel-space diffusion transformers for high-fidelity image matting. We show that strong image-conditioned matting capabilities can be acquired even from a pure text-to-image model without paired image-to-image pretraining. Our approach reuses the backbone's native patch embedding to jointly process the input image, trimap, and noisy alpha matte as spatially aligned tokens, enabling direct pixel-space prediction without additional condition encoders or adapters. With pixel-accurate synthetic supervision and real-image fine-tuning, PixelMatte predicts alpha mattes in a single forward pass. Two lightweight calibration modules, LayerShift and High-Pass Refiner, further improve regional opacity accuracy and boundary fidelity. Experiments across four benchmarks and two distinct pixel diffusion backbones demonstrate substantial improvements over existing methods, reducing SAD and gradient errors by 24-44% relative to RenderMatte on P3M-500-NP and AM-2K, while achieving competitive performance on AIM-500 and RenderMatte-2K. These results demonstrate the effectiveness of pixel-space generative priors for precision-sensitive image matting. Project page: https://white-yc.github.io/pixelmatte/.",
         "title": "High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
-        "upvotes": 21
+        "upvotes": 22
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -833,7 +833,7 @@
           }
         ],
         "githubRepo": "https://github.com/YurunChen/EgoUseBench",
-        "githubStars": 41,
+        "githubStars": 57,
         "id": "2611.34466",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -934,7 +934,7 @@
           }
         ],
         "githubRepo": "https://github.com/Real2SimHub/Real2SimLab",
-        "githubStars": 35,
+        "githubStars": 36,
         "id": "2611.34849",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -944,6 +944,46 @@
         "summary": "Real-to-simulation transfer, which builds simulations from real-world observations, has long been studied in research and industry. Recently, coding agents have become capable of generating simulation programs from video recordings, and several benchmarks have been proposed to evaluate them. However, each individual benchmark defines its own inputs, deliverables, and scoring pipeline. This leads to N times M integrations when evaluating N methods on M benchmarks. To this end, we present Real2SimLab, a unified platform for real-to-simulation transfer. It evaluates a method by running its written program and scoring the output simulation with the original scorer of each benchmark. Moreover, Real2SimLab provides a pipeline to create training data and reward annotations for real-to-simulation methods. Our pipeline carefully avoids data contamination by filtering out the video recordings that exist in benchmarks. For each video recording, a program is first produced, and then our pipeline computes its reward with the same code that Real2SimLab uses for evaluation. So far, it supports 47 coding agents and 5 non-agent methods on 6 benchmarks. Both the platform and Awesome-Real2Sim, our research map of nearly 300 real-to-simulation papers, are open source, and we invite the Real2SimHub community to build them together.",
         "title": "Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
         "upvotes": 19
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Model-driven context management through a context API improves accuracy and token efficiency over harness-triggered compaction, while reusing KV caches after edits reduces prefill compute.",
+        "authors": [
+          {
+            "name": "Alessio Devoto"
+          },
+          {
+            "name": "Avinash Vem"
+          },
+          {
+            "name": "Tara Safavi"
+          },
+          {
+            "name": "Sanjay Kariyappa"
+          },
+          {
+            "name": "Yu-Hsuan Tseng"
+          },
+          {
+            "name": "Paul Furgale"
+          },
+          {
+            "name": "Ricardo Silveira Cabral"
+          }
+        ],
+        "githubRepo": "https://github.com/nvidia-nemo/labs-OO-Agents",
+        "githubStars": 2362,
+        "id": "2611.34147",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://nvidia-nemo.github.io/Applied-Research/dev-notes/posts/2026-11-23-model-driven-context-management/",
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on document research and machine learning engineering across context budgets from 8K to 512K tokens. Models that use the context API effectively reach higher accuracy, often with fewer input tokens, especially at tight budgets: GPT 6.1 nearly triples its score at a 32K budget on OfficeQA Pro v2 (21\\%~rightarrow~56\\%), and Kimi gains with up to 41\\% fewer input tokens. Models differ widely, however, in how often they use the API, how aggressively they compact, and when they start compacting, and prompt changes shift that timing. Finally, we show that inference engines can make model-driven edits cheaper: by reusing the KV cache of the unchanged suffix after an edit, we cut prefill compute by up to 15\\% per request with no measurable change in accuracy. Together, these results point to a new co-design frontier: models trained to manage their own context, served by inference engines that support KV cache editing.",
+        "title": "Letting Models Manage Their Own Context: Where We Stand",
+        "upvotes": 18
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -971,7 +1011,7 @@
           }
         ],
         "githubRepo": "https://github.com/vLAR-group/FoundSurface",
-        "githubStars": 6,
+        "githubStars": 8,
         "id": "2611.34128",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1124,6 +1164,46 @@
     },
     {
       "paper": {
+        "ai_summary": "A multi-scale image restoration network reduces redundant computation in attention and feed-forward layers to achieve state-of-the-art restoration with faster inference.",
+        "authors": [
+          {
+            "name": "Dongheon Lee"
+          },
+          {
+            "name": "DongJae Lee"
+          },
+          {
+            "name": "Sewhan Chun"
+          },
+          {
+            "name": "Chanseul Cho"
+          },
+          {
+            "name": "Youngwook Kim"
+          },
+          {
+            "name": "Youngmin Ro"
+          },
+          {
+            "name": "Yonghyun Jeong"
+          }
+        ],
+        "githubRepo": "https://github.com/dslisleedh/HiGLR",
+        "githubStars": 11,
+        "id": "2611.33636",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "Multi-scale architectures are widely adopted in all-in-one image restoration (AIO-IR) to capture larger-scale context at low-resolution stages and refine details at high-resolution (HR) stages. However, processing spatially large feature maps at HR stages incurs substantial computational costs and memory traffic, making efficient HR processing challenging. To address this challenge, we propose High-resolution Global-Local Restoration (HiGLR), an efficient multi-scale AIO-IR network grounded in an analysis of spatial redundancy in self-attention and convolutional feed-forward networks (ConvFFNs). Specifically, this analysis identifies three key redundancies: per-query readout at the finest-scale stage, key routing across neighboring queries at intermediate stages, and spatial mixing in the expanded feature spaces of ConvFFNs. Accordingly, HiGLR replaces costly self-attention at the finest-scale stage with a learned input-independent kernel. At intermediate stages, we propose a Block-Routed Hybrid Attention, which combines coarse-scale dense attention with fine-scale block-sparse attention over value residuals relative to coarse summaries, and shares routing indices across neighboring queries. We further introduce a Dual-Space FFN that performs spatial mixing in a compact space and pointwise nonlinear transformation in an expanded space, enabling efficient kernel fusion. Combining these designs, HiGLR achieves state-of-the-art performance while delivering up to a 4.24times inference speedup over existing methods.",
+        "title": "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration",
+        "upvotes": 16
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1170,86 +1250,6 @@
         "upvotes": 16
       },
       "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Model-driven context management through a context API improves accuracy and token efficiency over harness-triggered compaction, while reusing KV caches after edits reduces prefill compute.",
-        "authors": [
-          {
-            "name": "Alessio Devoto"
-          },
-          {
-            "name": "Avinash Vem"
-          },
-          {
-            "name": "Tara Safavi"
-          },
-          {
-            "name": "Sanjay Kariyappa"
-          },
-          {
-            "name": "Yu-Hsuan Tseng"
-          },
-          {
-            "name": "Paul Furgale"
-          },
-          {
-            "name": "Ricardo Silveira Cabral"
-          }
-        ],
-        "githubRepo": "https://github.com/nvidia-nemo/labs-OO-Agents",
-        "githubStars": 2351,
-        "id": "2611.34147",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://nvidia-nemo.github.io/Applied-Research/dev-notes/posts/2026-11-23-model-driven-context-management/",
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "Agent harnesses today manage context on the model's behalf: when the window fills, the harness triggers a compaction that summarizes the history. We study the alternative, model-driven context management, in which the model itself decides when and what to compact through a context API. We gave models control over their own context in \\nooa, NVIDIA's open source agent harness, and compared the two strategies on document research and machine learning engineering across context budgets from 8K to 512K tokens. Models that use the context API effectively reach higher accuracy, often with fewer input tokens, especially at tight budgets: GPT 6.1 nearly triples its score at a 32K budget on OfficeQA Pro v2 (21\\%~rightarrow~56\\%), and Kimi gains with up to 41\\% fewer input tokens. Models differ widely, however, in how often they use the API, how aggressively they compact, and when they start compacting, and prompt changes shift that timing. Finally, we show that inference engines can make model-driven edits cheaper: by reusing the KV cache of the unchanged suffix after an edit, we cut prefill compute by up to 15\\% per request with no measurable change in accuracy. Together, these results point to a new co-design frontier: models trained to manage their own context, served by inference engines that support KV cache editing.",
-        "title": "Letting Models Manage Their Own Context: Where We Stand",
-        "upvotes": 15
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A multi-scale image restoration network reduces redundant computation in attention and feed-forward layers to achieve state-of-the-art restoration with faster inference.",
-        "authors": [
-          {
-            "name": "Dongheon Lee"
-          },
-          {
-            "name": "DongJae Lee"
-          },
-          {
-            "name": "Sewhan Chun"
-          },
-          {
-            "name": "Chanseul Cho"
-          },
-          {
-            "name": "Youngwook Kim"
-          },
-          {
-            "name": "Youngmin Ro"
-          },
-          {
-            "name": "Yonghyun Jeong"
-          }
-        ],
-        "githubRepo": "https://github.com/dslisleedh/HiGLR",
-        "githubStars": 9,
-        "id": "2611.33636",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "Multi-scale architectures are widely adopted in all-in-one image restoration (AIO-IR) to capture larger-scale context at low-resolution stages and refine details at high-resolution (HR) stages. However, processing spatially large feature maps at HR stages incurs substantial computational costs and memory traffic, making efficient HR processing challenging. To address this challenge, we propose High-resolution Global-Local Restoration (HiGLR), an efficient multi-scale AIO-IR network grounded in an analysis of spatial redundancy in self-attention and convolutional feed-forward networks (ConvFFNs). Specifically, this analysis identifies three key redundancies: per-query readout at the finest-scale stage, key routing across neighboring queries at intermediate stages, and spatial mixing in the expanded feature spaces of ConvFFNs. Accordingly, HiGLR replaces costly self-attention at the finest-scale stage with a learned input-independent kernel. At intermediate stages, we propose a Block-Routed Hybrid Attention, which combines coarse-scale dense attention with fine-scale block-sparse attention over value residuals relative to coarse summaries, and shares routing indices across neighboring queries. We further introduce a Dual-Space FFN that performs spatial mixing in a compact space and pointwise nonlinear transformation in an expanded space, enabling efficient kernel fusion. Combining these designs, HiGLR achieves state-of-the-art performance while delivering up to a 4.24times inference speedup over existing methods.",
-        "title": "What Is Redundant at High Resolution? Efficient Attention and Feed-Forward Design for All-in-One Image Restoration",
-        "upvotes": 15
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1400,52 +1400,6 @@
     },
     {
       "paper": {
-        "ai_summary": "WorldBridge generates coherent and controllable 3D worlds from scattered, low-overlap images by encoding references into a global scene context and using attention and latent-reference consistency optimization.",
-        "authors": [
-          {
-            "name": "Weilong Yan"
-          },
-          {
-            "name": "Jingyu Hu"
-          },
-          {
-            "name": "Hongli Xu"
-          },
-          {
-            "name": "Yifan Zhan"
-          },
-          {
-            "name": "Beibei Lin"
-          },
-          {
-            "name": "Anbang Wang"
-          },
-          {
-            "name": "Qinqian Lei"
-          },
-          {
-            "name": "Jingwei Huang"
-          },
-          {
-            "name": "Robby T. Tan"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.34079",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://davidyan2001.github.io/WorldBridge/?v=duke",
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "Generating coherent and explorable 3D worlds from scattered images with little or no visual overlap is a fundamental and long-standing challenge in computer vision, which existing geometry-aware methods fail to address. Meanwhile, existing image- and video-based methods may generate unseen regions but produce inconsistent geometry across views. To bridge this gap, we present WorldBridge, a framework for coherent and controllable 3D world generation under scattered images with little or no visual overlap. WorldBridge encodes scattered references into a global scene context to guide geometry and appearance generation across views. Our temporal and spatial reference attention mechanism further enhances the fidelity of temporal references along the target trajectory and supports flexible spatial references outside it. A plug-and-play latent-reference consistency strategy improves reference fidelity through reprojection-guided test-time optimization. We also introduce the WorldBridge benchmark suite to evaluate 3D world generation from scattered, low-overlap references, which is rarely explored by current benchmarks. Both qualitative and quantitative results demonstrate that our method enables controllable and coherent 3D world generation, surpassing the existing state-of-the-art solutions. Our project page is available at https://davidyan2001.github.io/WorldBridge/.",
-        "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
-        "upvotes": 10
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "RoboEvo$^2$ recursively co-evolves a coding-agent harness and a vision-language-action policy, using policy failures to discover reusable skills and preference distillation to improve motor control, yielding large success gains without extra human demonstrations.",
         "authors": [
           {
@@ -1495,7 +1449,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Robots should adapt to unfamiliar environments and acquire new skills through interaction, then execute those skills efficiently with practice. Vision-language-action policies provide efficient control, but often need additional human demonstrations to handle unfamiliar settings; reasoning agents can discover solutions using broad prior knowledge and robot-control APIs, but repeated deliberation and repair are costly. Inspired by human learning through reasoning and practice, we propose RoboEvo^2, a framework for recursive harness-policy co-evolution. In Policy-to-Harness (P2H) evolution, policy failures guide a coding agent to search complementary Code, Code+ICL, and Code+Policy routes, consolidating verified solutions into reusable skills, routing strategies, and experience memory. In Harness-to-Policy (H2P) evolution, verified trajectories provide supervised training, while Counterfactual Preference Distillation (CPD) teaches the policy to favor successful corrections over failures from the same starting state. The improved policy provides stronger motor skills for subsequent search, while its remaining failures redirect harness evolution, closing the reciprocal loop. Through recursive co-evolution without additional human demonstrations, RoboEvo^2 improves standalone success from 11.0% to 84.1% and hybrid success from 30.4% to 90.5% on LIBERO-PRO, with similar gains and reduced agentic costs on RoboTwin C2R. Further experiments demonstrate autonomous task acquisition, cross-embodiment harness transfer, and 95.0% hybrid success on the Unitree G1-D. Our models and code will be publicly released.",
         "title": "RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
-        "upvotes": 10
+        "upvotes": 11
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -1529,6 +1483,52 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Generating PPTX presentations is a structured task that requires semantic planning, visual composition, precise layout, and editability, motivating collaboration among specialized agents. However, programmatic methods offer editability but often produce rigid designs, while image-based methods provide visual richness but flatten content into difficult-to-edit pixels. A hybrid system can combine these strengths, but must coordinate interdependent decisions across content, layout, and appearance. To address this challenge, we propose SlidesWeaver, a hybrid multi-agent system that coordinates language and vision agents through shared deck- and slide-level states. Specifically, it uses staged multimodal commitment, diffusion-based composition planning, and two generation schedules for different priorities between composition freedom and accurate text preservation, while preserving native text and geometry. Across 1,728 generations spanning 24 system-model configurations, SlidesWeaver achieves consistently superior overall quality across all evaluated dimensions while maintaining structural control, editability, and practical generation efficiency.",
         "title": "Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations",
+        "upvotes": 11
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "WorldBridge generates coherent and controllable 3D worlds from scattered, low-overlap images by encoding references into a global scene context and using attention and latent-reference consistency optimization.",
+        "authors": [
+          {
+            "name": "Weilong Yan"
+          },
+          {
+            "name": "Jingyu Hu"
+          },
+          {
+            "name": "Hongli Xu"
+          },
+          {
+            "name": "Yifan Zhan"
+          },
+          {
+            "name": "Beibei Lin"
+          },
+          {
+            "name": "Anbang Wang"
+          },
+          {
+            "name": "Qinqian Lei"
+          },
+          {
+            "name": "Jingwei Huang"
+          },
+          {
+            "name": "Robby T. Tan"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.34079",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://davidyan2001.github.io/WorldBridge/?v=duke",
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "Generating coherent and explorable 3D worlds from scattered images with little or no visual overlap is a fundamental and long-standing challenge in computer vision, which existing geometry-aware methods fail to address. Meanwhile, existing image- and video-based methods may generate unseen regions but produce inconsistent geometry across views. To bridge this gap, we present WorldBridge, a framework for coherent and controllable 3D world generation under scattered images with little or no visual overlap. WorldBridge encodes scattered references into a global scene context to guide geometry and appearance generation across views. Our temporal and spatial reference attention mechanism further enhances the fidelity of temporal references along the target trajectory and supports flexible spatial references outside it. A plug-and-play latent-reference consistency strategy improves reference fidelity through reprojection-guided test-time optimization. We also introduce the WorldBridge benchmark suite to evaluate 3D world generation from scattered, low-overlap references, which is rarely explored by current benchmarks. Both qualitative and quantitative results demonstrate that our method enables controllable and coherent 3D world generation, surpassing the existing state-of-the-art solutions. Our project page is available at https://davidyan2001.github.io/WorldBridge/.",
+        "title": "WorldBridge: Bridging Scattered Views for Coherent 3D World Generation",
         "upvotes": 10
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
@@ -1590,43 +1590,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Guangyuan Wang"
-          },
-          {
-            "name": "Chengran Li"
-          },
-          {
-            "name": "Minchen Luo"
-          },
-          {
-            "name": "Jichen Feng"
-          },
-          {
-            "name": "Mengdi Wang"
-          },
-          {
-            "name": "Yifan Zhang"
-          }
-        ],
-        "githubRepo": "https://github.com/frontiereval/AIChipBench",
-        "githubStars": 5,
-        "id": "2611.33093",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://github.com/frontiereval/AIChipBench",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly. Agents implement quantized Qwen3.5, Gemma 3, Gemma 4, and Llama 3.2 decoders in synthesizable register-transfer-level (RTL) code against an executable integer reference that specifies the outputs and the stored state at every decoding step. They debug against public tests under fixed budgets; their frozen designs are graded on held-out token sequences, resets, memory stalls, and synthesis, and a second track asks them to speed up a correct design at nearly fixed area. Across 9,136 attempts by four coding agents, the difficulty lies in stored state. Feedback that points to the first state mismatch raises acceptance over output-only feedback in all 12 agent--task cells of a matched study, by 25.0 to 46.9 percentage points, and halves the agent-hours per accepted design. Regraded on new sequences and conditions, 45 of 69 accepted designs fail within the 32 steps their tests required. More than a third of attempts to speed up a correct design end without one. An overall score ranks Sol 5.6 and Fable 5.1 above Astra 6 and Opus 5.5, and both halves of the instances give this order in all 200 random splits. Hardware agents therefore need debugging feedback that exposes stored state, and their benchmarks need final tests well beyond the development cases.",
-        "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
-        "upvotes": 6
-      },
-      "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A systematic study of harness design for long-horizon self-evolving autoresearch agents finds that context folding and selective skill deletion improve performance, enabling MLEvolver to achieve strong results on MLE-Bench Lite and KernelBench Level 3.",
         "authors": [
           {
@@ -1673,7 +1636,7 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Autoresearch agents, which autonomously design, run, and refine experiments, are accelerating scientific progress, particularly in AI research. However, existing agents rely on harnesses that combine multiple mechanisms, making it difficult to determine how individual components contribute to performance. We systematically study harness design for long-horizon, self-evolving autoresearch agents along two dimensions: context management, which determines what an agent retains from its past attempts, and skill management, which governs how it stores and reuses lessons from those attempts. Across MLE-Bench and KernelBench with gpt-oss-120b, gpt-6-luna, and gpt-6-sol, we isolate the effects of individual harness design choices by evaluating each against a recency-truncation baseline within a shared agent framework. For context management, we find that preserving individually accessible records of past attempts is more effective than maintaining a rolling summary, with context folding performing best across all six settings and improving upon the baseline by up to 19.2%. For skill management, selectively discarding persistently unused lessons is more effective on average than consolidating them or promoting them to standing rules. Building on these findings, we combine context folding and skill deletion in MLEvolver, which achieves a 72.7% medal rate on MLE-Bench Lite and a 94% fast_1 score on KernelBench Level 3, substantially outperforming AIDE and OpenEvolve under the same inference budget. Overall, our study distills design principles for preserving experimental history and curating reusable lessons in autoresearch harnesses, paving the way for agents that turn accumulated experience into sustained progress.",
         "title": "Demystifying the Autoresearch Harness: How Context and Skills Shape Self-Evolving Agents",
-        "upvotes": 6
+        "upvotes": 8
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
     },
@@ -1716,9 +1679,46 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Recent self-improving coding agents have achieved strong benchmark performance by iteratively modifying their own executable implementations. A common pattern uses downstream task-derived evidence to decide which candidates or lineages continue evolving, which we term evaluate-and-select. Obtaining this signal requires repeatedly executing evolved agents on downstream tasks, so broader exploration incurs increasing evaluation cost, while repeated optimization against a fixed evaluation distribution may encourage benchmark-specific adaptation. We ask: can coding agents self-improve without downstream task evaluation inside the evolution loop? We introduce Explore-then-Integrate (ELITE), which integrates implementation mechanisms rather than selecting a single exploratory child to continue the lineage. At each generation, ELITE proposes diverse focused improvements, implements them independently from the same parent, and inspects the resulting programs to identify complementary, redundant, and conflicting mechanisms before reimplementing a compatible subset as one coherent descendant. No downstream task outcomes or task-solving trajectories of evolved candidates are used to guide evolution; only deterministic checks of structural and operational validity are used inside the loop. On SWE-bench Pro, ELITE improves the initial agent from 60.0% to 85.6%, compared with 86.7% for the Darwin Godel Machine (DGM) and 88.3% for the Huxley-Godel Machine (HGM), while using zero candidate task evaluations and reducing observed wall-clock evolution time by 8.8x and 3.2x, respectively, under the evaluated configurations. In cross-benchmark transfer without further adaptation, ELITE averages 73.3% on SWE-bench Verified and 69.3% on Polyglot. Together, these results demonstrate the feasibility of coding-agent self-improvement without downstream candidate task evaluation in our setting.",
         "title": "Evaluation-Free Recursive Self-Improvement for Coding Agents",
-        "upvotes": 6
+        "upvotes": 8
       },
       "publishedAt": "2026-11-15T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Guangyuan Wang"
+          },
+          {
+            "name": "Chengran Li"
+          },
+          {
+            "name": "Minchen Luo"
+          },
+          {
+            "name": "Jichen Feng"
+          },
+          {
+            "name": "Mengdi Wang"
+          },
+          {
+            "name": "Yifan Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/frontiereval/AIChipBench",
+        "githubStars": 5,
+        "id": "2611.33093",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/frontiereval/AIChipBench",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "A language-model decoder carries state between decoding steps, and in hardware a wrong state update can leave the current token correct and corrupt the output several tokens later, so a design can pass output tests and still be wrong. AIChipBench asks what LLM coding agents need to build such hardware correctly. Agents implement quantized Qwen3.5, Gemma 3, Gemma 4, and Llama 3.2 decoders in synthesizable register-transfer-level (RTL) code against an executable integer reference that specifies the outputs and the stored state at every decoding step. They debug against public tests under fixed budgets; their frozen designs are graded on held-out token sequences, resets, memory stalls, and synthesis, and a second track asks them to speed up a correct design at nearly fixed area. Across 9,136 attempts by four coding agents, the difficulty lies in stored state. Feedback that points to the first state mismatch raises acceptance over output-only feedback in all 12 agent--task cells of a matched study, by 25.0 to 46.9 percentage points, and halves the agent-hours per accepted design. Regraded on new sequences and conditions, 45 of 69 accepted designs fail within the 32 steps their tests required. More than a third of attempts to speed up a correct design end without one. An overall score ranks Sol 5.6 and Fable 5.1 above Astra 6 and Opus 5.5, and both halves of the instances give this order in all 200 random splits. Hardware agents therefore need debugging feedback that exposes stored state, and their benchmarks need final tests well beyond the development cases.",
+        "title": "AIChipBench: Benchmarking LLM Agents for Automated AI Accelerator Design",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-11-23T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1756,6 +1756,43 @@
     },
     {
       "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Wongyun Yu"
+          },
+          {
+            "name": "Honggeun Kim"
+          },
+          {
+            "name": "Donguk Lee"
+          },
+          {
+            "name": "Minchan Kim"
+          },
+          {
+            "name": "Kyoung Whan Choe"
+          },
+          {
+            "name": "Minsu Cho"
+          }
+        ],
+        "githubRepo": "https://github.com/wongyun-yu/DexEngine",
+        "githubStars": 13,
+        "id": "2611.33579",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://wongyun-yu.github.io/dexengine/",
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently at scale. We present DexEngine, a simulation pipeline that turns human manipulation data into train-ready, physically executable arm-hand trajectories. DexEngine first places each clip's hand-object motion where the arms can reach it, finds an arm motion that follows the human hands, and then corrects the motion in physics simulation with residual reinforcement learning. From nine human hand-object datasets, we generate about 5,200 clips for each of four dexterous hands, augmented into 65,000 trajectories (116 h) and 325,000 episodes (578 h) in total. Even with arms attached, DexEngine tracks objects more accurately than prior floating-hand methods and runs over 10x faster than RL-based ones. Policies trained on our data far outperform those trained on the same clips without physics correction or with the arms attached after a floating-hand correction, showing that fine-tuning data need physics correction. Mid-training on our data further improves them at equal fine-tuning budget, in simulation and on a real robot.",
+        "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "Memanto, a memory agent using information-theoretic relevance scoring, completes more simulated workplace tasks at lower cost and latency than the strongest reported Mem0 configuration.",
         "authors": [
           {
@@ -1787,43 +1824,6 @@
         "upvotes": 5
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Wongyun Yu"
-          },
-          {
-            "name": "Honggeun Kim"
-          },
-          {
-            "name": "Donguk Lee"
-          },
-          {
-            "name": "Minchan Kim"
-          },
-          {
-            "name": "Kyoung Whan Choe"
-          },
-          {
-            "name": "Minsu Cho"
-          }
-        ],
-        "githubRepo": "https://github.com/wongyun-yu/DexEngine",
-        "githubStars": 8,
-        "id": "2611.33579",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://wongyun-yu.github.io/dexengine/",
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "A growing body of recent work addresses the retargeting of human hand-object demonstrations to robotic hands. To train whole-robot policies, however, the retargeted motions must be kinematically feasible and physically executable, and be produced efficiently at scale. We present DexEngine, a simulation pipeline that turns human manipulation data into train-ready, physically executable arm-hand trajectories. DexEngine first places each clip's hand-object motion where the arms can reach it, finds an arm motion that follows the human hands, and then corrects the motion in physics simulation with residual reinforcement learning. From nine human hand-object datasets, we generate about 5,200 clips for each of four dexterous hands, augmented into 65,000 trajectories (116 h) and 325,000 episodes (578 h) in total. Even with arms attached, DexEngine tracks objects more accurately than prior floating-hand methods and runs over 10x faster than RL-based ones. Policies trained on our data far outperform those trained on the same clips without physics correction or with the arms attached after a floating-hand correction, showing that fine-tuning data need physics correction. Mid-training on our data further improves them at equal fine-tuning budget, in simulation and on a real robot.",
-        "title": "DexEngine: Scaling Human Demonstrations into Physically Executable Whole-Robot Data",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1894,6 +1894,34 @@
     },
     {
       "paper": {
+        "ai_summary": "A counterfactual-database reward for reinforcement learning text-to-SQL agents reduces full payment to buggy queries and reward hacks, though training with its mean form did not improve in-domain accuracy in a controlled GRPO comparison.",
+        "authors": [
+          {
+            "name": "Shreshth Rai"
+          },
+          {
+            "name": "Rishii Kumar Singh"
+          },
+          {
+            "name": "Aksh Aggarwal"
+          }
+        ],
+        "githubRepo": "https://github.com/RishiiGamer2201/counterfactual-sql-rewards",
+        "githubStars": 0,
+        "id": "2611.34363",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/spaces/counterfactual-sql/counterfactual-sql-demo",
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "Reinforcement learning (RL) for text-to-SQL agents pays a query when its result matches the reference on one database. However, a wrong query can match by luck when the data lack the rows that expose its bug. We study a counterfactual-database (CF) reward that also runs the final query on a few hidden, code-generated copies of the database and pays only if all results match (strict form) or by the share matched (mean form). On 1,302 synthetic audit questions, the strict form lowers the share of buggy queries paid in full from 29.5% to 16.8% and of reward hacks from 54.1% to 1.9%, rejecting 0 of 2,847 correct queries; copies from a family-blind generator do about as well. In a controlled GRPO comparison on a 3.35B model with three seeds per arm, training on the mean form did not improve in-domain accuracy (8.4% vs 11.7%), because the two rewards disagreed on only 5-7% of rollouts; on Spider it gained 1.6 points. One seed reverses both signs, so single-seed reward comparisons mislead. Code: https://github.com/RishiiGamer2201/counterfactual-sql-rewards ; data, models, demo: https://huggingface.co/counterfactual-sql",
+        "title": "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "A benchmark and gated decision model enable large language model agents to anticipate user edit requests, improving the precision of shown recommendations.",
         "authors": [
           {
@@ -1941,6 +1969,104 @@
         "upvotes": 4
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Haowen Hou"
+          },
+          {
+            "name": "Gen Li"
+          },
+          {
+            "name": "Ruilin Li"
+          },
+          {
+            "name": "Yicheng Liu"
+          },
+          {
+            "name": "Zhen Huang"
+          },
+          {
+            "name": "Shuai Dong"
+          },
+          {
+            "name": "Congcong Wang"
+          },
+          {
+            "name": "Kaiwen Tuo"
+          },
+          {
+            "name": "Hongrui Wu"
+          },
+          {
+            "name": "Zelin Peng"
+          },
+          {
+            "name": "Kanghui Tian"
+          },
+          {
+            "name": "Ji Zhao"
+          },
+          {
+            "name": "Dianyi Wang"
+          },
+          {
+            "name": "Jiaqi Wang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.34756",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "Fully online on-policy distillation (OPD) is costly for long-horizon agents because each update depends on fresh environment rollouts. Prefix replay offers an efficient alternative by sampling current-student responses from stored histories, reducing idle time for long-tail rollouts and allowing each collected trajectory to support multiple updates. However, our analysis of the complete prefix replay pipeline identifies two limitations in long-horizon settings. In trajectory collection, teacher-only trajectories miss student-induced histories, while broader history coverage can reduce teacher reliability. In trajectory reuse, fixed position-based schedules cannot identify critical decisions that may occur at any trajectory depth. We introduce CARE-OPD (Collect for coverAge, Replay with Evidence) to address both limitations. Student-seeded teacher completions and response-level confidence gating expand history coverage while filtering unreliable updates. Hindsight replay allocation then uses downstream execution evidence to select consequential turns. Across long-horizon tasks Software Engineering and Deep Research, CARE-OPD outperforms online OPD and prior prefix replay baselines. On SWE-bench Verified, it raises task success to 59.5% while reducing end-to-end training time by 45% and environment actions by 44% relative to asynchronous online OPD.",
+        "title": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Ruixiang Wang"
+          },
+          {
+            "name": "Xinyue Yao"
+          },
+          {
+            "name": "Xuanning Zhou"
+          },
+          {
+            "name": "Yueci Deng"
+          },
+          {
+            "name": "Yongyi Su"
+          },
+          {
+            "name": "Kui Jia"
+          }
+        ],
+        "githubRepo": "https://github.com/RobbinW/DemoFoundry",
+        "githubStars": 13,
+        "id": "2611.34671",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://robbinw.github.io/DemoFoundry-Web/",
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "Scaling robot learning requires demonstrations that combine realistic visual observations with reliable action supervision. Simulation-based synthesis faces a substantial visual gap relative to real environments, while video-only generation struggles to maintain physically consistent interactions and provide aligned action labels. We present DemoFoundry, an automated framework that couples coding agents with generative rendering to synthesize photorealistic and physically grounded robot demonstrations. Coding agents both construct aligned real--proxy video pairs from existing robot episodes to train a video renderer and write executable interaction programs to generate new demonstrations. Given a scene reference and task instruction, an agent reconstructs task-relevant geometry and writes a control program without requiring target-task human demonstrations. Program execution in a physics simulator produces proxy videos with aligned robot states and actions. The video renderer translates these proxy videos into scene-consistent, photorealistic observations, reducing the need for detailed appearance modeling in each scene. Automated task-execution checks select successful trajectories for rendering and policy learning. Experiments show improved visual quality and action--video consistency. Policies trained on the generated demonstrations outperform raw-simulation training and approach the performance of training on an equal number of real demonstrations.",
+        "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2031,34 +2157,6 @@
     },
     {
       "paper": {
-        "ai_summary": "A counterfactual-database reward for reinforcement learning text-to-SQL agents reduces full payment to buggy queries and reward hacks, though training with its mean form did not improve in-domain accuracy in a controlled GRPO comparison.",
-        "authors": [
-          {
-            "name": "Shreshth Rai"
-          },
-          {
-            "name": "Rishii Kumar Singh"
-          },
-          {
-            "name": "Aksh Aggarwal"
-          }
-        ],
-        "githubRepo": "https://github.com/RishiiGamer2201/counterfactual-sql-rewards",
-        "githubStars": 0,
-        "id": "2611.34363",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/spaces/counterfactual-sql/counterfactual-sql-demo",
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "Reinforcement learning (RL) for text-to-SQL agents pays a query when its result matches the reference on one database. However, a wrong query can match by luck when the data lack the rows that expose its bug. We study a counterfactual-database (CF) reward that also runs the final query on a few hidden, code-generated copies of the database and pays only if all results match (strict form) or by the share matched (mean form). On 1,302 synthetic audit questions, the strict form lowers the share of buggy queries paid in full from 29.5% to 16.8% and of reward hacks from 54.1% to 1.9%, rejecting 0 of 2,847 correct queries; copies from a family-blind generator do about as well. In a controlled GRPO comparison on a 3.35B model with three seeds per arm, training on the mean form did not improve in-domain accuracy (8.4% vs 11.7%), because the two rewards disagreed on only 5-7% of rollouts; on Spider it gained 1.6 points. One seed reverses both signs, so single-seed reward comparisons mislead. Code: https://github.com/RishiiGamer2201/counterfactual-sql-rewards ; data, models, demo: https://huggingface.co/counterfactual-sql",
-        "title": "Single-Database Rewards Are Hackable: Counterfactual Execution for Trustworthy Text-to-SQL RL",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "SPLICE improves reinforcement learning on long-horizon agent tasks by constructing local training targets from failed trajectories using a proposal model to select splice points and generate bounded options, outperforming GRPO and full-trajectory guidance baselines.",
         "authors": [
           {
@@ -2084,104 +2182,6 @@
         "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
         "summary": "Group-based reinforcement learning with verifiable rewards often yields all-fail groups on long-horizon agent tasks: every sampled trajectory receives zero reward, leaving group-relative methods without a reward-based policy gradient. A common remedy supplies complete solutions from a stronger model, but full trajectories are expensive and expose the learner to long off-policy histories. We introduce SPLICE, which constructs local training targets from failed current-policy trajectories online. For each all-fail group, a proposal model selects a splice point in a current-policy trajectory and generates several bounded options from that point. We estimate each option's value using repeated current-policy continuations, convert positive estimates into a return-weighted local target, and fit the current policy on the options. We evaluate SPLICE across two policy families on two long-horizon agent tasks, Software Engineering with SWE-bench Verified and Deep Research with BrowseComp-Plus. SPLICE outperforms GRPO and full-trajectory guidance baselines in all four settings, improving over GRPO by 2.8--9.8 percentage points. On initially failed SWE tasks, it raises GRPO's graduation rate by 10.8 percentage points. Further experiments show that SPLICE improves performance while reducing costly proposal-model computation.",
         "title": "When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Haowen Hou"
-          },
-          {
-            "name": "Gen Li"
-          },
-          {
-            "name": "Ruilin Li"
-          },
-          {
-            "name": "Yicheng Liu"
-          },
-          {
-            "name": "Zhen Huang"
-          },
-          {
-            "name": "Shuai Dong"
-          },
-          {
-            "name": "Congcong Wang"
-          },
-          {
-            "name": "Kaiwen Tuo"
-          },
-          {
-            "name": "Hongrui Wu"
-          },
-          {
-            "name": "Zelin Peng"
-          },
-          {
-            "name": "Kanghui Tian"
-          },
-          {
-            "name": "Ji Zhao"
-          },
-          {
-            "name": "Dianyi Wang"
-          },
-          {
-            "name": "Jiaqi Wang"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.34756",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "Fully online on-policy distillation (OPD) is costly for long-horizon agents because each update depends on fresh environment rollouts. Prefix replay offers an efficient alternative by sampling current-student responses from stored histories, reducing idle time for long-tail rollouts and allowing each collected trajectory to support multiple updates. However, our analysis of the complete prefix replay pipeline identifies two limitations in long-horizon settings. In trajectory collection, teacher-only trajectories miss student-induced histories, while broader history coverage can reduce teacher reliability. In trajectory reuse, fixed position-based schedules cannot identify critical decisions that may occur at any trajectory depth. We introduce CARE-OPD (Collect for coverAge, Replay with Evidence) to address both limitations. Student-seeded teacher completions and response-level confidence gating expand history coverage while filtering unreliable updates. Hindsight replay allocation then uses downstream execution evidence to select consequential turns. Across long-horizon tasks Software Engineering and Deep Research, CARE-OPD outperforms online OPD and prior prefix replay baselines. On SWE-bench Verified, it raises task success to 59.5% while reducing end-to-end training time by 45% and environment actions by 44% relative to asynchronous online OPD.",
-        "title": "Collect for Coverage, Replay with Evidence: Adaptive and Efficient On-Policy Distillation for Long-Horizon Agents",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Ruixiang Wang"
-          },
-          {
-            "name": "Xinyue Yao"
-          },
-          {
-            "name": "Xuanning Zhou"
-          },
-          {
-            "name": "Yueci Deng"
-          },
-          {
-            "name": "Yongyi Su"
-          },
-          {
-            "name": "Kui Jia"
-          }
-        ],
-        "githubRepo": "https://github.com/RobbinW/DemoFoundry",
-        "githubStars": 9,
-        "id": "2611.34671",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://robbinw.github.io/DemoFoundry-Web/",
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "Scaling robot learning requires demonstrations that combine realistic visual observations with reliable action supervision. Simulation-based synthesis faces a substantial visual gap relative to real environments, while video-only generation struggles to maintain physically consistent interactions and provide aligned action labels. We present DemoFoundry, an automated framework that couples coding agents with generative rendering to synthesize photorealistic and physically grounded robot demonstrations. Coding agents both construct aligned real--proxy video pairs from existing robot episodes to train a video renderer and write executable interaction programs to generate new demonstrations. Given a scene reference and task instruction, an agent reconstructs task-relevant geometry and writes a control program without requiring target-task human demonstrations. Program execution in a physics simulator produces proxy videos with aligned robot states and actions. The video renderer translates these proxy videos into scene-consistent, photorealistic observations, reducing the need for detailed appearance modeling in each scene. Automated task-execution checks select successful trajectories for rendering and policy learning. Experiments show improved visual quality and action--video consistency. Policies trained on the generated demonstrations outperform raw-simulation training and approach the performance of training on an equal number of real demonstrations.",
-        "title": "DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering",
         "upvotes": 3
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
@@ -2228,7 +2228,7 @@
           }
         ],
         "githubRepo": "https://github.com/MeiGen-AI/LiveVAE",
-        "githubStars": 21,
+        "githubStars": 23,
         "id": "2611.34912",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2360,6 +2360,43 @@
     },
     {
       "paper": {
+        "ai_summary": "SimPWM uses a parameter-free simulator as a proxy to generate robot videos and simulated states, revealing that video models follow arm motion more reliably than object dynamics and often ignore simulated object state.",
+        "authors": [
+          {
+            "name": "Tingting Liao"
+          },
+          {
+            "name": "Mingjia Huo"
+          },
+          {
+            "name": "Hao Li"
+          },
+          {
+            "name": "Zhengzhong Liu"
+          },
+          {
+            "name": "Eric P. Xing"
+          },
+          {
+            "name": "Guangyi Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/TingtingLiao/SimPWM",
+        "githubStars": 9,
+        "id": "2611.32786",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://sim-pwm.pages.dev",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
+        "summary": "Video world models for robots are increasingly conditioned on a simulated or rendered proxy of the scene, on the assumption that the video will show what the proxy shows. Testing this assumption requires a proxy whose state is explicit and can be perturbed. We present SimPWM (Simulator-as-Proxy World Model): given a calibrated camera, it represents, from the first frame alone, the robot by its 3D model and the objects the gripper may touch as 3D points; a rule-based simulator with no trained parameters moves them under the actions, and a video model renders the result. SimPWM returns the realistic video together with the simulated state. We then freeze the simulated objects while the arm moves as recorded and check whether the video still shows the object lifted. On DROID episodes from unseen setups, the answer differs for the arm and for the objects. With each of three base video models, the arm follows the proxy (robot IoU 0.75-0.78, against at most 0.69 for end-to-end models); rendering the robot alone already gives this. What the simulated objects add is the object state: against a robot-only proxy, they cut missed pick-ups from 54% to 38%, and the video follows them only with some base models: on rigid objects, freezing them lowers the lift rate of MiniMax-H3, fine-tuned on episodes whose simulation agrees with the real video, from 42% to 10%, but that of LTX-2.3, trained on the same episodes, only from 57% to 49%, as if it inferred the grasp from the arm motion; more than half of the remaining lifts of MiniMax-H3 are of cloth and rope, which the simulator carries rigidly. With any base model, the simulated state records what the simulation did; under perturbed actions, a video that disagrees with it reveals that the video ignores the simulated state.",
+        "title": "Simulator-as-Proxy World Model for Robot Manipulation",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -2477,7 +2514,7 @@
           }
         ],
         "githubRepo": "https://github.com/zju3dv/SPARC",
-        "githubStars": 19,
+        "githubStars": 26,
         "id": "2611.34064",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2542,7 +2579,7 @@
           }
         ],
         "githubRepo": "https://github.com/alimohammadiamirhossein/selective-image-analogy",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2611.33894",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2631,7 +2668,7 @@
           }
         ],
         "githubRepo": "https://github.com/InSAI-Lab/GOLD-SLAM",
-        "githubStars": 6,
+        "githubStars": 9,
         "id": "2611.32335",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2674,43 +2711,6 @@
     },
     {
       "paper": {
-        "ai_summary": "SimPWM uses a parameter-free simulator as a proxy to generate robot videos and simulated states, revealing that video models follow arm motion more reliably than object dynamics and often ignore simulated object state.",
-        "authors": [
-          {
-            "name": "Tingting Liao"
-          },
-          {
-            "name": "Mingjia Huo"
-          },
-          {
-            "name": "Hao Li"
-          },
-          {
-            "name": "Zhengzhong Liu"
-          },
-          {
-            "name": "Eric P. Xing"
-          },
-          {
-            "name": "Guangyi Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/TingtingLiao/SimPWM",
-        "githubStars": 7,
-        "id": "2611.32786",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://sim-pwm.pages.dev",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-26T00:00:00.000Z",
-        "summary": "Video world models for robots are increasingly conditioned on a simulated or rendered proxy of the scene, on the assumption that the video will show what the proxy shows. Testing this assumption requires a proxy whose state is explicit and can be perturbed. We present SimPWM (Simulator-as-Proxy World Model): given a calibrated camera, it represents, from the first frame alone, the robot by its 3D model and the objects the gripper may touch as 3D points; a rule-based simulator with no trained parameters moves them under the actions, and a video model renders the result. SimPWM returns the realistic video together with the simulated state. We then freeze the simulated objects while the arm moves as recorded and check whether the video still shows the object lifted. On DROID episodes from unseen setups, the answer differs for the arm and for the objects. With each of three base video models, the arm follows the proxy (robot IoU 0.75-0.78, against at most 0.69 for end-to-end models); rendering the robot alone already gives this. What the simulated objects add is the object state: against a robot-only proxy, they cut missed pick-ups from 54% to 38%, and the video follows them only with some base models: on rigid objects, freezing them lowers the lift rate of MiniMax-H3, fine-tuned on episodes whose simulation agrees with the real video, from 42% to 10%, but that of LTX-2.3, trained on the same episodes, only from 57% to 49%, as if it inferred the grasp from the arm motion; more than half of the remaining lifts of MiniMax-H3 are of cloth and rope, which the simulator carries rigidly. With any base model, the simulated state records what the simulation did; under perturbed actions, a video that disagrees with it reveals that the video ignores the simulated state.",
-        "title": "Simulator-as-Proxy World Model for Robot Manipulation",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -2724,7 +2724,7 @@
           }
         ],
         "githubRepo": "https://github.com/royorel/MEMO",
-        "githubStars": 10,
+        "githubStars": 12,
         "id": "2611.34939",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2770,7 +2770,7 @@
           }
         ],
         "githubRepo": "https://github.com/ToghrulAbbasov19/look-back",
-        "githubStars": 12,
+        "githubStars": 14,
         "id": "2611.29259",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2784,6 +2784,6 @@
       "publishedAt": "2026-11-21T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-11-29T13:11:07.829661+00:00",
+  "fetched_at": "2026-11-30T15:10:38.909486+00:00",
   "limit": 100
 }

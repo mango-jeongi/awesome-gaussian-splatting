@@ -29,7 +29,7 @@
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
         "summary": "We propose loom attention, which allows a Transformer to dynamically rewire its circuits at every token by interweaving a head's vertical attention over the outputs of earlier heads (to obtain its query, key and value) with its horizontal attention over tokens. We instantiate vertical attention efficiently with normalized and gated linear attention over a per-token matrix memory, which stores the compressed head outputs and serves as a second residual stream. This yields LoomFormer, a dual-stream architecture that splits control and content between the vector and matrix streams. Across model sizes and training token budgets in language modeling and downstream tasks, LoomFormer matches Transformers trained with over 3x compute and recent residual-stream baselines (HC/mHC, MUDDFormer, AttnRes) trained with ~1.7-2.8x. For example, trained on the same 300B tokens with only 2% extra FLOPs, LoomPythia-2.8B achieves ~1.6x the average downstream gain of mHC-Pythia-2.8B over Pythia-2.8B, and matches (0-shot) or surpasses (5-shot) Pythia-12B. Code is available at https://github.com/Caiyun-AI/LoomFormer",
         "title": "Rewirable Circuits in Transformers with Loom Attention",
-        "upvotes": 96
+        "upvotes": 99
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -66,7 +66,7 @@
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
         "summary": "Coding agents can construct and revise robot behavior during execution, but using one agent for the whole robot can delay otherwise independent work. We introduce Asynchronous Coding Agents as Policy (ACAP), an asynchronous framework that organizes one robot as a team of persistent agents. Each member reasons and acts for a configurable control group, such as an arm with its gripper or the torso and chassis, enabling asynchronous reasoning and execution. However, different robot components often have physical dependencies that require coordination. To address this challenge, ACAP introduces a hyper-agent that assigns tasks, coordinates dependencies, and dynamically allocates control between the lead and member agents. This allows independent work to progress concurrently while supporting tightly coupled manipulation when necessary. Across 72 real-world rollouts covering 25 task/platform settings, ACAP reduces task-balanced time cost by 28.2% compared with a single-agent Direct Policy, with improvements across Fully Parallel, Parallel-Sequential, and Collaborative tasks. Across all eight Collaborative settings, ACAP also achieves lower mean time cost than Fixed Delegation, where only member agents can control their assigned groups. An additional 90-rollout study shows lower mean 30-minute-capped time cost than Direct on all six tasks. We further demonstrate mobile manipulation using the same member interface for chassis and torso control. We present the framework and a real-world rollout dataset containing observations, generated programs, actions, and feedback to support research on how coding agents reason and act in the physical world.",
         "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
-        "upvotes": 68
+        "upvotes": 69
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -157,7 +157,7 @@
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
         "summary": "We report the development of Antom 3-in-1 Transformer, a payment foundation model that integrates sequence, tabular, and graph representations for payment risk detection. The model contains approximately 7B parameters, with approximately 1.7B activated per task route. Antom 3-in-1 Transformer is pretrained to learn reusable behavioral and relational representations, primarily on Ant International's internal payment data. In a cross-business transfer experiment, pretraining improves the target business metric by 34.5% over the same architecture trained from scratch. With only 25% of the training labels, the pretrained model outperforms the full-label scratch baseline in Average Precision (AP) and Recall@0.5% on different merchant domains. In a four-month online experiment on Ant International's billion-scale payment platform, the model reduced the overall loss rate by 37.88% relative to XGB-Online.",
         "title": "Antom 3-in-1 Transformer: A Payment Foundation Model",
-        "upvotes": 68
+        "upvotes": 69
       },
       "publishedAt": "2026-11-18T19:00:00.000Z"
     },
@@ -213,7 +213,7 @@
           }
         ],
         "githubRepo": "https://github.com/declare-lab/RLVB",
-        "githubStars": 30,
+        "githubStars": 32,
         "id": "2611.32884",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -265,7 +265,7 @@
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
         "summary": "Computer-use agents (CUAs) are rapidly improving, yet their evaluation remains largely static. Existing benchmarks provide a strong foundation, but fixed difficulty ceilings, limited feature coverage, and coarse aggregate scores progressively weaken their discriminative and diagnostic value. We introduce CUA-SEE, a closed-loop evaluation environment that co-evolves tasks and executable verifiers from rollout evidence. It disentangles three objectives: benchmark evolution expands evaluation scope through cohort-calibrated difficulty and coverage growth; diagnostic evolution increases resolution through agent-conditional capability-boundary probes; and verifier evolution improves precision by translating changing requirements into state-grounded checkpoints with adversarial validation. Across multiple agents, applications, and rounds, CUA-SEE generates challenging, measurable tasks while preserving process-level evidence. Our results position adaptive evaluation as a scalable counterpart to self-evolving agents, continuously tracking what agents can do, where their boundaries lie, and how reliably progress is measured.",
         "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
-        "upvotes": 53
+        "upvotes": 54
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -329,7 +329,7 @@
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
         "summary": "Spatial intelligence, the ability to reason about 3D space from visual observations, becomes essential as multimodal large language models (MLLMs) move into the physical world. Beyond perceiving each view, it rests on two cornerstones of human cognition: fusing multiple views into one coherent 3D scene and mentally transforming that scene to new viewpoints as reasoning unfolds. Yet our spatial probes reveal that MLLMs largely lack both capabilities, even after spatial fine-tuning. We therefore present S-Mind, which internalizes multi-view geometry within the MLLM through a compact set of spatial tokens. It supervises these tokens to hold the fused 3D scene and re-emits them to re-express this scene from every viewpoint the reasoning adopts. Across four spatial benchmarks, S-Mind improves its Qwen3.5 backbones by up to 22.26 points and surpasses frontier general models such as GPT-6-Astra (+0.45), Kimi-K3.1-Pro (+1.97), and GLM-5.3-Flash (+7.80) in average accuracy. Moreover, the same probes confirm that it acquires both capabilities, reaching fusion and transformation accuracies of 65.11% and 82.17%, against at most 16.02% and 37.28% for the baselines. At inference, S-Mind also runs about 100x faster than a tool-based agent on the same backbone. Instilled through these spatial tokens during training, spatial capability becomes intrinsic to the backbone and persists even when the tokens are withheld, offering a promising path toward spatial intelligence in MLLMs.",
         "title": "S-Mind: Internalizing Multi-View Geometry for Spatial Intelligence",
-        "upvotes": 42
+        "upvotes": 43
       },
       "publishedAt": "2026-11-20T19:00:00.000Z"
     },
@@ -360,7 +360,7 @@
           }
         ],
         "githubRepo": "https://github.com/yangcaoai/PartAgent_Agent_for_3D_Part_Seg",
-        "githubStars": 36,
+        "githubStars": 40,
         "id": "2611.32554",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -372,6 +372,28 @@
         "upvotes": 36
       },
       "publishedAt": "2026-11-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "LingSante MedGuard Team"
+          }
+        ],
+        "githubRepo": "https://github.com/inclusionAI/LingSante-MedGuard",
+        "githubStars": 16,
+        "id": "2611.25509",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/collections/inclusionAI/lingsante-medguard",
+        "publishedAt": "2026-11-19T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
+        "summary": "As medical AI is increasingly used for patient consultation and clinical decision support, identifying harmful, non-compliant, or ethically problematic responses is essential for responsible deployment. Assessing these risks requires checking clinical claims against relevant evidence, verifying calculations, and applying medical requirements under their intended conditions. We introduce LingSante MedGuard, a capability-enhanced guardrail that integrates supervision from a medical guardrail teacher model and six specialized medical capability experts into a unified model. The guardrail teacher supervises risk decisions and explanations across medical safety, compliance, and ethics, while the capability experts support medical rule understanding, numerical reasoning, multimodal hallucination detection, agentic safety verification, risk localization, and multimodal entity understanding. We consolidate these sources of supervision through offline supervised fine-tuning on teacher-generated demonstrations, followed by multi-teacher on-policy distillation using feedback on student-generated responses. We further introduce LingSante MedGuardBench, a benchmark comprising 11 risk-detection subsets spanning medical safety, compliance, and ethics. At 4B, 9B, and 27B scales, LingSante MedGuard achieves mean benchmark F1 scores of 82.3%, 82.4%, and 87.4%, respectively. The 4B model also achieves 73.9% mean accuracy across MedHallu and MedHALT-NOTA under retrieval-enabled evaluation. Additional evaluations of the verification components show improvements in evidence-supported consistency, source traceability, and rule-guided rationale quality across model scales. These results support the integration of specialized medical capabilities into a unified guardrail for medical risk assessment and evidence-based medical safety verification.",
+        "title": "LingSante MedGuard Technical Report",
+        "upvotes": 34
+      },
+      "publishedAt": "2026-11-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -403,7 +425,7 @@
           }
         ],
         "githubRepo": "https://github.com/iPPLab/robodojo-mirror",
-        "githubStars": 11,
+        "githubStars": 13,
         "id": "2611.33010",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -415,28 +437,6 @@
         "upvotes": 34
       },
       "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "LingSante MedGuard Team"
-          }
-        ],
-        "githubRepo": "https://github.com/inclusionAI/LingSante-MedGuard",
-        "githubStars": 16,
-        "id": "2611.25509",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/collections/inclusionAI/lingsante-medguard",
-        "publishedAt": "2026-11-19T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
-        "summary": "As medical AI is increasingly used for patient consultation and clinical decision support, identifying harmful, non-compliant, or ethically problematic responses is essential for responsible deployment. Assessing these risks requires checking clinical claims against relevant evidence, verifying calculations, and applying medical requirements under their intended conditions. We introduce LingSante MedGuard, a capability-enhanced guardrail that integrates supervision from a medical guardrail teacher model and six specialized medical capability experts into a unified model. The guardrail teacher supervises risk decisions and explanations across medical safety, compliance, and ethics, while the capability experts support medical rule understanding, numerical reasoning, multimodal hallucination detection, agentic safety verification, risk localization, and multimodal entity understanding. We consolidate these sources of supervision through offline supervised fine-tuning on teacher-generated demonstrations, followed by multi-teacher on-policy distillation using feedback on student-generated responses. We further introduce LingSante MedGuardBench, a benchmark comprising 11 risk-detection subsets spanning medical safety, compliance, and ethics. At 4B, 9B, and 27B scales, LingSante MedGuard achieves mean benchmark F1 scores of 82.3%, 82.4%, and 87.4%, respectively. The 4B model also achieves 73.9% mean accuracy across MedHallu and MedHALT-NOTA under retrieval-enabled evaluation. Additional evaluations of the verification components show improvements in evidence-supported consistency, source traceability, and rule-guided rationale quality across model scales. These results support the integration of specialized medical capabilities into a unified guardrail for medical risk assessment and evidence-based medical safety verification.",
-        "title": "LingSante MedGuard Technical Report",
-        "upvotes": 33
-      },
-      "publishedAt": "2026-11-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -456,7 +456,7 @@
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
         "summary": "We present KMed-31B, a medical large language model post-trained from an open-weight model for on-premises deployment with limited hardware. Post-training a model for diverse medical tasks remains difficult, because improving one kind of task can lower performance on another. We attribute this to differences between tasks in expected output and available feedback. Medical question answering and diagnosis prediction have reference answers, whereas clinical inquiry has no single correct response and is judged with rubrics. We therefore divide medical training tasks into four categories by these two properties, train one specialist per category with a reward that its feedback supports, and integrate the specialists into a single student with Multi-teacher On-policy Delta Distillation (MOPD^2). For clinical inquiry, we build Synthetic Health Dialogue, a simulated corpus of consultations with lay users and clinicians whose patient cases span common clinical presentations in primary care. Relative to its base model, KMed-31B raises HealthBench Hard from 22.95 to 41.87 and HealthBench Professional from 37.92 to 50.20 in non-thinking mode, and from 23.80 to 51.48 and from 41.97 to 59.18 in thinking mode, while its scores on four multiple-choice medical benchmarks are maintained or slightly improved. KMed-31B has the highest unadjusted HealthBench Hard score among the compared models, including proprietary ones, and scores higher on HealthBench Professional than every open-weight model we compare, including models with more than ten times as many total parameters. Applied to another base model, Qwen3.8-27B, the same training recipe also raises both HealthBench scores. We describe the training recipe, data construction, and settings in detail so that institutions requiring on-premises deployment can develop medical models from open-weight foundations.",
         "title": "KMed-31B Technical Report",
-        "upvotes": 31
+        "upvotes": 33
       },
       "publishedAt": "2026-11-20T19:00:00.000Z"
     },
@@ -684,7 +684,7 @@
           }
         ],
         "githubRepo": "https://github.com/ICLWorld/ICLWorld",
-        "githubStars": 14,
+        "githubStars": 15,
         "id": "2611.32649",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -770,7 +770,7 @@
           }
         ],
         "githubRepo": "https://github.com/TokenWave-AI/SpecEngineeringBench",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2611.32973",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -923,7 +923,7 @@
           }
         ],
         "githubRepo": "https://github.com/GVCLab/Coding4Games",
-        "githubStars": 21,
+        "githubStars": 22,
         "id": "2611.31974",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1009,7 +1009,7 @@
           }
         ],
         "githubRepo": "https://github.com/Kiteretsu77/CodecOPSD",
-        "githubStars": 32,
+        "githubStars": 39,
         "id": "2611.31184",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1141,7 +1141,7 @@
           }
         ],
         "githubRepo": "https://github.com/Intellindust-AI-Lab/LoopDVR",
-        "githubStars": 18,
+        "githubStars": 45,
         "id": "2611.32067",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1166,7 +1166,7 @@
           }
         ],
         "githubRepo": "https://github.com/3dlg-hcvc/RoomToken",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2611.30219",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1178,6 +1178,64 @@
         "upvotes": 11
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A large audio-visual deepfake benchmark and standardized evaluation suite show that diverse composite-forgery training improves detection performance but does not reliably generalize to constituent manipulations, while modality masking and temporal misalignment increase detection errors.",
+        "authors": [
+          {
+            "name": "Kangran Zhao"
+          },
+          {
+            "name": "Xiaoyu Zhang"
+          },
+          {
+            "name": "Yupeng Chen"
+          },
+          {
+            "name": "Yize Chen"
+          },
+          {
+            "name": "Weinan Guan"
+          },
+          {
+            "name": "Bo Zheng"
+          },
+          {
+            "name": "Yufan Liao"
+          },
+          {
+            "name": "Chengzhe Sun"
+          },
+          {
+            "name": "Soumyya Kanti Datta"
+          },
+          {
+            "name": "Qingshan Liu"
+          },
+          {
+            "name": "Siwei Lyu"
+          },
+          {
+            "name": "Baoyuan Wu"
+          },
+          {
+            "name": "Baicheng Chen"
+          }
+        ],
+        "githubRepo": "https://github.com/SCLBD/DeepfakeBench-MM",
+        "githubStars": 5,
+        "id": "2510.22622",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://sclbd.github.io/Mega-MMDF/",
+        "publishedAt": "2026-11-20T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
+        "summary": "Audio-visual deepfakes can spread misinformation and enable impersonation, undermining trust in digital media. However, existing datasets provide limited coverage of forgery operations and their combinations, constraining detector development and systematic evaluation. We introduce Mega-MMDF, containing 100,000 real and 1.2 million forged clips across 22 pipelines spanning modality-specific manipulations, stacked forgeries, and joint audio-video generation. To assess its training value and enable fair comparisons, we develop DeepfakeBench-MM, which standardizes training and evaluation across 8 datasets and 10 detectors. Training-based detectors achieve their highest mean AUC when trained on Mega-MMDF, with gains of up to 0.0784 over the best alternative training dataset for each detector. Experiments on data scale and pipeline coverage further support the value of large, diverse training data. Cross-pipeline evaluations reveal bidirectional and asymmetric generalization. Training on composite forgeries does not necessarily enable detection of their constituent operations in isolation. Our analysis of altered inputs shows that modality masking can increase false alarms and missed detections, and temporal misalignment can raise mean predicted forgery probabilities. Together, these resources provide a foundation for understanding and improving multimodal deepfake detection, with publicly available code and dataset access subject to application and usage terms.",
+        "title": "Mega-MMDF and DeepfakeBench-MM: Benchmarking Multimodal Deepfake Detection Across Diverse Forgery Pipelines",
+        "upvotes": 10
+      },
+      "publishedAt": "2026-11-19T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1280,64 +1338,6 @@
     },
     {
       "paper": {
-        "ai_summary": "A large audio-visual deepfake benchmark and standardized evaluation suite show that diverse composite-forgery training improves detection performance but does not reliably generalize to constituent manipulations, while modality masking and temporal misalignment increase detection errors.",
-        "authors": [
-          {
-            "name": "Kangran Zhao"
-          },
-          {
-            "name": "Xiaoyu Zhang"
-          },
-          {
-            "name": "Yupeng Chen"
-          },
-          {
-            "name": "Yize Chen"
-          },
-          {
-            "name": "Weinan Guan"
-          },
-          {
-            "name": "Bo Zheng"
-          },
-          {
-            "name": "Yufan Liao"
-          },
-          {
-            "name": "Chengzhe Sun"
-          },
-          {
-            "name": "Soumyya Kanti Datta"
-          },
-          {
-            "name": "Qingshan Liu"
-          },
-          {
-            "name": "Siwei Lyu"
-          },
-          {
-            "name": "Baoyuan Wu"
-          },
-          {
-            "name": "Baicheng Chen"
-          }
-        ],
-        "githubRepo": "https://github.com/SCLBD/DeepfakeBench-MM",
-        "githubStars": 5,
-        "id": "2510.22622",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://sclbd.github.io/Mega-MMDF/",
-        "publishedAt": "2026-11-20T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
-        "summary": "Audio-visual deepfakes can spread misinformation and enable impersonation, undermining trust in digital media. However, existing datasets provide limited coverage of forgery operations and their combinations, constraining detector development and systematic evaluation. We introduce Mega-MMDF, containing 100,000 real and 1.2 million forged clips across 22 pipelines spanning modality-specific manipulations, stacked forgeries, and joint audio-video generation. To assess its training value and enable fair comparisons, we develop DeepfakeBench-MM, which standardizes training and evaluation across 8 datasets and 10 detectors. Training-based detectors achieve their highest mean AUC when trained on Mega-MMDF, with gains of up to 0.0784 over the best alternative training dataset for each detector. Experiments on data scale and pipeline coverage further support the value of large, diverse training data. Cross-pipeline evaluations reveal bidirectional and asymmetric generalization. Training on composite forgeries does not necessarily enable detection of their constituent operations in isolation. Our analysis of altered inputs shows that modality masking can increase false alarms and missed detections, and temporal misalignment can raise mean predicted forgery probabilities. Together, these resources provide a foundation for understanding and improving multimodal deepfake detection, with publicly available code and dataset access subject to application and usage terms.",
-        "title": "Mega-MMDF and DeepfakeBench-MM: Benchmarking Multimodal Deepfake Detection Across Diverse Forgery Pipelines",
-        "upvotes": 9
-      },
-      "publishedAt": "2026-11-19T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "Large language models exhibit a middle-heavy intrinsic-dimensionality profile in their feed-forward layers, and using this profile to guide width allocation improves pruning under a fixed parameter budget.",
         "authors": [
           {
@@ -1385,7 +1385,7 @@
           }
         ],
         "githubRepo": "https://github.com/AIGeeksGroup/PINE",
-        "githubStars": 12,
+        "githubStars": 13,
         "id": "2611.29389",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1419,7 +1419,7 @@
           }
         ],
         "githubRepo": "https://github.com/anhdao69/LoopedWAM",
-        "githubStars": 6,
+        "githubStars": 7,
         "id": "2611.25595",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1431,6 +1431,31 @@
         "upvotes": 7
       },
       "publishedAt": "2026-11-18T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A pretrained diffusion transformer is distilled into a weight-shared looped student that supports variable loop counts at inference and uses depth-wise ODE solvers and loop guidance to match teacher quality with fewer parameters and less compute.",
+        "authors": [
+          {
+            "name": "Chenru Wang"
+          },
+          {
+            "name": "Shengwei An"
+          }
+        ],
+        "githubRepo": "https://github.com/WinterCCC/Distill-to-Loop",
+        "githubStars": 7,
+        "id": "2611.31977",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://winterccc.github.io/dooop",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
+        "summary": "Looped transformers reuse one block of shared weights along the depth of the network. Recent looped diffusion transformers are trained from scratch, which repeats the full pretraining cost although strong pretrained non-looped diffusion transformers exist. We propose Distill to Loop (Dooop), which distills a pretrained non-looped diffusion transformer into a looped student whose blocks are initialized from the teacher's. We cast distillation as a fixed-point iteration toward the teacher, in which the output after every loop is trained toward the teacher, and each loop is one step of an ordinary differential equation in depth. As a result, one model runs any number of loops at test time without retraining, and the higher-order ODE solvers of diffusion model sampling can be applied along the depth dimension for better results. Meanwhile, because a looped model produces an output after every loop, we also construct loop guidance between the outputs of different loop counts, which improves the generated samples at little extra compute. On SD3-medium, a looped student with about 37% of the teacher's parameters matches the teacher on average over GenEval, ImageReward, PickScore and HPSv2.1 with two to four loops, and with two loops it uses about 58% of the teacher's compute. And on a four-step SD3-medium, loop guidance raises the average of the four metrics from 88.2 to 99.2.",
+        "title": "Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-11-23T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1487,31 +1512,6 @@
     },
     {
       "paper": {
-        "ai_summary": "A pretrained diffusion transformer is distilled into a weight-shared looped student that supports variable loop counts at inference and uses depth-wise ODE solvers and loop guidance to match teacher quality with fewer parameters and less compute.",
-        "authors": [
-          {
-            "name": "Chenru Wang"
-          },
-          {
-            "name": "Shengwei An"
-          }
-        ],
-        "githubRepo": "https://github.com/WinterCCC/Distill-to-Loop",
-        "githubStars": 6,
-        "id": "2611.31977",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://winterccc.github.io/dooop",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
-        "summary": "Looped transformers reuse one block of shared weights along the depth of the network. Recent looped diffusion transformers are trained from scratch, which repeats the full pretraining cost although strong pretrained non-looped diffusion transformers exist. We propose Distill to Loop (Dooop), which distills a pretrained non-looped diffusion transformer into a looped student whose blocks are initialized from the teacher's. We cast distillation as a fixed-point iteration toward the teacher, in which the output after every loop is trained toward the teacher, and each loop is one step of an ordinary differential equation in depth. As a result, one model runs any number of loops at test time without retraining, and the higher-order ODE solvers of diffusion model sampling can be applied along the depth dimension for better results. Meanwhile, because a looped model produces an output after every loop, we also construct loop guidance between the outputs of different loop counts, which improves the generated samples at little extra compute. On SD3-medium, a looped student with about 37% of the teacher's parameters matches the teacher on average over GenEval, ImageReward, PickScore and HPSv2.1 with two to four loops, and with two loops it uses about 58% of the teacher's compute. And on a four-step SD3-medium, loop guidance raises the average of the four metrics from 88.2 to 99.2.",
-        "title": "Distill to Loop: Turning Pretrained Diffusion Transformers into Looped Models with Adjustable Depth",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A reinforcement learning framework, RECAP, optimizes context compaction by aligning compressed-context behavior with original-history behavior, improving long-horizon agent performance.",
         "authors": [
           {
@@ -1525,7 +1525,7 @@
           }
         ],
         "githubRepo": "https://github.com/eth-medical-ai-lab/recap",
-        "githubStars": 1,
+        "githubStars": 2,
         "id": "2611.31258",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1534,7 +1534,7 @@
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
         "summary": "Context compaction enables large language model agents to tackle long-horizon tasks within limited context budgets by replacing interaction histories with compressed summaries. However, learning effective compaction jointly with the agent policy remains challenging, as summaries affect task success over many subsequent interactions. We introduce RECAP, a reinforcement learning (RL) framework based on the principle that a summary should preserve the behavior induced by the original interaction history. We formalize this principle with a behavior distortion objective that measures the divergence between the agent's subsequent behavior under compressed and original contexts. We show that the gradient of the distortion objective decomposes into two complementary learning signals: distortion-based reward for summary generation and self-distillation for subsequent actions. Experiments on Qwen3.5-4B show that RECAP consistently outperforms the task-reward-only RL baselines on both environments, leading to an absolute improvement of 4.6% and 4.3% on BrowseComp-plus and SWE-bench Verified, respectively. Ablations further highlight the value of jointly supervising summary generation and post-compaction behavior for RECAP.",
         "title": "RECAP: Training Long-horizon LLM Agents with Context Compaction",
-        "upvotes": 5
+        "upvotes": 6
       },
       "publishedAt": "2026-10-18T20:00:00.000Z"
     },
@@ -1639,6 +1639,43 @@
         "summary": "Recent advances in video generation have made automated advertising production increasingly feasible. However, an effective advertisement must faithfully represent the product and communicate its selling points through compelling visual storytelling, which requires more than visual synthesis: it calls for deeper product understanding and strategic decisions about how to present product value. Crucially, product research and creative design are closely intertwined, as the information gathered about a product determines which features can be faithfully demonstrated and how they should be presented. In this paper, we introduce AdProducer, the first end-to-end agentic framework for advertising video creation, transforming concise creative briefs into finished advertisements. Our multimodal agent autonomously researches products through web and image search and translates its findings into selling-point-driven storyboards that guide a frozen video generator. To achieve this, we develop a dedicated data construction pipeline that yields two training datasets, AdProducer-SFT and AdProducer-RL, and train the agent through supervised fine-tuning followed by reinforcement learning with joint optimization of storyboard- and video-level rewards. We further introduce AdCreation-Bench, comprising 305 advertising briefs across eight domains, with two complementary metrics: PG-Score for product correctness and creative execution, and Ad-Score for overall advertising effectiveness assessed by an independent judge. Experiments demonstrate that AdProducer improves the PG-Score of MiniMax H3 from 17.3 to 51.3 and generalizes to Veo 3.1 without additional training, improving its score from 28.0 to 35.9, with consistent gains in Ad-Score, VideoScore2, and human evaluations. Code, models, and data are released.",
         "title": "AdProducer: Towards Agentic Advertising Video Generation",
         "upvotes": 5
+      },
+      "publishedAt": "2026-11-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Jacob Cole"
+          },
+          {
+            "name": "Martin Dimakis"
+          },
+          {
+            "name": "Victor Barres"
+          },
+          {
+            "name": "Bertie Vidgen"
+          },
+          {
+            "name": "Edward Hu"
+          },
+          {
+            "name": "Jason Wei"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.30017",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
+        "summary": "We present OWE-Bench (OpenWorldEngineer-Bench), a benchmark of 26 long-horizon engineering tasks written by domain experts in software engineering, physical engineering, machine learning, and scientific computing. Tasks range from optimizing kernels and designing an aircraft, to identifying the faults responsible for an earthquake. Each task requires significant domain knowledge and engineering work, with models averaging hundreds of millions of tokens per task. Solutions are scored on practical measures such as speed, cost and accuracy, both on provided cases the agent could test against and on hidden cases that an engineer would expect from the task description. The best-performing frontier model so far, Claude Fable 5.2, scores 54.6% and averages 211 million tokens per task. We highlight two findings. First, when models are given more time, they use more test-time compute and achieve higher scores. Models also scale differently with test-time compute: GPT-6 Astra achieves higher scores at shorter time limits and at equal token use, while Claude Fable 5.2 uses more tokens at longer limits to achieve the highest overall score. Second, each model scores lower on hidden cases than on the provided cases, by an average of 18 points, which we call the deployment gap. Models also fail to predict the deployment gap, overestimating their performance on hidden test cases by an average of 21 points. We hope that OWE-Bench grounds progress toward agents whose engineering solutions perform as well in deployment as they do in testing.",
+        "title": "OWE-Bench: A long-horizon benchmark for measuring real-world engineering",
+        "upvotes": 4
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -1762,7 +1799,7 @@
           }
         ],
         "githubRepo": "https://github.com/KadenZheng/model-carving",
-        "githubStars": 27,
+        "githubStars": 30,
         "id": "2611.27962",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1780,37 +1817,49 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Jacob Cole"
+            "name": "Jiayu Tang"
           },
           {
-            "name": "Martin Dimakis"
+            "name": "Yuchen Zhou"
           },
           {
-            "name": "Victor Barres"
+            "name": "Hongsheng Wu"
           },
           {
-            "name": "Bertie Vidgen"
+            "name": "Hanjing Ye"
           },
           {
-            "name": "Edward Hu"
+            "name": "Ke Huang"
           },
           {
-            "name": "Jason Wei"
+            "name": "Cheng Wang"
+          },
+          {
+            "name": "Yuqin Dai"
+          },
+          {
+            "name": "Yufei Huang"
+          },
+          {
+            "name": "Yonggen Ling"
+          },
+          {
+            "name": "Chao Gou"
           }
         ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.30017",
+        "githubRepo": "https://github.com/Look-Anything/LookAnything",
+        "githubStars": 21,
+        "id": "2611.32351",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "projectPage": "https://look-anything.github.io/",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
         "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
-        "summary": "We present OWE-Bench (OpenWorldEngineer-Bench), a benchmark of 26 long-horizon engineering tasks written by domain experts in software engineering, physical engineering, machine learning, and scientific computing. Tasks range from optimizing kernels and designing an aircraft, to identifying the faults responsible for an earthquake. Each task requires significant domain knowledge and engineering work, with models averaging hundreds of millions of tokens per task. Solutions are scored on practical measures such as speed, cost and accuracy, both on provided cases the agent could test against and on hidden cases that an engineer would expect from the task description. The best-performing frontier model so far, Claude Fable 5.2, scores 54.6% and averages 211 million tokens per task. We highlight two findings. First, when models are given more time, they use more test-time compute and achieve higher scores. Models also scale differently with test-time compute: GPT-6 Astra achieves higher scores at shorter time limits and at equal token use, while Claude Fable 5.2 uses more tokens at longer limits to achieve the highest overall score. Second, each model scores lower on hidden cases than on the provided cases, by an average of 18 points, which we call the deployment gap. Models also fail to predict the deployment gap, overestimating their performance on hidden test cases by an average of 21 points. We hope that OWE-Bench grounds progress toward agents whose engineering solutions perform as well in deployment as they do in testing.",
-        "title": "OWE-Bench: A long-horizon benchmark for measuring real-world engineering",
+        "summary": "Human gaze provides a rich window into attention and intent, making its understanding essential for applications ranging from social signal analysis to human-robot interaction. Existing methods typically employ highly customized architectures relying on auxiliary inputs like head crops or depth maps, causing cascading errors and inference overhead. Trained on single domains and confined to isolated gaze following with heatmap outputs, they lack flexibility and generalization for diverse interactive scenarios. To bridge this gap, we present LookAnything, a foundation model that unifies diverse gaze-centric tasks for holistic gaze following. Benefiting from large-scale multi-task and cross-domain training, LookAnything flexibly adapts to various settings, generating diverse outputs (points, boxes, heatmaps, and language) and supporting broad gaze-centric localization, description, and reasoning. At its core, we introduce learnable gaze-prior queries to promote gaze-aware representation learning, eliminating the need for auxiliary external inputs. To facilitate this paradigm, we construct HoliGaze, a comprehensive corpus and benchmark comprising 311K question-answer pairs across 5 capability dimensions and 9 distinct tasks. Experiments demonstrate that LookAnything consistently outperforms 33 leading vision-language models on holistic gaze following, while remaining highly competitive with dedicated specialists across 5 conventional target detection benchmarks. Evaluation on unseen datasets and deployment on a real robot further validate its strong out-of-domain generalization and flexible adaptation in real-world scenarios.",
+        "title": "LookAnything: A Foundation Model for Holistic Gaze Following",
         "upvotes": 3
       },
-      "publishedAt": "2026-11-22T19:00:00.000Z"
+      "publishedAt": "2026-11-23T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1836,7 +1885,7 @@
           }
         ],
         "githubRepo": "https://github.com/mvp-ai-lab/SpatialArena",
-        "githubStars": 22,
+        "githubStars": 24,
         "id": "2611.32816",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1999,55 +2048,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Jiayu Tang"
-          },
-          {
-            "name": "Yuchen Zhou"
-          },
-          {
-            "name": "Hongsheng Wu"
-          },
-          {
-            "name": "Hanjing Ye"
-          },
-          {
-            "name": "Ke Huang"
-          },
-          {
-            "name": "Cheng Wang"
-          },
-          {
-            "name": "Yuqin Dai"
-          },
-          {
-            "name": "Yufei Huang"
-          },
-          {
-            "name": "Yonggen Ling"
-          },
-          {
-            "name": "Chao Gou"
-          }
-        ],
-        "githubRepo": "https://github.com/Look-Anything/LookAnything",
-        "githubStars": 21,
-        "id": "2611.32351",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://look-anything.github.io/",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
-        "summary": "Human gaze provides a rich window into attention and intent, making its understanding essential for applications ranging from social signal analysis to human-robot interaction. Existing methods typically employ highly customized architectures relying on auxiliary inputs like head crops or depth maps, causing cascading errors and inference overhead. Trained on single domains and confined to isolated gaze following with heatmap outputs, they lack flexibility and generalization for diverse interactive scenarios. To bridge this gap, we present LookAnything, a foundation model that unifies diverse gaze-centric tasks for holistic gaze following. Benefiting from large-scale multi-task and cross-domain training, LookAnything flexibly adapts to various settings, generating diverse outputs (points, boxes, heatmaps, and language) and supporting broad gaze-centric localization, description, and reasoning. At its core, we introduce learnable gaze-prior queries to promote gaze-aware representation learning, eliminating the need for auxiliary external inputs. To facilitate this paradigm, we construct HoliGaze, a comprehensive corpus and benchmark comprising 311K question-answer pairs across 5 capability dimensions and 9 distinct tasks. Experiments demonstrate that LookAnything consistently outperforms 33 leading vision-language models on holistic gaze following, while remaining highly competitive with dedicated specialists across 5 conventional target detection benchmarks. Evaluation on unseen datasets and deployment on a real robot further validate its strong out-of-domain generalization and flexible adaptation in real-world scenarios.",
-        "title": "LookAnything: A Foundation Model for Holistic Gaze Following",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A multimodal benchmark evaluates decision models on spatial awareness and geographic bias across image classification and location rating tasks, revealing reliance on vision and socioeconomic biases, and proposes a training-free location-prior method to improve spatial awareness.",
         "authors": [
           {
@@ -2101,6 +2101,28 @@
         "upvotes": 2
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Sayed Amir Karim"
+          }
+        ],
+        "githubRepo": "https://github.com/pelloran-inc/pelloran-safety-lens",
+        "githubStars": 0,
+        "id": "2611.31442",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
+        "summary": "Dense-embedding retrievers can fail adversarially: when a query is answered by a document A and reversed by a near-copy B that differs from A by a small meaning-changing edit (a \"trap\"), raw cosine over E5-Large-v2 places B in the top-10 for 82-100% of queries at a pool of 5,000. We study two things. First, a small learned projection W: R^1024 -> R^d (d in {11, 32}), trained by a deterministic recipe on a declared set of cases, that suppresses the trap: for the declared cases, HN@10 = 0.0000 (no trap in the top-10) in all twelve (domain, pool-size) settings across four independent domains (legal, medical, patent, financial) and pools up to 100,000, while the correct paraphrase is retained for 93-99% of cases, under exact nearest-neighbour search. Second, a boundary-conditioned accelerator that serves the projection at that scale: an acceleration of spectral graph retrieval (SpectRAG) that replaces a dense eigendecomposition with a boundary-value solve, holding HN@10 = 0.0000 at n = 100,000 in every domain and retrieving the ~300-query suite in 0.6-1.1 s (~2-4 ms per query on average). Because the lens's output is the stored representation (a few floats per document), a hardened, specialised index per domain or tenant is ~90x smaller and dimension-proportionally faster than the full embedding, making many small declared indexes a practical alternative to one large vector store. The claim is scoped to the declared cases on the measured pools, with no probabilistic bound; the correct-answer rate drops for a reworded query against an unchanged corpus (about 0.79, trap suppression still holding). A projection transfers only partly to other domains, which we report in full. The recipe, lenses, trap sets and evaluation harness are released under AGPL-3.0; the accelerator's implementation is a reserved commercial component, and every HN number is reproducible under exact search.",
+        "title": "Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-22T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2230,28 +2252,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Sayed Amir Karim"
-          }
-        ],
-        "githubRepo": "https://github.com/pelloran-inc/pelloran-safety-lens",
-        "githubStars": 0,
-        "id": "2611.31442",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-25T00:00:00.000Z",
-        "summary": "Dense-embedding retrievers can fail adversarially: when a query is answered by a document A and reversed by a near-copy B that differs from A by a small meaning-changing edit (a \"trap\"), raw cosine over E5-Large-v2 places B in the top-10 for 82-100% of queries at a pool of 5,000. We study two things. First, a small learned projection W: R^1024 -> R^d (d in {11, 32}), trained by a deterministic recipe on a declared set of cases, that suppresses the trap: for the declared cases, HN@10 = 0.0000 (no trap in the top-10) in all twelve (domain, pool-size) settings across four independent domains (legal, medical, patent, financial) and pools up to 100,000, while the correct paraphrase is retained for 93-99% of cases, under exact nearest-neighbour search. Second, a boundary-conditioned accelerator that serves the projection at that scale: an acceleration of spectral graph retrieval (SpectRAG) that replaces a dense eigendecomposition with a boundary-value solve, holding HN@10 = 0.0000 at n = 100,000 in every domain and retrieving the ~300-query suite in 0.6-1.1 s (~2-4 ms per query on average). Because the lens's output is the stored representation (a few floats per document), a hardened, specialised index per domain or tenant is ~90x smaller and dimension-proportionally faster than the full embedding, making many small declared indexes a practical alternative to one large vector store. The claim is scoped to the declared cases on the measured pools, with no probabilistic bound; the correct-answer rate drops for a reworded query against an unchanged corpus (about 0.79, trap suppression still holding). A projection transfers only partly to other domains, which we report in full. The recipe, lenses, trap sets and evaluation harness are released under AGPL-3.0; the accelerator's implementation is a reserved commercial component, and every HN number is reproducible under exact search.",
-        "title": "Small Learned Projections for Semantic-Reversal-Aware Retrieval with Spectral Acceleration: A Four-Domain Empirical Study",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-11-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A large-scale text-paired dataset of bimanual hand motion, paired with a 393-D representation and benchmark, enables systematic evaluation of generative models for dexterous motion synthesis.",
         "authors": [
           {
@@ -2305,7 +2305,7 @@
           }
         ],
         "githubRepo": "https://github.com/dengzhe-hou/EEGJev",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2611.32100",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2333,7 +2333,7 @@
           }
         ],
         "githubRepo": "https://github.com/pCwOrM/fractal-neural-synthesis",
-        "githubStars": 18,
+        "githubStars": 22,
         "id": "2611.32393",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2390,6 +2390,6 @@
       "publishedAt": "2026-11-18T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-11-29T13:11:07.829661+00:00",
+  "fetched_at": "2026-11-30T15:10:38.909486+00:00",
   "limit": 100
 }
