@@ -1,6 +1,6 @@
 # Awesome 3D Gaussian Splatting (3DGS) — Comprehensive Research Database
 
-[![CI Quality Gate](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml) [![Daily arXiv Feed](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml/badge.svg)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml) [![Searchable Web Database](https://img.shields.io/badge/Web_Database-GitHub_Pages-0ea5e9?logo=github)](https://mango-jeongi.github.io/awesome-gaussian-splatting/) [![Papers Indexed](https://img.shields.io/badge/Papers_Indexed-4205-10b981)](#taxonomy-overview)
+[![CI Quality Gate](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml) [![Daily arXiv Feed](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml/badge.svg)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml) [![Searchable Web Database](https://img.shields.io/badge/Web_Database-GitHub_Pages-0ea5e9?logo=github)](https://mango-jeongi.github.io/awesome-gaussian-splatting/) [![Papers Indexed](https://img.shields.io/badge/Papers_Indexed-4207-10b981)](#taxonomy-overview)
 
 > **Interactive Searchable Database**: Browse, filter by subdomain or technical tags, and export BibTeX citations at **[mango-jeongi.github.io/awesome-gaussian-splatting](https://mango-jeongi.github.io/awesome-gaussian-splatting/)**.
 
@@ -8,7 +8,7 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 - **Living Aggregate**: Continuous tracking across arXiv preprints, expanding to Hugging Face, OpenAlex, Semantic Scholar, and conference proceedings.
 - **Weekly Release Cycle**: Daily arXiv ingestion lands on `feed`, synced to `main` every Wednesday and published to GitHub Pages with tagged releases every Sunday.
 
-*Last updated: `2026-11-25` | Total Papers: **4205** | With Official Code: **581***
+*Last updated: `2026-11-30` | Total Papers: **4207** | With Official Code: **581***
 
 ---
 
@@ -16,7 +16,7 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 
 | Category | Papers | Description |
 | :--- | :---: | :--- |
-| **[Foundations & Acceleration](#foundations--acceleration)** | `1036` | Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines. |
+| **[Foundations & Acceleration](#foundations--acceleration)** | `1038` | Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines. |
 | **[Dynamic & 4DGS](#dynamic--4dgs)** | `872` | 4D Gaussian Splatting, dynamic scene reconstruction, spacetime deformation, and free-viewpoint video. |
 | **[Active Perception, SLAM & Robotics](#active-perception-slam--robotics)** | `560` | Visual SLAM, odometry, active mapping, next-best-view planning, manipulation, and embodied AI. |
 | **[Human Avatars & VR](#human-avatars--vr)** | `290` | Animatable head and full-body Gaussian avatars, SMPL-X binding, relightable humans, and VR/XR telepresence. |
@@ -63,10 +63,10 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 
 ### Foundations & Acceleration
 
-*Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines.* (1036 papers)
+*Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines.* (1038 papers)
 
 <details>
-<summary><strong>View 1036 papers in Foundations & Acceleration</strong></summary>
+<summary><strong>View 1038 papers in Foundations & Acceleration</strong></summary>
 
 | Date | Title & TL;DR | Authors | Tags | Links |
 | :---: | :--- | :--- | :--- | :---: |
@@ -131,7 +131,7 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 | `2026-10` | **Direct Conditional Parameterization for N-Dimensional Splatting** **[NEURIPS 2026]**<br><sub>Introduces direct conditional parameterization, replacing this covariance-derived readout with explicit per-effect parameters: a Cholesky precision factor for opacity and a factorized query-to-position...</sub> | Gao et al. | `Densification & Pruning`, `Foundations` | [[arXiv:2610.22778]](https://arxiv.org/abs/2610.22778) [[PDF]](https://arxiv.org/pdf/2610.22778.pdf) [[Project]](https://gaozhongpai.github.io/dgs/) |
 | `2026-10` | **CF-Splat: Closed-Form Triangle Splatting with Mesh Priors**<br><sub>Proposes CF-Splat, a novel closed-form triangle-splatting framework for efficient scene appearance estimation over a known mesh either pre-existing or provided by upstream mapping or reconstruction pipelines.</sub> | Fang et al. | `Foundations` | [[arXiv:2610.22108]](https://arxiv.org/abs/2610.22108) [[PDF]](https://arxiv.org/pdf/2610.22108.pdf) |
 
-Showing 60 of 1036 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Foundations%20%26%20Acceleration).
+Showing 60 of 1038 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Foundations%20%26%20Acceleration).
 
 </details>
 
@@ -540,6 +540,7 @@ Showing 60 of 323 papers. [Browse the full category](https://mango-jeongi.github
 | `2026-06` | **Rendering Novel Views of MRI Using 3D Gaussian Splatting** **[ECCV 2026]**<br><sub>The objective of this paper is to improve radiological gradings measured on MRIs of spines, by resampling scans so that the new view planes are better aligned with the target anatomy than the original...</sub> | Park et al. | `Medical & Healthcare`, `Foundations` | [[arXiv:2606.26236]](https://arxiv.org/abs/2606.26236) [[PDF]](https://arxiv.org/pdf/2606.26236.pdf) |
 | `2026-06` | **Gastroendoscopy View Synthesis: A New Real Dataset and Evaluation**<br><sub>Presents the first real gastroscopy dataset for NVS, namely the GastroNVS dataset, which contains a set of gastroscopic images, camera poses, and a point cloud for real gastroendoscopy inspection.</sub> | Minai et al. | `Medical & Healthcare`, `Physics & Simulation`, `Foundations` | [[arXiv:2606.25427]](https://arxiv.org/abs/2606.25427) [[PDF]](https://arxiv.org/pdf/2606.25427.pdf) |
 | `2026-06` | **Characterizing Detectability in 3DGS Poisoning: A Stage-wise Benchmark**<br><sub>Introduces Poison-3DGS, a benchmark for stage-wise characterization of poisoning detection in 3DGS.</sub> | Bui-Huynh et al. | `Foundations` | [[arXiv:2606.03499]](https://arxiv.org/abs/2606.03499) [[PDF]](https://arxiv.org/pdf/2606.03499.pdf) |
+| `2026-06` | **PhysIR-Splat: Physically Consistent Thermal Infrared Radiative Transfer in 3D Gaussian Splatting** **[CVPR 2026]**<br><sub>Presents PhysIR-Splat, a 3DGS framework that follows infrared radiative transfer: we explicitly model temperature, emissivity, and environmental irradiance on Gaussian primitives and, during rendering,...</sub> | Gao et al. | `Thermal & IR` | [[Paper]](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_PhysIR-Splat_Physically_Consistent_Thermal_Infrared_Radiative_Transfer_in_3D_Gaussian_CVPR_2026_paper.html) [[PDF]](https://openaccess.thecvf.com/content/CVPR2026/papers/Gao_PhysIR-Splat_Physically_Consistent_Thermal_Infrared_Radiative_Transfer_in_3D_Gaussian_CVPR_2026_paper.pdf) |
 | `2026-05` | **Underwater360: Reconstructing Underwater Scenes from Panoramic Images with Omnidirectional Gaussian Splatting**<br><sub>Proposes \textbf{Underwater360}, a physics-informed omnidirectional 3DGS framework for underwater panoramic scene reconstruction.</sub> | Hu et al. | `Physics & Simulation`, `Foundations` | [[arXiv:2605.26447]](https://arxiv.org/abs/2605.26447) [[PDF]](https://arxiv.org/pdf/2605.26447.pdf) [[Code]](https://github.com/SwcK423/Underwater360) |
 | `2026-04` | **Stop Holding Your Breath: CT-Informed Gaussian Splatting for Dynamic Bronchoscopy**<br><sub>Proposes to eliminate the need for breath-hold protocols by leveraging patient-specific respiratory modeling.</sub> | Beltran et al. | `Medical & Healthcare`, `Physics & Simulation`, `Foundations` | [[arXiv:2604.28179]](https://arxiv.org/abs/2604.28179) [[PDF]](https://arxiv.org/pdf/2604.28179.pdf) [[Project]](https://asdunnbe.github.io/RESPIRE/) |
 | `2026-04` | **Residual Gaussian Splatting for Ultra Sparse-View CBCT Reconstruction**<br><sub>To circumvent the mathematical mismatch between the strict non-negativity of physical X-ray attenuation and the bipolar nature of high-frequency wavelet coefficients, we propose Residual Gaussian Splatting...</sub> | Lin et al. | `Sparse-View`, `Medical & Healthcare`, `Foundations` | [[arXiv:2604.27552]](https://arxiv.org/abs/2604.27552) [[PDF]](https://arxiv.org/pdf/2604.27552.pdf) |
@@ -573,7 +574,6 @@ Showing 60 of 323 papers. [Browse the full category](https://mango-jeongi.github
 | `2025-06` | **SAR-GS: Gaussian Splatting-Based SAR Image Rendering and Target Reconstruction**<br><sub>SAR-GS adapts Gaussian Splatting to simulate electromagnetic scattering and render Synthetic Aperture Radar (SAR) views of target objects.</sub> | Li et al. | `LiDAR-Fusion` | [[arXiv:2506.21633]](https://arxiv.org/abs/2506.21633) [[PDF]](https://arxiv.org/pdf/2506.21633.pdf) |
 | `2025-05` | **Render-FM: Feedforward Model for Real-time Photorealistic Volumetric Rendering** **[ECCV 2026]**<br><sub>Proposes Render-FM, a feedforward model that eliminates this bottleneck by directly regressing 6D Gaussian Splatting (6DGS) parameters from a CT volume in a single 2.8-second forward pass, a 500x speedup...</sub> | Gao et al. | `Medical & Healthcare`, `Foundations` | [[arXiv:2505.17338]](https://arxiv.org/abs/2505.17338) [[PDF]](https://arxiv.org/pdf/2505.17338.pdf) [[Project]](https://gaozhongpai.github.io/renderfm/) |
 | `2025-05` | **X-GRM: Large Gaussian Reconstruction Model for Sparse-view X-rays to Computed Tomography**<br><sub>Presents X-GRM (X-ray Gaussian Reconstruction Model), a large feedforward model for reconstructing 3D CT volumes from sparse-view 2D X-ray projections.</sub> | Liu et al. | `Sparse-View`, `Medical & Healthcare`, `Foundations` | [[arXiv:2505.15235]](https://arxiv.org/abs/2505.15235) [[PDF]](https://arxiv.org/pdf/2505.15235.pdf) [[Code]](https://github.com/CUHK-AIM-Group/X-GRM) |
-| `2025-04` | **IXGS-Intraoperative 3D Reconstruction from Sparse, Arbitrarily Posed Real X-rays**<br><sub>Introduces an anatomy-guided radiographic standardization step using style transfer, improving visual consistency across views, and enhancing reconstruction quality.</sub> | Jecklin et al. | `Sparse-View`, `Medical & Healthcare`, `Foundations` | [[arXiv:2504.14699]](https://arxiv.org/abs/2504.14699) [[PDF]](https://arxiv.org/pdf/2504.14699.pdf) |
 
 Showing 60 of 96 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Medical%2C%20Defense%20%26%20Multimodal%20Sensors).
 
