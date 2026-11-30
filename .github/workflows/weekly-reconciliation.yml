@@ -67,6 +67,8 @@ jobs:
           echo "status=$reconciliation_status" >> "$GITHUB_OUTPUT"
           echo "Weekly reconciliation exit status: $reconciliation_status. Partial scans retain their cursor and do not advance the watermark. See reports/runs/weekly-reconciliation-latest.json." >> "$GITHUB_STEP_SUMMARY"
           uv run python -m src.cli build
+          set -o pipefail
+          git show "${{ github.workflow_sha }}:.github/feed-public-budget.sh" | bash
           uv run python -m src.cli validate
           uv run ruff check .
           uv run ruff format --check .
