@@ -1,8 +1,1450 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-11-30T11:08:38Z",
-  "total_count": 4229,
+  "last_updated": "2026-12-01T18:43:36Z",
+  "total_count": 4252,
   "papers": [
+    {
+      "id": "2611.40706",
+      "arxiv_id": "2611.40706",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Short Paper: Rendering the Field, Obeying the Physics: Scene-Aware 3D Gaussian Splatting for Wireless Radiation Fields",
+      "authors": [
+        "Jingzhou Shen",
+        "Xuyu Wang"
+      ],
+      "first_author": "Shen et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.40706",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.40706v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.40706",
+      "pdf_url": "https://arxiv.org/pdf/2611.40706.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Reconstructing wireless radiation fields is a core capability for many sensing and communication systems. Recent neural-field and Gaussian-based representations perform well on this task, but they are mostly data-driven and ignore the physical laws that govern wave propagation. Their predictions can therefore become physically implausible where few measurements are available. Physics-informed neural networks (PINNs) offer a way to address this, yet most existing approaches simply apply equation-based losses to network outputs, treating physics as a generic constraint that is blind to the propagation environment. We argue that effective physical supervision should be scene-aware, enforcing wave-propagation constraints in physically valid free-space regions while relaxing them near obstacles that violate these assumptions. To this end, we present PINN-GS, a 3D Gaussian Splatting (3DGS) framework that integrates physics into the rendering pipeline rather than appending it afterward. Our key idea is to jointly learn the underlying wave field and the propagation structure of the scene directly from measurements, so that physical constraints are applied selectively in free space and relaxed near obstacles, all without explicit geometry or manual scene labels. Experiments on real-world RSSI datasets and a public RFID spectrum benchmark show that PINN-GS consistently outperforms representative neural wireless reconstruction methods, improving reconstruction accuracy and producing more physically consistent field estimates.",
+      "tldr": "Physics-informed neural networks (PINNs) offer a way to address this, yet most existing approaches simply apply equation-based losses to network outputs, treating physics as a generic constraint that is...",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.NI",
+      "comment": "Accepted by Sensys 2027",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.41729",
+      "arxiv_id": "2611.41729",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "authors": [
+        "Hongjin Chen",
+        "Liangwei Qin",
+        "Shaojie Ren",
+        "Weicheng Feng",
+        "Jingwen Sun",
+        "Zezhi Liu",
+        "Liang Xu",
+        "Tonghua Su",
+        "Chen Gao",
+        "Zhibo Chen"
+      ],
+      "first_author": "Chen et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.41729",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.41729v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.41729",
+      "pdf_url": "https://arxiv.org/pdf/2611.41729.pdf",
+      "code_url": null,
+      "project_url": "https://chenhongjin811.github.io/NavCWM/",
+      "abstract": "Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front end synthesizes and visually refines a scene program against observed views before planning a collision-free path toward the instructed target. This code front end drives two interchangeable back ends: frozen video generators guided by structural proxies and 3D Gaussian Splatting for direct novel-view synthesis. In benchmark evaluation on Target-Bench, NavCWM lifts a frozen video renderer from 0.277 to 0.503 in weighted overall score, achieving state-of-the-art training-free performance and surpassing the fine-tuned reference. The same scene code and proxies also transfer zero-shot to two additional frozen video renderers with comparable results. Proxy ablations trace these gains to complete untextured 3D geometry rather than sparse landmarks, single-plane motion, or colored meshes. In real-world indoor and outdoor scenes, pairing executable spatial memory with Gaussian splatting outperforms episodic memory in long-horizon planning and enables instruction-driven data generation. To our knowledge, NavCWM is the first code world model for navigation, pointing toward interpretable, verifiable, and renderer-agnostic world representations for mobile robots.",
+      "tldr": "Introduces Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Active Perception, SLAM & Robotics"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.RO",
+      "comment": "Project page: https://chenhongjin811.github.io/NavCWM/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.40836",
+      "arxiv_id": "2611.40836",
+      "doi": null,
+      "source": "arxiv",
+      "title": "MotionPatch: Motion-Aware Adversarial Patch Optimization in 4D Driving Scenes",
+      "authors": [
+        "Jinlei Wang",
+        "Jiahuan Long",
+        "Jiacheng Hou",
+        "Yuanhao Huang",
+        "Mingkai Sun",
+        "Ming Wang",
+        "Yang Yang",
+        "Wei Peng",
+        "Xu Liu",
+        "Chengyin Hu",
+        "Tingsong Jiang",
+        "Hongbo Chen",
+        "Wen Yao"
+      ],
+      "first_author": "Wang et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.40836",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.40836v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.40836",
+      "pdf_url": "https://arxiv.org/pdf/2611.40836.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Physical adversarial attacks against person detectors raise safety concerns for autonomous driving. Existing patch attacks often attach patches on 2D pedestrian images or optimize textures on 3D pedestrian models with fixed poses. However, these approaches struggle to model pedestrian motion and occlusion during optimization, which limit attack effectiveness in dynamic real-world environments. To address this, we propose MotionPatch, a motion-aware adversarial patch framework that incorporates pedestrian motion modeling into patch optimization to improve attack effectiveness in the physical world. Specifically, we reconstruct real driving scenes from RGB images and LiDAR point clouds using 3D Gaussian Splatting (3DGS). Based on these reconstructed scenes, we then insert animatable Gaussian pedestrians in these real driving scenes, with editable trajectories and poses to shirk the gap of digital-to-physical world. By utilizing scene depth information, we model the occlusion relationship between pedestrians and their surroundings. We also use 3D Geometry-Aware Illumination to adjust person appearance to match scene lighting. These strategies allow us to optimize adversarial patches under more realistic occlusion and lighting conditions. Experiments show that MotionPatch outperforms existing baselines and achieves SOTA performance against person detectors. Physical experiments further demonstrate its effectiveness under varying lighting, occlusion, and pedestrian motion conditions.",
+      "tldr": "To address this, we propose MotionPatch, a motion-aware adversarial patch framework that incorporates pedestrian motion modeling into patch optimization to improve attack effectiveness in the physical world.",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes",
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "LiDAR-Fusion",
+        "Avatars",
+        "Autonomous Driving",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.41353",
+      "arxiv_id": "2611.41353",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Foresight: Post-hoc Predictive Uncertainty for Dynamic Gaussian Splatting at Novel Views and Times",
+      "authors": [
+        "Chamuditha Jayanga Galappaththige",
+        "Peter Stehr",
+        "Thomas Gottwald",
+        "Edgar Heinert",
+        "Niko Suenderhauf",
+        "Matthias Rottmann",
+        "Dimity Miller"
+      ],
+      "first_author": "Galappaththige et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.41353",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.41353v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.41353",
+      "pdf_url": "https://arxiv.org/pdf/2611.41353.pdf",
+      "code_url": null,
+      "project_url": "https://chumsy0725.github.io/foresight",
+      "abstract": "Dynamic Gaussian splatting renders a captured event from any viewpoint at any instant, enabling free-viewpoint replay and volumetric video. Its render quality varies by several decibels across viewpoints and time, yet at novel viewpoints and times no ground truth is available to assess it, so applications must estimate where, and by how much, a render is wrong before showing it. Post-hoc estimators of the rendering error exist for static scenes, and dynamic methods use uncertainty during training to improve the reconstruction; neither estimates the error of an already trained dynamic model. We therefore present Foresight, a post-hoc method that estimates the per-pixel variance of the rendering error of an already trained dynamic Gaussian splatting model at any viewpoint and time, even beyond the captured span. Inspired by regression prediction intervals, it multiplies the error observed on the training views by one plus a leverage, a measure of how poorly those views constrain a novel render, and calibrates the result on one held-out camera. In five settings, from dense and sparse rigs to monocular capture and future frames, each with a different backbone family, Foresight localizes the error with 11-35% lower AUSE than the best of three post-hoc methods for static scenes adapted to these backbones, with a better likelihood (NLL). Because the variance is calibrated, its mean over a view estimates the view's PSNR with a mean absolute error of 0.61-2.03 dB.",
+      "tldr": "Dynamic Gaussian splatting renders a captured event from any viewpoint at any instant, enabling free-viewpoint replay and volumetric video.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "4DGS",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "18 pages, 8 figures, 13 tables; includes supplementary material. Project page: https://chumsy0725.github.io/foresight",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.41893",
+      "arxiv_id": "2611.41893",
+      "doi": null,
+      "source": "arxiv",
+      "title": "FlowSplat: Global Gaussian Allocation for Sparse-View Reconstruction Using Normalizing Flows",
+      "authors": [
+        "Guy Levy",
+        "Dana Cohen-Bar",
+        "Dor Verbin",
+        "Or Patashnik",
+        "Daniel Cohen-Or"
+      ],
+      "first_author": "Levy et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.41893",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.41893v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.41893",
+      "pdf_url": "https://arxiv.org/pdf/2611.41893.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for initialization, densification, and pruning. In feed-forward reconstruction, where these heuristics are difficult to apply, primitive allocation often relies on pixel-aligned prediction or decoders with learned queries that have fixed budgets. We introduce FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space. We represent this distribution using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision. By sampling primitive positions from a continuous distribution, FlowSplat decouples the primitive count from the model architecture, allowing a single model to operate across a wide range of inference-time sampling budgets. FlowSplat achieves state-of-the-art reconstruction quality with fewer primitives than prior methods, and further improves with larger primitive counts at inference time, without additional training.",
+      "tldr": "Introduces FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Feed-Forward",
+        "Sparse-View",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.40342",
+      "arxiv_id": "2611.40342",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Fast 3D Gaussian Ray Tracing for Wide-Angle Reconstruction",
+      "authors": [
+        "Miguel Lemus",
+        "Yohan Poirier-Ginter",
+        "Jean-François Lalonde"
+      ],
+      "first_author": "Lemus et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.40342",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.40342v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.40342",
+      "pdf_url": "https://arxiv.org/pdf/2611.40342.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "3D Gaussian Splatting's rasterization enables fast, high-quality novel-view synthesis, but is poorly suited to wide-angle lenses. While Gaussian ray tracing natively supports arbitrary camera models, early methods were slower, leading prior work to adapt rasterization instead. In this work, we present the first Gaussian ray tracer to match the performance of the original 3DGS method and, building on this advance, revisit wide-angle Gaussian reconstruction through ray tracing. Our generic method surpasses state-of-the-art rasterizers specialized for wide-angle fisheye benchmarks while supporting arbitrary lens distortion models, and outperforms omnidirectional methods by training directly on unstitched dual-fisheye inputs. We further use it to systematically evaluate more complex lens distortion functions, and find that accounting for non-central parallax can substantially improve reconstruction in scenes with near-field occluders. To demonstrate this, we introduce a new dataset of seven circular fisheye scenes. Our results suggest that ray tracing is not only a natural fit, but also a practical solution for wide-angle Gaussian reconstruction. All code and data will be released upon publication.",
+      "tldr": "Presents the first Gaussian ray tracer to match the performance of the original 3DGS method and, building on this advance, revisit wide-angle Gaussian reconstruction through ray tracing.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Ray Tracing",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "11 pages, 12 figures, 4 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.40699",
+      "arxiv_id": "2611.40699",
+      "doi": null,
+      "source": "arxiv",
+      "title": "EZCAM: Data, Benchmark, and Policy for Embodied Photography",
+      "authors": [
+        "Guanzhou Lan",
+        "Xukun Qin",
+        "Pingrui Zhang",
+        "Yuqi Yang",
+        "Zhigang Wang",
+        "Bin Zhao"
+      ],
+      "first_author": "Lan et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.40699",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.40699v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.40699",
+      "pdf_url": "https://arxiv.org/pdf/2611.40699.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Photography represents one of the largest consumer markets worldwide. However, capturing compelling photographs has long relied on human judgment to actively adjust 3D viewpoints and framing, giving rise to professional photographers. We introduce Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions. Lacking interactive testbeds and aligned trajectory data, prior work relies on 2D edits, open-loop generation, or per-scene search rather than generalizable 3D policies. We build EZCAM: (1) Data: Automated curation and graph search across Internet videos, game engines, and 3D Gaussian Splatting (3DGS) yield 443,811 score-ascending records (347,111 Internet clips, 61,000 game, and 35,700 3DGS trajectories) pairing RGB streams with 6-DoF motions. (2) Benchmark: A 49-scene 3DGS interactive benchmark enables free 6-DoF capture under continuous-path 3D collision checking and unified step budgets. (3) Policy and Insights: We train EZCAM-Policy, a flow-matching Diffusion Transformer with an aesthetic-pretrained encoder and score conditioning that predicts 32-step 6-DoF action chunks for closed-loop control with dynamic onboard top-K shutter selection. Its design reflects two insights: (i) intermediate transitions have locally non-monotonic aesthetics, making long-horizon chunk prediction essential; and (ii) aesthetic pretraining and score features supply compositional priors absent in navigation backbones. EZCAM-Policy outperforms baselines across unseen aesthetic scorers on our benchmark, wins 93.8% of 1,590 blinded human preferences (N= 106) over per-scene best baselines, and transfers zero-shot to live game engines and a DJI Matrice 30T drone with NVIDIA Orin NX.",
+      "tldr": "Introduces Embodied Photography, which delegates this decision-making processtoAI:anagentobservesego-centricRGBviewsandexecutescontinuous6-DoFactionsin3Dspacetoseek stronger compositions.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction",
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "Diffusion",
+        "Feed-Forward",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "40 pages, 13 figures",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.40556",
+      "arxiv_id": "2611.40556",
+      "doi": null,
+      "source": "arxiv",
+      "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+      "authors": [
+        "Jiayi Xu",
+        "Zekai Gu",
+        "Yingshuang Zou",
+        "Jiahao Lu",
+        "Ziang Li",
+        "Tianyu Liu",
+        "Haiping Wang",
+        "Wei Wu",
+        "Sai-Kit Yeung",
+        "Maosheng Ye",
+        "Congyi Cao",
+        "Yuan Liu"
+      ],
+      "first_author": "Xu et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.40556",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.40556v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.40556",
+      "pdf_url": "https://arxiv.org/pdf/2611.40556.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressive generation can lead to accumulating appearance drift over long sequences. In this paper, we present DriveRender, a geometry-grounded generative rendering framework for efficient and continuous driving NVS. Our core insight is that explicit geometric conditioning from point-cloud projections strictly constrains scene structure, allowing aggressive denoising step reduction without sacrificing fidelity. Built upon a coverage-aware warping strategy and a staged distillation pipeline, our framework preserves long-horizon temporal coherence with minimal inference steps. Extensive experiments on diverse driving datasets demonstrate that DriveRender achieves high-quality, temporally consistent novel-trajectory synthesis in only 1--4 denoising steps, unlocking efficient data generation for autonomous driving simulation.",
+      "tldr": "Presents DriveRender, a geometry-grounded generative rendering framework for efficient and continuous driving NVS.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction",
+        "Autonomous Driving & Urban Scenes"
+      ],
+      "tags": [
+        "Diffusion",
+        "Autonomous Driving",
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.40615",
+      "arxiv_id": "2611.40615",
+      "doi": null,
+      "source": "arxiv",
+      "title": "CASSI-GS: Explicit Gaussian Splatting for Unsupervised Spectral Snapshot Compressive Imaging",
+      "authors": [
+        "Yutaro Iwamoto",
+        "Xian-Hua Han"
+      ],
+      "first_author": "Iwamoto et al.",
+      "published_date": "2026-11-30",
+      "updated_date": "2026-11-30",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.40615",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.40615v1",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.40615",
+      "pdf_url": "https://arxiv.org/pdf/2611.40615.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Coded aperture snapshot spectral imaging (CASSI) captures a 3D spatial-spectral cube in a single compressed 2D measurement, from which the cube must be reconstructed. Many unsupervised methods rely on deep networks, whose implicit priors are difficult to interpret. We investigate how Gaussian splatting (GS), an explicit representation with interpretable parameters, works when applied to the severely underdetermined inverse problem of CASSI, in which the measurement alone cannot determine the placement of the primitives. We find that (i) the standard density control of GS (splitting and spawning) does not work, so we control the density by merging only, and (ii) regularization is essential, especially against blotchy artifacts, which we suppress with a Hessian eigenvalue-ratio regularizer. We also share 2D spatial Gaussians across all bands, assign each primitive a continuous spectrum, and suppress ripples in the sum of the Gaussians with a low-pass filter whose width is set by the primitive spacing. The resulting method, CASSI-GS, outperforms the compared unsupervised methods on simulated data (KAIST and CAVE) and yields fewer streak and mesh-like artifacts on real data. Moreover, unlike pixel- or network-based reconstruction, the statistics of the primitives can reveal how a regularizer works beyond quantitative scores.",
+      "tldr": "The resulting method, CASSI-GS, outperforms the compared unsupervised methods on simulated data (KAIST and CAVE) and yields fewer streak and mesh-like artifacts on real data.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Includes supplementary material",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.40152",
+      "arxiv_id": "2611.40152",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Warp-2DGS: Learnable Warped Kernels for 2D Gaussian Splatting",
+      "authors": [
+        "Huibin Li",
+        "Chul Min Yeum"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "year": 2026,
+      "month": 11,
+      "venue": "NEURIPS 2026",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.40152",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.40152v1",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2611.40152",
+            "value": "NEURIPS 2026",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.40152",
+      "pdf_url": "https://arxiv.org/pdf/2611.40152.pdf",
+      "code_url": null,
+      "project_url": "https://matt-v50.github.io/Warp-2DGS/",
+      "abstract": "2D Gaussian Splatting (2DGS) builds on 3DGS with planar Gaussian primitives that improve surface reconstruction and geometric fidelity. However, the smooth falloff of Gaussian kernels limits the reconstruction of high-frequency shape signals, over-smoothing edges and fine geometric detail. Prior works replace the kernel function, yet our systematic evaluation on signal fitting shows that all existing kernels suffer from the Gibbs phenomenon, producing oscillatory artifacts near sharp discontinuities. We therefore make the kernel deformable instead of replacing it. Warp-2DGS augments each Gaussian surfel with a learnable, monotonic coordinate remapping in its local tangent plane. With one free control point per axis (four parameters per primitive), the remapping yields asymmetric radial profiles that capture sharp edges and irregular structures symmetric kernels cannot represent. It preserves the differentiable rasterization pipeline of 2DGS with moderate training overhead and is optimized end-to-end through the rendering loss alone. Experiments on Mip-NeRF 360 and Tanks & Temples show that our method suppresses Gibbs artifacts at sharp boundaries and achieves the best PSNR among 2DGS-based approaches, with consistent gains over 2DGS in PSNR, SSIM, and LPIPS. The advantage holds across all primitive budgets, at comparable or fewer Gaussians. Boundary PSNR improves over 2DGS at every dilation radius, and our method retains the mesh quality of 2DGS. Project page: https://matt-v50.github.io/Warp-2DGS/",
+      "tldr": "Experiments on Mip-NeRF 360 and Tanks & Temples show that our method suppresses Gibbs artifacts at sharp boundaries and achieves the best PSNR among 2DGS-based approaches, with consistent gains over 2DGS in...",
+      "primary_category": "2D Gaussians, Geometry & Compression",
+      "categories": [
+        "2D Gaussians, Geometry & Compression",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "2DGS",
+        "Mesh & Surface",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted to NeurIPS 2026 (Spotlight). Project page: https://matt-v50.github.io/Warp-2DGS/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39665",
+      "arxiv_id": "2611.39665",
+      "doi": null,
+      "source": "arxiv",
+      "title": "TwinScape-GS: Virtual Flyovers for City-Scale Surface Reconstruction",
+      "authors": [
+        "Tengkai Wang",
+        "Daochang Liu",
+        "Saeed Anwar",
+        "Ajmal Saeed Mian"
+      ],
+      "first_author": "Wang et al.",
+      "published_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39665",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39665v1",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39665",
+      "pdf_url": "https://arxiv.org/pdf/2611.39665.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Recent Gaussian Splatting-based methods have achieved high-fidelity novel view synthesis in city-scale scenes. However, recovering geometrically complete and accurate surfaces remains challenging because aerial captures are locally sparse despite being globally dense. Planned trajectories usually allow aerial capture of many local surfaces from only a limited range of directions, with insufficient constraints for reliable triangulation. Existing city-scale methods derive geometry from the captured views only; hence, their accuracy is limited by the original viewing configuration. We present TwinScape-GS, a 2D Gaussian Splatting (2DGS)-based method that reconstructs high-quality city-scale surfaces through virtual flyovers. By planning virtual cameras, TwinScape-GS combines the novel view synthesis of Gaussian Splatting with the strong prior of a stereo model to recover poorly constrained surfaces from new viewing configurations. We first design a disparity-based stereo pairing scheme to build a 2DGS city proxy from the capture alone. Over this proxy, we propose a multi-view consistency-guided virtual flyover planner that allocates virtual stereo views to the surfaces that are poorly reconstructed. Experiments on large-scale urban datasets GauU-Scene and MatrixCity demonstrate that TwinScape-GS achieves superior reconstruction performance compared to state-of-the-art approaches. We will release code, weights, and results.",
+      "tldr": "Presents TwinScape-GS, a 2D Gaussian Splatting (2DGS)-based method that reconstructs high-quality city-scale surfaces through virtual flyovers.",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "2DGS",
+        "Mesh & Surface",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "14 pages, 6 figures",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39362",
+      "arxiv_id": "2611.39362",
+      "doi": null,
+      "source": "arxiv",
+      "title": "PerturbGS: Fast and Scalable Gaussian Splatting via Camera Perturbations",
+      "authors": [
+        "Seokhyun Youn",
+        "Weeyoung Kwon",
+        "Junho Kim",
+        "Jihyong Oh"
+      ],
+      "first_author": "Youn et al.",
+      "published_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39362",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39362v1",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39362",
+      "pdf_url": "https://arxiv.org/pdf/2611.39362.pdf",
+      "code_url": null,
+      "project_url": "https://cmlab-korea.github.io/PerturbGS",
+      "abstract": "Fast and scalable 3D Gaussian Splatting (3DGS) reconstruction from unposed input views requires both computational efficiency and geometric reliability. With dense views, Structure-from-Motion (SfM) preprocessing dominates the total reconstruction time, and initializing Gaussians from the pixel-wise predictions of a 3D vision foundation model (3D-VFM) can exhaust GPU memory. With sparse views, wide baselines can cause SfM registration to fail, and pose and depth errors in the predictions of the 3D-VFM can introduce artifacts in novel views. We propose PerturbGS, a view-count-agnostic framework for fast and scalable 3DGS reconstruction from both dense and sparse views. Our key insight is to use camera perturbations to expose geometric ambiguity before and during 3DGS training. Before 3DGS training, our Camera-Perturbation-based Initialization (CPI) identifies depth-inconsistent point clouds through camera perturbations and removes them along with duplicate point clouds, yielding a compact initialization for 3DGS training. During 3DGS training, our Camera-Perturbation-based Adaptive density control (CPA) prunes Gaussians with low rendering contribution across input and perturbed views. Through camera perturbations, our CPA also groups Gaussians and densifies them group-wise, which limits the redundant growth of Gaussians. Our PerturbGS reconstructs 3D scenes from dense views where previous methods exhaust GPU memory and produces sharper novel views with reduced artifacts from sparse views.",
+      "tldr": "Proposes PerturbGS, a view-count-agnostic framework for fast and scalable 3DGS reconstruction from both dense and sparse views.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Sparse-View",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Project page: https://cmlab-korea.github.io/PerturbGS",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39885",
+      "arxiv_id": "2611.39885",
+      "doi": null,
+      "source": "arxiv",
+      "title": "PCGS: Photometrically constrained Gaussian splatting for sparse-view asteroid shape reconstruction",
+      "authors": [
+        "Xin-Yu Xiao",
+        "Fei He",
+        "Wei Lin"
+      ],
+      "first_author": "Xiao et al.",
+      "published_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39885",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39885v1",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39885",
+      "pdf_url": "https://arxiv.org/pdf/2611.39885.pdf",
+      "code_url": "https://github.com/Xin-YuXiao/AsteroidModeling",
+      "project_url": null,
+      "abstract": "Global asteroid shape models are needed within days of spacecraft arrival from only a few dozen images. Gaussian splatting reconstructs surfaces in tens of minutes, but its view-dependent colours can absorb topographic shading. We propose photometrically constrained Gaussian splatting (PCGS), in which planar surfels carry a view-independent scalar albedo shaded by a lunar-Lambert law under known solar illumination. A scaled night-side band excludes unlit terrain from the silhouette loss. A phase-dependent strategy applies albedo total-variation regularisation below 15 degrees and detached Sun-view cast shadows at higher phase angles, followed by reference-free depth-consensus meshing. We evaluate PCGS against six baselines on five spacecraft image datasets of Itokawa, Ryugu, and Bennu spanning phase angles of 7 to 60 degrees. PCGS achieves mean shape errors of 0.59 m on Itokawa, 0.62 m on Ryugu (19 degrees), and 0.50 m on Bennu, compared with 0.85, 1.13, and 0.53 m for COLMAP dense MVS, respectively. On Bennu, reverting to view-dependent colour or removing night-side protection increases the first-split mean error from 0.51 m to 4.7 m and 4.2 m, respectively. Enclosed volumes agree with mission references within 0.38% after registration and 3.4% at nominal trajectory scale. PCGS produces watertight sub-metre global shape models from roughly 50 early-rendezvous images with about 30 min of training on a single GPU.",
+      "tldr": "Proposes photometrically constrained Gaussian splatting (PCGS), in which planar surfels carry a view-independent scalar albedo shaded by a lunar-Lambert law under known solar illumination.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "2DGS",
+        "Sparse-View",
+        "Relighting & BRDF",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Code and supplementary materials: https://github.com/Xin-YuXiao/AsteroidModeling",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39801",
+      "arxiv_id": "2611.39801",
+      "doi": null,
+      "source": "arxiv",
+      "title": "JADE: Translucency Needs a Medium -- Editable Subsurface Scattering on Radiant Foam",
+      "authors": [
+        "Guillermo Figueroa-Araneda",
+        "Hector Andrade-Loarca",
+        "Shrisudhan Govindarajan",
+        "Manny Ko",
+        "Andrea Tagliasacchi",
+        "Daniel Cremers"
+      ],
+      "first_author": "Figueroa-Araneda et al.",
+      "published_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39801",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39801v1",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39801",
+      "pdf_url": "https://arxiv.org/pdf/2611.39801.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Editing a captured object's translucency requires modeling how light travels inside it. Relightable Gaussian splatting methods learn subsurface appearance without recovering a light- and view-independent interior. We propose JADE, which reconstructs a reflecting surface enclosing an editable scattering medium from multi-view, multi-light images. We simulate light transport in the volumetric representation that renders it, a Radiant Foam. Optical constants independent of light and view let us edit translucency without retraining. After fixing the physical model, a learned correction captures unexplained appearance. Under unseen lights, JADE relights real captures as accurately as state-of-the-art Gaussian methods, and unlike them, its medium is editable: edits of the recovered extinction follow reference renders, while scaling the scattering parameters of a Gaussian baseline does not.",
+      "tldr": "Proposes JADE, which reconstructs a reflecting surface enclosing an editable scattering medium from multi-view, multi-light images.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.GR",
+      "comment": "38 pages including supplementary material, 8 figures in the main paper. Project page with video: https://hectorandrade.xyz/jade/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39267",
+      "arxiv_id": "2611.39267",
+      "doi": null,
+      "source": "arxiv",
+      "title": "AoGS: A Freshness Metric for Wireless View Scheduling in Dynamic 3D Gaussian Splatting",
+      "authors": [
+        "Xu Yang",
+        "Branka Vucetic",
+        "Yonghui Li"
+      ],
+      "first_author": "Yang et al.",
+      "published_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39267",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39267v1",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39267",
+      "pdf_url": "https://arxiv.org/pdf/2611.39267.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Maintaining rendering fidelity in dynamic 3D Gaussian splatting (3DGS) requires timely supervision from multiple viewing directions. Limited wireless uplink resources necessitate efficient view scheduling. To address this challenge, we introduce Age of Gaussian Supervision (AoGS), a metric that tracks, for each Gaussian-direction pair, the elapsed time since the capture of the latest successfully delivered image used for supervision. Before image capture, the server selects cameras to maximize the expected reduction in opacity-weighted AoGS subject to a time-division multiple access (TDMA) airtime budget, accounting for overlapping coverage and probabilistic delivery. To reduce the objective size, we group pairs with identical supervising camera sets, yielding a compact mixed-integer linear programming (MILP) formulation. Under the same airtime budget, both the greedy and MILP-based AoGS schedulers consistently outperform all four baselines in held-out peak signal-to-noise ratio (PSNR) and structural similarity (SSIM) across six tested dynamic scenes. Relative to directional coverage, the MILP-based scheduler reduces mean observable AoGS by 68.5% and mean learned perceptual image patch similarity (LPIPS) by approximately 10%, while delivering 16.4% fewer views per time slot on average.",
+      "tldr": "To address this challenge, we introduce Age of Gaussian Supervision (AoGS), a metric that tracks, for each Gaussian-direction pair, the elapsed time since the capture of the latest successfully delivered...",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.IT",
+      "comment": "5 pages, 3 figures, 3 tables. Submitted to IEEE for possible publication",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39215",
+      "arxiv_id": "2611.39215",
+      "doi": null,
+      "source": "arxiv",
+      "title": "ActPrune: Action-Sensitive Pruning of Gaussian World Models for Robotic Manipulation",
+      "authors": [
+        "Jingxing Li",
+        "Yongjae Lee",
+        "Abhay Kumar Yadav",
+        "Rama Chellappa",
+        "Deliang Fan"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-11-29",
+      "updated_date": "2026-11-29",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39215",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39215v1",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39215",
+      "pdf_url": "https://arxiv.org/pdf/2611.39215.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "3D Gaussian Splatting is moving from view synthesis into robotics, where online Gaussian world models let manipulation policies act on the predicted motion of objects. Fitting and reading tens of thousands of Gaussians at every step is costly, so these models need pruning, but existing pruning criteria were designed for rendering: they rank a Gaussian by its contribution to the image. A robot is judged by whether its task succeeds, not by how the scene renders. We show that the rendering quality of a pruned world model does not decide the success of the policy that reads it, and we redesign the pruning criterion around the action. ActPrune (action-sensitive pruning) scores each Gaussian by the sensitivity of the predicted action to its position and motion coefficients, the only quantities the policy reads, estimated once per episode with two randomized Jacobian projections. It keeps all robot Gaussians and fills the budget with the highest-scoring others, without retraining. On PhysMani-Bench we prune 97% of the non-robot Gaussians with ActPrune and, at the same budget, with five existing criteria: opacity and four rendering-based ones. ActPrune stays on par with the full model (46.3% against 44.7% mean success rate over the 16 task variants), whereas the other criteria fall to between 42.8% and 37.3%, the latter barely above the 36.6% of a policy that keeps only the robot. The criteria that render the pruned scene best (up to XX.X dB PSNR) keep almost none of the task objects, while ActPrune renders it worst (YY.Y dB). At this budget, the peak GPU memory of world model and policy falls from 3.6 to 2.2 GiB and each decision is 1.13x faster.",
+      "tldr": "3D Gaussian Splatting is moving from view synthesis into robotics, where online Gaussian world models let manipulation policies act on the predicted motion of objects.",
+      "primary_category": "Active Perception, SLAM & Robotics",
+      "categories": [
+        "Active Perception, SLAM & Robotics",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.RO",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.38675",
+      "arxiv_id": "2611.38675",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Zero-shot Instance-decomposed 3D Gaussian Splatting using a Parametric Body Model for Pedestrians",
+      "authors": [
+        "Mahan Rafidashti",
+        "Maryam Fatemi",
+        "Lars Hammarstrand"
+      ],
+      "first_author": "Rafidashti et al.",
+      "published_date": "2026-11-28",
+      "updated_date": "2026-11-28",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.38675",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.38675v1",
+            "value": "2026-11-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.38675",
+      "pdf_url": "https://arxiv.org/pdf/2611.38675.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "The ability to realistically simulate pedestrians in diverse driving scenarios is key to evaluating the reliability of autonomous driving systems at scale. While recent advances in 3D Gaussian Splatting (3DGS) have enabled high-fidelity reconstruction of driving scenes, accurately representing pedestrians remains challenging. Existing annotation-free reconstruction methods lack explicit, posable pedestrian representations, and methods that do model pedestrians using parametric bodies rely on precise annotated 3D trajectories. Building on IDSplat, we present IDSplat2, a zero-shot 3DGS framework for reconstructing instance-decomposed dynamic driving scenes with temporally consistent, posable pedestrian representations. For each detected pedestrian, we leverage SAM-3D-Body to extract per-frame initial body poses and initialize its Gaussians in the body model frame, ensuring they move naturally with body articulation. Through scene optimization, our framework jointly refines pedestrian body shapes, dynamic poses, and overall scene appearance. With this representation, we can repose pedestrians independently of their global trajectories and generate realistic counterfactual scenarios. In addition, we propose a lightweight, learnable pose interpolant to recover smooth and natural pedestrian poses at unobserved timestamps. Experiments on several automotive datasets show better reconstruction and novel view synthesis, particularly for pedestrians, than annotation-free baselines and even some methods using ground-truth 3D boxes. Code will be released.",
+      "tldr": "Building on IDSplat, we present IDSplat2, a zero-shot 3DGS framework for reconstructing instance-decomposed dynamic driving scenes with temporally consistent, posable pedestrian representations.",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes",
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "Autonomous Driving",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39165",
+      "arxiv_id": "2611.39165",
+      "doi": null,
+      "source": "arxiv",
+      "title": "SimpleTet - A Simple Tetrahedral Mesh Representation for Novel View Synthesis",
+      "authors": [
+        "Patrik Beliansky",
+        "Yaqing Ding",
+        "Zuzana Kukelova",
+        "Torsten Sattler"
+      ],
+      "first_author": "Beliansky et al.",
+      "published_date": "2026-11-28",
+      "updated_date": "2026-11-28",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39165",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39165v1",
+            "value": "2026-11-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39165",
+      "pdf_url": "https://arxiv.org/pdf/2611.39165.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Compared to 3D Gaussians, tetrahedral meshes enable potentially simpler and, due to exact visibility rendering, more efficient rendering pipelines. In the context of novel view synthesis, optimizing representations based on tetrahedral meshes is more complicated compared to optimizing 3D Gaussians: Moving vertices can lead to intersections between the tetrahedra, while retriangulation can flip edges in the meshes, leading to discontinuities during the optimization. Handling such discontinuities is thus one focus of existing works, which design sophisticated approaches to handle these issues, e.g., using dual or additional volumetric representations. In contrast, we propose SimpleTet, a conceptually simpler representation: Densities and features are stored at the vertices, which move freely, and the mesh is retriangulated as they move. We assume constant densities per tetrahedron, obtained as the geometric mean of the densities of its vertices. During rendering, we interpolate features barycentrically, and aggregate them along rays. A small view-conditioned MLP is then used once for each pixel to decode the pixel's feature into a color. On Mip-NeRF 360 and Tanks and Temples, our method reaches state-of-the-art quality among volumetric methods, while training efficiently. We thus show that (1) a simple tetrahedral mesh with values at its vertices can perform as well as more complicated approaches, contrary to claims in the literature, and (2) that changing mesh topology during optimization does not need to be a significant problem.",
+      "tldr": "In contrast, we propose SimpleTet, a conceptually simpler representation: Densities and features are stored at the vertices, which move freely, and the mesh is retriangulated as they move.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.GR",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.38391",
+      "arxiv_id": "2611.38391",
+      "doi": null,
+      "source": "arxiv",
+      "title": "SHrank: A Memory-Efficient Optimizer for Spherical Harmonics in 3D Gaussian Splatting",
+      "authors": [
+        "Rahul Goel",
+        "Ahmed H. Mahmoud",
+        "Jonathan Ragan-Kelley",
+        "Frédo Durand"
+      ],
+      "first_author": "Goel et al.",
+      "published_date": "2026-11-28",
+      "updated_date": "2026-11-28",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.38391",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.38391v1",
+            "value": "2026-11-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.38391",
+      "pdf_url": "https://arxiv.org/pdf/2611.38391.pdf",
+      "code_url": null,
+      "project_url": "https://rahul-goel.github.io/shrank",
+      "abstract": "We propose a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality. We target the memory overhead of Adam when optimizing Spherical Harmonics, which account for a substantial fraction of training memory. By dropping the first moment, pooling the second moment across a Gaussian, and exploiting the low-rank structure of gradients, we achieve a $3.3\\times$ reduction in static memory, and a $1.7\\times$ reduction in peak memory on standard benchmarks that grows to $2.5\\times$ at scale. Our approach also lowers the memory bandwidth for the optimizer, resulting in $2.5\\times$ faster training at scale, all while matching the quality of Adam. This allows fitting up to $2.5\\times$ more primitives on the same GPU, unlocking large scale scene training with fewer resources. Our optimizer is a drop-in replacement and cleanly integrates into various training systems. In CPU-offloaded training, it can reduce the PCIe traffic by $3.7\\times$ and the CPU RAM requirement by $2.6\\times$. In multi-GPU training, it reduces the memory per GPU by up to $1.7\\times$.",
+      "tldr": "Proposes a memory-efficient optimizer for training 3D Gaussian Splatting that preserves the underlying scene representation and reconstruction quality.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Webpage: https://rahul-goel.github.io/shrank",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.38785",
+      "arxiv_id": "2611.38785",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Rethinking 3DGS for Degraded Inputs in the Era of Foundation Models",
+      "authors": [
+        "Xingyu Meng",
+        "Fei Yu",
+        "Minyi Liu",
+        "Haisen Zhao",
+        "Qiong Zeng",
+        "Wenzheng Chen"
+      ],
+      "first_author": "Meng et al.",
+      "published_date": "2026-11-28",
+      "updated_date": "2026-11-28",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.38785",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.38785v1",
+            "value": "2026-11-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.38785",
+      "pdf_url": "https://arxiv.org/pdf/2611.38785.pdf",
+      "code_url": null,
+      "project_url": "https://starain2167.github.io/rethinking-3dgs/",
+      "abstract": "3D Gaussian Splatting (3DGS) enables high-quality 3D reconstruction, but often struggles with degraded inputs, such as sparse views, unknown camera poses, or corrupted images. To handle these problems, many methods add depth guidance, camera refinement, or mechanisms for handling unreliable image regions during 3DGS training. However, recent vision foundation models can now recover much of the missing or unreliable information before 3DGS training, raising the question of whether these additional components are still needed. To investigate this question, we use pretrained vision models to improve the inputs, then compare standard 3DGS with task-specific methods on both the original and improved inputs. The PSNR gain of task-specific methods over standard 3DGS shrinks in 338 of 394 matched comparisons (86%). On improved inputs, this gain turns negative on average for unknown camera poses and poor exposure. Why do some components still help while others hurt? Controlled experiments show that, as the inputs improve, errors that arise during 3DGS training can limit further gains. Early rendering errors can drive pose or exposure updates that disturb already accurate cameras or restored images. Some gains that persist after input recovery can be traced to common 3DGS fitting problems, including floating Gaussians and inconsistent colors across views. These findings motivate training methods that preserve accurate inputs and address the remaining errors in Gaussian fitting.",
+      "tldr": "3D Gaussian Splatting (3DGS) enables high-quality 3D reconstruction, but often struggles with degraded inputs, such as sparse views, unknown camera poses, or corrupted images.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "25 pages, 13 figures, including supplementary material. Project page: https://starain2167.github.io/rethinking-3dgs/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39035",
+      "arxiv_id": "2611.39035",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Reconstructing High-Fidelity 3D Part Assemblies via Gaussian Splatting",
+      "authors": [
+        "Wenhao Li",
+        "Zixuan Chen",
+        "Jianhuang Lai",
+        "Xiaohua Xie"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-11-28",
+      "updated_date": "2026-11-28",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39035",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39035v1",
+            "value": "2026-11-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39035",
+      "pdf_url": "https://arxiv.org/pdf/2611.39035.pdf",
+      "code_url": null,
+      "project_url": "https://narcissusex.github.io/AssemblyGS",
+      "abstract": "3D part assembly aims to arrange and connect individual components into functional objects by determining their spatial configurations and assembly relationships. However, existing methods primarily focus on geometric reasoning and assembly feasibility. They often rely on predefined CAD models or point clouds and do not directly target high-fidelity 3D assembly reconstruction for immersive visualization and interactive applications. In this paper, we propose AssemblyGS, the first framework for reconstructing high-fidelity 3D part assemblies from assembly demonstration videos using 3D Gaussian Splatting. Specifically, we introduce a Gaussian Assembly Tree (GAT) that unifies part-level Gaussian representations, relative assembly poses, and motion parameters within a hierarchical structure. For each assembly step, we estimate the relative pose between the moving and reference units through occlusion-aware pose tracking, followed by parameterized motion estimation and joint refinement of the assembled pose and motion under a kinematic model. Finally, we integrate the recovered assembly poses and motions to complete the GAT, with its root representing the complete assembled object. Experiments on synthetic and real-world data show that AssemblyGS achieves high-quality 3D reconstruction and accurate recovery of assembly poses and motions, enabling 3D part assembly and disassembly. Project page: https://narcissusex.github.io/AssemblyGS.",
+      "tldr": "Proposes AssemblyGS, the first framework for reconstructing high-fidelity 3D part assemblies from assembly demonstration videos using 3D Gaussian Splatting.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.39071",
+      "arxiv_id": "2611.39071",
+      "doi": null,
+      "source": "arxiv",
+      "title": "DriveWild3R: Feedforward Transient Removal and Compact Reconstruction of Multi-Traversal Driving Data",
+      "authors": [
+        "Finn Köhler",
+        "Chensheng Peng",
+        "Jerry Shang",
+        "Aaditya Agnihotri",
+        "Thomas Monninger",
+        "Quentin Herau",
+        "Masayoshi Tomizuka",
+        "Wei Zhan"
+      ],
+      "first_author": "Köhler et al.",
+      "published_date": "2026-11-28",
+      "updated_date": "2026-11-28",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.39071",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39071v1",
+            "value": "2026-11-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.39071",
+      "pdf_url": "https://arxiv.org/pdf/2611.39071.pdf",
+      "code_url": null,
+      "project_url": "https://drivewild3r.github.io",
+      "abstract": "Multi-traversal drives observe the same road block under changing traffic and lighting, offering more observations from various viewpoints compared to single-traversal data. Existing feedforward 3D Gaussian Splatting approaches reconstruct a scene within seconds, yet on such data they either reproduce the transient vehicles in their input views or bake them into the scene as ghosting artifacts. We present DriveWild3R, a feedforward framework that reconstructs a shared, transient-free scene with controllable lighting from multi-traversal driving data. We first augment the feedforward predictor with a mask head that explicitly identifies transient objects, and with an entropy-aware sampling strategy that substantially reduces redundant Gaussians. We then introduce a lighting branch that combines per-image lighting embeddings with per-Gaussian features to transfer the color pattern of an arbitrary target image. To further improve reconstruction quality, a two-stage recurrent refiner corrects first the geometry and then the appearance of the initial prediction. To evaluate reconstruction quality and transient removal directly, we curate DriveWild3R-Bench, a simulated benchmark with traffic-free ground truth under diverse lighting and weather conditions, on which DriveWild3R outperforms the strongest feedforward baseline by 3.9 dB PSNR on traffic regions. On the real-world MTGS and Ithaca365 datasets, DriveWild3R achieves the lowest LPIPS and highest PSNR. Project page, code, models, and DriveWild3R-Bench: https://drivewild3r.github.io",
+      "tldr": "Presents DriveWild3R, a feedforward framework that reconstructs a shared, transient-free scene with controllable lighting from multi-traversal driving data.",
+      "primary_category": "2D Gaussians, Geometry & Compression",
+      "categories": [
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Project page, code, models, and DriveWild3R-Bench: https://drivewild3r.github.io",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2611.38587",
+      "arxiv_id": "2611.38587",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Beyond Optical Models: Wave-Aware Gaussian Splatting with Two-Bounce Transport for RF Relighting",
+      "authors": [
+        "Hailiang Lu",
+        "Hongyu Mu",
+        "Wei Xu",
+        "Jie Liu",
+        "Yao Yao",
+        "Xun Cao",
+        "Jianhua Zhang"
+      ],
+      "first_author": "Lu et al.",
+      "published_date": "2026-11-28",
+      "updated_date": "2026-11-28",
+      "year": 2026,
+      "month": 11,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2611.38587",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.38587v1",
+            "value": "2026-11-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2611.38587",
+      "pdf_url": "https://arxiv.org/pdf/2611.38587.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Radio-frequency (RF) relighting aims to predict received angular power spectra for unseen transmitter positions. Existing methods often adapt optical rendering frameworks, whose models approximate surface scattering as local specular reflections, thereby neglecting wave effects at RF frequencies. Moreover, fixed base-station deployments often restrict training data to a single transmitter position under a point-source assumption, limiting generalization to unseen incident directions. To address these challenges, we introduce wireless relightable Gaussian splatting (WRGS). To model RF scattering, WRGS first derives a differentiable electromagnetic bidirectional reflectance distribution function (BRDF) from Maxwell equations using the small perturbation method (SPM), accounting for wavelength, material properties, and surface microstructure. To mitigate limited incident-direction coverage, WRGS then incorporates this BRDF into a 2DGS-based two-bounce framework, where inter-surface reflections enrich incident-outgoing direction pairs. Experiments on simulated scenes demonstrate state-of-the-art performance in novel receiver synthesis and zero-shot RF relighting, with up to a 52.6% reduction in zero-shot mean absolute error compared with the best-performing baseline.",
+      "tldr": "To address these challenges, we introduce wireless relightable Gaussian splatting (WRGS).",
+      "primary_category": "2D Gaussians, Geometry & Compression",
+      "categories": [
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "2DGS",
+        "Relighting & BRDF",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2611.36925",
       "arxiv_id": "2611.36925",
@@ -796,7 +2238,7 @@
       ],
       "first_author": "Liu et al.",
       "published_date": "2026-11-26",
-      "updated_date": "2026-11-26",
+      "updated_date": "2026-11-30",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -811,6 +2253,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2611.36051v1",
+            "value": "2026-11-26",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.36051v2",
             "value": "2026-11-26",
             "observed_at": null,
             "reviewed_by": null,
@@ -6684,7 +8134,7 @@
       ],
       "first_author": "Yang et al.",
       "published_date": "2026-11-10",
-      "updated_date": "2026-11-10",
+      "updated_date": "2026-11-30",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -6699,6 +8149,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2611.13528v1",
+            "value": "2026-11-10",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.13528v2",
             "value": "2026-11-10",
             "observed_at": null,
             "reviewed_by": null,
@@ -6745,7 +8203,7 @@
       ],
       "first_author": "Ryu et al.",
       "published_date": "2026-11-10",
-      "updated_date": "2026-11-10",
+      "updated_date": "2026-11-29",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -6764,6 +8222,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.13808v2",
+            "value": "2026-11-10",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -6771,8 +8237,8 @@
       "pdf_url": "https://arxiv.org/pdf/2611.13808.pdf",
       "code_url": null,
       "project_url": null,
-      "abstract": "Internet photos of a scene differ in exposure, illumination and transient objects such as passers-by, so one set of Gaussian colours cannot explain all photos (the in-the-wild setting). Recent in-the-wild Gaussian Splatting methods mostly report hours of per-scene optimization. We present FastWild-GS, which describes each photo by a 128-dimensional Photo Appearance Token and a per-channel transform, a scale and an offset applied to the rendered image (six parameters); a small MLP predicts the colour of each Gaussian from this token and a per-Gaussian feature, replacing the spherical-harmonics colour. The same transform is applied to the renders that score Gaussians for densification and pruning, so appearance differences between photos are not counted as reconstruction error. On PhotoTourism, FastWild-GS trains in 8.8 minutes per scene with the lowest LPIPS among the compared methods, 23x faster than AsymGS, the next best in LPIPS. On NeRF-OSR, it has the best average PSNR, SSIM and LPIPS among the compared methods in 9.7 minutes per scene.",
-      "tldr": "Presents FastWild-GS, which describes each photo by a 128-dimensional Photo Appearance Token and a per-channel transform, a scale and an offset applied to the rendered image (six parameters); a small MLP...",
+      "abstract": "Reconstructing a 3D scene from casual Internet photographs, a setting known as in-the-wild reconstruction, is challenging because the images are captured by different people and cameras at different times, producing large variations in exposure, illumination and white balance. Existing high-quality approaches mostly require hours of per-scene optimization. 3D Gaussian Splatting (3DGS) methods for controlled captures train a scene in minutes, but on photo collections they average the appearance of all images, and their densification and pruning count color differences between images as reconstruction error. We propose FastWild-GS, which adapts both the colors and the density control of a Gaussian scene to each image. Its appearance module predicts the color of every Gaussian for each image, and color-matched scoring applies the per-image color transform of this module to the renders that score Gaussians, which compensates for exposure and white-balance differences in the error that drives densification and pruning. On PhotoTourism, FastWild-GS trains 24x faster than AsymGS, the strongest baseline in PSNR, with a higher SSIM at nearly the same PSNR (25.52 against 25.62 dB), and on NeRF-OSR it reaches the best mean PSNR and SSIM in 9.7 minutes per scene. With the appearance module, six other 3DGS backbones reach 24.6 to 25.1 dB PSNR on PhotoTourism.",
+      "tldr": "Proposes FastWild-GS, which adapts both the colors and the density control of a Gaussian scene to each image.",
       "primary_category": "Foundations & Acceleration",
       "categories": [
         "Foundations & Acceleration",
@@ -16477,7 +17943,7 @@
       ],
       "first_author": "Lee et al.",
       "published_date": "2026-10-14",
-      "updated_date": "2026-11-18",
+      "updated_date": "2026-11-29",
       "year": 2026,
       "month": 10,
       "venue": null,
@@ -16492,6 +17958,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2610.19520v2",
+            "value": "2026-10-14",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2610.19520v3",
             "value": "2026-10-14",
             "observed_at": null,
             "reviewed_by": null,
@@ -31368,7 +32842,7 @@
       ],
       "first_author": "Chang et al.",
       "published_date": "2026-09-05",
-      "updated_date": "2026-10-04",
+      "updated_date": "2026-11-29",
       "year": 2026,
       "month": 9,
       "venue": null,
@@ -31387,17 +32861,26 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2609.06017v4",
+            "value": "2026-09-05",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2609.06017",
       "pdf_url": "https://arxiv.org/pdf/2609.06017.pdf",
       "code_url": "https://github.com/I2WM/FujinSplat",
-      "project_url": null,
-      "abstract": "The appearance of a smoky scene is shaped by two processes that a camera records together: the participating medium alters scene radiance in a view-dependent way, and the image signal processor (ISP) then remaps the result through a nonlinear tone and color transformation. Recovering a clean 3D scene requires separating both. Per-view sRGB dehazing acts only after the ISP has entangled them; standard 3D reconstruction ignores the medium and absorbs it into scene geometry and radiance. FujinSplat addresses the problem in the RAW domain, where the two processes remain separable. A per-scene Base ISP is fitted from the scene's hazy RAW captures to its own camera renderings and then frozen, providing a fixed photometric anchor that performs no dehazing. Analyzing expert corrections reveals a compact, low-dimensional correction space identifiable from RAW alone. FujinSplat therefore fits per-view action answers at the training poses and trains a single scene-agnostic controller to regress them from RAW; the corrected views supervise one static 3D Gaussian representation, jointly with a bounded per-view residual that reconciles cross-view photometric inconsistencies. On the RealX3D real-world smoke benchmark FujinSplat clearly outperforms the strongest comparable baseline, ahead of both physics-based reconstruction and restoration-then-3DGS pipelines. Code is available at https://github.com/I2WM/FujinSplat.",
-      "tldr": "On the RealX3D real-world smoke benchmark FujinSplat clearly outperforms the strongest comparable baseline, ahead of both physics-based reconstruction and restoration-then-3DGS pipelines.",
-      "primary_category": "2D Gaussians, Geometry & Compression",
+      "project_url": "https://i2wm.github.io/FujinSplat/",
+      "abstract": "Novel-view synthesis through smoke must reconstruct a scene from input views in which the smoke attenuates the scene radiance and adds light scattered toward the camera. Existing dehazing and medium-aware reconstruction methods model this scattered light as a uniform airlight and attribute the spatial variation of the haze to scene depth. We analyze real indoor smoke in linear RAW domain, where pixel values are proportional to the incident light, and find that this assumption does not hold. The transmission is nearly uniform within each view, and the spatial variation of the smoke instead comes from the scattered light, which follows local light sources in both distribution and color. Its share of the recorded light is set by how brightly the smoke is lit relative to the scene. In linear RAW, this structure allows the smoke to be removed by rescaling the recorded signal rather than by synthesizing content. We therefore propose FujinSplat, a RAW-domain Gaussian splatting framework for novel-view synthesis through indoor smoke. For each view, a network predicts a low-resolution gain field that removes the scattered light and a single transmission that restores the attenuated detail. The corrected views remain physically valid linear images, and Gaussian splatting fuses them while averaging out the sensor noise that the detail restoration amplifies. The network is trained exclusively on a simulated dataset that reproduces these lighting effects. On real-world RealX3D dataset, FujinSplat achieves a novel-view PSNR of 18.88 dB and outperforms the strongest non-generative baseline by 2.80 dB. Code is available at https://i2wm.github.io/FujinSplat/.",
+      "tldr": "In linear RAW, this structure allows the smoke to be removed by rescaling the recorded signal rather than by synthesizing content.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
       "categories": [
+        "Generative Priors & 3D Reconstruction",
         "2D Gaussians, Geometry & Compression"
       ],
       "tags": [
@@ -46544,7 +48027,7 @@
       ],
       "first_author": "Zhao et al.",
       "published_date": "2026-07-15",
-      "updated_date": "2026-11-24",
+      "updated_date": "2026-11-30",
       "year": 2026,
       "month": 7,
       "venue": null,
@@ -46567,6 +48050,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2607.13682v5",
+            "value": "2026-07-15",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2607.13682v6",
             "value": "2026-07-15",
             "observed_at": null,
             "reviewed_by": null,
@@ -65899,7 +67390,7 @@
       ],
       "first_author": "Liu et al.",
       "published_date": "2026-05-19",
-      "updated_date": "2026-11-24",
+      "updated_date": "2026-11-30",
       "year": 2026,
       "month": 5,
       "venue": null,
@@ -65922,6 +67413,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2605.20044v2",
+            "value": "2026-05-19",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2605.20044v3",
             "value": "2026-05-19",
             "observed_at": null,
             "reviewed_by": null,
@@ -66179,7 +67678,7 @@
       ],
       "first_author": "Wu et al.",
       "published_date": "2026-05-19",
-      "updated_date": "2026-05-19",
+      "updated_date": "2026-11-29",
       "year": 2026,
       "month": 5,
       "venue": null,
@@ -66198,6 +67697,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2605.19949v2",
+            "value": "2026-05-19",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -66206,11 +67713,11 @@
       "code_url": null,
       "project_url": null,
       "abstract": "Reconstructing large-scale urban scenes from sparse aerial views is a crucial yet challenging task. Due to biased top-down and shallow-oblique camera poses, sparse aerial captures exhibit strong evidence imbalance: roofs and open regions are repeatedly observed, while facades, distant buildings, and occluded structures receive little multi-view support. Existing feed-forward 3D Gaussian Splatting methods directly regress a deterministic representation from sparse inputs, but this often leads to ghosting, melted facades, and stretched textures. Recent pseudo-view and video-based generative reconstruction methods use additional supervision or generative priors. However, they often lack a clear separation between observed geometry and prior-driven content, which can lead to plausible but inconsistent structures. We propose AnyCity, an observation-grounded generative reconstruction framework for sparse aerial urban scenes. AnyCity first predicts an observation-supported geometry latent to anchor reliable structures, and then uses scaffold-conditioned aerial completion tokens to predict a gated residual update for weakly constrained content before Gaussian decoding. During training, dense-to-sparse distillation transfers structural cues from dense-view reconstruction, while an aerial-adapted video diffusion prior provides fine-grained urban appearance cues through gated token conditioning. Observation-preserving objectives keep the refined representation consistent with input-supported geometry. At inference time, AnyCity reconstructs the final 3D Gaussian scene from sparse aerial views in a single feed-forward pass, achieving coherent urban novel-view synthesis with second-level inference. Experiments on synthetic, aerial-domain, UAV-textured, and real-world scenes show consistent improvements over feed-forward baselines.",
-      "tldr": "Proposes AnyCity, an observation-grounded generative reconstruction framework for sparse aerial urban scenes.",
-      "primary_category": "Autonomous Driving & Urban Scenes",
+      "tldr": "To address this, we present AnyCity, a feed-forward generative framework that combines reconstruction and video features to produce a single 3D Gaussian scene in one forward pass.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
       "categories": [
-        "Autonomous Driving & Urban Scenes",
-        "Generative Priors & 3D Reconstruction"
+        "Generative Priors & 3D Reconstruction",
+        "Autonomous Driving & Urban Scenes"
       ],
       "tags": [
         "Diffusion",
@@ -191927,7 +193434,7 @@
       ],
       "first_author": "Tan et al.",
       "published_date": "2025-03-14",
-      "updated_date": "2025-03-14",
+      "updated_date": "2026-11-29",
       "year": 2025,
       "month": 3,
       "venue": null,
@@ -191946,6 +193453,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2503.11172v2",
+            "value": "2025-03-14",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -191954,7 +193469,7 @@
       "code_url": null,
       "project_url": null,
       "abstract": "3D Gaussian Splatting (3DGS) has achieved impressive rendering performance in novel view synthesis. However, its efficacy diminishes considerably in sparse image sequences, where inherent data sparsity amplifies geometric uncertainty during optimization. This often leads to convergence at suboptimal local minima, resulting in noticeable structural artifacts in the reconstructed scenes.To mitigate these issues, we propose Uncertainty-aware Normal-Guided Gaussian Splatting (UNG-GS), a novel framework featuring an explicit Spatial Uncertainty Field (SUF) to quantify geometric uncertainty within the 3DGS pipeline. UNG-GS enables high-fidelity rendering and achieves high-precision reconstruction without relying on priors. Specifically, we first integrate Gaussian-based probabilistic modeling into the training of 3DGS to optimize the SUF, providing the model with adaptive error tolerance. An uncertainty-aware depth rendering strategy is then employed to weight depth contributions based on the SUF, effectively reducing noise while preserving fine details. Furthermore, an uncertainty-guided normal refinement method adjusts the influence of neighboring depth values in normal estimation, promoting robust results. Extensive experiments demonstrate that UNG-GS significantly outperforms state-of-the-art methods in both sparse and dense sequences. The code will be open-source.",
-      "tldr": "This often leads to convergence at suboptimal local minima, resulting in noticeable structural artifacts in the reconstructed scenes.To mitigate these issues, we propose Uncertainty-aware Normal-Guided...",
+      "tldr": "To mitigate these issues, we propose Uncertainty-aware Normal-Guided Gaussian Splatting (UNG-GS), a novel framework featuring an explicit Spatial Uncertainty Field (SUF) to quantify geometric uncertainty...",
       "primary_category": "2D Gaussians, Geometry & Compression",
       "categories": [
         "2D Gaussians, Geometry & Compression",
@@ -294977,6 +296492,29 @@
     "arxiv:2611.37444": "2611.37444",
     "arxiv:2611.37898": "2611.37898",
     "arxiv:2611.37956": "2611.37956",
+    "arxiv:2611.38391": "2611.38391",
+    "arxiv:2611.38587": "2611.38587",
+    "arxiv:2611.38675": "2611.38675",
+    "arxiv:2611.38785": "2611.38785",
+    "arxiv:2611.39035": "2611.39035",
+    "arxiv:2611.39071": "2611.39071",
+    "arxiv:2611.39165": "2611.39165",
+    "arxiv:2611.39215": "2611.39215",
+    "arxiv:2611.39267": "2611.39267",
+    "arxiv:2611.39362": "2611.39362",
+    "arxiv:2611.39665": "2611.39665",
+    "arxiv:2611.39801": "2611.39801",
+    "arxiv:2611.39885": "2611.39885",
+    "arxiv:2611.40152": "2611.40152",
+    "arxiv:2611.40342": "2611.40342",
+    "arxiv:2611.40556": "2611.40556",
+    "arxiv:2611.40615": "2611.40615",
+    "arxiv:2611.40699": "2611.40699",
+    "arxiv:2611.40706": "2611.40706",
+    "arxiv:2611.40836": "2611.40836",
+    "arxiv:2611.41353": "2611.41353",
+    "arxiv:2611.41729": "2611.41729",
+    "arxiv:2611.41893": "2611.41893",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -299689,6 +301227,29 @@
     "doi:10.48550/arxiv.2611.37444": "2611.37444",
     "doi:10.48550/arxiv.2611.37898": "2611.37898",
     "doi:10.48550/arxiv.2611.37956": "2611.37956",
+    "doi:10.48550/arxiv.2611.38391": "2611.38391",
+    "doi:10.48550/arxiv.2611.38587": "2611.38587",
+    "doi:10.48550/arxiv.2611.38675": "2611.38675",
+    "doi:10.48550/arxiv.2611.38785": "2611.38785",
+    "doi:10.48550/arxiv.2611.39035": "2611.39035",
+    "doi:10.48550/arxiv.2611.39071": "2611.39071",
+    "doi:10.48550/arxiv.2611.39165": "2611.39165",
+    "doi:10.48550/arxiv.2611.39215": "2611.39215",
+    "doi:10.48550/arxiv.2611.39267": "2611.39267",
+    "doi:10.48550/arxiv.2611.39362": "2611.39362",
+    "doi:10.48550/arxiv.2611.39665": "2611.39665",
+    "doi:10.48550/arxiv.2611.39801": "2611.39801",
+    "doi:10.48550/arxiv.2611.39885": "2611.39885",
+    "doi:10.48550/arxiv.2611.40152": "2611.40152",
+    "doi:10.48550/arxiv.2611.40342": "2611.40342",
+    "doi:10.48550/arxiv.2611.40556": "2611.40556",
+    "doi:10.48550/arxiv.2611.40615": "2611.40615",
+    "doi:10.48550/arxiv.2611.40699": "2611.40699",
+    "doi:10.48550/arxiv.2611.40706": "2611.40706",
+    "doi:10.48550/arxiv.2611.40836": "2611.40836",
+    "doi:10.48550/arxiv.2611.41353": "2611.41353",
+    "doi:10.48550/arxiv.2611.41729": "2611.41729",
+    "doi:10.48550/arxiv.2611.41893": "2611.41893",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",
