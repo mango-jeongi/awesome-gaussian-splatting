@@ -9,6 +9,7 @@ if (( site_bytes <= release_budget )); then
 fi
 
 # Protect the candidate, current main, and these previously verified releases.
+git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main
 git show origin/main:docs/data/manifest.json > "$RUNNER_TEMP/retained-main-manifest.json"
 declare -A retained_digests
 current_digest=$(jq -er '.build_digest | select(test("^[a-f0-9]{64}$"))' docs/data/manifest.json)
