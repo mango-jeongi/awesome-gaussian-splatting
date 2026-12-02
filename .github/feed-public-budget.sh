@@ -3,7 +3,10 @@ set -euo pipefail
 
 site_bytes=$(du --apparent-size --block-size=1 --summarize docs | cut -f1)
 release_budget=$(uv run python -c 'from src.releases import MAX_BYTES; print(MAX_BYTES)')
-if (( site_bytes <= release_budget )); then exit 0; fi
+if (( site_bytes <= release_budget )); then
+  uv run python -c 'from pathlib import Path; from src.releases import read_site; read_site(Path("docs"))'
+  exit 0
+fi
 
 # Protect the candidate, current main, and these previously verified releases.
 git show origin/main:docs/data/manifest.json > "$RUNNER_TEMP/retained-main-manifest.json"
