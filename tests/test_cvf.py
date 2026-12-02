@@ -99,3 +99,19 @@ def test_workshop_segment_accepts_official_metadata_and_rejects_wrong_paths():
         parse_publication(paper.replace("/SAIAD/papers/", "/Other/papers/"), row)
     with pytest.raises(ValueError):
         parse_publication(paper, row.model_copy(update={"track": "main"}))
+
+
+def test_workshop_listing_accepts_official_workshop_segment():
+    html = LISTING.replace("/content/CVPR2025/html/", "/content/CVPR2025W/TCV/html/")
+    row = parse_listing(html, venue="CVPR", year=2025, track="workshop")[0]
+    assert row.authors == ["Alice Example"]
+    assert row.source_url.endswith("/CVPR2025W/TCV/html/Example_Method_paper.html")
+    for invalid in (
+        html.replace("/TCV/html/", "/TCV/extra/html/"),
+        html.replace("CVPR2025W", "CVPR2024W"),
+        html.replace("/TCV/html/", "/TCV/papers/"),
+    ):
+        with pytest.raises(ValueError):
+            parse_listing(invalid, venue="CVPR", year=2025, track="workshop")
+    with pytest.raises(ValueError):
+        parse_listing(html, venue="CVPR", year=2025, track="main")

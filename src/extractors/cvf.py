@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 
@@ -48,8 +49,12 @@ class _Listing(HTMLParser):
             if (
                 parsed.scheme != "https"
                 or parsed.netloc != "openaccess.thecvf.com"
-                or not parsed.path.startswith(f"/content/{self.code}/html/")
-                or not parsed.path.endswith(".html")
+                or not re.fullmatch(
+                    rf"/content/{self.code}/(?:[A-Za-z0-9_-]+/)?html/[^/]+\.html"
+                    if self.track == "workshop"
+                    else rf"/content/{self.code}/html/[^/]+\.html",
+                    parsed.path,
+                )
             ):
                 raise ValueError("CVF paper is outside requested edition/track")
             self.url = url
@@ -150,8 +155,6 @@ class _PaperMetadata(HTMLParser):
 
 
 def parse_publication(html, listing: CVFListingEntry):
-    import re
-
     from src.identity import normalize_arxiv, normalize_doi
 
     source = urlparse(listing.source_url)
