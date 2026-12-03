@@ -20,9 +20,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workdir", type=Path, required=True)
     parser.add_argument("--report", type=Path)
+    parser.add_argument("--source", type=Path, default=root / "data/papers.json")
     args = parser.parse_args()
     stage = args.workdir.resolve()
-    source = root / "data/papers.json"
+    source = args.source.resolve()
     report_path = (args.report or stage / "rehearsal.json").resolve()
     for candidate in (stage, report_path):
         if candidate == root or any(

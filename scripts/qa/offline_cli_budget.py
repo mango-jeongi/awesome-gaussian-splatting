@@ -10,8 +10,9 @@ import sys
 import time
 from pathlib import Path
 
+from src.releases import input_identity
 from src.schema import PaperDatabase
-from src.storage import _encode
+from src.storage import _encode, canonical_data_path
 
 ROOT = Path(__file__).resolve().parents[2]
 
@@ -33,8 +34,9 @@ def main():
         ):
             parser.error("Use isolated paths outside canonical data and deployed docs")
     stage.mkdir(parents=True, exist_ok=True)
-    source = ROOT / "data/papers.json"
+    source = canonical_data_path(ROOT)
     original_hash = sha(source)
+    original_inputs = input_identity(ROOT, source)["inputs"]
     original = PaperDatabase.load(source)
     count = 5000
     ids = [f"2501.{i:05d}" for i in range(count)]
@@ -113,6 +115,7 @@ def main():
         for p in loaded.papers
     )
     assert sha(source) == original_hash
+    assert input_identity(ROOT, source)["inputs"] == original_inputs
     payload = {
         "scope": "Offline CLI validate, graph, build, validate; includes subprocess startup and disk I/O; excludes fixture preparation and post-run assertions",
         "records": count,
@@ -127,6 +130,7 @@ def main():
         "processor": platform.processor(),
         "logical_cpus": os.cpu_count(),
         "source_canonical_sha256": original_hash,
+        "source_inputs_sha256": original_inputs,
         "fixture_input_sha256": fixture_hash,
         "fixture_output_sha256": sha(fixture),
         "canonical_modified": False,
