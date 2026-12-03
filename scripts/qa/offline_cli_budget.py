@@ -10,9 +10,9 @@ import sys
 import time
 from pathlib import Path
 
+from src.releases import input_identity
 from src.schema import PaperDatabase
 from src.storage import _encode, canonical_data_path
-from src.releases import input_identity
 
 ROOT = Path(__file__).resolve().parents[2]
 
