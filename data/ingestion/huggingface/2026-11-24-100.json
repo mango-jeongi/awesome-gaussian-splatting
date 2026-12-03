@@ -32,7 +32,7 @@
           }
         ],
         "githubRepo": "https://github.com/AIGeeksGroup/MotionMamba2.0",
-        "githubStars": 51,
+        "githubStars": 52,
         "id": "2611.29897",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -41,7 +41,7 @@
         "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
         "summary": "Long-horizon, real-time controllable motion generation is essential for interactive animation and humanoid robotics, where an agent must respond to changing instructions and spatial goals while moving. Existing autoregressive diffusion methods generate motion incrementally, but bounded attention caches limit access to distant history, while repeated denoising introduces substantial inference overhead. We present Motion Mamba 2.0, a Mamba-based root-body diffusion architecture that integrates local attention, resumable recurrent states, and persistent content memory (PCM) for long-horizon controllable motion generation. PCM transforms compressed motion history from Mamba recurrent states, together with state changes and text-conditioned features, into dynamically updated content slots accessible to local attention. To enable efficient inference, we further develop an execution scheme tailored to this architecture, combining CUDA Graph replay, fused kernels, and execution-flow simplification while preserving the canonical history update. Evaluations on retargeted HiPHI demonstrate accurate terminal control over rollouts of up to 39.52 s, while short-horizon comparisons on BONES Seed and retargeted HumanML3D show that the model also retains strong spatial control and text-motion matching. On an RTX 4090, the optimized execution reduces median complete-window latency from 1685.35 to 276.14 ms, achieving a median paired speedup of 6.138times while preserving identical outputs and committed states in the tested rollouts. Moreover, we conduct extensive real-world evaluation on the Unitree G1, demonstrating sequential text-guided action composition, expressive motion, and interactive locomotion through keyboard and mouse control.",
         "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
-        "upvotes": 232
+        "upvotes": 233
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -96,7 +96,7 @@
           }
         ],
         "githubRepo": "https://github.com/DravenALG/Embo-Harness",
-        "githubStars": 80,
+        "githubStars": 81,
         "id": "2611.31201",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -124,7 +124,7 @@
           }
         ],
         "githubRepo": "https://github.com/xyangzhou/WorldLeague",
-        "githubStars": 23,
+        "githubStars": 26,
         "id": "2611.30989",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -167,7 +167,7 @@
         "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
         "summary": "Code localizers are usually trained to predict the files a reference patch edits, but the code a fixer needs to read is not the same as the code it changes. We propose Fixer-Guided Localization (FGL): the localizer proposes several localizations, a frozen fixer scores each by how likely it makes a verified patch, and the localizer is trained on these scores with weighted supervised fine-tuning, without running tests and without reinforcement learning. We build the full pipeline on Gemma 4 E4B for the Kaggle Gemma-4 Developer Agent competition, from 1,629 test-verified Kimi K3 trajectories. The FGL target helps the fixer find the bug as often as the teacher's localization while using 27.5% less code. On the development set, one EM round moves the agent in the expected direction compared with a matched control: more tasks reach a patch (53 vs. 46), fewer tasks get stuck reading files that do not exist (43 vs. 54), and more tasks are solved (8 vs. 6). Training also changes how the agent works: trained agents explore about three times more than the base model and write far fewer wrong patches, and the single agent solves up to 11 of 78 tasks, against 8 for the base model. An analysis of 13 evaluation runs identifies what limits a 4B agent under an 8-minute budget (time, repetition loops and edit quality) and gives practical lessons for training small coding agents. All data, code and adapters are publicly available.",
         "title": "Let the Fixer Decide: Training a Code Localizer from the Fixer's Likelihood",
-        "upvotes": 64
+        "upvotes": 65
       },
       "publishedAt": "2026-11-08T19:00:00.000Z"
     },
@@ -243,7 +243,7 @@
           }
         ],
         "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
-        "githubStars": 1443,
+        "githubStars": 1501,
         "id": "2611.30013",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -286,7 +286,7 @@
           }
         ],
         "githubRepo": "https://github.com/Tencent/WeMM-Ecom",
-        "githubStars": 86,
+        "githubStars": 90,
         "id": "2611.30662",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -347,7 +347,7 @@
           }
         ],
         "githubRepo": "https://github.com/Hugo-AGI/nanoAstra",
-        "githubStars": 41,
+        "githubStars": 42,
         "id": "2611.29338",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -641,7 +641,7 @@
         "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
         "summary": "RL post-training typically produces domain experts that must then be consolidated into one model, and as new experts keep arriving, this consolidation becomes a continual process. Weight merging and multi-teacher on-policy distillation (MOPD) must re-consolidate the whole model whenever an expert is added, and can erode capabilities outside the target domains. We propose Composable Soft-Prompt Distillation (CSPD), which keeps the pre-RL model frozen, distills each RL expert independently into a soft prompt, and composes experts by concatenating their prompts without joint training. A single soft prompt suffices to distill an RL expert, recovering at least 90% of the teacher's gain in 22 of 23 math, code, and agent settings. Independently trained prompts compose well. In a multi-expert setting, the average rises with every expert added, and the full composition matches MOPD (67.83 vs. 67.79). The composition generalizes best across six held-out benchmarks. Input-space adaptation adds little serving overhead, keeping throughput within 1.5% of the unadapted backbone and reaching 2.40x that of rank-4 LoRA. These results point toward continual post-training on a fixed backbone.",
         "title": "Composable Soft-Prompt Distillation of RL Experts: Toward Continual Post-Training",
-        "upvotes": 37
+        "upvotes": 38
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
     },
@@ -699,40 +699,6 @@
         "upvotes": 36
       },
       "publishedAt": "2026-11-19T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Rui Sun"
-          },
-          {
-            "name": "Junhua Huang"
-          },
-          {
-            "name": "Luca Zancato"
-          },
-          {
-            "name": "Md Mofijul Islam"
-          },
-          {
-            "name": "Kai-Wei Chang"
-          }
-        ],
-        "githubRepo": "https://github.com/uclanlp/OpenVLHarness",
-        "githubStars": 731,
-        "id": "2611.31198",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://threesr.github.io/toolsmith/",
-        "publishedAt": "2026-11-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
-        "summary": "Recent multimodal search agents use reasoning, vision, and live web search across many turns to answer questions beyond parametric knowledge by orchestrating a small library of hand-crafted search and visual tools. However, the library is laborious to create and maintain, and frozen when new query types, evidence formats, and failure modes are encountered in the wild. Human practitioners, by contrast, cope with insufficient tools by fashioning new ones from familiar parts and reusing them across tasks. Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library. We evaluate ToolSmith on three in-domain multimodal search benchmarks and ten out-of-domain benchmarks under a VLM-as-a-Judge protocol. ToolSmith consistently improves over the base library across deployed agents of varying scales, with larger backbones reaping greater gains, demonstrating the scalability of the approach. Our code and data are available at https://threesr.github.io/toolsmith/.",
-        "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
-        "upvotes": 35
-      },
-      "publishedAt": "2026-11-22T19:00:00.000Z"
     },
     {
       "paper": {
@@ -859,7 +825,7 @@
           }
         ],
         "githubRepo": "https://github.com/NUS-HPC-AI-Lab/LoopRes",
-        "githubStars": 96,
+        "githubStars": 97,
         "id": "2611.31094",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1651,7 +1617,7 @@
           }
         ],
         "githubRepo": "https://github.com/showlab/RUIBench",
-        "githubStars": 19,
+        "githubStars": 21,
         "id": "2611.31115",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1987,7 +1953,7 @@
           }
         ],
         "githubRepo": "https://github.com/Gen-Verse/WeightCode",
-        "githubStars": 48,
+        "githubStars": 49,
         "id": "2611.25476",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2015,7 +1981,7 @@
           }
         ],
         "githubRepo": "https://github.com/haoyuhsu/Unified-LDM",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2611.29064",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2107,7 +2073,7 @@
           }
         ],
         "githubRepo": "https://github.com/AetherLabsAI/GameAnything",
-        "githubStars": 54,
+        "githubStars": 69,
         "id": "2611.29238",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2159,35 +2125,32 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Haoran Zhang"
+            "name": "Rui Sun"
           },
           {
-            "name": "Haokai Ding"
+            "name": "Junhua Huang"
           },
           {
-            "name": "Han Zhou"
+            "name": "Luca Zancato"
           },
           {
-            "name": "Zuxing Lu"
+            "name": "Md Mofijul Islam"
           },
           {
-            "name": "Heng Zhang"
-          },
-          {
-            "name": "Xingxing Zuo"
+            "name": "Kai-Wei Chang"
           }
         ],
-        "githubRepo": "https://github.com/HaoranZhangumich/DexDuet",
-        "githubStars": 16,
-        "id": "2611.30495",
+        "githubRepo": "https://github.com/uclanlp/OpenVLHarness",
+        "githubStars": 740,
+        "id": "2611.31198",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://rcl-robotics.github.io/Dexduet.io/",
+        "projectPage": "https://threesr.github.io/toolsmith/",
         "publishedAt": "2026-11-23T00:00:00.000Z",
         "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
-        "summary": "Human demonstrations provide a rich source of bimanual dexterous skills, yet transferring them to robot hands remains challenging. Existing methods primarily optimize object trajectory tracking, often overlooking how human hands interact with the object. Even with accurate tracking, robots may contact incorrect object parts or slide their fingers, resulting in unstable manipulation. We present DexDuet, a framework that learns contact-preserving bimanual dexterity from a single human demonstration. DexDuet employs two interaction rewards to preserve human hand-object configurations and contacts. To enable coordinated manipulation, we factorize the bimanual policy into two weight-sharing per-hand policies that condition on each other's states. We further propose assisted reference-state initialization (A-RSI), an adaptive curriculum that adjusts object assistance and training starts across demonstration segments to overcome difficult manipulation phases. Across four benchmarks spanning three simulators and five robot embodiments, DexDuet improves object-tracking ADD-AUC by 11 to 41 points over the corresponding baselines while consistently achieving better contact preservation. Notably, among 122 paired runs with comparable object-tracking accuracy, DexDuet preserves the human's contacts better in 117 cases. Code and videos are available at https://rcl-robotics.github.io/Dexduet.io/",
-        "title": "DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations",
-        "upvotes": 14
+        "summary": "Recent multimodal search agents use reasoning, vision, and live web search across many turns to answer questions beyond parametric knowledge by orchestrating a small library of hand-crafted search and visual tools. However, the library is laborious to create and maintain, and frozen when new query types, evidence formats, and failure modes are encountered in the wild. Human practitioners, by contrast, cope with insufficient tools by fashioning new ones from familiar parts and reusing them across tasks. Inspired by this, we propose ToolSmith, an automatic tool-generation framework that grows and reuses modules on top of a lean base tool library. We evaluate ToolSmith on three in-domain multimodal search benchmarks and ten out-of-domain benchmarks under a VLM-as-a-Judge protocol. ToolSmith consistently improves over the base library across deployed agents of varying scales, with larger backbones reaping greater gains, demonstrating the scalability of the approach. Our code and data are available at https://threesr.github.io/toolsmith/.",
+        "title": "ToolSmith: An Automatic Tool-Generation Framework for Multimodal Search Agents",
+        "upvotes": 15
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -2224,7 +2187,44 @@
         "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
         "summary": "Generative Pre-Training (GPT) represents a profound milestone in natural language processing, serving as the foundation for most of today's state-of-the-art large language models. By casting diverse understanding and generation problems into a shared token representation, GPT enables a single architecture and unified optimization loop to master heterogeneous tasks across massive corpora, giving rise to powerful foundation models for natural language. In contrast, 4D spatiotemporal vision lacks a common representational protocol: perception (such as depth and camera estimation) and generation are either handled by separate one-way pipelines or bolted together from unaligned single-modality spaces. In this work, we introduce WorldLatent, a framework that formulates a unified 4D latent space as a common protocol for both world perception and generation. Rather than relying on fragmented, task-specific models or stacked single-modality representations, our framework proposes a multimodal VAE architecture that compresses and fuses complex 4D visual appearance, geometry, and dynamics into a single structured latent representation. Within this formulation, perception and generation operate as complementary denoising processes over the same latent space, enabling one generative model to learn both capabilities simultaneously within a single training loop. Experiments across representative 4D benchmarks verify that our fused latent protocol achieves specialist-level zero-shot 4D perception, coherent 4D generation, and controllable editing from a single model. By demonstrating that diverse 4D tasks can be seamlessly unified under a shared representational protocol, our work provides a scalable foundation for general-purpose 4D spatial intelligence.",
         "title": "WorldLatent: A Unified 4D Latent Space for World Perception and Generation",
-        "upvotes": 13
+        "upvotes": 14
+      },
+      "publishedAt": "2026-11-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Haoran Zhang"
+          },
+          {
+            "name": "Haokai Ding"
+          },
+          {
+            "name": "Han Zhou"
+          },
+          {
+            "name": "Zuxing Lu"
+          },
+          {
+            "name": "Heng Zhang"
+          },
+          {
+            "name": "Xingxing Zuo"
+          }
+        ],
+        "githubRepo": "https://github.com/HaoranZhangumich/DexDuet",
+        "githubStars": 16,
+        "id": "2611.30495",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://rcl-robotics.github.io/Dexduet.io/",
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
+        "summary": "Human demonstrations provide a rich source of bimanual dexterous skills, yet transferring them to robot hands remains challenging. Existing methods primarily optimize object trajectory tracking, often overlooking how human hands interact with the object. Even with accurate tracking, robots may contact incorrect object parts or slide their fingers, resulting in unstable manipulation. We present DexDuet, a framework that learns contact-preserving bimanual dexterity from a single human demonstration. DexDuet employs two interaction rewards to preserve human hand-object configurations and contacts. To enable coordinated manipulation, we factorize the bimanual policy into two weight-sharing per-hand policies that condition on each other's states. We further propose assisted reference-state initialization (A-RSI), an adaptive curriculum that adjusts object assistance and training starts across demonstration segments to overcome difficult manipulation phases. Across four benchmarks spanning three simulators and five robot embodiments, DexDuet improves object-tracking ADD-AUC by 11 to 41 points over the corresponding baselines while consistently achieving better contact preservation. Notably, among 122 paired runs with comparable object-tracking accuracy, DexDuet preserves the human's contacts better in 117 cases. Code and videos are available at https://rcl-robotics.github.io/Dexduet.io/",
+        "title": "DexDuet: Learning Contact-Preserving Bimanual Dexterity from Human Demonstrations",
+        "upvotes": 14
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
     },
@@ -2497,7 +2497,7 @@
           }
         ],
         "githubRepo": "https://github.com/DeepCybo-PhysAI/Fast-JEPA",
-        "githubStars": 29,
+        "githubStars": 34,
         "id": "2611.25927",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2598,7 +2598,7 @@
           }
         ],
         "githubRepo": "https://github.com/PKU-VaLuE-Lab/MomentMem",
-        "githubStars": 14,
+        "githubStars": 15,
         "id": "2611.26745",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2684,7 +2684,7 @@
           }
         ],
         "githubRepo": "https://github.com/X-LANCE/SynthDCB",
-        "githubStars": 13,
+        "githubStars": 14,
         "id": "2611.18639",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2794,6 +2794,58 @@
     },
     {
       "paper": {
+        "ai_summary": "PixelOne transfers spatial knowledge from a search teacher to a student to predict GUI clicks at native resolution in one forward pass, achieving high accuracy and low latency.",
+        "authors": [
+          {
+            "name": "Kanghui Tian"
+          },
+          {
+            "name": "Shuai Dong"
+          },
+          {
+            "name": "Yuhan Zhu"
+          },
+          {
+            "name": "Congcong Wang"
+          },
+          {
+            "name": "Ji Zhao"
+          },
+          {
+            "name": "Tianxiang Jiang"
+          },
+          {
+            "name": "Zhixiong Zhang"
+          },
+          {
+            "name": "Shengyuan Ding"
+          },
+          {
+            "name": "Yi Wang"
+          },
+          {
+            "name": "Jiaqi Wang"
+          },
+          {
+            "name": "Yu Qiao"
+          }
+        ],
+        "githubRepo": "https://github.com/tiankanghui/PixelOne",
+        "githubStars": 15,
+        "id": "2611.30235",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://tiankanghui.github.io/PixelOne/",
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
+        "summary": "GUI grounding requires precise clicks at low latency. Recent models such as GUI-Decisions and GUI-Swift predict coordinates in one forward pass using fixed global bins with local refinement. However, screenshot downsampling removes detail needed to locate small controls, while fixed bins cover larger pixel ranges at higher resolutions. We introduce PixelOne, which transfers spatial knowledge from a search teacher to a student that predicts clicks directly from screenshots at native resolution. The teacher uses VideoJEV's text-option scorer to select rows and columns and progressively zoom into candidate regions. The student inherits the teacher's parameters and matches its distributions over explored regions through spatial distillation alongside box supervision. At inference, the same decision head selects a visual token, and a lightweight pixel head predicts the click within it, all in one forward pass. A click-aligned loss encourages pixels inside the target box to score above those outside. Across four benchmarks, PixelOne-Pro-35B-A3B achieves 83.8% mean accuracy, the highest among the evaluated single-forward grounders, with a mean latency of 0.43 s per target.",
+        "title": "PixelOne: From Options to Pixels in a Single Forward for GUI Grounding",
+        "upvotes": 7
+      },
+      "publishedAt": "2026-11-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "Adopting reasoning-oriented post-training recipes for knowledge tasks leads models to memorize self-generated hallucinations, especially on difficult questions, and makes them less likely to abstain from those false facts later.",
         "authors": [
           {
@@ -2847,58 +2899,6 @@
         "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
         "summary": "Skill internalization offers a way for agents to learn useful behaviors from skills and use them without explicit guidance in context at inference time. A common approach is to generate demonstration trajectories with the skill in context and then fine-tune the same model on its own trajectories with the skill removed. However, this leads to the problem that the model may learn to reference the removed skill, which we named as context misalignment (CoMi). In this work, we first analyze agent behaviors related to CoMi under this common pipeline. Across ALFWorld, WebShop, and ARC-AGI-1, skill-removed fine-tuning consistently results in CoMi: 12.2-46.0% of test trajectories reference the removed skill. To address this problem, we develop Context-Grounded Skill Internalization (CGSI). CGSI uses a sentence detector to identify unsupported references and then masks or rewrites the selected sentences before fine-tuning. Experimental results demonstrate the effectiveness of CGSI and reveal two key findings. (i) Compared with directly fine-tuning with the skill removed, CGSI reduces CoMi at test time by 72.5-94.6% while preserving task success. (ii) Compared with existing reinforcement learning-based skill-internalization baselines, CGSI achieves comparable performance with substantially less training time. CGSI also significantly reduces processing costs compared with large-scale trajectory auditing and correction.",
         "title": "Context-Grounded Skill Internalization for Vision-Language Agents",
-        "upvotes": 6
-      },
-      "publishedAt": "2026-11-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "PixelOne transfers spatial knowledge from a search teacher to a student to predict GUI clicks at native resolution in one forward pass, achieving high accuracy and low latency.",
-        "authors": [
-          {
-            "name": "Kanghui Tian"
-          },
-          {
-            "name": "Shuai Dong"
-          },
-          {
-            "name": "Yuhan Zhu"
-          },
-          {
-            "name": "Congcong Wang"
-          },
-          {
-            "name": "Ji Zhao"
-          },
-          {
-            "name": "Tianxiang Jiang"
-          },
-          {
-            "name": "Zhixiong Zhang"
-          },
-          {
-            "name": "Shengyuan Ding"
-          },
-          {
-            "name": "Yi Wang"
-          },
-          {
-            "name": "Jiaqi Wang"
-          },
-          {
-            "name": "Yu Qiao"
-          }
-        ],
-        "githubRepo": "https://github.com/tiankanghui/PixelOne",
-        "githubStars": 15,
-        "id": "2611.30235",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://tiankanghui.github.io/PixelOne/",
-        "publishedAt": "2026-11-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
-        "summary": "GUI grounding requires precise clicks at low latency. Recent models such as GUI-Decisions and GUI-Swift predict coordinates in one forward pass using fixed global bins with local refinement. However, screenshot downsampling removes detail needed to locate small controls, while fixed bins cover larger pixel ranges at higher resolutions. We introduce PixelOne, which transfers spatial knowledge from a search teacher to a student that predicts clicks directly from screenshots at native resolution. The teacher uses VideoJEV's text-option scorer to select rows and columns and progressively zoom into candidate regions. The student inherits the teacher's parameters and matches its distributions over explored regions through spatial distillation alongside box supervision. At inference, the same decision head selects a visual token, and a lightweight pixel head predicts the click within it, all in one forward pass. A click-aligned loss encourages pixels inside the target box to score above those outside. Across four benchmarks, PixelOne-Pro-35B-A3B achieves 83.8% mean accuracy, the highest among the evaluated single-forward grounders, with a mean latency of 0.43 s per target.",
-        "title": "PixelOne: From Options to Pixels in a Single Forward for GUI Grounding",
         "upvotes": 6
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
@@ -3098,7 +3098,7 @@
         "id": "2611.31595",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": null,
+        "projectPage": "https://neuristemic.ai/lucid-statistically-grounded-self-correction-llm/",
         "publishedAt": "2026-11-23T00:00:00.000Z",
         "submittedOnDailyAt": "2026-11-24T00:00:00.000Z",
         "summary": "Cheap language-model raters grade chain-of-thought reasoning at scale, yet systematic step-rating errors can skew reasoning audits and solution rankings. We introduce LUCID (Loop for Unbiased Calibration via Inference-time Diagnosis), which pairs prompt self-correction with Design-based Supervised Learning (DSL). Without retraining or weight access, LUCID calibrates binary step ratings by aligning predicted and expert soundness rates. From a small expert-labeled set, LUCID summarizes rater bias in plain text and prompts the rater to re-grade unseen steps. For example, on PRM800K, GPT-5-mini grades too strictly, under-rating computation, verification, and late-trace steps most acutely. In one pass, LUCID shrinks GPT-5-mini's calibration gap from 7.8 to 0.9 percentage points in absolute predicted-expert rate difference. LUCID also halves false alarms (sound steps rated unsound) and lifts error-detection F1 on unsound steps by 32%. LUCID retains these gains with 1,000 diagnostic steps or overall-gap feedback alone. The loop also transfers across models and domains: it applies GPT-5-mini's bias profile to lift GLM-5.2's PRM800K accuracy, and it narrows calibration gaps for overly strict but capable raters across math, science, web, and logic benchmarks. Because prompt feedback shifts thresholds without improving class-balanced sound/unsound discrimination, LUCID filters re-grading with pre-/post-checks that skip already calibrated raters and roll back ineffective passes. Finally, we reuse that expert set with raw corpus ratings in DSL for calibration and regression debiasing, and apply DSL to pair-labeled steps for sound-step transitions. DSL's out-of-fold soundness probabilities lift best-of-K selection to match expert labels, while its doubly-robust estimators beat expert-only regression fits at small budgets and cut sound-step transition error by nearly two-thirds.",
@@ -3677,7 +3677,7 @@
           }
         ],
         "githubRepo": "https://github.com/denizbt/unmasking_authors",
-        "githubStars": 12,
+        "githubStars": 16,
         "id": "2611.26216",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3726,7 +3726,7 @@
           }
         ],
         "githubRepo": "https://github.com/hep-ex-bench/hep-ex-bench",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2611.28194",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3922,6 +3922,6 @@
       "publishedAt": "2026-11-18T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-11-30T15:10:38.909486+00:00",
+  "fetched_at": "2026-12-01T18:43:38.889779+00:00",
   "limit": 100
 }
