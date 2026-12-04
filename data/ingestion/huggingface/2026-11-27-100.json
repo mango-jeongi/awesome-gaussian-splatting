@@ -297,7 +297,7 @@
           }
         ],
         "githubRepo": "https://github.com/OS-Copilot/OS-Omni",
-        "githubStars": 126,
+        "githubStars": 129,
         "id": "2611.34232",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -306,7 +306,7 @@
         "submittedOnDailyAt": "2026-11-27T00:00:00.000Z",
         "summary": "Computer-using agents are increasingly expected to complete realistic user goals rather than isolated GUI actions. However, existing benchmarks typically isolate web, mobile, or desktop environments, leaving it unclear whether a single generalist agent can execute long-horizon workflows that span multiple operating systems and persistent application states. We introduce OS-Omni, a live cross-platform benchmark and execution environment for evaluating computer-using agents across Windows, Ubuntu, macOS, iOS, Android, and Web environments. OS-Omni is released in versioned waves of 300 tasks each; this paper focuses on the first release, v1, which contains 48 tasks per platform and 12 cross-platform workflows that pair a desktop with an Android phone. OS-Omni provides reproducible initialization, platform-specific adapters, trajectory logging, and executable final-state evaluators, and includes controlled service-backed applications for workflows involving account, cart, budget, calendar, message, and other persistent state. Human studies show that OS-Omni tasks require 67.54 interaction steps, substantially exceeding OSWorld references of 15.0 steps. On v1, the strongest evaluated agent, Claude Opus 5.5, reaches 68.5% average success, trailing the 77.3% human reference by 8.8 points; the gap is uneven across platforms, with frontier models exceeding humans on Linux but trailing them by more than 25 points on iOS and macOS. These results indicate that current agents remain far from platform-robust, long-horizon computer use, especially when success requires sustained state tracking and durable final-state changes.",
         "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
-        "upvotes": 125
+        "upvotes": 126
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -401,6 +401,52 @@
     },
     {
       "paper": {
+        "ai_summary": "StateWeaver improves long-video generation by preserving cross-shot consistency and updating visual references through active state tracking and hierarchical collaboration.",
+        "authors": [
+          {
+            "name": "Modi Jin"
+          },
+          {
+            "name": "Xuying Zhang"
+          },
+          {
+            "name": "Yijing Guo"
+          },
+          {
+            "name": "Haoran Li"
+          },
+          {
+            "name": "Yanwen Ma"
+          },
+          {
+            "name": "Jing Wang"
+          },
+          {
+            "name": "Chenyu Ge"
+          },
+          {
+            "name": "Ming-Ming Cheng"
+          },
+          {
+            "name": "Haoyang Huang"
+          }
+        ],
+        "githubRepo": "https://github.com/ghost233lism/StateWeaver",
+        "githubStars": 148,
+        "id": "2611.34290",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ghost233lism.github.io/StateWeaver-page/",
+        "publishedAt": "2026-11-25T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-11-27T00:00:00.000Z",
+        "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited. We introduce StateWeaver, which combines Active States and Hierarchical Collaboration to connect review-driven visual reference updates with cross-shot state inheritance. Active States translate state discrepancies identified during review into concrete visual asset requirements that guide reference construction, validation, and regeneration, preserving identity and already-correct content while repairing target attributes. Confirmed generation results are linked to the corresponding asset states, story time, and reference versions for verification and reuse by subsequent shots. Hierarchical Collaboration isolates execution contexts by task, clip, and repair round, and uses hierarchical memory to organize this process across multiple sets. Across multiple benchmarks, StateWeaver outperforms existing methods and produces long videos with sustained cross-shot consistency under predefined and autonomously planned storyboards.",
+        "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+        "upvotes": 31
+      },
+      "publishedAt": "2026-11-24T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -457,52 +503,6 @@
         "summary": "Video generation models are increasingly evaluated as visual reasoners: given a first frame and a natural-language prompt, can the model produce the video in which the specified task is carried out? The paradigm is considered advantageous because the reasoning is native to the visual medium, unfolding directly in the frames rather than through language or code. Whether this native route is in fact the more reliable path to visual reasoning has not been tested against a symbolic alternative under the same conditions. We therefore pose the same tasks, with identical inputs, output specification and evaluator, to both media: rather than denoising pixels, a coding agent writes a program that renders the answer video, which an unmodified rule-based evaluator scores. On VBVR-Pro-Bench (Xu et al., 2026), a 500-instance suite spanning five cognitive categories with symbolic ground truth, the agent receives the same first frame and prompt as the video model, with no access to ground truth, metadata or generation models, and one attempt per instance. Three closed-model agents (Codex with gpt-6-astra, Claude Code with Fable 5.1 and Gemini CLI with Gemini 3.1 Pro) score 0.923, 0.894 and 0.893, each more than 0.22 above the strongest video model. Among 23 runnable open-weight models, the best, GLM-5, reaches 0.572, above all video models except the RL-trained one. Together, we show that for tasks whose solutions can be computed from a first frame and a prompt, program synthesis is currently a substantially more reliable route to visual reasoning than video generation. We further distinguish depictive programs, which navigate the image to recover a transferable scheme, from propositional programs, which operate on hard-coded values, revealing how visual reasoning unfolds in agent-written programs and what it implies for its nature of reasoning in general.",
         "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
         "upvotes": 31
-      },
-      "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "StateWeaver improves long-video generation by preserving cross-shot consistency and updating visual references through active state tracking and hierarchical collaboration.",
-        "authors": [
-          {
-            "name": "Modi Jin"
-          },
-          {
-            "name": "Xuying Zhang"
-          },
-          {
-            "name": "Yijing Guo"
-          },
-          {
-            "name": "Haoran Li"
-          },
-          {
-            "name": "Yanwen Ma"
-          },
-          {
-            "name": "Jing Wang"
-          },
-          {
-            "name": "Chenyu Ge"
-          },
-          {
-            "name": "Ming-Ming Cheng"
-          },
-          {
-            "name": "Haoyang Huang"
-          }
-        ],
-        "githubRepo": "https://github.com/ghost233lism/StateWeaver",
-        "githubStars": 136,
-        "id": "2611.34290",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://ghost233lism.github.io/StateWeaver-page/",
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-11-27T00:00:00.000Z",
-        "summary": "Modern video foundation models generate high-quality short clips, but preserving long-video consistency and correctly depicting event-driven state changes remain challenging. Existing agentic workflows face these challenges because continual planning and repair accumulate context, while reference updates remain limited. We introduce StateWeaver, which combines Active States and Hierarchical Collaboration to connect review-driven visual reference updates with cross-shot state inheritance. Active States translate state discrepancies identified during review into concrete visual asset requirements that guide reference construction, validation, and regeneration, preserving identity and already-correct content while repairing target attributes. Confirmed generation results are linked to the corresponding asset states, story time, and reference versions for verification and reuse by subsequent shots. Hierarchical Collaboration isolates execution contexts by task, clip, and repair round, and uses hierarchical memory to organize this process across multiple sets. Across multiple benchmarks, StateWeaver outperforms existing methods and produces long videos with sustained cross-shot consistency under predefined and autonomously planned storyboards.",
-        "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-        "upvotes": 30
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -1051,6 +1051,6 @@
       "publishedAt": "2026-11-22T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-02T23:55:48.475997+00:00",
+  "fetched_at": "2026-12-04T02:53:22.151484+00:00",
   "limit": 100
 }
