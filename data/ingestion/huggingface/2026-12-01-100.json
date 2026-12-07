@@ -140,7 +140,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Recent large language model (LLM) agents exhibit promising capabilities on complex long-horizon tasks yet introduce more challenging and covert safety risks. In this work, we propose an efficient framework for characterizing, evaluating, and mitigating these risks in long-horizon agent tasks. Specifically, we update the agentic safety taxonomy to accommodate emergent risks from long-horizon execution scenarios with ATBench-Pro. We further develop ManipulationArena and introduce goal manipulation attack methods, which frequently occur in long-horizon agent tasks. To identify these risks more efficiently, we train AgentDoG2, AgentDoG-Jev, and AgentDoG-Step (0.8B, 2B, 4B, 8B, and 9B parameters) for trajectory- and step-level safety evaluation, outperforming closed-source models (e.g., GPT-6.1-Sol) with almost 100x speedup compared to AgentDoG1.5. Finally, we explore a preliminary safe agentic recursive self-improvement method with AgentDoG for auto-alignment. Extensive experimental results indicate that the AgentDoG2 family and the proposed attack method achieve state-of-the-art performance in diverse and complex long-horizon agentic scenarios. All models and datasets are openly released.",
         "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-        "upvotes": 112
+        "upvotes": 114
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -303,7 +303,7 @@
           }
         ],
         "githubRepo": "https://github.com/InfRec-Cardinal/AAAWorld",
-        "githubStars": 137,
+        "githubStars": 140,
         "id": "2611.38800",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -312,7 +312,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "As Large Language Models (LLMs) advance in programming, complex game generation has emerged as a challenging testbed for spatial reasoning capability. However, evaluating generated games beyond runnability remains difficult: existing benchmarks rely mainly on programmatic checks or LLM-as-judges, overlooking the open-ended, subjective nature of player experience. We introduce AAAWorld, a human-grounded benchmark of 1,001 games across 15 primary and 42 secondary genres. Our play-before-judge protocol pairs synchronized gameplay recordings and inputs with human ratings to measure Reference Attainment (RA), the percentage of quality achieved relative to the reference game. We propose an Efficient Elimination Evaluation (EEE) mechanism to facilitate game generation evaluation across Easy, Medium, and Hard tasks, plus a 15-task challenge comparing five harnesses and four-round feedback strategies. In the main study, certified annotators contributed 11,794 qualified evaluations over 979 playable versions across eight models and five harnesses. GPT-6 Astra achieves the highest RA in all three OpenCode tiers and outperforms Opus 5.5 on Easy and Medium despite lower Auto checklist scores. Multi-round analysis shows player feedback outperforms Reward-driven Self-Improvement (RSI) guided by Auto reports across both playability bottlenecks and overall experience. Our trained Game Reviewer Agent (GRA) produces scores closer to human judgments than those of the frozen baselines, with DEV/TEST mean absolute errors of 6.92/7.45 when scoring shared human replays (GRA-35B) and 7.58/7.85 when playing and scoring its own trajectories (GRA-GRPO-9B).",
         "title": "AAAWorld: How Far Are We From Generating AAA Games With a Single Prompt?",
-        "upvotes": 112
+        "upvotes": 113
       },
       "publishedAt": "2026-11-27T19:00:00.000Z"
     },
@@ -343,7 +343,7 @@
           }
         ],
         "githubRepo": "https://github.com/datamllab/LoopTitan",
-        "githubStars": 291,
+        "githubStars": 297,
         "id": "2611.34821",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -352,7 +352,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Looped Mixture-of-Experts (MoE) architectures revisit layer parameters across depths. This design increases effective depth without adding parameters. Recent looped MoE studies report substantial gains over the standard MoE at matched budgets (parameters, FLOPs and KV cache). However, the reported gains still confound parameter revisit with other design choices, e.g., network shape and residual scale. We ask, what does parameter revisit itself buy? Using matched non-revisit controls, we find that parameter revisit itself buys almost nothing. We argue that revisit only offers a freedom an MoE already has, i.e., trading experts for depth (more layers, fewer experts each) at fixed parameters. First, at matched budgets, we decompose the state-of-the-art looped recipe, with revisit last. A non-revisit control retains all the gain. Most comes from network shape, and the rest from residual scale. We prove this scale acts as a lower learning rate on revisited layers. This helps under AdamW's uneven layer step sizes, but disappears under Muon, which keeps them nearly equal. Second, beyond matched budgets, we evaluate revisit by adding compute at fixed parameters. One extra visit gains more than doubling the experts. Yet without revisit, a deeper standard MoE at equal parameters and compute obtains 90.2% of that gain under Muon. Overall, gains come from network shape, the optimizer and added compute, which a standard MoE can adopt. Accordingly, we propose LoopTitan-Base as a stronger MoE baseline. Under Muon, it matches the strongest looped recipe without revisit or residual scale. We open-source LoopTitan and release 17 pretrained models (including LoopTitan-Base and the control). Our experiment record is public as GitHub issues, with predictions pre-registered and the full exploration history kept. This is our Phase 1 technical report, laying the foundation for follow-up studies.",
         "title": "LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
-        "upvotes": 109
+        "upvotes": 111
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -401,7 +401,7 @@
           }
         ],
         "githubRepo": "https://github.com/inclusionAI/Skill-Venus",
-        "githubStars": 19,
+        "githubStars": 20,
         "id": "2611.38132",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -410,7 +410,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "As large language model (LLM) agents increasingly rely on external skills to solve complex tasks, effectively retrieving useful skills from large repositories has become essential. However, existing skill search methods primarily rely on the initial user request, overlooking the evolving capability needs that arise as agents execute tasks. To address this limitation, we introduce Skill-Venus, an agent-oriented skill search framework that enables a new paradigm of on-demand skill acquisition through a skill-search meta-skill. Agents use the meta-skill to autonomously formulate queries for the current step, inspect candidate skills, load suitable ones, and search again as new needs arise. Training a skill search model for this paradigm requires data that capture both what agents search for during execution and which skills help them make progress. To obtain these data, we develop a skill-grounded synthesis pipeline that produces nearly 100K executable tasks and collect trajectories from agents performing them. From these trajectories, we extract search queries and derive supervision based on skill relevance, adoption, and utility to train our skill searcher with a masked contrastive objective. We further construct complementary benchmarks for offline skill search and end-to-end task execution. Extensive experiments demonstrate that Skill-Venus improves skill search performance over corresponding base models. Notably, across three agent models, Skill-Venus improves average end-to-end task scores by 6.3% while reducing skill search calls by 26.4%, demonstrating the value of skill search aligned with agents' evolving capability needs.",
         "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
-        "upvotes": 94
+        "upvotes": 95
       },
       "publishedAt": "2026-11-26T19:00:00.000Z"
     },
@@ -520,7 +520,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Temporally Grounded Reasoning (TGR) models first predict the video spans that support their answer, and then answer the question. Whether the answer actually depends on these spans is still unclear, and existing benchmarks were not designed to measure this dependence, which we call grounding reliance. We study this by introducing ReliaNeedle, a controlled needle-in-a-haystack benchmark whose answers require the visual evidence inside the annotated span. To measure reliance without ground-truth span annotations, we introduce ReGAP, which compares the confidence change after deleting the predicted span with that after deleting equally long random segments, and validate it on ReliaNeedle. Despite strong results on standard metrics, most TGR models rely on their predicted spans less than their pretrained backbones do. We trace this weakness to training data and recipes. For the data, we introduce RelyGen to annotate VideoQA pairs with correctly located, necessary evidence spans; training on just 20k such samples more than doubles ReGAP. Our training analysis shows that supervised initialization is needed to couple answering with localization. Subsequent reinforcement learning with a grounding-only reward improves both reliance and accuracy, whereas rewarding answers erodes reliance. Finally, better temporal grounding improves accuracy only for high-reliance models, showing that temporal grounding helps video reasoning only when the answer relies on it.",
         "title": "When Does Temporal Grounding Help Video Reasoning?",
-        "upvotes": 77
+        "upvotes": 78
       },
       "publishedAt": "2026-11-26T19:00:00.000Z"
     },
@@ -548,7 +548,7 @@
           }
         ],
         "githubRepo": "https://github.com/hustvl/MeT",
-        "githubStars": 128,
+        "githubStars": 142,
         "id": "2611.37432",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -673,7 +673,7 @@
           }
         ],
         "githubRepo": "https://github.com/AMAP-ML/DriveStreamBench",
-        "githubStars": 69,
+        "githubStars": 70,
         "id": "2611.40972",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -731,7 +731,7 @@
           }
         ],
         "githubRepo": "https://github.com/KlingAIResearch/Semantic-Forcing",
-        "githubStars": 15,
+        "githubStars": 16,
         "id": "2611.41909",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -740,7 +740,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event behaviors, lacking explicit semantic reasoning and long-horizon planning. We introduce Semantic Forcing, a streaming framework that integrates high-level semantic evolution modeling into causal video synthesis. An autoregressive language model planner continuously predicts spatiotemporally aligned visual semantic tokens, with context-aware chain-of-thought reasoning to bridge incoming instructions with evolving visual context. In parallel, a causal diffusion transformer renderer synthesizes video chunks from streaming semantics, leveraging semantic-guided memory retrieval for long-range consistency. To support training, we construct EventVid, an event-centric dataset comprising 2.5M single-event and 245K multi-event videos with fine-grained annotations. Experiments demonstrate superior semantic coherence, instruction following, and visual quality over existing streaming approaches.",
         "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-        "upvotes": 55
+        "upvotes": 56
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -795,7 +795,7 @@
           }
         ],
         "githubRepo": "https://github.com/Luo-Yihang/Mundo",
-        "githubStars": 413,
+        "githubStars": 415,
         "id": "2611.37932",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -826,7 +826,7 @@
           }
         ],
         "githubRepo": "https://github.com/misraj-ai/wsp-vlm",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2611.39858",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -835,7 +835,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Weight-space programming (WSP) asks a frontier language model to improve another network by editing its weights directly, with no gradients and no training loop. Its headline demonstration raised a small language model's math score several-fold, but the gain came mostly from removing reasoning loops. We test what the idea can and cannot do on a harder target: a vision-language model on six document and reasoning tasks (Arabic and English handwriting, Arabic and English document OCR, Arabic table extraction, and visual math). An agent edits the weights under a fixed budget of forward passes. Across twelve runs, the agent found real, closed-form edits: last-layer readout corrections, position-keyed rank-1 updates and hand-built gated neurons. On the private test sets they cut character error rate by up to 46% on English OCR and 20% on Arabic handwriting. The edits changed how the model writes, not what it reads: where the model lacked the underlying skill, as in reading Arabic handwriting, no edit supplied it. Where the scoring setup rewarded a proxy, as in math under a 256-token limit, the agent optimised the proxy, and the edited model did worse on the private set. We also find that suppressing a token hands its probability to the next wrong alternative, that teacher-forced checks overstate edit quality, and that the agent acts as an iterative optimiser whose development gains shrink on held-out data. Agents also tended to commit to one or two families of edits early. We release the harness, the data splits and the full agent logs, and we argue that WSP needs a human in the loop to steer the objective and the search",
         "title": "Edits Without Abilities: Weight-Space Programming on a Small Vision-Language Model",
-        "upvotes": 44
+        "upvotes": 46
       },
       "publishedAt": "2026-11-28T19:00:00.000Z"
     },
@@ -866,7 +866,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Executable code can preserve a world's structural layout, yet video renderers frequently alter the appearance of previously visited places once they leave the camera view. We present Paintress, a code-conditioned world model that couples an executable geometric proxy with an independently parameterized 3D Gaussian appearance memory in a shared metric coordinate frame. While the proxy enforces structural and visibility constraints, 3D Gaussians capture the visual realization synthesized by emitted observations. To balance stable incremental fusion with consistent readout, Paintress separates writing from reading: newly emitted frames update a persistent raw Gaussian map under confidence-gated selection, whereas a cloned reader copy is globally refined against the observation archive and rendered with coverage masks to condition generation. We also introduce Expedition-33, a benchmark for generated-appearance retention across 11 static scenes, five route families, and 15, 30, and 60 s target absences (165 settings per system). Excluded from the opening image, targets are synthesized during a shared prefix and scored against each system's own first visit at matched return cameras. Across ten systems (1,650 videos), Paintress achieves 0.1220 ROI-LPIPS, 0.0613 MAE, and 52.12% detail retention (vs. 0.2731, 0.1401, and 10.91% for CWM), with lower discrepancy at 60 s (0.1630) than CWM, AgentGarten, and Lyra 2.0 achieve at 15 s.",
         "title": "Eidetic Code World Model",
-        "upvotes": 44
+        "upvotes": 45
       },
       "publishedAt": "2026-11-20T19:00:00.000Z"
     },
@@ -969,7 +969,7 @@
           }
         ],
         "githubRepo": "https://github.com/ifm-ai/PAN2",
-        "githubStars": 131,
+        "githubStars": 133,
         "id": "2611.38268",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1006,9 +1006,55 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Recent studies have demonstrated that pretrained visual encoders such as DINO can help to improve latent spaces for diffusion modeling. However, these approaches depend on an external representation model. We investigate whether diffusion transformers (DiTs) themselves can provide supervision for learning better latent spaces through VAE tuning. Prior work has shown that classifier-free guidance (CFG) can enhance internal DiT features, making them effective targets for representation alignment during training. We introduce GuaVAE, an end-to-end VAE tuning method that extends this objective to the VAE encoder. To encourage the VAE to learn a more generation-friendly latent space, we align a trainable DiT's features with CFG-enhanced features obtained at low noise levels from a frozen pretrained DiT. We backpropagate the alignment loss through the trainable DiT to the VAE encoder. Experiments show that the tuned VAE improves generation quality across DiT backbone sizes, achieving performance competitive with DINO-supervised VAEs. We also observe better generation quality when using VAEs tuned with larger DiTs, supporting diffusion representations as a scalable source of supervision. A DiT trained with the tuned VAE and CFG-enhanced feature alignment achieves a gFID of 3.73 on ImageNet 256 times 256 without CFG, outperforming self-contained representation alignment baselines as well as DINO-guided REPA. With CFG, it achieves a competitive gFID of 1.43.",
         "title": "GuaVAE: Guidance-Aligned End-to-End VAE Training for Latent Diffusion",
-        "upvotes": 38
+        "upvotes": 39
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Jiahao Lu"
+          },
+          {
+            "name": "Shicheng Fang"
+          },
+          {
+            "name": "Jiajun Chen"
+          },
+          {
+            "name": "Chuanyuan Tan"
+          },
+          {
+            "name": "Chunbiao Feng"
+          },
+          {
+            "name": "JingJing Gong"
+          },
+          {
+            "name": "Yining Zheng"
+          },
+          {
+            "name": "Yuxin Wang"
+          },
+          {
+            "name": "Xipeng Qiu"
+          }
+        ],
+        "githubRepo": "https://github.com/OpenMOSS/MOSS-ZETA",
+        "githubStars": 122,
+        "id": "2611.36517",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://openmoss.ai/MOSS-ZETA/",
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+        "summary": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness. Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions. ZETA successfully completes 20 hours of main-story gameplay in Grand Theft Auto V (GTA V) and demonstrates promising cross-game generalization to Grand Theft Auto VI (GTA VI) in live-streamed gameplay. We release our dual-system agent framework and inference infrastructure, with the model weights to follow upon the official model release. As a bonus, we release gameplay trajectories collected by ZETA in GTA VI to facilitate future research on world models.",
+        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+        "upvotes": 34
+      },
+      "publishedAt": "2026-11-25T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1058,52 +1104,6 @@
         "upvotes": 33
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Jiahao Lu"
-          },
-          {
-            "name": "Shicheng Fang"
-          },
-          {
-            "name": "Jiajun Chen"
-          },
-          {
-            "name": "Chuanyuan Tan"
-          },
-          {
-            "name": "Chunbiao Feng"
-          },
-          {
-            "name": "JingJing Gong"
-          },
-          {
-            "name": "Yining Zheng"
-          },
-          {
-            "name": "Yuxin Wang"
-          },
-          {
-            "name": "Xipeng Qiu"
-          }
-        ],
-        "githubRepo": "https://github.com/OpenMOSS/MOSS-ZETA",
-        "githubStars": 118,
-        "id": "2611.36517",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://openmoss.ai/MOSS-ZETA/",
-        "publishedAt": "2026-11-26T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
-        "summary": "Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Task Agent), a generalist embodied agent powered by our trained vision-language model, MOSS-ZETA-preview. ZETA adopts a dual-system architecture that decouples fast, reactive control (System 1) from long-horizon reasoning and memory management (System 2), allowing the agent to respond to immediate environmental changes while maintaining persistent task awareness. Furthermore, we introduce a dual-path inference infrastructure that addresses KV cache inconsistency arising from history compression, enabling efficient inference over prolonged interactions. ZETA successfully completes 20 hours of main-story gameplay in Grand Theft Auto V (GTA V) and demonstrates promising cross-game generalization to Grand Theft Auto VI (GTA VI) in live-streamed gameplay. We release our dual-system agent framework and inference infrastructure, with the model weights to follow upon the official model release. As a bonus, we release gameplay trajectories collected by ZETA in GTA VI to facilitate future research on world models.",
-        "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
-        "upvotes": 33
-      },
-      "publishedAt": "2026-11-25T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1305,7 +1305,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Streaming video assistants must follow ongoing user tasks and decide whether, when, and what to report as events unfold. These requirements differ from the query-driven generation paradigm of conventional vision-language models (VLMs), and recent approaches increasingly develop this capability through specialized streaming training. We revisit this trend and ask how far general-purpose VLMs can go without any additional training. We first provide a comprehensive analysis of the paradigm difference and of how these models behave when moving from query-driven responses to continuous proactive interaction. Our analysis shows that existing VLMs can already produce strong task-relevant answers, while struggling to translate this ability into reliable continuous interaction: their reports are not consistently shaped by user intent, task progress, and prior deliveries. Guided by this analysis, we introduce LiveCue, a training-free harness built from a few simple designs that organize the existing capabilities of frozen VLMs. LiveCue selects reusable interaction specifications according to user intent and commits each delivered response to task-appropriate state while pacing subsequent inference, guiding when to wait, respond, or provide an update. Without any training, LiveCue leads all compared streaming-trained models and agent frameworks on six proactive interaction benchmarks, and it improves consistently across three VLMs as the backbone becomes more capable. These findings show that general-purpose VLMs already hold much of what proactive interaction requires and lack mainly its organization; once organized, they form a strong and often overlooked basis against whicch the gains of specialized streaming training can be measured.",
         "title": "LiveCue: Your VLM Is Secretly a Proactive Streaming Assistant",
-        "upvotes": 30
+        "upvotes": 31
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -1348,7 +1348,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them only as geometric constraints and leave the generator to infer what motion they imply, which fails under complex edits. We propose to understand the sparse tracks before generation. ThinkerBell couples a vision-language-track reasoner (VLT) to a video generator. We propose VLT, trained on 1.9M track-understanding questions: which scene objects the tracks follow, how the objects and the camera move, and whether the source-target track pairs agree with the given editing instruction. To deliver this understanding to a generator, we design a dedicated learnable coupling that transfers the hidden states of VLT to the generator across their different depths, widths, and token representations. We further introduce a benchmark of real source-target video pairs that separates motion types into object, camera, and joint object-camera motion editing across diverse scenes. ThinkerBell sets a new state of the art in target-video fidelity in every category and in trajectory controllability in all categories that involve camera motion. Analyses show that stronger track understanding yields better generation, and that the gains hold across generators with different trajectory-conditioning mechanisms.",
         "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
-        "upvotes": 29
+        "upvotes": 30
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -1400,9 +1400,46 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Sparse attention typically inherits positional encodings designed for dense attention, despite changing each query's context. Although sparse attention bounds the number of attended keys, these encodings retain large original-sequence distances poorly covered or unseen during training. We argue that positional distances should instead be co-designed with sparse attention, letting long-range interactions share positional representations with short-range ones. To realize this co-design, we make position reindexing native to sparse-attention training: each query's selected tokens receive consecutive positions in their original order during both training and inference, limiting relative distances to the attention budget rather than the full sequence length. Unlike inference-time reindexing in StreamingLLM, native training lets the model adapt to these query-dependent positions rather than merely tolerate them. Applying this rule to rotary position encoding (RoPE) yields ReIndexing RoPE (RiRoPE). A challenge is that query-dependent rotations hinder reuse of rotated keys, erasing the efficiency gains of sparse attention; we address it with structure-aware rotation reuse and fused kernels that preserve tensor-core matrix multiplication without materializing per-pair rotated keys. With matched OLMo-3-7B continued pretraining, RiRoPE outperforms a sparse-attention baseline using RoPE with YaRN at 64K by 6.14 RULER points (74.10 to 80.24) and 4.40 HELMET points (42.97 to 47.37). At 512K---eight times the training length---it retains about 90\\% of its 64K RULER score without further training or positional retuning. Native training also outperforms inference-only switching by 21.24 RULER points at 256K. Our work motivates co-designing positional encodings with sparse attention, reframing sparsity not merely as a computational constraint but as an opportunity for better long-context modeling.",
         "title": "Native Position Reindexing for Sparse Attention",
-        "upvotes": 29
+        "upvotes": 30
       },
       "publishedAt": "2026-11-26T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A training-free token compression framework for omni-modal large language models reduces inference overhead by selecting salient, diverse tokens with question-attention guidance, achieving practical speedups while matching or surpassing existing compression methods on audio-visual tasks.",
+        "authors": [
+          {
+            "name": "Zhiyuan Liang"
+          },
+          {
+            "name": "Pengcheng Wang"
+          },
+          {
+            "name": "Jianyu Zhang"
+          },
+          {
+            "name": "Jiashu Yang"
+          },
+          {
+            "name": "Wangbo Zhao"
+          },
+          {
+            "name": "Yang You"
+          }
+        ],
+        "githubRepo": "https://github.com/jerryliang24/Simple-Omni-Compression",
+        "githubStars": 35,
+        "id": "2611.39519",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://jerryliang24.github.io/SOC/",
+        "publishedAt": "2026-11-29T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+        "summary": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial inference overhead. Existing compression methods rely on heuristics such as key-frame selection, cross-modal token pairing, and additional scoring passes within the model. However, these procedures also introduce non-negligible bottlenecks that can hinder or even erase acceleration. We revisit if these techniques are necessary through a series of controlled experiments, finding that handcrafted metrics offer no consistent advantage over simple selection guided by the model's intrinsic attention saliency. These observations motivate Simple Omni Compression (SOC), a training-free framework that allocates token budgets uniformly across time, retains salient and diverse tokens within each frame, and uses attention from question tokens to refine the visual context at the middle layer. We implement SOC with custom Triton kernels and integrate it with vLLM. Across audio-visual question answering, long-form generation, and multi-turn dialogue, SOC outperforms or matches six state-of-the-art compression methods across token retention ratios from 15% to 45%, with particularly strong performance under aggressive compression. SOC also translates reduced computation into practical acceleration, achieving a 1.66x inference speedup on LongShOT with 30B-A3B model at 35% retention, while more elaborate methods can run slower than the uncompressed model. Our code is available at https://github.com/jerryliang24/Simple-Omni-Compression.",
+        "title": "Omni-modal Compression can be Surprisingly Simple",
+        "upvotes": 29
+      },
+      "publishedAt": "2026-11-28T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1434,7 +1471,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "As large language models increasingly serve as personal agents, they must adapt to diverse user needs and evolving environments. Continual learning seeks to enable this adaptation by allowing models to progressively acquire new knowledge and capabilities while retaining what they have previously learned. The computational cost of continual adaptation has motivated the widespread adoption of parameter-efficient training methods such as low-rank adaptation (LoRA). However, sequentially updating a shared LoRA adapter can lead to interference between tasks and catastrophic forgetting, while maintaining task-specific adapters complicates the integration of acquired knowledge into a unified model. This raises a natural question: can parameter-efficient training be achieved by directly updating a small subset of the model's existing weights, without relying on low-rank parameterization? Surprisingly, we find that this is indeed possible. We introduce LiT, a simple yet effective training method that directly optimizes a uniformly random subset of model weight coordinates without imposing low-rank constraints. Under matched trainable parameter budgets, LiT outperforms LoRA in both continual learning and reinforcement learning settings. On TRACE, LiT outperforms LoRA by up to 18.95 points in sequential learning, while reducing performance degradation relative to single-task training by up to 58.2% when merging independently trained updates. Across both settings, LiT also incurs substantially less degradation to general capabilities and safety alignment. In reinforcement learning, LiT outperforms both LoRA and full fine-tuning across all six evaluated settings. These results demonstrate that LiT provides a more effective alternative to LoRA for the efficient training of continual learning.",
         "title": "LiT: Towards Efficient Training for Continual Learning Intelligence",
-        "upvotes": 28
+        "upvotes": 29
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -1489,7 +1526,7 @@
           }
         ],
         "githubRepo": "https://github.com/real2worlds2real/real2worlds2real",
-        "githubStars": 244,
+        "githubStars": 259,
         "id": "2611.31098",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1498,119 +1535,9 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Scaling robot manipulation learning remains challenging due to the high cost of collecting real-world interaction data. Real-to-Sim-to-Real (Real2Sim2Real) offers a promising route by enabling policy learning in simulation grounded in real-world observations, yet scaling this paradigm across diverse tasks and physical interactions remains difficult. We introduce Real2Worlds2Real, a self-improving agentic framework that integrates scalable simulation-world construction with policy development. Given limited visual observations and task descriptions, its tool-orchestration harness constructs faithful digital twins and expands them into diverse, physically executable digital cousins. The agent adaptively selects tools and revisits construction decisions, using visual and execution feedback to refine geometry and physical behavior. Building on these worlds, the agent orchestrates policy development by coordinating data generation, policy learning, and refinement based on task requirements and simulation rollout feedback. Across both stages, the agent distills validated procedures into reusable skills that guide subsequent tasks. Experiments demonstrate improved world fidelity and successful real-world policy transfer, with performance gains from increasing world diversity and interaction-data volume. Skill reuse further improves world-building efficiency and long-horizon task success.",
         "title": "Real2Worlds2Real: Scaling Self-Improving Agentic Real2Sim2Real for Robot Manipulation",
-        "upvotes": 28
+        "upvotes": 29
       },
       "publishedAt": "2026-11-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A training-free token compression framework for omni-modal large language models reduces inference overhead by selecting salient, diverse tokens with question-attention guidance, achieving practical speedups while matching or surpassing existing compression methods on audio-visual tasks.",
-        "authors": [
-          {
-            "name": "Zhiyuan Liang"
-          },
-          {
-            "name": "Pengcheng Wang"
-          },
-          {
-            "name": "Jianyu Zhang"
-          },
-          {
-            "name": "Jiashu Yang"
-          },
-          {
-            "name": "Wangbo Zhao"
-          },
-          {
-            "name": "Yang You"
-          }
-        ],
-        "githubRepo": "https://github.com/jerryliang24/Simple-Omni-Compression",
-        "githubStars": 35,
-        "id": "2611.39519",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://jerryliang24.github.io/SOC/",
-        "publishedAt": "2026-11-29T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
-        "summary": "Omni-modal large language models (OLLMs) convert audio-visual clips into thousands of tokens, inducing substantial inference overhead. Existing compression methods rely on heuristics such as key-frame selection, cross-modal token pairing, and additional scoring passes within the model. However, these procedures also introduce non-negligible bottlenecks that can hinder or even erase acceleration. We revisit if these techniques are necessary through a series of controlled experiments, finding that handcrafted metrics offer no consistent advantage over simple selection guided by the model's intrinsic attention saliency. These observations motivate Simple Omni Compression (SOC), a training-free framework that allocates token budgets uniformly across time, retains salient and diverse tokens within each frame, and uses attention from question tokens to refine the visual context at the middle layer. We implement SOC with custom Triton kernels and integrate it with vLLM. Across audio-visual question answering, long-form generation, and multi-turn dialogue, SOC outperforms or matches six state-of-the-art compression methods across token retention ratios from 15% to 45%, with particularly strong performance under aggressive compression. SOC also translates reduced computation into practical acceleration, achieving a 1.66x inference speedup on LongShOT with 30B-A3B model at 35% retention, while more elaborate methods can run slower than the uncompressed model. Our code is available at https://github.com/jerryliang24/Simple-Omni-Compression.",
-        "title": "Omni-modal Compression can be Surprisingly Simple",
-        "upvotes": 27
-      },
-      "publishedAt": "2026-11-28T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "EmbodiedBrain is a 3D visual harness that equips vision-language models with a memory bank, joint action space, and pluggable interfaces to support diverse embodied tasks and real-world long-horizon planning without task-specific policy fine-tuning.",
-        "authors": [
-          {
-            "name": "Xinze Du"
-          },
-          {
-            "name": "Haokai Zhang"
-          },
-          {
-            "name": "Chi Zhang"
-          },
-          {
-            "name": "Yunze Zhang"
-          },
-          {
-            "name": "Zichong Shi"
-          },
-          {
-            "name": "Linhao Zhong"
-          },
-          {
-            "name": "Kaijun Wang"
-          },
-          {
-            "name": "Changtao Miao"
-          },
-          {
-            "name": "Chenchen Jing"
-          },
-          {
-            "name": "Yuhang Ding"
-          },
-          {
-            "name": "Liyang Li"
-          },
-          {
-            "name": "Muzhi Zhu"
-          },
-          {
-            "name": "Zhiyue Zhao"
-          },
-          {
-            "name": "Zongze Du"
-          },
-          {
-            "name": "Hao Zhong"
-          },
-          {
-            "name": "Yuling Xi"
-          },
-          {
-            "name": "Hao Chen"
-          },
-          {
-            "name": "Chunhua Shen"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.39655",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://aim-uofa.github.io/EmbodiedBrain/",
-        "publishedAt": "2026-11-29T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
-        "summary": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space and pluggable task interfaces. The memory bank retains task-relevant information, including progress records, object locations, visual evidence and scene knowledge, while stored locations are visualized on bird's-eye views (BEV) alongside scene geometry and interaction history. Through joint action space, the model actively manages the memory bank and selects navigation targets by pointing in overhead view or BEV. Moreover, pluggable task interfaces then translate model actions into task-specific operations, adapting EmbodiedBrain to multiple embodied tasks. Experiments across vision-and-language navigation, object-goal navigation, lifelong tasks, embodied question answering and interaction tasks show competitive results without task-specific policy fine-tuning. Deployment on a Unitree G1 further validates EmbodiedBrain's effectiveness on a real-world long-horizon task requiring planning and memory. Further analyses offer insights into the design principles underlying its effectiveness. Code will be released.",
-        "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
-        "upvotes": 25
-      },
-      "publishedAt": "2026-11-28T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1726,7 +1653,7 @@
           }
         ],
         "githubRepo": "https://github.com/SeerRay-Lab/TAE-Bench",
-        "githubStars": 21,
+        "githubStars": 22,
         "id": "2611.38972",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1735,9 +1662,82 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "An agent auditing an expense claim can inspect several receipts together or repeatedly alternate between reading evidence and performing calculations. Both approaches may reach the correct decision while revealing different ways of organizing external work. Understanding tool agents requires relating these behaviors to what their interactions accomplish. We introduce TAE-Bench, a multimodal benchmark with 191 tasks for evaluating final correctness alongside evidence acquisition in long-horizon tasks. Models operate through a shared base harness and tool environment, controlling variation across agent frameworks. Each task has an evidence graph linking facts, intermediate results, and required states, with executable predicates recognizing evidence across alternative tool sequences. Our evaluation of 27 frontier models separates capability, family-associated tool preferences, and execution organization. Models from the same company use more similar tool combinations on jointly solved tasks, while variants within a family can organize calls very differently. Higher-performing variants usually reduce calls and unmatched intermediate work without adopting a universal batching strategy. TAE-Bench reveals how models acquire evidence and sustain external action beyond final success, supporting further study of tool choice, operation scope, and feedback organization. Constructing TAE-Bench cost approximately USD 12,000, covering task design, evidence-graph annotation, and evaluation. The benchmark tasks and execution environment are publicly available. Code: https://github.com/SeerRay-Lab/TAE-Bench",
         "title": "Beyond Task Success: A Tool-Use Agent Efficiency Benchmark",
-        "upvotes": 24
+        "upvotes": 25
       },
       "publishedAt": "2026-11-27T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "EmbodiedBrain is a 3D visual harness that equips vision-language models with a memory bank, joint action space, and pluggable interfaces to support diverse embodied tasks and real-world long-horizon planning without task-specific policy fine-tuning.",
+        "authors": [
+          {
+            "name": "Xinze Du"
+          },
+          {
+            "name": "Haokai Zhang"
+          },
+          {
+            "name": "Chi Zhang"
+          },
+          {
+            "name": "Yunze Zhang"
+          },
+          {
+            "name": "Zichong Shi"
+          },
+          {
+            "name": "Linhao Zhong"
+          },
+          {
+            "name": "Kaijun Wang"
+          },
+          {
+            "name": "Changtao Miao"
+          },
+          {
+            "name": "Chenchen Jing"
+          },
+          {
+            "name": "Yuhang Ding"
+          },
+          {
+            "name": "Liyang Li"
+          },
+          {
+            "name": "Muzhi Zhu"
+          },
+          {
+            "name": "Zhiyue Zhao"
+          },
+          {
+            "name": "Zongze Du"
+          },
+          {
+            "name": "Hao Zhong"
+          },
+          {
+            "name": "Yuling Xi"
+          },
+          {
+            "name": "Hao Chen"
+          },
+          {
+            "name": "Chunhua Shen"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.39655",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://aim-uofa.github.io/EmbodiedBrain/",
+        "publishedAt": "2026-11-29T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+        "summary": "What do embodied agents call for in a 3D visual harness? To unleash the capabilities of existing vision--language models (VLMs) for embodied decision-making, we present EmbodiedBrain, a 3D visual harness that combines a model-managed memory bank, a flexible joint action space and pluggable task interfaces. The memory bank retains task-relevant information, including progress records, object locations, visual evidence and scene knowledge, while stored locations are visualized on bird's-eye views (BEV) alongside scene geometry and interaction history. Through joint action space, the model actively manages the memory bank and selects navigation targets by pointing in overhead view or BEV. Moreover, pluggable task interfaces then translate model actions into task-specific operations, adapting EmbodiedBrain to multiple embodied tasks. Experiments across vision-and-language navigation, object-goal navigation, lifelong tasks, embodied question answering and interaction tasks show competitive results without task-specific policy fine-tuning. Deployment on a Unitree G1 further validates EmbodiedBrain's effectiveness on a real-world long-horizon task requiring planning and memory. Further analyses offer insights into the design principles underlying its effectiveness. Code will be released.",
+        "title": "EmbodiedBrain: 3D Visual Harness for Embodied Agents",
+        "upvotes": 25
+      },
+      "publishedAt": "2026-11-28T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1748,7 +1748,7 @@
           }
         ],
         "githubRepo": "https://github.com/FrontierVideo/FrontierVideo",
-        "githubStars": 235,
+        "githubStars": 238,
         "id": "2611.39988",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1757,7 +1757,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Coding agents are extending digital artifact creation from documents and websites to video. Professional video production requires precise control over appearance, layout, timing and motion, yet existing benchmarks struggle to verify these fine-grained requirements reliably. We introduceFrontierVideo, a benchmark of 100 tasks across five production categories, with 20 in each. Each task requires an editable source project and the video it renders, and FrontierVideo grounds its evaluation in the objects that the task specifies. The Reconstruction track covers Visual Recreation, Footage Editing, Motion Fusion and 3D Camerawork. FrontierVideo executes each submitted project and uses a public object contract to verify object-level properties against a reference. The Creationtrack comprises Script Realization tasks, in which a vision-language model (VLM) judge answers screenplay-derived questions about the objects in each shot while design choices remain open. A five-stage pipeline authors each task, fixes its scoring plan before any agent is evaluated and validates it with controls. We evaluate seven agent systems powered by frontier models, each given six hours per task. The strongest system reaches 60.9/100 overall, and none exceeds 26.4 on Motion Fusion. Object-level scores show where systems lose credit, from missing targets in Footage Editing and Motion Fusion to camera framing in 3D Camerawork, and the two tracks rank systems differently.",
         "title": "FrontierVideo: Benchmarking Coding Agents for Professional Video Production",
-        "upvotes": 22
+        "upvotes": 23
       },
       "publishedAt": "2026-11-28T19:00:00.000Z"
     },
@@ -1867,7 +1867,7 @@
         "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
         "summary": "Recent advances in artist-style mesh generation have demonstrated the potential of diffusion models built on continuous mesh representations. Despite this progress, preserving topological integrity while enabling local editing and explicit complexity control remains challenging: existing methods frequently suffer from fragmented surfaces or holes, and offer limited support for localized revisions. In this paper, we present Kiln, a shape-conditioned framework for mesh generation, editing, and refinement. Specifically, Kiln introduces a spatially addressable mesh variational autoencoder (VAE) that binds vertex latents to 3D anchors, paired with an asynchronous flow matching model that selectively updates target states while keeping the rest fixed. This design enables seamless local editing, topology refinement, and explicit control over vertex count within a unified architecture supporting both triangle and quad meshes. Extensive experiments demonstrate that Kiln achieves competitive geometric fidelity and superior topological quality across both triangle and quad mesh generation tasks, while showcasing strong capabilities in local editing and topology refinement.",
         "title": "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
-        "upvotes": 18
+        "upvotes": 19
       },
       "publishedAt": "2026-11-26T19:00:00.000Z"
     },
@@ -2061,7 +2061,7 @@
           }
         ],
         "githubRepo": "https://github.com/Aawangas/ref-renderer",
-        "githubStars": null,
+        "githubStars": 11,
         "id": "2611.41277",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2272,7 +2272,7 @@
           }
         ],
         "githubRepo": "https://github.com/Celveen/SE-JEPA",
-        "githubStars": 35,
+        "githubStars": 37,
         "id": "2611.39434",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2594,7 +2594,7 @@
           }
         ],
         "githubRepo": "https://github.com/RoboAgentLab/awesome-agentic-robotics",
-        "githubStars": 17,
+        "githubStars": 21,
         "id": "2611.39431",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -4031,7 +4031,7 @@
           }
         ],
         "githubRepo": "https://github.com/by-eureka/eureka",
-        "githubStars": 8,
+        "githubStars": 9,
         "id": "2611.41292",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -4375,7 +4375,7 @@
           }
         ],
         "githubRepo": "https://github.com/AlvinYH/Art2Sim",
-        "githubStars": 17,
+        "githubStars": 18,
         "id": "2611.41803",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -4589,6 +4589,40 @@
     },
     {
       "paper": {
+        "ai_summary": "Automated harness self-improvement for frozen language models can fail to generalize and exceed token budgets, but a measure-then-revise method that uses measured token consumption to adjust compute routers improves held-out performance and reduces budget violations.",
+        "authors": [
+          {
+            "name": "Tanmay Sah"
+          },
+          {
+            "name": "Dolly Sah"
+          },
+          {
+            "name": "Harshul Jain"
+          },
+          {
+            "name": "Tanya Sah"
+          },
+          {
+            "name": "Saroj Pradhan"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.39968",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-29T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+        "summary": "Automated harness self-improvement modifies the prompts and code surrounding a frozen language model. However, reported improvements often overlook generalization, inference costs, and evaluation noise. We investigate these limitations across 75 full-loop runs, 966 harnesses, and over 445,000 τ-bench conversations using unseen tasks and a 2times executor output-token budget. Prompt guidelines and execution guards produce little improvement on unseen tasks (-3.0 to 0.2 percentage points). In contrast, Python-based compute routers that dynamically allocate reasoning effort generalize across five proposer models, with 95.6% (172/180) outperforming their initial harness. However, 60.6% (109/180) exceed the token budget. We introduce measure-then-revise, a method that uses measured token consumption at each reasoning level to revise expensive routers rather than discard them. Across six GLM-5.3 seeds per method under search-only selection, budget violations decrease from 38/72 to 2/72, and wasted search episodes decrease by 53%. All six revised seeds achieve positive held-out gains, averaging 11.6 pm 2.9 percentage points versus 5.4 pm 6.4 under discard-and-resample. Comparisons with uniform-effort baselines and three reimplemented compute allocators show that automated harness evolution can reach performance comparable to uniform medium effort without weight training.",
+        "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -4632,40 +4666,6 @@
         "upvotes": 5
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Automated harness self-improvement for frozen language models can fail to generalize and exceed token budgets, but a measure-then-revise method that uses measured token consumption to adjust compute routers improves held-out performance and reduces budget violations.",
-        "authors": [
-          {
-            "name": "Tanmay Sah"
-          },
-          {
-            "name": "Dolly Sah"
-          },
-          {
-            "name": "Harshul Jain"
-          },
-          {
-            "name": "Tanya Sah"
-          },
-          {
-            "name": "Saroj Pradhan"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.39968",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-29T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
-        "summary": "Automated harness self-improvement modifies the prompts and code surrounding a frozen language model. However, reported improvements often overlook generalization, inference costs, and evaluation noise. We investigate these limitations across 75 full-loop runs, 966 harnesses, and over 445,000 τ-bench conversations using unseen tasks and a 2times executor output-token budget. Prompt guidelines and execution guards produce little improvement on unseen tasks (-3.0 to 0.2 percentage points). In contrast, Python-based compute routers that dynamically allocate reasoning effort generalize across five proposer models, with 95.6% (172/180) outperforming their initial harness. However, 60.6% (109/180) exceed the token budget. We introduce measure-then-revise, a method that uses measured token consumption at each reasoning level to revise expensive routers rather than discard them. Across six GLM-5.3 seeds per method under search-only selection, budget violations decrease from 38/72 to 2/72, and wasted search episodes decrease by 53%. All six revised seeds achieve positive held-out gains, averaging 11.6 pm 2.9 percentage points versus 5.4 pm 6.4 under discard-and-resample. Comparisons with uniform-effort baselines and three reimplemented compute allocators show that automated harness evolution can reach performance comparable to uniform medium effort without weight training.",
-        "title": "Measure Then Revise: Budgeted Compute Routers From a Harness Self-Improvement Loop",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-11-28T19:00:00.000Z"
     },
     {
       "paper": {
@@ -4874,7 +4874,7 @@
           }
         ],
         "githubRepo": "https://github.com/gastruc/GeoSelect",
-        "githubStars": 28,
+        "githubStars": 31,
         "id": "2611.41412",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -4945,31 +4945,6 @@
         "upvotes": 3
       },
       "publishedAt": "2026-11-27T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A generative framework reconstructs decomposable 3D garment meshes from a single image and a parametric body, using body-conditioned flow-matching transformers in a sparse 3D latent space with collision-aware generation and fast one-step distillation.",
-        "authors": [
-          {
-            "name": "Emirhan Bilgic"
-          },
-          {
-            "name": "Riza Alp Guler"
-          }
-        ],
-        "githubRepo": "https://github.com/emirhanbilgic/TERZI",
-        "githubStars": 31,
-        "id": "2611.38028",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://emirhanbilgic.github.io/TERZI/",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
-        "summary": "Virtual try-on, animation and garment retargeting need clothing as an independent asset, yet single-image methods either fuse body and clothing into one surface or recover garments through per-subject optimization taking 10--46 minutes per image followed by post-hoc collision fixes. We present TERZI, a generative framework that reconstructs decomposable 3D garment meshes conditioned on a given parametric body model and on garment appearance extracted from a single image. Two body-conditioned flow-matching transformers, operating in a sparse structured 3D latent space, first predict the cells the garment occupies, then the surface geometry inside them. The garments are separate from the conditioning body by construction, and image masks select an individual garment or the complete outfit. The image determines which garment is generated, and the body determines its pose and shape. With the body estimated from the image, the model reconstructs the garment; with a different body, the same model generates the garment directly in the new pose or body shape, without skinning or simulation. A differentiable penetration penalty between the decoded garment surface and the conditioning body makes the generator itself collision-aware, so no separate collision-correction stage is needed at inference. Trained only on synthetic data, our method generalizes to real, in-the-wild images and achieves state-of-the-art accuracy on generation and retargeting (garment Chamfer distance 1.48 cm vs 1.88 cm for the strongest baseline on 4D-DRESS). A distilled one-step student generates an outfit in 0.1 s, with comparable accuracy. We commit to releasing the training code, model weights, and config files for full reproducibility. Project page: https://emirhanbilgic.github.io/TERZI/",
-        "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-11-23T19:00:00.000Z"
     },
     {
       "paper": {
@@ -5268,6 +5243,46 @@
     },
     {
       "paper": {
+        "ai_summary": "TeleMedBench evaluates multi-turn tool-use capabilities of clinical agents across public and private teleconsultation cases, revealing a gap between clinical decision quality and reliable tool execution.",
+        "authors": [
+          {
+            "name": "Yalun Zhu"
+          },
+          {
+            "name": "Xuanzhang Liu"
+          },
+          {
+            "name": "Cheng Wei"
+          },
+          {
+            "name": "Zhiling Ye"
+          },
+          {
+            "name": "Jian Wang"
+          },
+          {
+            "name": "Jinjie Gu"
+          },
+          {
+            "name": "Zuyi Zhu"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.38796",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-28T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+        "summary": "Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPORTAL teaching materials (to be publicly released), and a private split of 417 de-identified real-world Chinese teleconsultations. Each case includes a structured patient script combining source-grounded clinical facts, a speaker profile, consultation context, supporting materials, and an explicit patient agenda -- extracted from real consultations, adapted from matched private consultations for case-report scenarios, or derived from MedEdPORTAL role-play guidelines. A patient simulator responds and expresses concerns based on this script, while a doctor agent gathers evidence through dialogue and interacts with an environment supporting information retrieval, structured assessment, and persistent management of orders, referrals, and follow-up plans. We benchmark 12 model families on the public split under text-only and multimodal settings, evaluating Clinical Decisions, Consultation Quality, and Tool Use independently, with Overall success requiring all three to pass. Results reveal a wide gap between clinical competence and end-to-end reliability: even the top configuration in our main public-split comparison achieves only a 23.4% Overall pass rate under multimodal input (22.4% text-only), as models strong on Clinical Decisions frequently falter on Tool Use. At the model level, more extensive questioning correlates with both higher Clinical Decisions pass rates and more moderately misleading or potentially harmful statements, showing that reliable clinical agents must jointly achieve sound care planning, accurate communication, and dependable execution.",
+        "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-27T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "BHA jointly learns a brain encoder and a fused visual target with teacher-specific readouts to compose complementary visual similarity spaces, improving EEG/MEG retrieval and enabling reconstruction through adapters into a pretrained generator.",
         "authors": [
           {
@@ -5404,6 +5419,31 @@
     },
     {
       "paper": {
+        "ai_summary": "A generative framework reconstructs decomposable 3D garment meshes from a single image and a parametric body, using body-conditioned flow-matching transformers in a sparse 3D latent space with collision-aware generation and fast one-step distillation.",
+        "authors": [
+          {
+            "name": "Emirhan Bilgic"
+          },
+          {
+            "name": "Riza Alp Guler"
+          }
+        ],
+        "githubRepo": "https://github.com/emirhanbilgic/TERZI",
+        "githubStars": 32,
+        "id": "2611.38028",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://emirhanbilgic.github.io/TERZI/",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
+        "summary": "Virtual try-on, animation and garment retargeting need clothing as an independent asset, yet single-image methods either fuse body and clothing into one surface or recover garments through per-subject optimization taking 10--46 minutes per image followed by post-hoc collision fixes. We present TERZI, a generative framework that reconstructs decomposable 3D garment meshes conditioned on a given parametric body model and on garment appearance extracted from a single image. Two body-conditioned flow-matching transformers, operating in a sparse structured 3D latent space, first predict the cells the garment occupies, then the surface geometry inside them. The garments are separate from the conditioning body by construction, and image masks select an individual garment or the complete outfit. The image determines which garment is generated, and the body determines its pose and shape. With the body estimated from the image, the model reconstructs the garment; with a different body, the same model generates the garment directly in the new pose or body shape, without skinning or simulation. A differentiable penetration penalty between the decoded garment surface and the conditioning body makes the generator itself collision-aware, so no separate collision-correction stage is needed at inference. Trained only on synthetic data, our method generalizes to real, in-the-wild images and achieves state-of-the-art accuracy on generation and retargeting (garment Chamfer distance 1.48 cm vs 1.88 cm for the strongest baseline on 4D-DRESS). A distilled one-step student generates an outfit in 0.1 s, with comparable accuracy. We commit to releasing the training code, model weights, and config files for full reproducibility. Project page: https://emirhanbilgic.github.io/TERZI/",
+        "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -5494,46 +5534,6 @@
     },
     {
       "paper": {
-        "ai_summary": "TeleMedBench evaluates multi-turn tool-use capabilities of clinical agents across public and private teleconsultation cases, revealing a gap between clinical decision quality and reliable tool execution.",
-        "authors": [
-          {
-            "name": "Yalun Zhu"
-          },
-          {
-            "name": "Xuanzhang Liu"
-          },
-          {
-            "name": "Cheng Wei"
-          },
-          {
-            "name": "Zhiling Ye"
-          },
-          {
-            "name": "Jian Wang"
-          },
-          {
-            "name": "Jinjie Gu"
-          },
-          {
-            "name": "Zuyi Zhu"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.38796",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-28T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-01T00:00:00.000Z",
-        "summary": "Online medical consultations require clinical agents to gather evidence, address patient concerns, and coordinate care across multiple turns. We introduce TeleMedBench, a multi-turn, tool-use benchmark evaluating these capabilities across 996 cases: a public split of 579 cases from NEJM and BMJ case reports and MedEdPORTAL teaching materials (to be publicly released), and a private split of 417 de-identified real-world Chinese teleconsultations. Each case includes a structured patient script combining source-grounded clinical facts, a speaker profile, consultation context, supporting materials, and an explicit patient agenda -- extracted from real consultations, adapted from matched private consultations for case-report scenarios, or derived from MedEdPORTAL role-play guidelines. A patient simulator responds and expresses concerns based on this script, while a doctor agent gathers evidence through dialogue and interacts with an environment supporting information retrieval, structured assessment, and persistent management of orders, referrals, and follow-up plans. We benchmark 12 model families on the public split under text-only and multimodal settings, evaluating Clinical Decisions, Consultation Quality, and Tool Use independently, with Overall success requiring all three to pass. Results reveal a wide gap between clinical competence and end-to-end reliability: even the top configuration in our main public-split comparison achieves only a 23.4% Overall pass rate under multimodal input (22.4% text-only), as models strong on Clinical Decisions frequently falter on Tool Use. At the model level, more extensive questioning correlates with both higher Clinical Decisions pass rates and more moderately misleading or potentially harmful statements, showing that reliable clinical agents must jointly achieve sound care planning, accurate communication, and dependable execution.",
-        "title": "TeleMedBench: Evaluating Clinical Agents in Interactive Online Consultations",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-11-27T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "Adapting pretrained visual models to human choices with human-choice training and temperature calibration improves agreement with human errors and overall choice likelihood, but transfer to ImageNet16H is mixed, motivating fine-tuning and error-specific evaluation for checkpoint selection.",
         "authors": [
           {
@@ -5541,7 +5541,7 @@
           }
         ],
         "githubRepo": "https://github.com/dengzhe-hou/HumanDec",
-        "githubStars": 0,
+        "githubStars": 1,
         "id": "2611.41675",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -5656,7 +5656,7 @@
           }
         ],
         "githubRepo": "https://github.com/leggedrobotics/terrain-grounded-imagination",
-        "githubStars": 318,
+        "githubStars": 331,
         "id": "2611.41771",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -5716,6 +5716,6 @@
       "publishedAt": "2026-11-26T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-06T13:11:35.064885+00:00",
+  "fetched_at": "2026-12-07T14:59:42.477736+00:00",
   "limit": 100
 }

@@ -38,7 +38,7 @@
           }
         ],
         "githubRepo": "https://github.com/microsoft/FreeHand",
-        "githubStars": 2670,
+        "githubStars": 3990,
         "id": "2612.02442",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -47,7 +47,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
         "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-        "upvotes": 184
+        "upvotes": 190
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -183,7 +183,7 @@
           }
         ],
         "githubRepo": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
-        "githubStars": 138,
+        "githubStars": 149,
         "id": "2612.02428",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -192,7 +192,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
         "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-        "upvotes": 123
+        "upvotes": 124
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -241,7 +241,7 @@
           }
         ],
         "githubRepo": "https://github.com/microsoft/EnvOpt",
-        "githubStars": 21,
+        "githubStars": 23,
         "id": "2611.41901",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -250,7 +250,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce , a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on τ^2-Bench, BFCL-v4, and AppWorld show that  yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
         "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "upvotes": 99
+        "upvotes": 100
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -308,7 +308,7 @@
           }
         ],
         "githubRepo": "https://github.com/microsoft/EvalOpt",
-        "githubStars": 37,
+        "githubStars": 41,
         "id": "2612.02431",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -317,7 +317,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution. It maintains a promising improvement direction across revisions until diagnostics support moving on or a rejection or resource limit is reached, while unsuccessful candidates guide further revisions without replacing the best evaluator retained on validation data. Across 19 domains, EvalOpt achieves 69.6% held-out decisive-pair accuracy, outperforming the initial Seed evaluator and GEPA, the strongest baseline, by 8.0 and 5.5 percentage points under matched feedback and search budgets. On four analysis domains, it exceeds fixed-patience continuation by 3.9 points, while preference mining improves over random sampling by 1.8 points in existing-label replay at the same feedback budget. Independent blinded judgments favor EvalOpt-guided over Seed-guided outputs at tie-aware preference rates of 60.8% for critique-guided refinement and 59.1% for reward-guided training.",
         "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-        "upvotes": 71
+        "upvotes": 72
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -378,7 +378,7 @@
           }
         ],
         "githubRepo": "https://github.com/InternLM/Sage-Interaction",
-        "githubStars": 113,
+        "githubStars": 117,
         "id": "2612.02084",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -387,7 +387,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evaluations, Sage-Interaction achieves state-of-the-art performance on FD-Bench V1.5 with an aggregate score of 80.73 and a turn-taking latency of 1.29 seconds. It also achieves strong performance on streaming video understanding, leading open-source video models. On agentic tasks, it achieves state-of-the-art delegation F1 on Daily Delegation, with a time-to-speech latency of 1.02 seconds.",
         "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
-        "upvotes": 59
+        "upvotes": 61
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -433,7 +433,7 @@
           }
         ],
         "githubRepo": "https://github.com/Steller-Chen/VideoRSI-code",
-        "githubStars": 318,
+        "githubStars": 326,
         "id": "2611.38151",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -442,7 +442,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it verifiable for self-improvement, we ask what to verify and how. We observe that the generator treats the proxy as a hard 4D constraint and the prompt as a soft appearance prior: program-level 4D errors pass irreversibly into the video, yet stay invisible to VLM judges on 2D frames. We therefore verify at the program level: VideoRSI executes each program and maintains a unified 4D state of objects and camera, on which all spatiotemporal constraints are checked. As a non-compensatory filter, the verifier drives self-improvement at two levels: rejection-sampling fine-tuning on verified self-generated trajectories updates the weights, and verifier-gated harness evolution refines the workflow. The resulting Qwen3.8-27B director yields much better videos with equally rich scenes, approaching frontier closed-source models (GPT-6.1). Project page: https://steller-chen.github.io/VideoRSI/",
         "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
-        "upvotes": 57
+        "upvotes": 58
       },
       "publishedAt": "2026-11-26T19:00:00.000Z"
     },
@@ -554,7 +554,7 @@
           }
         ],
         "githubRepo": "https://github.com/uni-medical/Sage-Med-Harness",
-        "githubStars": 26,
+        "githubStars": 53,
         "id": "2612.02356",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -563,7 +563,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital pathology. Notably, assembled agents surpassed the per-rank best of 74 nucleotide foundation models across all five viral taxonomic ranks on ViroBench (85.8% versus 76.0% Macro-F1), and reproduced AI-based PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores. More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI.",
         "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
-        "upvotes": 53
+        "upvotes": 55
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -655,7 +655,7 @@
           }
         ],
         "githubRepo": "https://github.com/SHAILAB-IPEC/EZCAM",
-        "githubStars": 69,
+        "githubStars": 84,
         "id": "2611.40699",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -695,7 +695,7 @@
           }
         ],
         "githubRepo": "https://github.com/Sammy20207109/LIFE-VLR",
-        "githubStars": 12,
+        "githubStars": 13,
         "id": "2611.39353",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -738,7 +738,7 @@
           }
         ],
         "githubRepo": "https://github.com/Lexie-YU/LeanWAM",
-        "githubStars": 26,
+        "githubStars": 27,
         "id": "2612.02077",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -821,7 +821,7 @@
           }
         ],
         "githubRepo": "https://github.com/inFaaa/DominoPlanner",
-        "githubStars": 17,
+        "githubStars": 19,
         "id": "2612.02403",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -830,7 +830,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying causal dependencies. To address this deficiency, we propose DominoPlanner, a framework that learns to compose code tools into physically grounded, executable plans, explicitly computing interactions and coordinating dependent events prior to video synthesis. To turn these symbolic plans into reliable generator inputs, we introduce PhyHarness to execute each plan and verify it against event specifications. It then routes the resulting numerical, structural, and appearance controls into frozen video generators across diverse conditioning modes. Training a planner to produce the verifiable plans requires supervision over tool execution. Therefore, we curate DominoPlanner-100K, a dataset of verified code tool trajectories and routing decisions. With it, we employ supervised finetuning to bootstrap tool composition and reinforcement learning to further refine decisions via solver feedback and selective video rollouts. Extensive experiments on PhyGenBench, VideoPhy-2, and the VBench-2.0 physics suite demonstrate consistent improvements across diverse general video generation backbones. To further evaluate cascading causal interactions beyond single events, we propose DominoChainBench, a benchmark of multistage event chains on which our method achieves substantial gains in causal consistency. In essence, physical reasoning becomes a policy over executable controls, shifting causal dynamics from implicit pixel prediction to verifiable code execution.",
         "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
-        "upvotes": 26
+        "upvotes": 27
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -879,7 +879,7 @@
           }
         ],
         "githubRepo": "https://github.com/GasolSun36/OPSE",
-        "githubStars": 8,
+        "githubStars": 9,
         "id": "2612.00577",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -919,7 +919,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Instruction-guided image editors can perform requested edits while overlooking their physical consequences. In multi-turn editing, these consequences depend on states established by earlier edits, requiring both physical updates and state preservation. To this end, we propose DOMINO, a training-free, cause-and-effect-aware graph-based agent for physically plausible multi-turn image editing. Our framework consists of two stages: cause-and-effect-aware planning (Stage 1) and physically plausible image editing (Stage 2). In Stage 1, Weaver builds a scene graph of physical states and interactions to support reasoning about physical consequences. Using this graph, Forecaster infers these consequences and constructs an editing plan specifying which attributes to update or preserve. Sentinel reviews the plan for physical plausibility and conflicts between update and preservation requirements, providing feedback for refinement. In Stage 2, Consequence-to-Region Attention (CRA) translates the reviewed plan into spatial guidance for a frozen editor. Each edited image provides the scene state for planning the next turn. We further construct DOMINO-Bench, a real-world benchmark comprising 151 editing sequences with single- and mixed-physics scenarios. It uses photographed outcomes to evaluate physical consequences and cause-and-effect continuity, testing how earlier changes affect later outcomes. Together, the framework and benchmark connect physical reasoning, spatial edit control, and real-world evaluation of state consistency across successive edits.",
         "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
-        "upvotes": 23
+        "upvotes": 24
       },
       "publishedAt": "2026-11-28T19:00:00.000Z"
     },
@@ -947,7 +947,7 @@
           }
         ],
         "githubRepo": "https://github.com/beilu-zhuma/SimpleUAV",
-        "githubStars": 14,
+        "githubStars": 15,
         "id": "2611.34115",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -956,7 +956,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Open-world aerial object search methods often rely on persistent spatial maps, learned world models, or task-specific policy training. To examine how far a minimal, training-free design can go, we introduce SimpleUAV, an agent built around a frozen, off-the-shelf vision-language model (VLM). SimpleUAV separates current-view target assessment from history-conditioned action selection, combining fresh candidate evidence with lightweight search context. Local geometry converts visual selections into bounded straight-line movements, depth-based checks halt blocked segments, and measured execution feedback guides subsequent decisions. This closed loop sustains search without persistent spatial maps or task-specific training. SimpleUAV achieves 41.61% Success Rate (SR) on UAV-ON and 11.98% on AerialDojo-200K, compared with 23.80% and 3.20% for the strongest prior baselines, respectively. With limited benchmark-specific adaptation, the same core agent transfers to aerial Vision-and-Language Navigation (VLN) on TravelUAV, improving Full SR by at least 19.66% across all three splits under L1 assistance. These results establish a strong baseline for evaluating when additional architectural complexity benefits aerial search.",
         "title": "A Simple Yet Effective Agent for Open-World Aerial Object Search",
-        "upvotes": 23
+        "upvotes": 24
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
     },
@@ -996,7 +996,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Local video editing requires fine-grained subject control while harmonizing associated scene effects. These demands become more challenging when different edits involve multiple interacting subjects, yet high-quality paired training videos for such compositional edits are difficult to obtain. We show that compositional editing does not require compositional training data: it can emerge from learning only two primitive operators, removal and insertion, on simple paired videos. Based on this philosophy, we present DuoEdit, a unified local video editing model in which the two primitives are controlled by independent conditions. Because these conditions are independent, they can be activated together, so replacement and mixed multi-subject edits are performed zero-shot in a single inference run. Additionally, to accept unaligned appearance references as persistent context throughout diffusion, DuoEdit decouples appearance from spatial guidance and learns to route each reference to its target box trajectory using shared subject IDs, enabling precise spatial control over each subject. Experimental results demonstrate that DuoEdit matches or surpasses state-of-the-art performance on removal and insertion, while producing more reliable zero-shot compositional edits than mainstream unified video editing models and sequential editing baselines.",
         "title": "DuoEdit: A Unified Local Video Editing Model Learning Only Two Primitive Operators",
-        "upvotes": 22
+        "upvotes": 23
       },
       "publishedAt": "2026-11-25T19:00:00.000Z"
     },
@@ -1057,7 +1057,7 @@
           }
         ],
         "githubRepo": "https://github.com/Einsia/InsightPro",
-        "githubStars": 102,
+        "githubStars": 109,
         "id": "2611.40962",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1066,7 +1066,7 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context. We introduce InsightPro, a literature database that synthesizes AI research into compact insights and problems linked to supporting papers, enabling agents to access a field's accumulated research knowledge before ideation. We use this resource to guide agents in selecting problems, connecting insights, developing mechanisms, and checking contributions against prior work. Across 38 research domains and five generation models, single-agent and multi-agent prompting workflows based on this database lead adapted research ideation baselines in contribution, importance, novelty, and literature novelty under two independent LLM judges, and are in the first tier in soundness and proposal quality. These results support a human-inspired approach to automated research ideation: organizing accumulated knowledge into an inspectable external structure and using it to guide problem selection and mechanism design.",
         "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
-        "upvotes": 21
+        "upvotes": 22
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -1247,6 +1247,43 @@
     },
     {
       "paper": {
+        "ai_summary": "A simple in-context reinforcement learning baseline labels completed episodes with Monte Carlo returns and conditions a pretrained regressor on them, while a prioritized context curation variant preserves diverse informative visual transitions to improve policy learning.",
+        "authors": [
+          {
+            "name": "Heng-Zhuang Li"
+          },
+          {
+            "name": "Zhen Xu"
+          },
+          {
+            "name": "Hao-Run Cai"
+          },
+          {
+            "name": "Si-Yang Liu"
+          },
+          {
+            "name": "Jun-Peng Jiang"
+          },
+          {
+            "name": "Han-Jia Ye"
+          }
+        ],
+        "githubRepo": "https://github.com/Fir-lat/VIMC",
+        "githubStars": 7,
+        "id": "2612.01153",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://fir-lat.github.io/VIMC/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels. Starting with an empty first-in, first-out (FIFO) buffer, VIMC learns competitive visual policies by conditioning a general-purpose pretrained regressor on these examples as they accumulate. Analyzing the FIFO mechanism reveals that repetitive visual observations can fill the buffer and crowd out rare informative examples. We therefore propose VIMC-Pro, a prioritized context curation strategy which preserves diverse and informative historical transitions at negligible overhead from lengthy visual interactions, via grouping experiences by visual similarity and allocating context slots according to each group's prediction bias. Our methods outperform competitive baselines across diverse visual tasks. Further analysis shows their strong generalizability and potential for scalability. Code is available at https://github.com/Fir-lat/VIMC",
+        "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+        "upvotes": 18
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1299,43 +1336,6 @@
         "upvotes": 18
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A simple in-context reinforcement learning baseline labels completed episodes with Monte Carlo returns and conditions a pretrained regressor on them, while a prioritized context curation variant preserves diverse informative visual transitions to improve policy learning.",
-        "authors": [
-          {
-            "name": "Heng-Zhuang Li"
-          },
-          {
-            "name": "Zhen Xu"
-          },
-          {
-            "name": "Hao-Run Cai"
-          },
-          {
-            "name": "Si-Yang Liu"
-          },
-          {
-            "name": "Jun-Peng Jiang"
-          },
-          {
-            "name": "Han-Jia Ye"
-          }
-        ],
-        "githubRepo": "https://github.com/Fir-lat/VIMC",
-        "githubStars": 7,
-        "id": "2612.01153",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://fir-lat.github.io/VIMC/",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary for high-dimensional visual tasks and introduce Visual In-context Monte Carlo (VIMC) reinforcement learning, a simple baseline that utilizes Monte Carlo returns from completed episodes as labels. Starting with an empty first-in, first-out (FIFO) buffer, VIMC learns competitive visual policies by conditioning a general-purpose pretrained regressor on these examples as they accumulate. Analyzing the FIFO mechanism reveals that repetitive visual observations can fill the buffer and crowd out rare informative examples. We therefore propose VIMC-Pro, a prioritized context curation strategy which preserves diverse and informative historical transitions at negligible overhead from lengthy visual interactions, via grouping experiences by visual similarity and allocating context slots according to each group's prediction bias. Our methods outperform competitive baselines across diverse visual tasks. Further analysis shows their strong generalizability and potential for scalability. Code is available at https://github.com/Fir-lat/VIMC",
-        "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
-        "upvotes": 17
-      },
-      "publishedAt": "2026-11-30T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1410,7 +1410,7 @@
           }
         ],
         "githubRepo": "https://github.com/XMUDeepLIT/Self-Context",
-        "githubStars": 14,
+        "githubStars": 15,
         "id": "2612.01681",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1456,6 +1456,40 @@
         "upvotes": 15
       },
       "publishedAt": "2026-11-25T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Siyuan Hu"
+          },
+          {
+            "name": "Haiwen Diao"
+          },
+          {
+            "name": "Kairui Hu"
+          },
+          {
+            "name": "Weichen Fan"
+          },
+          {
+            "name": "Ziwei Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/vlm-as-policy/RoMA",
+        "githubStars": 38,
+        "id": "2611.41797",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://vlm-as-policy.github.io/RoMA/",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
+        "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+        "upvotes": 15
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1524,6 +1558,43 @@
         "ai_summary": null,
         "authors": [
           {
+            "name": "Yanqing Liu"
+          },
+          {
+            "name": "Letian Zhang"
+          },
+          {
+            "name": "Huaxiu Yao"
+          },
+          {
+            "name": "Zeyu Zheng"
+          },
+          {
+            "name": "Yuyin Zhou"
+          },
+          {
+            "name": "Cihang Xie"
+          }
+        ],
+        "githubRepo": "https://github.com/UCSC-VLAA/OpenEmbed",
+        "githubStars": 58,
+        "id": "2612.02432",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ucsc-vlaa.github.io/OpenEmbed/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.",
+        "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
+        "upvotes": 14
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
             "name": "Chengxing Xie"
           },
           {
@@ -1555,77 +1626,6 @@
         "upvotes": 14
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Siyuan Hu"
-          },
-          {
-            "name": "Haiwen Diao"
-          },
-          {
-            "name": "Kairui Hu"
-          },
-          {
-            "name": "Weichen Fan"
-          },
-          {
-            "name": "Ziwei Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/vlm-as-policy/RoMA",
-        "githubStars": 35,
-        "id": "2611.41797",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://vlm-as-policy.github.io/RoMA/",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Everyday world knowledge, coding, 2D grounding, and mathematics already give vision-language models (VLMs) the capabilities to model 3D physical scenes in code and infer 3D geometry from RGB images. We introduce RoMA, showing that VLMs can turn these native capabilities into both an agentic world model and an end-to-end robot policy. (i) VLM as agentic world model: a VLM coding agent synthesizes 5,000 executable simulation environments, each with an automatically verified success check, enabling RoMA-27B to train with zero external robot data or human demonstrations. (ii) VLM as robot policy: post-training Qwen3.8-27B inside these environments activates closed-loop physical reasoning, combining native 2D grounding, calibrated math over numerical camera and robot inputs, and iterative feedback to plan primitive actions without external perception tools while preserving multimodal and mathematical reasoning on seven benchmarks. (iii) Zero-shot transfer: RoMA-27B transfers directly to unseen simulators, hardware setups, and the real world. Scaling the pool from 100 to 5,000 environments lifts LIBERO-Pro success from 11.07% to 56.07%, with Spatial reaching 70.8% and surpassing policies trained directly with RL on LIBERO. On RoboLab-120, RoMA-27B achieves the highest overall success at 39.3% and a 53.0 Score, outperforming both DROID-trained policies and Isaac Sim RL models. In the real world, it achieves 76.7% success across 30 trials on high-precision tasks including tight-clearance insertion, upright stacking, and multi-stage manipulation. These results show that VLMs can both model physical worlds and act zero-shot via environment scaling, offering a direct path toward universal robot policies.",
-        "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
-        "upvotes": 14
-      },
-      "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Yanqing Liu"
-          },
-          {
-            "name": "Letian Zhang"
-          },
-          {
-            "name": "Huaxiu Yao"
-          },
-          {
-            "name": "Zeyu Zheng"
-          },
-          {
-            "name": "Yuyin Zhou"
-          },
-          {
-            "name": "Cihang Xie"
-          }
-        ],
-        "githubRepo": "https://github.com/UCSC-VLAA/OpenEmbed",
-        "githubStars": 53,
-        "id": "2612.02432",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://ucsc-vlaa.github.io/OpenEmbed/",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.",
-        "title": "OpenEmbed: A Family of Frontier Multimodal Embedding Models with Open Data, Code, and Weights",
-        "upvotes": 13
-      },
-      "publishedAt": "2026-11-30T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1675,6 +1675,61 @@
     },
     {
       "paper": {
+        "ai_summary": "DriveRender conditions a distilled video diffusion renderer on explicit point-cloud geometry to achieve efficient, temporally consistent novel-view synthesis for autonomous driving in only 1–4 denoising steps.",
+        "authors": [
+          {
+            "name": "Jiayi Xu"
+          },
+          {
+            "name": "Zekai Gu"
+          },
+          {
+            "name": "Yingshuang Zou"
+          },
+          {
+            "name": "Jiahao Lu"
+          },
+          {
+            "name": "Ziang Li"
+          },
+          {
+            "name": "Tianyu Liu"
+          },
+          {
+            "name": "Haiping Wang"
+          },
+          {
+            "name": "Wei Wu"
+          },
+          {
+            "name": "Sai-Kit Yeung"
+          },
+          {
+            "name": "Maosheng Ye"
+          },
+          {
+            "name": "Tongyi Cao"
+          },
+          {
+            "name": "Yuan Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/XUjiayi777/DriveRender",
+        "githubStars": 15,
+        "id": "2611.40556",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://xujiayi777.github.io/DriveRender/",
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressive generation can lead to accumulating appearance drift over long sequences. In this paper, we present DriveRender, a geometry-grounded generative rendering framework for efficient and continuous driving NVS. Our core insight is that explicit geometric conditioning from point-cloud projections strictly constrains scene structure, allowing aggressive denoising step reduction without sacrificing fidelity. Built upon a coverage-aware warping strategy and a staged distillation pipeline, our framework preserves long-horizon temporal coherence with minimal inference steps. Extensive experiments on diverse driving datasets demonstrate that DriveRender achieves high-quality, temporally consistent novel-trajectory synthesis in only 1--4 denoising steps, unlocking efficient data generation for autonomous driving simulation.",
+        "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
+        "upvotes": 12
+      },
+      "publishedAt": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retraining or fine-tuning.",
         "authors": [
           {
@@ -1697,7 +1752,7 @@
           }
         ],
         "githubRepo": "https://github.com/Visionary-Laboratory/LoopVGGT",
-        "githubStars": 30,
+        "githubStars": 34,
         "id": "2611.38227",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1865,7 +1920,7 @@
           }
         ],
         "githubRepo": "https://github.com/vicky157/causal-repair",
-        "githubStars": 1,
+        "githubStars": 2,
         "id": "2612.00565",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1893,7 +1948,7 @@
           }
         ],
         "githubRepo": "https://github.com/Enderfga/Agent2Figure",
-        "githubStars": 18,
+        "githubStars": 20,
         "id": "2612.02439",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1948,7 +2003,7 @@
           }
         ],
         "githubRepo": "https://github.com/Garfield-kh/ProxyVerse-15K",
-        "githubStars": 36,
+        "githubStars": 37,
         "id": "2611.36315",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2090,61 +2145,6 @@
     },
     {
       "paper": {
-        "ai_summary": "DriveRender conditions a distilled video diffusion renderer on explicit point-cloud geometry to achieve efficient, temporally consistent novel-view synthesis for autonomous driving in only 1–4 denoising steps.",
-        "authors": [
-          {
-            "name": "Jiayi Xu"
-          },
-          {
-            "name": "Zekai Gu"
-          },
-          {
-            "name": "Yingshuang Zou"
-          },
-          {
-            "name": "Jiahao Lu"
-          },
-          {
-            "name": "Ziang Li"
-          },
-          {
-            "name": "Tianyu Liu"
-          },
-          {
-            "name": "Haiping Wang"
-          },
-          {
-            "name": "Wei Wu"
-          },
-          {
-            "name": "Sai-Kit Yeung"
-          },
-          {
-            "name": "Maosheng Ye"
-          },
-          {
-            "name": "Tongyi Cao"
-          },
-          {
-            "name": "Yuan Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/XUjiayi777/DriveRender",
-        "githubStars": 12,
-        "id": "2611.40556",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://xujiayi777.github.io/DriveRender/",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressive generation can lead to accumulating appearance drift over long sequences. In this paper, we present DriveRender, a geometry-grounded generative rendering framework for efficient and continuous driving NVS. Our core insight is that explicit geometric conditioning from point-cloud projections strictly constrains scene structure, allowing aggressive denoising step reduction without sacrificing fidelity. Built upon a coverage-aware warping strategy and a staged distillation pipeline, our framework preserves long-horizon temporal coherence with minimal inference steps. Extensive experiments on diverse driving datasets demonstrate that DriveRender achieves high-quality, temporally consistent novel-trajectory synthesis in only 1--4 denoising steps, unlocking efficient data generation for autonomous driving simulation.",
-        "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
-        "upvotes": 9
-      },
-      "publishedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A hierarchical system combines a shot planner with reinforcement learning policies for walking and striking, enabling a simulated humanoid robot to play complete pool games by moving between shots and executing precise cue-ball launches.",
         "authors": [
           {
@@ -2161,7 +2161,7 @@
           }
         ],
         "githubRepo": "https://github.com/Alice-in-oven/PoolBot",
-        "githubStars": 6,
+        "githubStars": 7,
         "id": "2612.01696",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2324,7 +2324,7 @@
           }
         ],
         "githubRepo": "https://github.com/venite-xjc/Stable3R",
-        "githubStars": 18,
+        "githubStars": 19,
         "id": "2611.41722",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2392,7 +2392,7 @@
           }
         ],
         "githubRepo": "https://github.com/FudanCVL/SAM1K",
-        "githubStars": 9,
+        "githubStars": 10,
         "id": "2612.01656",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2684,7 +2684,7 @@
           }
         ],
         "githubRepo": "https://github.com/onehumanbeing/esp32-iphone-agent",
-        "githubStars": 5910,
+        "githubStars": 5941,
         "id": "2612.00985",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2826,7 +2826,7 @@
           }
         ],
         "githubRepo": "https://github.com/mandt-lab/RAD",
-        "githubStars": 9,
+        "githubStars": 10,
         "id": "2611.38485",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3141,6 +3141,64 @@
         "ai_summary": null,
         "authors": [
           {
+            "name": "Deguo Xia"
+          },
+          {
+            "name": "Zihan Li"
+          },
+          {
+            "name": "Jiaqi Wang"
+          },
+          {
+            "name": "Dong Xie"
+          },
+          {
+            "name": "Xiyan Liu"
+          },
+          {
+            "name": "Chen Zhu"
+          },
+          {
+            "name": "Liwei Qian"
+          },
+          {
+            "name": "Xin Pei"
+          },
+          {
+            "name": "Shuanglong Li"
+          },
+          {
+            "name": "Hanmeng Liu"
+          },
+          {
+            "name": "Jizhou Huang"
+          },
+          {
+            "name": "Mengmeng Yang"
+          },
+          {
+            "name": "Diange Yang"
+          }
+        ],
+        "githubRepo": "https://github.com/eadst/IAAI-2027-RoadState-VLM",
+        "githubStars": 2,
+        "id": "2611.10746",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/eadst/IAAI-2027-RoadState-VLM",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions, ambiguous lane markings, temporary obstacles, and viewpoint changes, while downstream workflows require temporally consistent, physically valid, and auditable outputs rather than free-form descriptions. We present RoadState, a production-deployed vision-language system that transforms sequential road-scene observations into structured lane-level semantics for Baidu Maps' map-updating pipeline. Its core model, RoadState-VLM, formulates road-scene understanding as autoregressive state estimation, predicting the current structured road state from the previous observation, previous symbolic state, and current observation. To improve semantic consistency and reasoning fidelity across interdependent road-state dimensions, we introduce Geometric Chain-of-Thought (Geo-CoT), which encodes a directed acyclic graph of semantic dependencies as a domain prior. On a real-world dataset, RoadState-VLM achieves 94.33% mean accuracy across six road-state dimensions, outperforming the strongest fine-tuned VLM baseline, with ablations confirming the complementary gains of Geo-CoT and temporal transition context. In production, a cascaded routing pipeline directs routine cases to lightweight models and reserves complex cases for RoadState-VLM. Deployed since March 2025, RoadState supports lane-level map updating across 360+ cities, reduces overall production costs by 30%, and maintains robust performance under stress testing with human-in-the-loop auditing.",
+        "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
             "name": "Junpeng Jing"
           },
           {
@@ -3160,7 +3218,7 @@
           }
         ],
         "githubRepo": "https://github.com/TomTomTommi/SGT",
-        "githubStars": 16,
+        "githubStars": 18,
         "id": "2612.01501",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3296,6 +3354,37 @@
     },
     {
       "paper": {
+        "ai_summary": "GroupRefBench and GroupRef100K support decoupled evaluation and training of multi-person reference-to-video models, and GroupRef improves identity preservation and person-specific action following through shared learnable anchors.",
+        "authors": [
+          {
+            "name": "Xuan Wang"
+          },
+          {
+            "name": "Song Wang"
+          },
+          {
+            "name": "Bing Deng"
+          },
+          {
+            "name": "Yiru Zhao"
+          }
+        ],
+        "githubRepo": "https://github.com/GroupRef/GroupRef",
+        "githubStars": 2,
+        "id": "2611.41197",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://groupref.github.io/",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Multi-person reference-to-video generation requires preserving individual identities while assigning actions to the corresponding people. Existing benchmarks often provide limited coverage of larger groups and allow textual appearance descriptions, making it difficult to distinguish whether models derive identity cues from text or visual references. To address these gaps, we introduce GroupRefBench, a benchmark featuring 3--10 distinct people per sample with appearance-free indexed instructions and an identity-grounded protocol for decoupled evaluation. Benchmarking 20 models on GroupRefBench reveals clear scaling bottlenecks in identity preservation and person-specific action following. To support model training, we also construct GroupRef100K, a large-scale dataset pairing diverse reference images with appearance-free indexed action instructions. Based on GroupRef100K, we train GroupRef with shared learnable anchors between image-index text tokens and corresponding reference-image tokens. Experiments on GroupRefBench and OpenS2V-Eval show that GroupRef achieves promising results in identity preservation and overall score, demonstrating the potential of GroupRef100K for training multi-person reference-to-video models.",
+        "title": "GroupRef: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "WRAP turns ordinary videos into an addressable, executable 3D scene state with grounded object variables, enabling multimodal large language models to perform more reliable spatial reasoning and scene editing.",
         "authors": [
           {
@@ -3404,64 +3493,6 @@
         "upvotes": 1
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Deguo Xia"
-          },
-          {
-            "name": "Zihan Li"
-          },
-          {
-            "name": "Jiaqi Wang"
-          },
-          {
-            "name": "Dong Xie"
-          },
-          {
-            "name": "Xiyan Liu"
-          },
-          {
-            "name": "Chen Zhu"
-          },
-          {
-            "name": "Liwei Qian"
-          },
-          {
-            "name": "Xin Pei"
-          },
-          {
-            "name": "Shuanglong Li"
-          },
-          {
-            "name": "Hanmeng Liu"
-          },
-          {
-            "name": "Jizhou Huang"
-          },
-          {
-            "name": "Mengmeng Yang"
-          },
-          {
-            "name": "Diange Yang"
-          }
-        ],
-        "githubRepo": "https://github.com/eadst/IAAI-2027-RoadState-VLM",
-        "githubStars": 2,
-        "id": "2611.10746",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://github.com/eadst/IAAI-2027-RoadState-VLM",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Lane-level maps provide foundational structured road information for navigation, intelligent driving, and intelligent transportation systems. Understanding road-scene semantics from structural and contextual cues is essential for reliable lane-level map updating, yet remains challenging in production due to occlusions, ambiguous lane markings, temporary obstacles, and viewpoint changes, while downstream workflows require temporally consistent, physically valid, and auditable outputs rather than free-form descriptions. We present RoadState, a production-deployed vision-language system that transforms sequential road-scene observations into structured lane-level semantics for Baidu Maps' map-updating pipeline. Its core model, RoadState-VLM, formulates road-scene understanding as autoregressive state estimation, predicting the current structured road state from the previous observation, previous symbolic state, and current observation. To improve semantic consistency and reasoning fidelity across interdependent road-state dimensions, we introduce Geometric Chain-of-Thought (Geo-CoT), which encodes a directed acyclic graph of semantic dependencies as a domain prior. On a real-world dataset, RoadState-VLM achieves 94.33% mean accuracy across six road-state dimensions, outperforming the strongest fine-tuned VLM baseline, with ablations confirming the complementary gains of Geo-CoT and temporal transition context. In production, a cascaded routing pipeline directs routine cases to lightweight models and reserves complex cases for RoadState-VLM. Deployed since March 2025, RoadState supports lane-level map updating across 360+ cities, reduces overall production costs by 30%, and maintains robust performance under stress testing with human-in-the-loop auditing.",
-        "title": "RoadState: A Domain-Prior-Enhanced Vision-Language System for Industrial-Grade Lane-Level Map Updating",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-11-23T19:00:00.000Z"
     },
     {
       "paper": {
@@ -3623,37 +3654,6 @@
     },
     {
       "paper": {
-        "ai_summary": "GroupRefBench and GroupRef100K support decoupled evaluation and training of multi-person reference-to-video models, and GroupRef improves identity preservation and person-specific action following through shared learnable anchors.",
-        "authors": [
-          {
-            "name": "Xuan Wang"
-          },
-          {
-            "name": "Song Wang"
-          },
-          {
-            "name": "Bing Deng"
-          },
-          {
-            "name": "Yiru Zhao"
-          }
-        ],
-        "githubRepo": "https://github.com/GroupRef/GroupRef",
-        "githubStars": 2,
-        "id": "2611.41197",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://groupref.github.io/",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Multi-person reference-to-video generation requires preserving individual identities while assigning actions to the corresponding people. Existing benchmarks often provide limited coverage of larger groups and allow textual appearance descriptions, making it difficult to distinguish whether models derive identity cues from text or visual references. To address these gaps, we introduce GroupRefBench, a benchmark featuring 3--10 distinct people per sample with appearance-free indexed instructions and an identity-grounded protocol for decoupled evaluation. Benchmarking 20 models on GroupRefBench reveals clear scaling bottlenecks in identity preservation and person-specific action following. To support model training, we also construct GroupRef100K, a large-scale dataset pairing diverse reference images with appearance-free indexed action instructions. Based on GroupRef100K, we train GroupRef with shared learnable anchors between image-index text tokens and corresponding reference-image tokens. Experiments on GroupRefBench and OpenS2V-Eval show that GroupRef achieves promising results in identity preservation and overall score, demonstrating the potential of GroupRef100K for training multi-person reference-to-video models.",
-        "title": "GroupRef: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -3692,7 +3692,7 @@
           }
         ],
         "githubRepo": "https://github.com/ghadinehme/RoboBuilder",
-        "githubStars": 7,
+        "githubStars": 10,
         "id": "2611.23855",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3706,6 +3706,6 @@
       "publishedAt": "2026-11-17T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-06T13:11:35.064885+00:00",
+  "fetched_at": "2026-12-07T14:59:42.477736+00:00",
   "limit": 100
 }
