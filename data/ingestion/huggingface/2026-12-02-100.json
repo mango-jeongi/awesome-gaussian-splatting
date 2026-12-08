@@ -4,55 +4,6 @@
   "entries": [
     {
       "paper": {
-        "ai_summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
-        "authors": [
-          {
-            "name": "Zezi Zeng"
-          },
-          {
-            "name": "Yuke Zhao"
-          },
-          {
-            "name": "Muzhao Tian"
-          },
-          {
-            "name": "Yifan Yang"
-          },
-          {
-            "name": "Qi Dai"
-          },
-          {
-            "name": "Bei Liu"
-          },
-          {
-            "name": "Kai Qiu"
-          },
-          {
-            "name": "Bohan Zhuang"
-          },
-          {
-            "name": "Jihua Zhu"
-          },
-          {
-            "name": "Chong Luo"
-          }
-        ],
-        "githubRepo": "https://github.com/microsoft/FreeHand",
-        "githubStars": 3990,
-        "id": "2612.02442",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://microsoft.github.io/FreeHand/",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
-        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
-        "upvotes": 190
-      },
-      "publishedAt": "2026-11-30T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -183,7 +134,7 @@
           }
         ],
         "githubRepo": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
-        "githubStars": 149,
+        "githubStars": 159,
         "id": "2612.02428",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -192,98 +143,28 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through detailed prompts, reference images and clips, or spatial proxies from artists, programs, game engines, and simulators -- leaving the video model to preserve what is specified and fill in the remaining visual detail. We call video models used this way generative renderers, and argue that video generation is shifting from open-ended content invention toward faithful conditional rendering. We organize external inputs along a specification ladder: text prompts (tier 0), subject references (tier 1), combinations of images, clips, audio, and timed text (tier 2), and externally constructed structure (tier 3), supplied as a fixed clip before generation (3a) or streamed from an evolving state (3b). Synthesizing over 340 works and comparing 72 representative systems across tiers 1-3, we examine why this shift is happening now (physics, memory, iteration cost), why completing coarse proxies generatively remains attractive where rasterization requires finished 3D assets, and what separates 2026 systems from 2023 pipelines: persistent programmatic state, native clay references in commercial models, and real-time streaming. We then review interfaces, proxy interpretation, training, streaming, adherence evaluation, and the conditions under which this separation would fold back toward end-to-end generation.",
         "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
-        "upvotes": 124
+        "upvotes": 125
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
     {
       "paper": {
-        "ai_summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
+        "ai_summary": "A general-purpose agent harness that gives models a shell, memory, and a meter while minimizing preset decisions outperforms first-party and other harnesses across domains and frontier models, especially as models grow stronger.",
         "authors": [
-          {
-            "name": "Zisu Huang"
-          },
-          {
-            "name": "Zicong Zhang"
-          },
-          {
-            "name": "Jingwen Xu"
-          },
-          {
-            "name": "Rui Wang"
-          },
-          {
-            "name": "Yifan Yang"
-          },
-          {
-            "name": "Muzhao Tian"
-          },
-          {
-            "name": "Xuemei Gao"
-          },
-          {
-            "name": "Qi Dai"
-          },
-          {
-            "name": "Bei Liu"
-          },
-          {
-            "name": "Kai Qiu"
-          },
-          {
-            "name": "Dongdong Chen"
-          },
-          {
-            "name": "Xiaoqing Zheng"
-          },
-          {
-            "name": "Chong Luo"
-          }
-        ],
-        "githubRepo": "https://github.com/microsoft/EnvOpt",
-        "githubStars": 23,
-        "id": "2611.41901",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://microsoft.github.io/EnvOpt/",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce , a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on τ^2-Bench, BFCL-v4, and AppWorld show that  yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
-        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
-        "upvotes": 100
-      },
-      "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
-        "authors": [
-          {
-            "name": "Muzhao Tian"
-          },
-          {
-            "name": "Anzhe Cheng"
-          },
           {
             "name": "Zezi Zeng"
           },
           {
+            "name": "Yuke Zhao"
+          },
+          {
+            "name": "Muzhao Tian"
+          },
+          {
             "name": "Yifan Yang"
           },
           {
-            "name": "Yan Li"
-          },
-          {
-            "name": "Xin Gao"
-          },
-          {
-            "name": "Zisu Huang"
-          },
-          {
-            "name": "Jingwen Xu"
-          },
-          {
-            "name": "Mingxi Cheng"
+            "name": "Qi Dai"
           },
           {
             "name": "Bei Liu"
@@ -292,32 +173,26 @@
             "name": "Kai Qiu"
           },
           {
-            "name": "Qi Dai"
+            "name": "Bohan Zhuang"
           },
           {
-            "name": "Dong Chen"
-          },
-          {
-            "name": "Yue Dong"
-          },
-          {
-            "name": "Xiaoqing Zheng"
+            "name": "Jihua Zhu"
           },
           {
             "name": "Chong Luo"
           }
         ],
-        "githubRepo": "https://github.com/microsoft/EvalOpt",
-        "githubStars": 41,
-        "id": "2612.02431",
+        "githubRepo": "https://github.com/microsoft/FreeHand",
+        "githubStars": 6617,
+        "id": "2612.02442",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://microsoft.github.io/EvalOpt/",
+        "projectPage": "https://microsoft.github.io/FreeHand/",
         "publishedAt": "2026-12-01T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution. It maintains a promising improvement direction across revisions until diagnostics support moving on or a rejection or resource limit is reached, while unsuccessful candidates guide further revisions without replacing the best evaluator retained on validation data. Across 19 domains, EvalOpt achieves 69.6% held-out decisive-pair accuracy, outperforming the initial Seed evaluator and GEPA, the strongest baseline, by 8.0 and 5.5 percentage points under matched feedback and search budgets. On four analysis domains, it exceeds fixed-patience continuation by 3.9 points, while preference mining improves over random sampling by 1.8 points in existing-label replay at the same feedback budget. Independent blinded judgments favor EvalOpt-guided over Seed-guided outputs at tie-aware preference rates of 60.8% for critique-guided refinement and 59.1% for reward-guided training.",
-        "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
-        "upvotes": 72
+        "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage. We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter -- and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17-62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again. As models grow stronger, the best harness is the one that decides the least. Code: https://github.com/microsoft/FreeHand",
+        "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+        "upvotes": 108
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -378,7 +253,7 @@
           }
         ],
         "githubRepo": "https://github.com/InternLM/Sage-Interaction",
-        "githubStars": 117,
+        "githubStars": 121,
         "id": "2612.02084",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -390,61 +265,6 @@
         "upvotes": 61
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.",
-        "authors": [
-          {
-            "name": "Cheng Chen"
-          },
-          {
-            "name": "Yi Tan"
-          },
-          {
-            "name": "Tianrun Chen"
-          },
-          {
-            "name": "Qi Guo"
-          },
-          {
-            "name": "Xinyao Liao"
-          },
-          {
-            "name": "Deyi Ji"
-          },
-          {
-            "name": "Qi Zhu"
-          },
-          {
-            "name": "Lanyun Zhu"
-          },
-          {
-            "name": "Keyu Wen"
-          },
-          {
-            "name": "Zhenshan Tan"
-          },
-          {
-            "name": "Guosheng Lin"
-          },
-          {
-            "name": "Fayao Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/Steller-Chen/VideoRSI-code",
-        "githubStars": 326,
-        "id": "2611.38151",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://steller-chen.github.io/VideoRSI/",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it verifiable for self-improvement, we ask what to verify and how. We observe that the generator treats the proxy as a hard 4D constraint and the prompt as a soft appearance prior: program-level 4D errors pass irreversibly into the video, yet stay invisible to VLM judges on 2D frames. We therefore verify at the program level: VideoRSI executes each program and maintains a unified 4D state of objects and camera, on which all spatiotemporal constraints are checked. As a non-compensatory filter, the verifier drives self-improvement at two levels: rejection-sampling fine-tuning on verified self-generated trajectories updates the weights, and verifier-gated harness evolution refines the workflow. The resulting Qwen3.8-27B director yields much better videos with equally rich scenes, approaching frontier closed-source models (GPT-6.1). Project page: https://steller-chen.github.io/VideoRSI/",
-        "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
-        "upvotes": 58
-      },
-      "publishedAt": "2026-11-26T19:00:00.000Z"
     },
     {
       "paper": {
@@ -554,7 +374,7 @@
           }
         ],
         "githubRepo": "https://github.com/uni-medical/Sage-Med-Harness",
-        "githubStars": 53,
+        "githubStars": 65,
         "id": "2612.02356",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -564,6 +384,131 @@
         "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components, combining open-source domain resources with runtime controls extracted from published studies. It audits each component for runnability and safety, and links dependencies, compatibility, and alternatives in a relation graph. For each task, the composer queries this graph to assemble a candidate agent, and an independent evaluator reviews trial runs to guide revisions before verified configurations return to the ecosystem for reuse. We applied Sage-Med-Harness in five case studies spanning cancer target prioritization, clinical trial analysis, viral genomics, clinical diagnosis, and digital pathology. Notably, assembled agents surpassed the per-rank best of 74 nucleotide foundation models across all five viral taxonomic ranks on ViroBench (85.8% versus 76.0% Macro-F1), and reproduced AI-based PD-L1 whole-slide scoring with 0.930 intraclass correlation against pathologist scores. More broadly, Sage-Med-Harness turns community-wide biomedical advances and verified workflows into an open, continually evolving foundation for generalist medical AI.",
         "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
         "upvotes": 55
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A framework organizes environment evolution around traceable training targets to enable data-centric recursive self-improvement for tool-using agents, improving target model performance on several benchmarks.",
+        "authors": [
+          {
+            "name": "Zisu Huang"
+          },
+          {
+            "name": "Zicong Zhang"
+          },
+          {
+            "name": "Jingwen Xu"
+          },
+          {
+            "name": "Rui Wang"
+          },
+          {
+            "name": "Yifan Yang"
+          },
+          {
+            "name": "Muzhao Tian"
+          },
+          {
+            "name": "Xuemei Gao"
+          },
+          {
+            "name": "Qi Dai"
+          },
+          {
+            "name": "Bei Liu"
+          },
+          {
+            "name": "Kai Qiu"
+          },
+          {
+            "name": "Dongdong Chen"
+          },
+          {
+            "name": "Xiaoqing Zheng"
+          },
+          {
+            "name": "Chong Luo"
+          }
+        ],
+        "githubRepo": "https://github.com/microsoft/EnvOpt",
+        "githubStars": 30,
+        "id": "2611.41901",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://microsoft.github.io/EnvOpt/",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Data-centric recursive self-improvement (RSI) seeks to improve a model by repeatedly turning its evolving behavior into new training data. For tool-using agents, sustaining this process is more difficult because the data are executable environments: each round must preserve a coherent and tight connection from observed behavior to training intent, executable realization, and realized learning outcomes. Our analysis finds that even a capable agent frequently loses this connection, showing an incomplete understanding of model behavior, unfaithful implementation of intended environments, and ineffective use of feedback across iterations. To address these challenges, we introduce , a framework that organizes environment evolution around traceable training targets. It combines a traceable behavioral map to expose recurring patterns, iterative environment construction to faithfully realize training targets as executable environments, and target-conditioned context refinement to facilitate accumulated feedback utilization. This turns environment generation from a sequence of isolated attempts into a closed-loop data improvement process that adapts as the target model changes. Extensive experiments on τ^2-Bench, BFCL-v4, and AppWorld show that  yields substantial improvements in the target model's performance, while the vanilla agent baseline shows no consistent improvement trend.",
+        "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+        "upvotes": 48
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "EvalOpt evolves task evaluators from human feedback with fixed base-model weights, using disagreement-based preference mining and depth-first search to better align evaluations with human preferences on open-ended outputs.",
+        "authors": [
+          {
+            "name": "Muzhao Tian"
+          },
+          {
+            "name": "Anzhe Cheng"
+          },
+          {
+            "name": "Zezi Zeng"
+          },
+          {
+            "name": "Yifan Yang"
+          },
+          {
+            "name": "Yan Li"
+          },
+          {
+            "name": "Xin Gao"
+          },
+          {
+            "name": "Zisu Huang"
+          },
+          {
+            "name": "Jingwen Xu"
+          },
+          {
+            "name": "Mingxi Cheng"
+          },
+          {
+            "name": "Bei Liu"
+          },
+          {
+            "name": "Kai Qiu"
+          },
+          {
+            "name": "Qi Dai"
+          },
+          {
+            "name": "Dong Chen"
+          },
+          {
+            "name": "Yue Dong"
+          },
+          {
+            "name": "Xiaoqing Zheng"
+          },
+          {
+            "name": "Chong Luo"
+          }
+        ],
+        "githubRepo": "https://github.com/microsoft/EvalOpt",
+        "githubStars": 54,
+        "id": "2612.02431",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://microsoft.github.io/EvalOpt/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-model weights fixed. EvalOpt combines disagreement-based preference mining with depth-first evaluator evolution. It maintains a promising improvement direction across revisions until diagnostics support moving on or a rejection or resource limit is reached, while unsuccessful candidates guide further revisions without replacing the best evaluator retained on validation data. Across 19 domains, EvalOpt achieves 69.6% held-out decisive-pair accuracy, outperforming the initial Seed evaluator and GEPA, the strongest baseline, by 8.0 and 5.5 percentage points under matched feedback and search budgets. On four analysis domains, it exceeds fixed-patience continuation by 3.9 points, while preference mining improves over random sampling by 1.8 points in existing-label replay at the same feedback budget. Independent blinded judgments favor EvalOpt-guided over Seed-guided outputs at tie-aware preference rates of 60.8% for critique-guided refinement and 59.1% for reward-guided training.",
+        "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+        "upvotes": 41
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -655,7 +600,7 @@
           }
         ],
         "githubRepo": "https://github.com/SHAILAB-IPEC/EZCAM",
-        "githubStars": 84,
+        "githubStars": 99,
         "id": "2611.40699",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -784,6 +729,61 @@
     },
     {
       "paper": {
+        "ai_summary": "Verifying generated 3D scene programs through a unified 4D state enables reliable self-improvement of an LLM director for realistic code-to-video generation.",
+        "authors": [
+          {
+            "name": "Cheng Chen"
+          },
+          {
+            "name": "Yi Tan"
+          },
+          {
+            "name": "Tianrun Chen"
+          },
+          {
+            "name": "Qi Guo"
+          },
+          {
+            "name": "Xinyao Liao"
+          },
+          {
+            "name": "Deyi Ji"
+          },
+          {
+            "name": "Qi Zhu"
+          },
+          {
+            "name": "Lanyun Zhu"
+          },
+          {
+            "name": "Keyu Wen"
+          },
+          {
+            "name": "Zhenshan Tan"
+          },
+          {
+            "name": "Guosheng Lin"
+          },
+          {
+            "name": "Fayao Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/Steller-Chen/VideoRSI-code",
+        "githubStars": 333,
+        "id": "2611.38151",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://steller-chen.github.io/VideoRSI/",
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex visual task is hard to verify. To make it verifiable for self-improvement, we ask what to verify and how. We observe that the generator treats the proxy as a hard 4D constraint and the prompt as a soft appearance prior: program-level 4D errors pass irreversibly into the video, yet stay invisible to VLM judges on 2D frames. We therefore verify at the program level: VideoRSI executes each program and maintains a unified 4D state of objects and camera, on which all spatiotemporal constraints are checked. As a non-compensatory filter, the verifier drives self-improvement at two levels: rejection-sampling fine-tuning on verified self-generated trajectories updates the weights, and verifier-gated harness evolution refines the workflow. The resulting Qwen3.8-27B director yields much better videos with equally rich scenes, approaching frontier closed-source models (GPT-6.1). Project page: https://steller-chen.github.io/VideoRSI/",
+        "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+        "upvotes": 28
+      },
+      "publishedAt": "2026-11-26T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "DominoPlanner composes code tools into executable plans and routes verified controls into frozen video generators, using supervised finetuning and reinforcement learning to improve physically grounded video generation and causal consistency.",
         "authors": [
           {
@@ -821,7 +821,7 @@
           }
         ],
         "githubRepo": "https://github.com/inFaaa/DominoPlanner",
-        "githubStars": 19,
+        "githubStars": 20,
         "id": "2612.02403",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -879,7 +879,7 @@
           }
         ],
         "githubRepo": "https://github.com/GasolSun36/OPSE",
-        "githubStars": 9,
+        "githubStars": 10,
         "id": "2612.00577",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -987,7 +987,7 @@
           }
         ],
         "githubRepo": "https://github.com/jiayi-wu-umd/DuoEdit",
-        "githubStars": 10,
+        "githubStars": 11,
         "id": "2611.35509",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1002,73 +1002,46 @@
     },
     {
       "paper": {
-        "ai_summary": null,
+        "ai_summary": "A meta-evaluation shows existing user simulator metrics miss many induced failures, while a new suite combining utility with population- and trace-level fidelity detects all perturbations across real multi-turn sessions.",
         "authors": [
           {
-            "name": "Hanzuo Liu"
+            "name": "Hengguang Zhou"
           },
           {
-            "name": "Kaicheng Yang"
+            "name": "I-Hung Hsu"
           },
           {
-            "name": "Junfeng Tian"
+            "name": "Li Chen"
           },
           {
-            "name": "Defeng Zhou"
+            "name": "Priyanshi Shrivastava"
           },
           {
-            "name": "Zhihan Shan"
+            "name": "Anastasios Angelopoulos"
           },
           {
-            "name": "Xianglong Yan"
+            "name": "Wei-Lin Chiang"
           },
           {
-            "name": "Yibai Chen"
+            "name": "Ion Stoica"
           },
           {
-            "name": "Xin Yan"
-          },
-          {
-            "name": "Wenyi Li"
-          },
-          {
-            "name": "Chunyu Liu"
-          },
-          {
-            "name": "Yizhe Chi"
-          },
-          {
-            "name": "Yong Yan"
-          },
-          {
-            "name": "Youjie Zheng"
-          },
-          {
-            "name": "Zheng Jiang"
-          },
-          {
-            "name": "Calvin Xiao"
-          },
-          {
-            "name": "Kaisen Yang"
-          },
-          {
-            "name": "Huan-ang Gao"
+            "name": "Cho-Jui Hsieh"
           }
         ],
-        "githubRepo": "https://github.com/Einsia/InsightPro",
-        "githubStars": 109,
-        "id": "2611.40962",
+        "githubRepo": "https://github.com/HengguangZhou/on-evaluating-user-simulators",
+        "githubStars": 0,
+        "id": "2611.24892",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://lab.einsia.ai/insightpro",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "projectPage": "https://hengguangzhou.github.io/on-evaluating-user-simulators/",
+        "publishedAt": "2026-11-18T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context. We introduce InsightPro, a literature database that synthesizes AI research into compact insights and problems linked to supporting papers, enabling agents to access a field's accumulated research knowledge before ideation. We use this resource to guide agents in selecting problems, connecting insights, developing mechanisms, and checking contributions against prior work. Across 38 research domains and five generation models, single-agent and multi-agent prompting workflows based on this database lead adapted research ideation baselines in contribution, importance, novelty, and literature novelty under two independent LLM judges, and are in the first tier in soundness and proposal quality. These results support a human-inspired approach to automated research ideation: organizing accumulated knowledge into an inspectable external structure and using it to guide problem selection and mechanism design.",
-        "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
-        "upvotes": 22
+        "summary": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce failures such as altered goals, omitted constraints, premature stopping, and acceptance of broken work, then test whether the metrics penalize these failures. Evaluation methods from three prior studies detect only 5-6 of the 10 perturbations; their combined scores even favor populations instructed to accept broken work over unmodified controls. Motivated by these gaps, we propose a new evaluation suite that combines utility of user simulators for evaluating agents and two measures of fidelity to real users: population-level fidelity assesses collective interaction patterns, while trace-level fidelity assesses the preservation of individual users' goals, constraints, and persona. Under the same detection criterion, our evaluation suite detects all 10 perturbations. Evaluating six user simulators on 351 real multi-turn sessions in which 348 distinct users across 23 languages and agents work together to create and refine artifacts such as full-stack web apps, games, design assets, and automated workflows, we find that population-level measures can miss when a simulated user pursues the wrong goal, ignores a constraint, or behaves out of character, highlighting the need to assess fidelity at comprehensive granularities.",
+        "title": "On Evaluating User Simulators for Interactive Agents",
+        "upvotes": 20
       },
-      "publishedAt": "2026-11-29T19:00:00.000Z"
+      "publishedAt": "2026-11-17T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1130,46 +1103,58 @@
     },
     {
       "paper": {
-        "ai_summary": "A meta-evaluation shows existing user simulator metrics miss many induced failures, while a new suite combining utility with population- and trace-level fidelity detects all perturbations across real multi-turn sessions.",
+        "ai_summary": "DriveRender conditions a distilled video diffusion renderer on explicit point-cloud geometry to achieve efficient, temporally consistent novel-view synthesis for autonomous driving in only 1–4 denoising steps.",
         "authors": [
           {
-            "name": "Hengguang Zhou"
+            "name": "Jiayi Xu"
           },
           {
-            "name": "I-Hung Hsu"
+            "name": "Zekai Gu"
           },
           {
-            "name": "Li Chen"
+            "name": "Yingshuang Zou"
           },
           {
-            "name": "Priyanshi Shrivastava"
+            "name": "Jiahao Lu"
           },
           {
-            "name": "Anastasios Angelopoulos"
+            "name": "Ziang Li"
           },
           {
-            "name": "Wei-Lin Chiang"
+            "name": "Tianyu Liu"
           },
           {
-            "name": "Ion Stoica"
+            "name": "Haiping Wang"
           },
           {
-            "name": "Cho-Jui Hsieh"
+            "name": "Wei Wu"
+          },
+          {
+            "name": "Sai-Kit Yeung"
+          },
+          {
+            "name": "Maosheng Ye"
+          },
+          {
+            "name": "Tongyi Cao"
+          },
+          {
+            "name": "Yuan Liu"
           }
         ],
-        "githubRepo": "https://github.com/HengguangZhou/on-evaluating-user-simulators",
-        "githubStars": 0,
-        "id": "2611.24892",
+        "githubRepo": "https://github.com/XUjiayi777/DriveRender",
+        "githubStars": 35,
+        "id": "2611.40556",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://hengguangzhou.github.io/on-evaluating-user-simulators/",
-        "publishedAt": "2026-11-18T00:00:00.000Z",
+        "projectPage": "https://xujiayi777.github.io/DriveRender/",
+        "publishedAt": "2026-12-02T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "User simulators offer a scalable way to evaluate interactive agents, but how to assess their quality remains underexplored. In particular, it is unclear whether existing user simulator evaluation frameworks reliably detect meaningful failures in simulated user behavior. This uncertainty makes it difficult to interpret simulator evaluation. To understand what a high benchmark score tells us about simulator quality, we (meta-)evaluate the metrics themselves. To instantiate this meta-evaluation, we deliberately perturb simulated replays to induce failures such as altered goals, omitted constraints, premature stopping, and acceptance of broken work, then test whether the metrics penalize these failures. Evaluation methods from three prior studies detect only 5-6 of the 10 perturbations; their combined scores even favor populations instructed to accept broken work over unmodified controls. Motivated by these gaps, we propose a new evaluation suite that combines utility of user simulators for evaluating agents and two measures of fidelity to real users: population-level fidelity assesses collective interaction patterns, while trace-level fidelity assesses the preservation of individual users' goals, constraints, and persona. Under the same detection criterion, our evaluation suite detects all 10 perturbations. Evaluating six user simulators on 351 real multi-turn sessions in which 348 distinct users across 23 languages and agents work together to create and refine artifacts such as full-stack web apps, games, design assets, and automated workflows, we find that population-level measures can miss when a simulated user pursues the wrong goal, ignores a constraint, or behaves out of character, highlighting the need to assess fidelity at comprehensive granularities.",
-        "title": "On Evaluating User Simulators for Interactive Agents",
+        "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressive generation can lead to accumulating appearance drift over long sequences. In this paper, we present DriveRender, a geometry-grounded generative rendering framework for efficient and continuous driving NVS. Our core insight is that explicit geometric conditioning from point-cloud projections strictly constrains scene structure, allowing aggressive denoising step reduction without sacrificing fidelity. Built upon a coverage-aware warping strategy and a staged distillation pipeline, our framework preserves long-horizon temporal coherence with minimal inference steps. Extensive experiments on diverse driving datasets demonstrate that DriveRender achieves high-quality, temporally consistent novel-trajectory synthesis in only 1--4 denoising steps, unlocking efficient data generation for autonomous driving simulation.",
+        "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
         "upvotes": 19
       },
-      "publishedAt": "2026-11-17T19:00:00.000Z"
+      "publishedAt": "2026-12-01T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1232,7 +1217,7 @@
           }
         ],
         "githubRepo": "https://github.com/xingsixue123/Group-Evolution",
-        "githubStars": 7,
+        "githubStars": 8,
         "id": "2612.00750",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1339,6 +1324,76 @@
     },
     {
       "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Hanzuo Liu"
+          },
+          {
+            "name": "Kaicheng Yang"
+          },
+          {
+            "name": "Junfeng Tian"
+          },
+          {
+            "name": "Defeng Zhou"
+          },
+          {
+            "name": "Zhihan Shan"
+          },
+          {
+            "name": "Xianglong Yan"
+          },
+          {
+            "name": "Yibai Chen"
+          },
+          {
+            "name": "Xin Yan"
+          },
+          {
+            "name": "Wenyi Li"
+          },
+          {
+            "name": "Chunyu Liu"
+          },
+          {
+            "name": "Yizhe Chi"
+          },
+          {
+            "name": "Yong Yan"
+          },
+          {
+            "name": "Youjie Zheng"
+          },
+          {
+            "name": "Zheng Jiang"
+          },
+          {
+            "name": "Calvin Xiao"
+          },
+          {
+            "name": "Kaisen Yang"
+          },
+          {
+            "name": "Huan-ang Gao"
+          }
+        ],
+        "githubRepo": "https://github.com/Einsia/InsightPro",
+        "githubStars": 111,
+        "id": "2611.40962",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://lab.einsia.ai/insightpro",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Research ideation is a pivotal first step toward autonomous scientific discovery. Human researchers often identify important problems in accumulated literature knowledge and connect insights within or across fields to propose new explanations or mechanisms for solving problems. Inspired by this process, we combine reusable external knowledge organization with reasoning in an agent's limited working context. We introduce InsightPro, a literature database that synthesizes AI research into compact insights and problems linked to supporting papers, enabling agents to access a field's accumulated research knowledge before ideation. We use this resource to guide agents in selecting problems, connecting insights, developing mechanisms, and checking contributions against prior work. Across 38 research domains and five generation models, single-agent and multi-agent prompting workflows based on this database lead adapted research ideation baselines in contribution, importance, novelty, and literature novelty under two independent LLM judges, and are in the first tier in soundness and proposal quality. These results support a human-inspired approach to automated research ideation: organizing accumulated knowledge into an inspectable external structure and using it to guide problem selection and mechanism design.",
+        "title": "InsightPro: Condensed Domain Knowledge as a First Step toward Autonomous Research",
+        "upvotes": 17
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "A controlled benchmark of seven cue conflicts shows that prompting can steer some biases in vision-language models but fails on others, while learnable steering tokens injected into a frozen vision encoder improve steering of foreground-background and spatial-frequency biases.",
         "authors": [
           {
@@ -1370,58 +1425,6 @@
         "upvotes": 16
       },
       "publishedAt": "2026-11-28T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Self-Context is a graph-based framework that enables an LLM to manage its own context through editable working graphs and fold/unfold history summaries, improving long-horizon agent performance and interaction efficiency.",
-        "authors": [
-          {
-            "name": "Ziheng Wang"
-          },
-          {
-            "name": "Chengyi Yang"
-          },
-          {
-            "name": "Renxu Bao"
-          },
-          {
-            "name": "Zhishang Xiang"
-          },
-          {
-            "name": "Chengsong Huang"
-          },
-          {
-            "name": "Wenhao Li"
-          },
-          {
-            "name": "Junnan Zhu"
-          },
-          {
-            "name": "Delai Qiu"
-          },
-          {
-            "name": "Yining Wang"
-          },
-          {
-            "name": "Shengping Liu"
-          },
-          {
-            "name": "Jinsong Su"
-          }
-        ],
-        "githubRepo": "https://github.com/XMUDeepLIT/Self-Context",
-        "githubStars": 15,
-        "id": "2612.01681",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://self-context.github.io/",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for later decisions and struggle with accumulating context noise and irreversible context compaction. To address these challenges, we propose Self-Context, a graph-based plug-and-play framework between the LLM and its native harness. It allows the LLM to take over context management through two components: graph management for structured exploration and history management for preserving critical interaction details. Graph management records exploration attempts and their findings in an editable working graph. History management uses fold and unfold to replace interaction history with summary notes and restore the original history when needed. Extensive experiments on three agent tasks show that Self-Context improves both task performance and interaction efficiency by keeping critical findings available for later decisions and maintaining exploration coherence.",
-        "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
-        "upvotes": 16
-      },
-      "publishedAt": "2026-11-30T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1478,7 +1481,7 @@
           }
         ],
         "githubRepo": "https://github.com/vlm-as-policy/RoMA",
-        "githubStars": 38,
+        "githubStars": 53,
         "id": "2611.41797",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1540,7 +1543,7 @@
           }
         ],
         "githubRepo": "https://github.com/TilemahosAravanis/MySAM",
-        "githubStars": 13,
+        "githubStars": 14,
         "id": "2612.01964",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1577,7 +1580,7 @@
           }
         ],
         "githubRepo": "https://github.com/UCSC-VLAA/OpenEmbed",
-        "githubStars": 58,
+        "githubStars": 60,
         "id": "2612.02432",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1629,6 +1632,58 @@
     },
     {
       "paper": {
+        "ai_summary": "Self-Context is a graph-based framework that enables an LLM to manage its own context through editable working graphs and fold/unfold history summaries, improving long-horizon agent performance and interaction efficiency.",
+        "authors": [
+          {
+            "name": "Ziheng Wang"
+          },
+          {
+            "name": "Chengyi Yang"
+          },
+          {
+            "name": "Renxu Bao"
+          },
+          {
+            "name": "Zhishang Xiang"
+          },
+          {
+            "name": "Chengsong Huang"
+          },
+          {
+            "name": "Wenhao Li"
+          },
+          {
+            "name": "Junnan Zhu"
+          },
+          {
+            "name": "Delai Qiu"
+          },
+          {
+            "name": "Yining Wang"
+          },
+          {
+            "name": "Shengping Liu"
+          },
+          {
+            "name": "Jinsong Su"
+          }
+        ],
+        "githubRepo": "https://github.com/XMUDeepLIT/Self-Context",
+        "githubStars": 18,
+        "id": "2612.01681",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://self-context.github.io/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for later decisions and struggle with accumulating context noise and irreversible context compaction. To address these challenges, we propose Self-Context, a graph-based plug-and-play framework between the LLM and its native harness. It allows the LLM to take over context management through two components: graph management for structured exploration and history management for preserving critical interaction details. Graph management records exploration attempts and their findings in an editable working graph. History management uses fold and unfold to replace interaction history with summary notes and restore the original history when needed. Extensive experiments on three agent tasks show that Self-Context improves both task performance and interaction efficiency by keeping critical findings available for later decisions and maintaining exploration coherence.",
+        "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+        "upvotes": 13
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1675,98 +1730,6 @@
     },
     {
       "paper": {
-        "ai_summary": "DriveRender conditions a distilled video diffusion renderer on explicit point-cloud geometry to achieve efficient, temporally consistent novel-view synthesis for autonomous driving in only 1–4 denoising steps.",
-        "authors": [
-          {
-            "name": "Jiayi Xu"
-          },
-          {
-            "name": "Zekai Gu"
-          },
-          {
-            "name": "Yingshuang Zou"
-          },
-          {
-            "name": "Jiahao Lu"
-          },
-          {
-            "name": "Ziang Li"
-          },
-          {
-            "name": "Tianyu Liu"
-          },
-          {
-            "name": "Haiping Wang"
-          },
-          {
-            "name": "Wei Wu"
-          },
-          {
-            "name": "Sai-Kit Yeung"
-          },
-          {
-            "name": "Maosheng Ye"
-          },
-          {
-            "name": "Tongyi Cao"
-          },
-          {
-            "name": "Yuan Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/XUjiayi777/DriveRender",
-        "githubStars": 15,
-        "id": "2611.40556",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://xujiayi777.github.io/DriveRender/",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Novel-view synthesis (NVS) empowers realistic simulation along alternative camera trajectories in autonomous driving. However, 3DGS approaches continue to struggle with per-scene parameter estimation and restricted visibility under large viewpoint variations. While video diffusion priors offer a promising alternative, the iterative denoising incurs substantial computational costs, and autoregressive generation can lead to accumulating appearance drift over long sequences. In this paper, we present DriveRender, a geometry-grounded generative rendering framework for efficient and continuous driving NVS. Our core insight is that explicit geometric conditioning from point-cloud projections strictly constrains scene structure, allowing aggressive denoising step reduction without sacrificing fidelity. Built upon a coverage-aware warping strategy and a staged distillation pipeline, our framework preserves long-horizon temporal coherence with minimal inference steps. Extensive experiments on diverse driving datasets demonstrate that DriveRender achieves high-quality, temporally consistent novel-trajectory synthesis in only 1--4 denoising steps, unlocking efficient data generation for autonomous driving simulation.",
-        "title": "DriveRender: Geometry-Grounded Autoregressive Generative Rendering for Driving Scenes",
-        "upvotes": 12
-      },
-      "publishedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retraining or fine-tuning.",
-        "authors": [
-          {
-            "name": "Yifei Liu"
-          },
-          {
-            "name": "Jiahui Sun"
-          },
-          {
-            "name": "Huaxi Huang"
-          },
-          {
-            "name": "Hongjie Zhang"
-          },
-          {
-            "name": "Xiao Sun"
-          },
-          {
-            "name": "Zhihang Zhong"
-          }
-        ],
-        "githubRepo": "https://github.com/Visionary-Laboratory/LoopVGGT",
-        "githubStars": 34,
-        "id": "2611.38227",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://visionary-laboratory.github.io/LoopVGGT/",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anything~3, MapAnything, and VGGT-Ω. We introduce LoopVGGT, an architecture-aware framework that replays a contiguous block window with damped updates while preserving each backbone's native computation graph, including paired within-view and cross-view attention, specialized or scale tokens, and dense head interfaces. For VGGT, we further incorporate a dual-stream cache update so looping extends to windows containing intermediate DPT readout layers. Across nine static and dynamic benchmarks with one fixed configuration per model, looped inference yields broad aggregate improvements and substantial dataset-level gains, raising VGGT's HiRoom reconstruction F1 from 53.79 to 60.43 and improving all reported reconstruction metrics for MapAnything. We further characterize task-dependent trade-offs, task-specialist alternatives, and retrospective single-source transfer across multiple backbones. Diagnostic analyses on HiRoom show that higher intra-window feature similarity correlates with larger reconstruction gains in VGGT and Pi3, downstream feature-direction deviation separates beneficial from harmful VGGT windows, and consistent cache updates enable effective looping even across internal DPT readout layers. Our code is publicly available at https://github.com/Visionary-Laboratory/LoopVGGT.",
-        "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
-        "upvotes": 12
-      },
-      "publishedAt": "2026-11-26T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1804,9 +1767,46 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Test-time training (TTT) equips vision-language-action (VLA) policies with episodic memory by adapting fast weights online. However, training one flat state end to end with the action loss can overwrite early cues, leaves retention unsupervised, and forces slow sequential optimization. We present Mem-TTT, a plug-in, self-supervised multimodal memory bank for pretrained VLAs. Parallel visual and action streams write frozen-VLM tokens and executed action chunks into bounded short-window fast-weight encoders, then recursively fold completed windows into a hierarchical merge tree in logarithmic depth. Supervised via timestamped recall to reconstruct past visual features and actions from raw demonstrations, memory learning decouples from policy control, unlocking exact offline causal caching and 7.1times faster policy optimization steps via near-zero-initialized gated adapters. Across VLA backbones, Mem-TTT boosts GR00T N1.7 on RMBench from 23.4% to 79.9%, nearly doubles π_{0.5} success on RoboMME while outperforming the benchmark's end-to-end TTT baseline by 12.7 points, and lifts four-task mean success on real-robot bimanual dexterous manipulation from 33.5% to 77.8%. Project website: https://mem-ttt.github.io/",
         "title": "Mem-TTT: Plug-in Memory for Pretrained VLAs via Recall-Supervised Test-Time Training",
-        "upvotes": 12
+        "upvotes": 13
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Training-free looped inference with architecture-aware damped updates and cache mechanisms improves geometric predictions of pretrained feed-forward foundation models without retraining or fine-tuning.",
+        "authors": [
+          {
+            "name": "Yifei Liu"
+          },
+          {
+            "name": "Jiahui Sun"
+          },
+          {
+            "name": "Huaxi Huang"
+          },
+          {
+            "name": "Hongjie Zhang"
+          },
+          {
+            "name": "Xiao Sun"
+          },
+          {
+            "name": "Zhihang Zhong"
+          }
+        ],
+        "githubRepo": "https://github.com/Visionary-Laboratory/LoopVGGT",
+        "githubStars": 38,
+        "id": "2611.38227",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://visionary-laboratory.github.io/LoopVGGT/",
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Can the geometric predictions of pretrained feed-forward models be improved without retraining or fine-tuning? We investigate training-free looped inference across five geometric foundation models: VGGT, Pi3, Depth Anything~3, MapAnything, and VGGT-Ω. We introduce LoopVGGT, an architecture-aware framework that replays a contiguous block window with damped updates while preserving each backbone's native computation graph, including paired within-view and cross-view attention, specialized or scale tokens, and dense head interfaces. For VGGT, we further incorporate a dual-stream cache update so looping extends to windows containing intermediate DPT readout layers. Across nine static and dynamic benchmarks with one fixed configuration per model, looped inference yields broad aggregate improvements and substantial dataset-level gains, raising VGGT's HiRoom reconstruction F1 from 53.79 to 60.43 and improving all reported reconstruction metrics for MapAnything. We further characterize task-dependent trade-offs, task-specialist alternatives, and retrospective single-source transfer across multiple backbones. Diagnostic analyses on HiRoom show that higher intra-window feature similarity correlates with larger reconstruction gains in VGGT and Pi3, downstream feature-direction deviation separates beneficial from harmful VGGT windows, and consistent cache updates enable effective looping even across internal DPT readout layers. Our code is publicly available at https://github.com/Visionary-Laboratory/LoopVGGT.",
+        "title": "LoopVGGT: Training-Free Looped Vision Geometry Transformers",
+        "upvotes": 12
+      },
+      "publishedAt": "2026-11-26T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1948,7 +1948,7 @@
           }
         ],
         "githubRepo": "https://github.com/Enderfga/Agent2Figure",
-        "githubStars": 20,
+        "githubStars": 21,
         "id": "2612.02439",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2003,7 +2003,7 @@
           }
         ],
         "githubRepo": "https://github.com/Garfield-kh/ProxyVerse-15K",
-        "githubStars": 37,
+        "githubStars": 39,
         "id": "2611.36315",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2028,7 +2028,7 @@
           }
         ],
         "githubRepo": "https://github.com/ajhamdi/radcontour",
-        "githubStars": 7,
+        "githubStars": 9,
         "id": "2611.36109",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2130,7 +2130,7 @@
           }
         ],
         "githubRepo": "https://github.com/Hammour-steak/SCENARIO",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2611.39719",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2161,7 +2161,7 @@
           }
         ],
         "githubRepo": "https://github.com/Alice-in-oven/PoolBot",
-        "githubStars": 7,
+        "githubStars": 8,
         "id": "2612.01696",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2170,49 +2170,6 @@
         "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
         "summary": "Humanoid robots have made rapid progress in locomotion and whole-body control, but still struggle with tasks that combine moving around a scene with precise tool use. Pool is one such task: a small error in the cue ball's launch direction makes the object ball miss the pocket, and before each shot the robot must walk to a spot from which it can strike without the cue touching the table or other balls. To address these challenges, we present PoolBot, a hierarchical framework that integrates an execution-aware shot planner with reinforcement learning (RL) policies for walking and striking. The planner determines the next shot, specified by the launch direction and speed of the cue ball, together with the base pose from which the robot plays it. It keeps only shots that pass a kinematic feasibility check and ranks them by Monte Carlo simulation under launch errors larger than those of the striking policy. A goal-conditioned walking policy moves the robot to the planned base pose, and a striking policy, trained as an RL residual on a scripted stroke, executes the commanded launch with a forearm-mounted cue. On a simulated Unitree G1, the striking policy achieves median launch errors of 0.10 degrees in direction and 5 mm/s in speed, and the full system clears all eight object balls in 79.1% of 512 held-out random layouts. To our knowledge, this is the first system in which a humanoid robot plays complete games of pool, walking between shots. Code: https://github.com/Alice-in-oven/PoolBot",
         "title": "PoolBot: A Humanoid Robot for Playing Complete Racks of Pool",
-        "upvotes": 9
-      },
-      "publishedAt": "2026-11-30T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Ryo Hachiuma"
-          },
-          {
-            "name": "Arun George Zachariah"
-          },
-          {
-            "name": "Barnaby Simkin"
-          },
-          {
-            "name": "Jibin Rajan Varghese"
-          },
-          {
-            "name": "Fu-En Yang"
-          },
-          {
-            "name": "Chi-Pin Huang"
-          },
-          {
-            "name": "Yu-Chiang Frank Wang"
-          },
-          {
-            "name": "Yusuke Hirota"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.00917",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://ryohachiuma.github.io/VESPER/",
-        "publishedAt": "2026-12-01T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning from video is critical for preventing human harm. Current video-based benchmarks, however, evaluate only whether a model can recognize dangers that are already visible, and overlook two capabilities that VLMs require: reasoning under hierarchical principles in which human safety takes precedence over obedience to user instructions, and anticipating harm rather than identifying it after it has occurred. We introduce VESPER, a video benchmark that targets both capabilities with scenarios in which a robot is executing a user-assigned task when a person unexpectedly moves into harm's way, requiring the model to predict the potential harm and decide whether to continue or stop. The benchmark comprises 458 videos covering matched safe and dangerous variants, built through a human-in-the-loop pipeline from diverse taxonomies. We evaluate 20 VLMs, and the results indicate that the current VLMs fail to properly decide the actions under such a scenario.",
-        "title": "Can VLMs Reason When to Stop for Human Safety?",
         "upvotes": 9
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
@@ -2238,7 +2195,7 @@
           }
         ],
         "githubRepo": "https://github.com/EmPACTLab/SniffQA",
-        "githubStars": 6,
+        "githubStars": 7,
         "id": "2612.02438",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2302,6 +2259,49 @@
         "upvotes": 8
       },
       "publishedAt": "2026-11-25T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Ryo Hachiuma"
+          },
+          {
+            "name": "Arun George Zachariah"
+          },
+          {
+            "name": "Barnaby Simkin"
+          },
+          {
+            "name": "Jibin Rajan Varghese"
+          },
+          {
+            "name": "Fu-En Yang"
+          },
+          {
+            "name": "Chi-Pin Huang"
+          },
+          {
+            "name": "Yu-Chiang Frank Wang"
+          },
+          {
+            "name": "Yusuke Hirota"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.00917",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ryohachiuma.github.io/VESPER/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning from video is critical for preventing human harm. Current video-based benchmarks, however, evaluate only whether a model can recognize dangers that are already visible, and overlook two capabilities that VLMs require: reasoning under hierarchical principles in which human safety takes precedence over obedience to user instructions, and anticipating harm rather than identifying it after it has occurred. We introduce VESPER, a video benchmark that targets both capabilities with scenarios in which a robot is executing a user-assigned task when a person unexpectedly moves into harm's way, requiring the model to predict the potential harm and decide whether to continue or stop. The benchmark comprises 458 videos covering matched safe and dangerous variants, built through a human-in-the-loop pipeline from diverse taxonomies. We evaluate 20 VLMs, and the results indicate that the current VLMs fail to properly decide the actions under such a scenario.",
+        "title": "Can VLMs Reason When to Stop for Human Safety?",
+        "upvotes": 8
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2684,7 +2684,7 @@
           }
         ],
         "githubRepo": "https://github.com/onehumanbeing/esp32-iphone-agent",
-        "githubStars": 5941,
+        "githubStars": 5970,
         "id": "2612.00985",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2813,6 +2813,28 @@
     },
     {
       "paper": {
+        "ai_summary": "A 4-bit KV cache decode kernel for Hopper GPUs can outperform FP8 serving kernels by overlapping decoding and loading, increasing speed and cache capacity while maintaining acceptable accuracy.",
+        "authors": [
+          {
+            "name": "Jian Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/thomaszhang2661/kv4-hopper",
+        "githubStars": 16,
+        "id": "2611.30027",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://thomaszhang2661.github.io/2026/11/30/hopper-4bit-kv-cache/",
+        "publishedAt": "2026-11-29T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "On Hopper GPUs, which have no FP4 hardware, a 4-bit KV cache is slower than FP8 in today's serving stacks: on H200 the FlashInfer kernel behind vLLM's NVFP4 KV cache reaches only 10-19% of memory bandwidth. We show that this is a property of current implementations, not of the format. NVBit instruction counts against Hopper's issue budget, about 7 thread instructions per byte on H200, give two causes: the kernels behind vLLM's 4-bit paths execute 2-6x that budget, and the kernels we counted serialize loading, decoding and matrix multiplies. A decode kernel that stays within the budget and overlaps decoding with loading (a TMA producer warp, a cache layout that feeds decoded values to the tensor cores from registers, swapped operands for small query groups) is, as a bare kernel, 1.10-1.48x faster than the faster of TensorRT-LLM's XQA and FlashAttention-4's native FP8 kernels at all 11 shapes we measured, and 1.22-1.76x when the 4-bit K and V run on FP8 tensor cores. In vLLM, with K mean removal, K rotation, four BF16 sinks and layer 0 in BF16, a decode step on Llama-3.1-8B is 1.12-1.64x faster than with FlashInfer FP8 at batch 8 and above (on par at batch 1; 1.04-1.18x on 32B and 72B models), the cache holds 1.63x as many tokens, and on five models the 95% intervals exclude accuracy losses larger than about 3.5 points against BF16 KV. At 120K tokens on Llama-3.1-8B our cache loses 15 points against BF16 KV, about as much as vLLM's default FP8 path, while offline FP8 storage alone loses 3 and our cache 10. One H200 absorbed 1.23-2.20x FP8's request rate in 600-s bursts from an empty cache (mostly one seed); a higher sustained rate we examined but did not establish. In Qwen2-family models that collapse under FP8 KV, keeping layer 0 (whose key mean comes from the key-projection bias) in BF16 restores them, one only partly.",
+        "title": "Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-11-28T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "Representation-Augmented Diffusions augment the denoising process with semantic latent variables and feed aligned representations back into the denoiser, enabling faster training and sampling while preserving sample quality.",
         "authors": [
           {
@@ -2838,6 +2860,49 @@
         "upvotes": 3
       },
       "publishedAt": "2026-11-27T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "An end-to-end training recipe for compact agentic language models improves on-device performance by optimizing pre-training and post-training data, supervision, and distillation under tight compute and memory constraints.",
+        "authors": [
+          {
+            "name": "Changsheng Zhao"
+          },
+          {
+            "name": "Ernie Chang"
+          },
+          {
+            "name": "Zechun Liu"
+          },
+          {
+            "name": "Dylan R. Ashley"
+          },
+          {
+            "name": "Matteo Paltenghi"
+          },
+          {
+            "name": "Vikas Chandra"
+          },
+          {
+            "name": "Yangyang Shi"
+          },
+          {
+            "name": "Raghuraman Krishnamoorthi"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.39870",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-29T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets. Existing work, however, either develops proprietary construction recipes for large-scale models or optimizes post-training in isolation, leaving the end-to-end training of small agentic models poorly understood. We show that downstream agentic performance is strongly conditioned on the capabilities and behavioral support established during pre-training; post-training sharpens what the base model can already express, but does not reliably recover what it cannot. We recursively optimize pre-training and mid-training data mixtures through influence-based selection and performance feedback, introducing synthetic cross-domain bridge data to mitigate capability competition. We identify sampling lift as an early indicator of post-training potential and develop a readiness predictor to anticipate diminishing returns from pre-training. During post-training, joint supervision accommodates the distinct reasoning patterns of single-turn deliberation and multi-turn agentic interaction. We further identify structural and trajectory distribution alignment during SFT as critical to effective on-policy distillation, motivating chat protocol adaptation and teacher rewriting from both initial prompts and student-induced intermediate states. Together, these findings establish an end-to-end training recipe for compact agentic models. Trained from scratch with only 1.2T pre-training tokens, our 2.5B model achieves the best performance on AIME'24, LiveCodeBench, and other tasks among evaluated models up to 7.3B parameters, with a substantial 15.3-percentage-point lead on SWE-Bench Verified.",
+        "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-11-28T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2959,28 +3024,6 @@
     },
     {
       "paper": {
-        "ai_summary": "A 4-bit KV cache decode kernel for Hopper GPUs can outperform FP8 serving kernels by overlapping decoding and loading, increasing speed and cache capacity while maintaining acceptable accuracy.",
-        "authors": [
-          {
-            "name": "Jian Zhang"
-          }
-        ],
-        "githubRepo": "https://github.com/thomaszhang2661/kv4-hopper",
-        "githubStars": 16,
-        "id": "2611.30027",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://thomaszhang2661.github.io/2026/11/30/hopper-4bit-kv-cache/",
-        "publishedAt": "2026-11-29T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "On Hopper GPUs, which have no FP4 hardware, a 4-bit KV cache is slower than FP8 in today's serving stacks: on H200 the FlashInfer kernel behind vLLM's NVFP4 KV cache reaches only 10-19% of memory bandwidth. We show that this is a property of current implementations, not of the format. NVBit instruction counts against Hopper's issue budget, about 7 thread instructions per byte on H200, give two causes: the kernels behind vLLM's 4-bit paths execute 2-6x that budget, and the kernels we counted serialize loading, decoding and matrix multiplies. A decode kernel that stays within the budget and overlaps decoding with loading (a TMA producer warp, a cache layout that feeds decoded values to the tensor cores from registers, swapped operands for small query groups) is, as a bare kernel, 1.10-1.48x faster than the faster of TensorRT-LLM's XQA and FlashAttention-4's native FP8 kernels at all 11 shapes we measured, and 1.22-1.76x when the 4-bit K and V run on FP8 tensor cores. In vLLM, with K mean removal, K rotation, four BF16 sinks and layer 0 in BF16, a decode step on Llama-3.1-8B is 1.12-1.64x faster than with FlashInfer FP8 at batch 8 and above (on par at batch 1; 1.04-1.18x on 32B and 72B models), the cache holds 1.63x as many tokens, and on five models the 95% intervals exclude accuracy losses larger than about 3.5 points against BF16 KV. At 120K tokens on Llama-3.1-8B our cache loses 15 points against BF16 KV, about as much as vLLM's default FP8 path, while offline FP8 storage alone loses 3 and our cache 10. One H200 absorbed 1.23-2.20x FP8's request rate in 600-s bursts from an empty cache (mostly one seed); a higher sustained rate we examined but did not establish. In Qwen2-family models that collapse under FP8 KV, keeping layer 0 (whose key mean comes from the key-projection bias) in BF16 restores them, one only partly.",
-        "title": "Fast 4-bit KV-Cache Decoding on Hopper GPUs Without FP4 Hardware",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-11-28T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A guided smartphone pipeline enhances a wide-angle anchor with multiple telephoto references using a RefSR transformer and generative restoration, yielding full-frame outputs up to 15K×20K.",
         "authors": [
           {
@@ -3095,49 +3138,6 @@
     },
     {
       "paper": {
-        "ai_summary": "An end-to-end training recipe for compact agentic language models improves on-device performance by optimizing pre-training and post-training data, supervision, and distillation under tight compute and memory constraints.",
-        "authors": [
-          {
-            "name": "Changsheng Zhao"
-          },
-          {
-            "name": "Ernie Chang"
-          },
-          {
-            "name": "Zechun Liu"
-          },
-          {
-            "name": "Dylan R. Ashley"
-          },
-          {
-            "name": "Matteo Paltenghi"
-          },
-          {
-            "name": "Vikas Chandra"
-          },
-          {
-            "name": "Yangyang Shi"
-          },
-          {
-            "name": "Raghuraman Krishnamoorthi"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.39870",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-29T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Recent advances in agentic models are expanding the role of language models from reasoning and responding to interacting with applications and acting on behalf of users. Bringing this transition to on-device intelligence requires developing reliable agentic capabilities within stringent memory and computational budgets. Existing work, however, either develops proprietary construction recipes for large-scale models or optimizes post-training in isolation, leaving the end-to-end training of small agentic models poorly understood. We show that downstream agentic performance is strongly conditioned on the capabilities and behavioral support established during pre-training; post-training sharpens what the base model can already express, but does not reliably recover what it cannot. We recursively optimize pre-training and mid-training data mixtures through influence-based selection and performance feedback, introducing synthetic cross-domain bridge data to mitigate capability competition. We identify sampling lift as an early indicator of post-training potential and develop a readiness predictor to anticipate diminishing returns from pre-training. During post-training, joint supervision accommodates the distinct reasoning patterns of single-turn deliberation and multi-turn agentic interaction. We further identify structural and trajectory distribution alignment during SFT as critical to effective on-policy distillation, motivating chat protocol adaptation and teacher rewriting from both initial prompts and student-induced intermediate states. Together, these findings establish an end-to-end training recipe for compact agentic models. Trained from scratch with only 1.2T pre-training tokens, our 2.5B model achieves the best performance on AIME'24, LiveCodeBench, and other tasks among evaluated models up to 7.3B parameters, with a substantial 15.3-percentage-point lead on SWE-Bench Verified.",
-        "title": "MobileLLM-R2: Advancing On-Device Language Models from Reasoning to Agents",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-11-28T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -3196,6 +3196,31 @@
     },
     {
       "paper": {
+        "ai_summary": "On an edge NPU, exact verification of text-embedding packs is fast enough for concurrent language-model use, but INT8 embedding deviations make cosine-tolerance verification vulnerable, so bitwise comparison against reproducible reference vectors is required.",
+        "authors": [
+          {
+            "name": "Georgios Feretzakis"
+          },
+          {
+            "name": "Alexandros Papaspyridis"
+          }
+        ],
+        "githubRepo": "https://github.com/securagenai/edge-embedding-cpu-benchmarks",
+        "githubStars": 0,
+        "id": "2611.37400",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://doi.org/10.5281/zenodo.24688686",
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
+        "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share of queries, and that on a Raspberry Pi 5 the recomputation needed for exact checks costs a concurrently running language model 23-31% of its decoding speed on the CPU. Here we ask whether a neural processing unit (NPU) makes exact verification practical. On a Raspberry Pi 5 with a Hailo-8L accelerator, verifying 8 text-vector pairs per second costs the language model 1.3% of its decoding speed instead of 23-31%, and re-embedding a 1,745-window corpus takes 3.4 s instead of 72.9 s in FP32 on the CPU. The NPU's INT8 embeddings deviate from floating point (median cosine 0.917), so a tolerance set at the empirical 0.1% quantile of honest NPU-FP32 cosine similarities (0.784, about 38 degrees) would let an attacker who controls the vectors displace the correct document for essentially all evaluated queries; with that tolerance applied as an angular budget in a separate BGE-M3 experiment, an end-to-end attack lowers correct answers from 0.75 to 0.35. The same chip, however, returns bit-identical embeddings across repetitions, batch sizes and processes, which makes exact comparison against a reference generated on the same tested device and configuration possible. We also describe how to deploy exact verification: the device recomputes every chunk, retrieves only with its own vectors and, where the reference comes from a computation shown to reproduce its output, compares shipped reference vectors bit for bit; a mismatch is treated as an integrity event to be investigated rather than resolved by a tolerance; and a signed manifest binds every element that determines the bits.",
+        "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-26T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -3218,7 +3243,7 @@
           }
         ],
         "githubRepo": "https://github.com/TomTomTommi/SGT",
-        "githubStars": 18,
+        "githubStars": 20,
         "id": "2612.01501",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3370,7 +3395,7 @@
           }
         ],
         "githubRepo": "https://github.com/GroupRef/GroupRef",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2611.41197",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3493,31 +3518,6 @@
         "upvotes": 1
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "On an edge NPU, exact verification of text-embedding packs is fast enough for concurrent language-model use, but INT8 embedding deviations make cosine-tolerance verification vulnerable, so bitwise comparison against reproducible reference vectors is required.",
-        "authors": [
-          {
-            "name": "Georgios Feretzakis"
-          },
-          {
-            "name": "Alexandros Papaspyridis"
-          }
-        ],
-        "githubRepo": "https://github.com/securagenai/edge-embedding-cpu-benchmarks",
-        "githubStars": 0,
-        "id": "2611.37400",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://doi.org/10.5281/zenodo.24688686",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Offline retrieval-augmented generation (RAG) on edge devices receives knowledge as signed packs of text and precomputed embedding vectors. Prior work showed that a signature does not bind the vectors to the text, that any verifier which accepts recomputed vectors within a cosine tolerance concedes a predictable share of queries, and that on a Raspberry Pi 5 the recomputation needed for exact checks costs a concurrently running language model 23-31% of its decoding speed on the CPU. Here we ask whether a neural processing unit (NPU) makes exact verification practical. On a Raspberry Pi 5 with a Hailo-8L accelerator, verifying 8 text-vector pairs per second costs the language model 1.3% of its decoding speed instead of 23-31%, and re-embedding a 1,745-window corpus takes 3.4 s instead of 72.9 s in FP32 on the CPU. The NPU's INT8 embeddings deviate from floating point (median cosine 0.917), so a tolerance set at the empirical 0.1% quantile of honest NPU-FP32 cosine similarities (0.784, about 38 degrees) would let an attacker who controls the vectors displace the correct document for essentially all evaluated queries; with that tolerance applied as an angular budget in a separate BGE-M3 experiment, an end-to-end attack lowers correct answers from 0.75 to 0.35. The same chip, however, returns bit-identical embeddings across repetitions, batch sizes and processes, which makes exact comparison against a reference generated on the same tested device and configuration possible. We also describe how to deploy exact verification: the device recomputes every chunk, retrieves only with its own vectors and, where the reference comes from a computation shown to reproduce its output, compares shipped reference vectors bit for bit; a mismatch is treated as an integrity event to be investigated rather than resolved by a tolerance; and a signed manifest binds every element that determines the bits.",
-        "title": "Exact Embedding Verification on an Edge NPU: Measurements and Deployment Constraints",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-11-26T19:00:00.000Z"
     },
     {
       "paper": {
@@ -3706,6 +3706,6 @@
       "publishedAt": "2026-11-17T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-07T14:59:42.477736+00:00",
+  "fetched_at": "2026-12-08T15:22:45.764253+00:00",
   "limit": 100
 }
