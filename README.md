@@ -1,6 +1,6 @@
 # Awesome 3D Gaussian Splatting (3DGS) — Comprehensive Research Database
 
-[![CI Quality Gate](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml) [![Daily arXiv Feed](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml/badge.svg)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml) [![Searchable Web Database](https://img.shields.io/badge/Web_Database-GitHub_Pages-0ea5e9?logo=github)](https://mango-jeongi.github.io/awesome-gaussian-splatting/) [![Papers Indexed](https://img.shields.io/badge/Papers_Indexed-4269-10b981)](#taxonomy-overview)
+[![CI Quality Gate](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/ci.yml) [![Daily arXiv Feed](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml/badge.svg)](https://github.com/mango-jeongi/awesome-gaussian-splatting/actions/workflows/daily-feed.yml) [![Searchable Web Database](https://img.shields.io/badge/Web_Database-GitHub_Pages-0ea5e9?logo=github)](https://mango-jeongi.github.io/awesome-gaussian-splatting/) [![Papers Indexed](https://img.shields.io/badge/Papers_Indexed-4297-10b981)](#taxonomy-overview)
 
 > **Interactive Searchable Database**: Browse, filter by subdomain or technical tags, and export BibTeX citations at **[mango-jeongi.github.io/awesome-gaussian-splatting](https://mango-jeongi.github.io/awesome-gaussian-splatting/)**.
 
@@ -8,7 +8,7 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 - **Living Aggregate**: Continuous tracking across arXiv preprints, expanding to Hugging Face, OpenAlex, Semantic Scholar, and conference proceedings.
 - **Weekly Release Cycle**: Daily arXiv ingestion lands on `feed`, synced to `main` every Wednesday and published to GitHub Pages with tagged releases every Sunday.
 
-*Last updated: `2026-12-02` | Total Papers: **4269** | With Official Code: **589***
+*Last updated: `2026-12-02` | Total Papers: **4297** | With Official Code: **594***
 
 ---
 
@@ -16,14 +16,14 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 
 | Category | Papers | Description |
 | :--- | :---: | :--- |
-| **[Foundations & Acceleration](#foundations--acceleration)** | `1041` | Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines. |
-| **[Dynamic & 4DGS](#dynamic--4dgs)** | `888` | 4D Gaussian Splatting, dynamic scene reconstruction, spacetime deformation, and free-viewpoint video. |
-| **[Active Perception, SLAM & Robotics](#active-perception-slam--robotics)** | `566` | Visual SLAM, odometry, active mapping, next-best-view planning, manipulation, and embodied AI. |
-| **[Human Avatars & VR](#human-avatars--vr)** | `293` | Animatable head and full-body Gaussian avatars, SMPL-X binding, relightable humans, and VR/XR telepresence. |
+| **[Foundations & Acceleration](#foundations--acceleration)** | `1061` | Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines. |
+| **[Dynamic & 4DGS](#dynamic--4dgs)** | `894` | 4D Gaussian Splatting, dynamic scene reconstruction, spacetime deformation, and free-viewpoint video. |
+| **[Active Perception, SLAM & Robotics](#active-perception-slam--robotics)** | `567` | Visual SLAM, odometry, active mapping, next-best-view planning, manipulation, and embodied AI. |
+| **[Human Avatars & VR](#human-avatars--vr)** | `294` | Animatable head and full-body Gaussian avatars, SMPL-X binding, relightable humans, and VR/XR telepresence. |
 | **[Generative Priors & 3D Reconstruction](#generative-priors--3d-reconstruction)** | `725` | Text-to-3D, image-to-3D, diffusion priors, SDS, feed-forward generalizable splatting, and sparse-view synthesis. |
-| **[Autonomous Driving & Urban Scenes](#autonomous-driving--urban-scenes)** | `328` | Street-level urban reconstruction, autonomous driving simulation, LiDAR-camera fusion, and aerial/UAV mapping. |
+| **[Autonomous Driving & Urban Scenes](#autonomous-driving--urban-scenes)** | `327` | Street-level urban reconstruction, autonomous driving simulation, LiDAR-camera fusion, and aerial/UAV mapping. |
 | **[Medical, Defense & Multimodal Sensors](#medical-defense--multimodal-sensors)** | `98` | Medical ultrasound/MRI/CT, endoscopic 3DGS, thermal infrared, X-ray, SAR, event cameras, and defense ISR. |
-| **[2D Gaussians, Geometry & Compression](#2d-gaussians-geometry--compression)** | `329` | 2D Gaussian Splatting (2DGS), mesh extraction, SDF coupling, inverse rendering, relighting, and model compression. |
+| **[2D Gaussians, Geometry & Compression](#2d-gaussians-geometry--compression)** | `330` | 2D Gaussian Splatting (2DGS), mesh extraction, SDF coupling, inverse rendering, relighting, and model compression. |
 
 ---
 
@@ -63,10 +63,10 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 
 ### Foundations & Acceleration
 
-*Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines.* (1041 papers)
+*Core 3DGS theory, fast rasterizers, anti-aliasing, level-of-detail, and CUDA rendering pipelines.* (1061 papers)
 
 <details>
-<summary><strong>View 1041 papers in Foundations & Acceleration</strong></summary>
+<summary><strong>View 1061 papers in Foundations & Acceleration</strong></summary>
 
 | Date | Title & TL;DR | Authors | Tags | Links |
 | :---: | :--- | :--- | :--- | :---: |
@@ -115,7 +115,6 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 | `2026-11` | **3D Gaussian Splatting within Self-Learned Neural View-Dependent Color Fields** **[NEURIPS 2026]**<br><sub>Proposes to learn a radiance field within a continuous view-dependent color field parameterized by neural networks.</sub> | Yang et al. | `Foundations` | [[arXiv:2611.03114]](https://arxiv.org/abs/2611.03114) [[PDF]](https://arxiv.org/pdf/2611.03114.pdf) [[Code]](https://github.com/yangyixi21/Neural-Color-Fields-3DGS) |
 | `2026-11` | **VLSplat: Vision-Language Guided Object-Centric 3D Gaussian Splatting via Scene Graph** **[NEURIPS 2026]**<br><sub>Presents VLSplat, a vision-language guided approach for object-centric semantic lifting in 3D Gaussian Splatting.</sub> | Jeon et al. | `Foundations` | [[arXiv:2611.01939]](https://arxiv.org/abs/2611.01939) [[PDF]](https://arxiv.org/pdf/2611.01939.pdf) [[Project]](https://vlsplat.github.io/) |
 | `2026-11` | **Unified Loss-Aware Density Control for 3D Gaussian Splatting** **[NEURIPS 2026]**<br><sub>Across standard 3DGS benchmarks, our method produces more targeted primitive allocation and achieves improved rendering quality with comparable or smaller Gaussian budgets compared to baselines.</sub> | Kim et al. | `Densification & Pruning`, `Foundations` | [[arXiv:2611.02044]](https://arxiv.org/abs/2611.02044) [[PDF]](https://arxiv.org/pdf/2611.02044.pdf) |
-| `2026-11` | **AbacusGS: Gaussian Splatting without Per-Splat Sorting**<br><sub>Presents AbacusGS, which stores the blending order of a 3DGS scene in the scene layout.</sub> | Ding et al. | `CUDA & Rasterization`, `Foundations` | [[arXiv:2611.01534]](https://arxiv.org/abs/2611.01534) [[PDF]](https://arxiv.org/pdf/2611.01534.pdf) |
 | `2026-10` | **3D Gaussian Splatting: A New Paradigm for Wireless Environment Representation**<br><sub>Wireless channels are shaped by the surrounding propagation environment, making explicit environment representation an effective approach for characterizing channels.</sub> | Zhang et al. | `Foundations` | [[arXiv:2611.01122]](https://arxiv.org/abs/2611.01122) [[PDF]](https://arxiv.org/pdf/2611.01122.pdf) [[Code]](https://github.com/AI4Wireless/3DGS_for_Wireless) |
 | `2026-10` | **MLLM-GS: Multimodal Large Language Model Prior-Guided Fast Novel View Synthesis in Extreme Environments**<br><sub>To this end, we propose MLLM-GS, a multimodal large language model (MLLM) prior-guided framework for fast NVS in extreme environments.</sub> | Wu et al. | `CUDA & Rasterization`, `Foundations` | [[arXiv:2610.39936]](https://arxiv.org/abs/2610.39936) [[PDF]](https://arxiv.org/pdf/2610.39936.pdf) [[Project]](https://wzlwlm13.github.io/MLLM-GS) |
 | `2026-10` | **BudSplat: Feed-forward 3D Gaussian Splatting under a Rendering Budget**<br><sub>Proposes BudSplat, a compact feed-forward 3DGS framework that learns to keep the most valuable Gaussians under a limited primitive count.</sub> | Xu et al. | `Densification & Pruning`, `Feed-Forward`, `Compression`, `Foundations` | [[arXiv:2610.38278]](https://arxiv.org/abs/2610.38278) [[PDF]](https://arxiv.org/pdf/2610.38278.pdf) |
@@ -130,17 +129,18 @@ An autonomous research database aggregating **3D/4D Gaussian Splatting** and neu
 | `2026-10` | **Birth-Death Structural Learning for 3D Gaussian Splatting**<br><sub>To address this, we propose first-variation birth-death control for 3DGS, a principled approach that replaces heuristic structural decisions with a variational score derived from the reconstruction loss.</sub> | Hong et al. | `Densification & Pruning`, `Compression`, `Foundations` | [[arXiv:2610.34344]](https://arxiv.org/abs/2610.34344) [[PDF]](https://arxiv.org/pdf/2610.34344.pdf) [[Code]](https://github.com/quanth238/birth-death-3dgs) |
 | `2026-10` | **RelateGS: Reliable Semantic and Relational Evidence for 3D Scene Understanding with Gaussian Splatting** **[WACV 2027]**<br><sub>Presents RelateGS, a structured language-aware Gaussian representation that selectively refines semantic and relational evidence for 3D visual grounding.</sub> | Choi et al. | `Foundations` | [[arXiv:2610.33868]](https://arxiv.org/abs/2610.33868) [[PDF]](https://arxiv.org/pdf/2610.33868.pdf) |
 | `2026-10` | **Query-Time Calibration of CLIP Features for Open-Vocabulary 3D Segmentation**<br><sub>Lifting vision-language features such as CLIP into 3D Gaussian reconstructions enables open-vocabulary segmentation through natural-language queries.</sub> | Engel et al. | `Foundations` | [[arXiv:2610.30908]](https://arxiv.org/abs/2610.30908) [[PDF]](https://arxiv.org/pdf/2610.30908.pdf) |
+| `2026-10` | **SplatLab: Autonomous Scientific Discovery for 3DGS Research** **[NEURIPS 2026]**<br><sub>Research tooling that proposes, implements, and tests changes to 3D Gaussian splatting baselines and ties reported findings to logged experiments.</sub> | Jain et al. | `Foundations` | [[arXiv:2610.30468]](https://arxiv.org/abs/2610.30468) [[PDF]](https://arxiv.org/pdf/2610.30468.pdf) [[Project]](https://seemandhar.github.io/splatlab) |
 
-Showing 60 of 1041 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Foundations%20%26%20Acceleration).
+Showing 60 of 1061 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Foundations%20%26%20Acceleration).
 
 </details>
 
 ### Dynamic & 4DGS
 
-*4D Gaussian Splatting, dynamic scene reconstruction, spacetime deformation, and free-viewpoint video.* (888 papers)
+*4D Gaussian Splatting, dynamic scene reconstruction, spacetime deformation, and free-viewpoint video.* (894 papers)
 
 <details>
-<summary><strong>View 888 papers in Dynamic & 4DGS</strong></summary>
+<summary><strong>View 894 papers in Dynamic & 4DGS</strong></summary>
 
 | Date | Title & TL;DR | Authors | Tags | Links |
 | :---: | :--- | :--- | :--- | :---: |
@@ -205,16 +205,16 @@ Showing 60 of 1041 papers. [Browse the full category](https://mango-jeongi.githu
 | `2026-10` | **SplatFlux: Feed-Forward 4D Gaussian Reconstruction and Generation from Video Latents**<br><sub>Presents SplatFlux, a feed-forward latent-to-4DGS framework for both video-based 4D reconstruction and conditional 4D generation.</sub> | Zhang et al. | `4DGS`, `Feed-Forward`, `Foundations` | [[arXiv:2610.28257]](https://arxiv.org/abs/2610.28257) [[PDF]](https://arxiv.org/pdf/2610.28257.pdf) |
 | `2026-10` | **CrossFit-GS: Out-of-Fold Pose Estimation for COLMAP-Free 3D Gaussian Splatting**<br><sub>Presents CrossFit-GS, a deferred-commitment progressive framework that mitigates cumulative trajectory drift and breaks the self-reinforcing loop of distorted-map error propagation.</sub> | Wu et al. | `Sparse-View`, `Foundations` | [[arXiv:2610.28190]](https://arxiv.org/abs/2610.28190) [[PDF]](https://arxiv.org/pdf/2610.28190.pdf) |
 
-Showing 60 of 888 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Dynamic%20%26%204DGS).
+Showing 60 of 894 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Dynamic%20%26%204DGS).
 
 </details>
 
 ### Active Perception, SLAM & Robotics
 
-*Visual SLAM, odometry, active mapping, next-best-view planning, manipulation, and embodied AI.* (566 papers)
+*Visual SLAM, odometry, active mapping, next-best-view planning, manipulation, and embodied AI.* (567 papers)
 
 <details>
-<summary><strong>View 566 papers in Active Perception, SLAM & Robotics</strong></summary>
+<summary><strong>View 567 papers in Active Perception, SLAM & Robotics</strong></summary>
 
 | Date | Title & TL;DR | Authors | Tags | Links |
 | :---: | :--- | :--- | :--- | :---: |
@@ -238,7 +238,7 @@ Showing 60 of 888 papers. [Browse the full category](https://mango-jeongi.github
 | `2026-11` | **TwinBridge: Digital Twin-Driven Policy and Reward Transfer for Real-World Reinforcement Learning in Laboratory Robotics**<br><sub>Presents TwinBridge, a digital twin-driven framework that supplies policy initialization and dense visual rewards for real-world online learning.</sub> | Sun et al. | `Physics & Simulation`, `Foundations` | [[arXiv:2611.06442]](https://arxiv.org/abs/2611.06442) [[PDF]](https://arxiv.org/pdf/2611.06442.pdf) |
 | `2026-11` | **SettleSplat: Monocular Gaussian Mapping under In-View Scene Changes** **[WACV 2027]**<br><sub>To resolve this, we present SettleSplat, a monocular mapping system that maintains up-to-date 3D Gaussian maps under such changes.</sub> | Tran et al. | `Foundations` | [[arXiv:2611.04195]](https://arxiv.org/abs/2611.04195) [[PDF]](https://arxiv.org/pdf/2611.04195.pdf) |
 | `2026-11` | **GSExplorer: Interactive World Generation with a Persistent 3D Gaussian World State**<br><sub>Presents \textbf{GSExplorer}, a generation--reconstruction framework built around a persistent 3D Gaussian world state.</sub> | Yu et al. | `SLAM`, `Foundations`, `Active Perception` | [[arXiv:2611.01543]](https://arxiv.org/abs/2611.01543) [[PDF]](https://arxiv.org/pdf/2611.01543.pdf) |
-| `2026-10` | **LingGS: Decoupling Feed-Forward Geometry Prediction from Camera Tracking for High-Fidelity Gaussian SLAM**<br><sub>Presents an online system that addresses this challenge by combining learned geometric priors with explicit geometric camera tracking, which efficiently performs camera tracking while maintaining the map to...</sub> | Li et al. | `SLAM`, `Feed-Forward`, `Foundations` | [[arXiv:2610.36853]](https://arxiv.org/abs/2610.36853) [[PDF]](https://arxiv.org/pdf/2610.36853.pdf) |
+| `2026-10` | **D4GS: Efficient Gaussian Splatting SLAM with Depth Priors**<br><sub>Presents an online system that addresses this challenge by combining learned geometric priors with explicit geometric camera tracking, which efficiently performs camera tracking while maintaining the map to...</sub> | Li et al. | `SLAM`, `Feed-Forward`, `Foundations` | [[arXiv:2610.36853]](https://arxiv.org/abs/2610.36853) [[PDF]](https://arxiv.org/pdf/2610.36853.pdf) |
 | `2026-10` | **SG-Splat: Stable Geometry Learning under Pose Uncertainty for Pose-Free 3D Gaussian Splatting**<br><sub>Proposes SG-Splat, a pose-free feed-forward 3DGS framework that improves robustness to pose uncertainty and stabilizes the learning of Gaussian primitives.</sub> | Lu et al. | `Feed-Forward`, `Sparse-View`, `Foundations` | [[arXiv:2610.35361]](https://arxiv.org/abs/2610.35361) [[PDF]](https://arxiv.org/pdf/2610.35361.pdf) |
 | `2026-10` | **Robot-Aligned 3D Gaussian Splatting for Precise Reaching with Wrist-Camera VLA Policies**<br><sub>Efficient robotic data collection remains a major bottleneck for vision-language-action (VLA) policy learning, especially for tasks requiring accurate end-effector positioning and camera-action alignment.</sub> | Wang et al. | `Physics & Simulation`, `Foundations`, `Mesh & Surface` | [[arXiv:2610.35626]](https://arxiv.org/abs/2610.35626) [[PDF]](https://arxiv.org/pdf/2610.35626.pdf) [[Project]](https://001-wang.github.io/PrecisionReach-GS/) |
 | `2026-10` | **AutoPhyX: Automatic Text-Condition Physics Property Generation**<br><sub>To bridge this gap, we propose AutoPhyX, a text-conditioned framework for predicting spatially-varying physical properties.</sub> | Huang et al. | `Feed-Forward`, `Physics & Simulation`, `Foundations`, `Mesh & Surface` | [[arXiv:2610.29517]](https://arxiv.org/abs/2610.29517) [[PDF]](https://arxiv.org/pdf/2610.29517.pdf) [[Project]](https://hb-pencil-zero.github.io/AutoPhyX/) |
@@ -279,16 +279,16 @@ Showing 60 of 888 papers. [Browse the full category](https://mango-jeongi.github
 | `2026-09` | **LightSplat: Real-Time High-Fidelity 3D Gaussian SLAM with Loop Closure** **[IROS]**<br><sub>To this end, we propose LightSplat, a hybrid-representation RGB-D SLAM framework.</sub> | Bao et al. | `SLAM`, `Foundations` | [[arXiv:2609.07274]](https://arxiv.org/abs/2609.07274) [[PDF]](https://arxiv.org/pdf/2609.07274.pdf) |
 | `2026-09` | **Generalizable 6D Pose Estimation of Textureless Objects with Planar-based Gaussian Splatting** **[IROS 2026]**<br><sub>Proposes PG-Pose, a geometry-aware framework combining Planar-based Gaussian Splatting (PGS) reconstruction and Geometry-driven pose optimization.</sub> | Lu et al. | `Feed-Forward`, `Foundations` | [[arXiv:2609.07231]](https://arxiv.org/abs/2609.07231) [[PDF]](https://arxiv.org/pdf/2609.07231.pdf) |
 
-Showing 60 of 566 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Active%20Perception%2C%20SLAM%20%26%20Robotics).
+Showing 60 of 567 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Active%20Perception%2C%20SLAM%20%26%20Robotics).
 
 </details>
 
 ### Human Avatars & VR
 
-*Animatable head and full-body Gaussian avatars, SMPL-X binding, relightable humans, and VR/XR telepresence.* (293 papers)
+*Animatable head and full-body Gaussian avatars, SMPL-X binding, relightable humans, and VR/XR telepresence.* (294 papers)
 
 <details>
-<summary><strong>View 293 papers in Human Avatars & VR</strong></summary>
+<summary><strong>View 294 papers in Human Avatars & VR</strong></summary>
 
 | Date | Title & TL;DR | Authors | Tags | Links |
 | :---: | :--- | :--- | :--- | :---: |
@@ -353,7 +353,7 @@ Showing 60 of 566 papers. [Browse the full category](https://mango-jeongi.github
 | `2026-03` | **EmoTaG: Emotion-Aware Talking Head Synthesis on Gaussian Splatting with Few-Shot Personalization** **[CVPR 2026]**<br><sub>Presents EmoTaG, a few-shot emotion-aware 3D talking head synthesis framework built on the Pretrain-and-Adapt paradigm.</sub> | Xu et al. | `Sparse-View`, `Avatars`, `Foundations` | [[arXiv:2603.21332]](https://arxiv.org/abs/2603.21332) [[PDF]](https://arxiv.org/pdf/2603.21332.pdf) [[Project]](https://emotag26.github.io/) |
 | `2026-03` | **3D Gaussian Splatting with Self-Constrained Priors for High Fidelity Surface Reconstruction** **[CVPR 2026]**<br><sub>To resolve this issue, we propose a self-constrained prior to constrain the learning of 3D Gaussians, aiming for more accurate depth rendering.</sub> | Noda et al. | `Mesh & Surface`, `Foundations` | [[arXiv:2603.19682]](https://arxiv.org/abs/2603.19682) [[PDF]](https://arxiv.org/pdf/2603.19682.pdf) [[Project]](https://takeshie.github.io/GSPrior) |
 
-Showing 60 of 293 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Human%20Avatars%20%26%20VR).
+Showing 60 of 294 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Human%20Avatars%20%26%20VR).
 
 </details>
 
@@ -407,7 +407,7 @@ Showing 60 of 293 papers. [Browse the full category](https://mango-jeongi.github
 | `2026-10` | **L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory**<br><sub>Introduces a Latent 3D Gaussian Memory (L3G) that combines the efficiency of feed-forward reconstruction with a compact, rapidly renderable scene representation.</sub> | Choi et al. | `Diffusion`, `Feed-Forward`, `Foundations`, `Active Perception` | [[arXiv:2610.40614]](https://arxiv.org/abs/2610.40614) [[PDF]](https://arxiv.org/pdf/2610.40614.pdf) [[Project]](https://cvlab-kaist.github.io/L3G-World/) |
 | `2026-10` | **GradSplat: Gradients Inside the Forward Pass for Feed-Forward 3D Gaussian Splatting**<br><sub>Building upon this finding, we propose $\textbf{GradSplat}$, a feed-forward model that performs gradient-conditioned Gaussian refinement within its forward pass, without requiring target views.</sub> | Chen et al. | `Feed-Forward`, `Foundations` | [[arXiv:2610.38951]](https://arxiv.org/abs/2610.38951) [[PDF]](https://arxiv.org/pdf/2610.38951.pdf) [[Code]](https://github.com/Jingong-Chen/GradSplat) [[Project]](https://jingong-chen.github.io/GradSplat/) |
 | `2026-10` | **Aligning Misaligned Benchmarks for Single-View Novel View Synthesis**<br><sub>In this work, instead, we propose to use traditional 2D-to-2D and 2D-to-3D image matching techniques to align 3D reconstructions.</sub> | Tseng et al. | `Feed-Forward`, `Foundations` | [[arXiv:2610.38349]](https://arxiv.org/abs/2610.38349) [[PDF]](https://arxiv.org/pdf/2610.38349.pdf) |
-| `2026-10` | **GraftRay: Physically Based Mesh Insertion into Gaussian Splatting Scenes via Path Tracing**<br><sub>Presents GraftRay, a unified method for physically consistent insertion of mesh objects into 2D and 3D Gaussian Splatting (2DGS/3DGS) indoor scenes, accounting for lighting interactions between objects and...</sub> | Ai et al. | `2DGS`, `Diffusion`, `Relighting & BRDF`, `Ray Tracing` | [[arXiv:2610.37036]](https://arxiv.org/abs/2610.37036) [[PDF]](https://arxiv.org/pdf/2610.37036.pdf) |
+| `2026-10` | **GraftRay: Physically Based Mesh Insertion into Gaussian Splatting Scenes via Path Tracing**<br><sub>Presents GraftRay, a unified method for physically consistent insertion of mesh objects into 2D and 3D Gaussian Splatting (2DGS/3DGS) indoor scenes.</sub> | Ai et al. | `2DGS`, `Diffusion`, `Relighting & BRDF`, `Ray Tracing` | [[arXiv:2610.37036]](https://arxiv.org/abs/2610.37036) [[PDF]](https://arxiv.org/pdf/2610.37036.pdf) |
 | `2026-10` | **GeoGSplat: Geometry-Grounded Non-Pixel-Aligned Gaussian Splatting**<br><sub>Proposes GeoGSplat, a geometry-grounded feed-forward model that explicitly incorporates geometric priors into the non-pixel-aligned framework.</sub> | Wang et al. | `Feed-Forward`, `Foundations` | [[arXiv:2610.36760]](https://arxiv.org/abs/2610.36760) [[PDF]](https://arxiv.org/pdf/2610.36760.pdf) [[Project]](https://comedy0913.github.io/projects/geogsplat) |
 | `2026-10` | **VidEdit3D: Flexible 3D Gaussian Editing with Video Diffusion**<br><sub>Proposes VidEdit3D, a framework that reformulates 3D scene editing as a trajectory-based video editing task.</sub> | Yang et al. | `Diffusion`, `Foundations` | [[arXiv:2610.35756]](https://arxiv.org/abs/2610.35756) [[PDF]](https://arxiv.org/pdf/2610.35756.pdf) [[Project]](https://2hitee.github.io/VidEdit3D-page/) |
 | `2026-10` | **Complexity-guided Regularization for Generalizable Human Gaussian Splatting** **[NEURIPS 2026]**<br><sub>Proposes a complexity-guided regularization scheme.</sub> | Ryu et al. | `Feed-Forward`, `Foundations` | [[arXiv:2610.35152]](https://arxiv.org/abs/2610.35152) [[PDF]](https://arxiv.org/pdf/2610.35152.pdf) [[Code]](https://github.com/DCVL-3D/CGR-GS_release) |
@@ -433,10 +433,10 @@ Showing 60 of 725 papers. [Browse the full category](https://mango-jeongi.github
 
 ### Autonomous Driving & Urban Scenes
 
-*Street-level urban reconstruction, autonomous driving simulation, LiDAR-camera fusion, and aerial/UAV mapping.* (328 papers)
+*Street-level urban reconstruction, autonomous driving simulation, LiDAR-camera fusion, and aerial/UAV mapping.* (327 papers)
 
 <details>
-<summary><strong>View 328 papers in Autonomous Driving & Urban Scenes</strong></summary>
+<summary><strong>View 327 papers in Autonomous Driving & Urban Scenes</strong></summary>
 
 | Date | Title & TL;DR | Authors | Tags | Links |
 | :---: | :--- | :--- | :--- | :---: |
@@ -501,7 +501,7 @@ Showing 60 of 725 papers. [Browse the full category](https://mango-jeongi.github
 | `2026-06` | **L2D2-GS: Learning to Densify for Feedforward Dynamic Gaussian Scene Reconstruction**<br><sub>Presents L2D2-GS, a unified framework that reformulates generalizable reconstruction not as a one-shot regression, but as a robust iterative process of optimization and densification.</sub> | Song et al. | `Densification & Pruning`, `4DGS`, `Feed-Forward`, `Autonomous Driving` | [[arXiv:2606.29374]](https://arxiv.org/abs/2606.29374) [[PDF]](https://arxiv.org/pdf/2606.29374.pdf) |
 | `2026-06` | **From Sparse and Imperfect 2D Anchors to Consistent 3D Gaussian Street Scenes: Support-Aware Appearance**<br><sub>To address this gap, teacher-relative appearance residual distillation is introduced for appearance baking.</sub> | Cao et al. | `CUDA & Rasterization`, `Autonomous Driving`, `Foundations` | [[arXiv:2606.26007]](https://arxiv.org/abs/2606.26007) [[PDF]](https://arxiv.org/pdf/2606.26007.pdf) [[Code]](https://github.com/Cagares/Baking-for-3D-Gaussian) |
 
-Showing 60 of 328 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Autonomous%20Driving%20%26%20Urban%20Scenes).
+Showing 60 of 327 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Autonomous%20Driving%20%26%20Urban%20Scenes).
 
 </details>
 
@@ -539,7 +539,6 @@ Showing 60 of 328 papers. [Browse the full category](https://mango-jeongi.github
 | `2026-08` | **XClipGS: Exact Half-Space Clipping for Medical Volume Gaussian Splatting**<br><sub>Presents XClipGS (eXact Clipping), which treats these as two separate problems: the render-time clip operator and supervision of the hidden interior.</sub> | Gao et al. | `Medical & Healthcare`, `Foundations` | [[arXiv:2608.07760]](https://arxiv.org/abs/2608.07760) [[PDF]](https://arxiv.org/pdf/2608.07760.pdf) [[Project]](https://gaozhongpai.github.io/XClipGS/) |
 | `2026-07` | **A 3DGS-Driven Dynamic Viewpoint and Vibrotactile Framework for Subsea Teleoperation Validated via fNIRS**<br><sub>Presents a multimodal teleoperation architecture built on a ROS-Unity framework that decouples proactive spatial planning from reactive boundary avoidance.</sub> | Xu et al. | `Thermal & IR`, `Foundations` | [[arXiv:2607.13067]](https://arxiv.org/abs/2607.13067) [[PDF]](https://arxiv.org/pdf/2607.13067.pdf) |
 | `2026-07` | **PhyMRI-SR: Toward Physics-Aware MRI Image Super-Resolution**<br><sub>To further enhance fidelity, we introduce three innovations: (1) a prior-aware Gaussian representation that combines an Anatomical Structure Prior for tissue-specific kernel initialization with an Imaging...</sub> | Wei et al. | `2DGS`, `Medical & Healthcare`, `Physics & Simulation`, `Foundations` | [[arXiv:2607.06238]](https://arxiv.org/abs/2607.06238) [[PDF]](https://arxiv.org/pdf/2607.06238.pdf) [[Project]](https://bio-med-i2-lab.github.io/projects/PhyMRI-SR) |
-| `2026-07` | **Geometry aware neural radiance fields for freehand ultrasound reconstruction**<br><sub>Employs geometry-aware NeRFs to reconstruct 3D ultrasound volumes from tracked 2D freehand sweeps while resolving sweep overlap artifacts.</sub> | Dou et al. | `Medical & Healthcare` | — |
 | `2026-06` | **Rendering Novel Views of MRI Using 3D Gaussian Splatting** **[ECCV 2026]**<br><sub>The objective of this paper is to improve radiological gradings measured on MRIs of spines, by resampling scans so that the new view planes are better aligned with the target anatomy than the original...</sub> | Park et al. | `Medical & Healthcare`, `Foundations` | [[arXiv:2606.26236]](https://arxiv.org/abs/2606.26236) [[PDF]](https://arxiv.org/pdf/2606.26236.pdf) |
 | `2026-06` | **Gastroendoscopy View Synthesis: A New Real Dataset and Evaluation**<br><sub>Presents the first real gastroscopy dataset for NVS, namely the GastroNVS dataset, which contains a set of gastroscopic images, camera poses, and a point cloud for real gastroendoscopy inspection.</sub> | Minai et al. | `Medical & Healthcare`, `Physics & Simulation`, `Foundations` | [[arXiv:2606.25427]](https://arxiv.org/abs/2606.25427) [[PDF]](https://arxiv.org/pdf/2606.25427.pdf) |
 | `2026-06` | **Characterizing Detectability in 3DGS Poisoning: A Stage-wise Benchmark**<br><sub>Introduces Poison-3DGS, a benchmark for stage-wise characterization of poisoning detection in 3DGS.</sub> | Bui-Huynh et al. | `Foundations` | [[arXiv:2606.03499]](https://arxiv.org/abs/2606.03499) [[PDF]](https://arxiv.org/pdf/2606.03499.pdf) |
@@ -565,7 +564,7 @@ Showing 60 of 328 papers. [Browse the full category](https://mango-jeongi.github
 | `2025-10` | **Egosurg: Arbitrary view synthesis for egocentric replay of operating room workflows from ambient cameras**<br><sub>Presents EgoSurg, a framework that reconstructs dynamic OR scenes from sparse wall-mounted stereo video and renders arbitrary, role-specific egocentric views without instrumenting personnel or interfering...</sub> | Zhang et al. | `Diffusion`, `Medical & Healthcare`, `Foundations` | [[arXiv:2510.04802]](https://arxiv.org/abs/2510.04802) [[PDF]](https://arxiv.org/pdf/2510.04802.pdf) |
 | `2025-09` | **From Restoration to Reconstruction: Rethinking 3D Gaussian Splatting for Underwater Scenes**<br><sub>Proposes \textbf{R-Splatting}, a unified framework that bridges underwater image restoration (UIR) with 3D Gaussian Splatting (3DGS) to improve both rendering quality and geometric fidelity.</sub> | Huang et al. | `Foundations` | [[arXiv:2509.17789]](https://arxiv.org/abs/2509.17789) [[PDF]](https://arxiv.org/pdf/2509.17789.pdf) |
 | `2025-09` | **Efficient 3D Scene Reconstruction and Simulation from Sparse Endoscopic Views** **[MICCAI 2025]**<br><sub>Proposes a Gaussian Splatting-based framework to directly reconstruct interactive surgical scenes from endoscopic data while ensuring efficiency, rendering quality, and realism.</sub> | Yang | `Medical & Healthcare`, `Physics & Simulation`, `Foundations` | [[arXiv:2509.17027]](https://arxiv.org/abs/2509.17027) [[PDF]](https://arxiv.org/pdf/2509.17027.pdf) |
-| `2025-09` | **MedGS Gaussian Splatting for Multi-Modal 3D Medical Imaging**<br><sub>To address these challenges, we present \our{}, a novel framework based on Gaussian Splatting (GS) designed for high-fidelity 3D anatomical reconstruction.</sub> | Marzol et al. | `Medical & Healthcare`, `Physics & Simulation`, `Foundations`, `Mesh & Surface` | [[arXiv:2509.16806]](https://arxiv.org/abs/2509.16806) [[PDF]](https://arxiv.org/pdf/2509.16806.pdf) [[Code]](https://github.com/gmum/MedGS) |
+| `2025-09` | **MedGS Gaussian Splatting for Multi-Modal 3D Medical Imaging**<br><sub>MedGS uses folded Gaussian primitives for interpolation and segmentation of medical image slices, supporting anatomical surface reconstruction.</sub> | Marzol et al. | `Medical & Healthcare`, `Physics & Simulation`, `Foundations`, `Mesh & Surface` | [[arXiv:2509.16806]](https://arxiv.org/abs/2509.16806) [[PDF]](https://arxiv.org/pdf/2509.16806.pdf) [[Code]](https://github.com/gmum/MedGS) |
 | `2025-09` | **LamiGauss: Pitching Radiative Gaussian for Sparse-View X-ray Laminography Reconstruction**<br><sub>Proposes a reconstruction algorithm, namely LamiGauss, that combines Gaussian Splatting radiative rasterization with a dedicated detector-to-world transformation model incorporating the laminographic tilt...</sub> | Chen et al. | `CUDA & Rasterization`, `Sparse-View`, `Medical & Healthcare`, `Foundations` | [[arXiv:2509.13863]](https://arxiv.org/abs/2509.13863) [[PDF]](https://arxiv.org/pdf/2509.13863.pdf) |
 | `2025-08` | **Zero-shot CT Super-Resolution using Diffusion-based 2D Projection Priors and Signed 3D Gaussians** **[MICCAI 2026]**<br><sub>Proposes a novel zero-shot 3D CT SR framework that integrates diffusion-based upsampled 2D projection priors into the 3D reconstruction process.</sub> | Noh et al. | `Diffusion`, `Medical & Healthcare`, `Foundations` | [[arXiv:2508.15151]](https://arxiv.org/abs/2508.15151) [[PDF]](https://arxiv.org/pdf/2508.15151.pdf) |
 | `2025-08` | **From Slices to Structures: Unsupervised 3D Reconstruction of Female Pelvic Anatomy from Freehand Transvaginal Ultrasound**<br><sub>Presents unsupervised framework for reconstructing 3D anatomical structures from freehand 2D transvaginal ultrasound sweeps, without requiring external tracking or learned pose estimators.</sub> | Krähenmann et al. | `CUDA & Rasterization`, `Medical & Healthcare`, `Physics & Simulation`, `Foundations` | [[arXiv:2508.14552]](https://arxiv.org/abs/2508.14552) [[PDF]](https://arxiv.org/pdf/2508.14552.pdf) |
@@ -574,6 +573,7 @@ Showing 60 of 328 papers. [Browse the full category](https://mango-jeongi.github
 | `2025-06` | **Endo-4DGX: Robust Endoscopic Scene Reconstruction and Illumination Correction with Gaussian Splatting** **[MICCAI 2025]**<br><sub>To address these challenges, we present Endo-4DGX, a novel reconstruction method with illumination-adaptive Gaussian Splatting designed specifically for endoscopic scenes with uneven lighting.</sub> | Huang et al. | `4DGS`, `Medical & Healthcare`, `Foundations` | [[arXiv:2506.23308]](https://arxiv.org/abs/2506.23308) [[PDF]](https://arxiv.org/pdf/2506.23308.pdf) [[Code]](https://github.com/lastbasket/Endo-4DGX) [[Project]](https://lastbasket.github.io/MICCAI-2025-Endo-4DGX/) |
 | `2025-06` | **EndoFlow-SLAM: Real-Time Endoscopic SLAM with Flow-Constrained Gaussian Splatting** **[MICCAI 2025]**<br><sub>Furthermore, we propose a depth regularisation strategy to mitigate the problem of photometric inconsistencies and ensure the validity of 3DGS depth rendering in endoscopic scenes.</sub> | Wu et al. | `SLAM`, `Medical & Healthcare`, `Foundations` | [[arXiv:2506.21420]](https://arxiv.org/abs/2506.21420) [[PDF]](https://arxiv.org/pdf/2506.21420.pdf) |
 | `2025-06` | **SAR-GS: Gaussian Splatting-Based SAR Image Rendering and Target Reconstruction**<br><sub>SAR-GS adapts Gaussian Splatting to simulate electromagnetic scattering and render Synthetic Aperture Radar (SAR) views of target objects.</sub> | Li et al. | `LiDAR-Fusion` | [[arXiv:2506.21633]](https://arxiv.org/abs/2506.21633) [[PDF]](https://arxiv.org/pdf/2506.21633.pdf) |
+| `2025-05` | **Render-FM: Feedforward Model for Real-time Photorealistic Volumetric Rendering** **[ECCV 2026]**<br><sub>Proposes Render-FM, a feedforward model that eliminates this bottleneck by directly regressing 6D Gaussian Splatting (6DGS) parameters from a CT volume in a single 2.8-second forward pass, a 500x speedup...</sub> | Gao et al. | `Medical & Healthcare`, `Foundations` | [[arXiv:2505.17338]](https://arxiv.org/abs/2505.17338) [[PDF]](https://arxiv.org/pdf/2505.17338.pdf) [[Project]](https://gaozhongpai.github.io/renderfm/) |
 
 Showing 60 of 98 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=Medical%2C%20Defense%20%26%20Multimodal%20Sensors).
 
@@ -581,10 +581,10 @@ Showing 60 of 98 papers. [Browse the full category](https://mango-jeongi.github.
 
 ### 2D Gaussians, Geometry & Compression
 
-*2D Gaussian Splatting (2DGS), mesh extraction, SDF coupling, inverse rendering, relighting, and model compression.* (329 papers)
+*2D Gaussian Splatting (2DGS), mesh extraction, SDF coupling, inverse rendering, relighting, and model compression.* (330 papers)
 
 <details>
-<summary><strong>View 329 papers in 2D Gaussians, Geometry & Compression</strong></summary>
+<summary><strong>View 330 papers in 2D Gaussians, Geometry & Compression</strong></summary>
 
 | Date | Title & TL;DR | Authors | Tags | Links |
 | :---: | :--- | :--- | :--- | :---: |
@@ -649,7 +649,7 @@ Showing 60 of 98 papers. [Browse the full category](https://mango-jeongi.github.
 | `2026-08` | **VCAR: Training-Free 3DGS Segmentation via View Completeness and Axis-Aware Boundary Refinement**<br><sub>To address these challenges, we propose VCAR, a training-free coarse-to-fine segmentation strategy based on View Completeness and Axis-aware Boundary Refinement.</sub> | Cao et al. | `Compression`, `Foundations` | [[arXiv:2608.30870]](https://arxiv.org/abs/2608.30870) [[PDF]](https://arxiv.org/pdf/2608.30870.pdf) [[Code]](https://github.com/DDKK0526/VCAR) |
 | `2026-08` | **LightFuse: Relightable Interactive Gaussian Scene Reconstruction via Multi-Scan Fusion and 2D Gaussian Ray Tracing**<br><sub>Presents LightFuse, a 2D Gaussian inverse rendering framework that bridges this gap by extending interactive scene reconstruction with explicit material-illumination decomposition and physically based...</sub> | Zhou et al. | `2DGS`, `Medical & Healthcare`, `Relighting & BRDF`, `Ray Tracing` | [[arXiv:2608.29269]](https://arxiv.org/abs/2608.29269) [[PDF]](https://arxiv.org/pdf/2608.29269.pdf) [[Project]](https://zhn202.github.io/LightFuse/) |
 
-Showing 60 of 329 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=2D%20Gaussians%2C%20Geometry%20%26%20Compression).
+Showing 60 of 330 papers. [Browse the full category](https://mango-jeongi.github.io/awesome-gaussian-splatting/#/catalog?category=2D%20Gaussians%2C%20Geometry%20%26%20Compression).
 
 </details>
 
