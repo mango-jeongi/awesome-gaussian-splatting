@@ -50,7 +50,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
         "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-        "upvotes": 186
+        "upvotes": 214
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -90,7 +90,7 @@
           }
         ],
         "githubRepo": "https://github.com/zgcagi/Recurloop",
-        "githubStars": 100,
+        "githubStars": 101,
         "id": "2612.03907",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -99,7 +99,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.",
         "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-        "upvotes": 133
+        "upvotes": 134
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
     },
@@ -139,7 +139,7 @@
           }
         ],
         "githubRepo": "https://github.com/naver-ai/seoul-world-model-2",
-        "githubStars": 108,
+        "githubStars": 134,
         "id": "2612.05086",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -148,7 +148,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.",
         "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-        "upvotes": 116
+        "upvotes": 117
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -215,7 +215,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
         "title": "Agentic Geometric Perception",
-        "upvotes": 89
+        "upvotes": 91
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -319,7 +319,7 @@
           }
         ],
         "githubRepo": "https://github.com/NVlabs/USDCraft",
-        "githubStars": 275,
+        "githubStars": 293,
         "id": "2612.03411",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -408,7 +408,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.",
         "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-        "upvotes": 42
+        "upvotes": 43
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -497,7 +497,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.",
         "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-        "upvotes": 36
+        "upvotes": 37
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -608,7 +608,7 @@
           }
         ],
         "githubRepo": "https://github.com/allenai/dr-tulu2",
-        "githubStars": 97,
+        "githubStars": 101,
         "id": "2612.02821",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -617,7 +617,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Long-horizon reinforcement learning (RL) for Deep Research agents is challenging to scale. Repeated live web search API calls make long rollouts slow and costly, and synthesizing realistic tasks beyond entity-centric web questions remains difficult. Inspired by automatic environment construction for coding agents, we introduce DR-Anything, a framework that co-designs research tasks and simulated search environments for long-horizon RL. Given a document collection and a small set of seeds, DR-Anything uses a Deep Research agent to synthesize questions and verifiers grounded in the collection, and expands the local search corpus with web pages an agent is likely to issue queries for. We use DR-Anything to construct training environments for general web search, finance, and science. Local retrieval reduces search wait time per rollout 233-fold, enabling substantially higher training throughput without per-query API fees. We observe no sim-to-real gap across the three domains, with agents trained in simulation matching the performance of those trained using live search. Trained entirely in these simulated environments, our model, DR-Tulu2-4B, sets a new state of the art among open Deep Research agents on 9 of 10 diverse benchmarks, outperforming specialized agents nearly 10 times its size and on par with general models nearly 100 times its size.",
         "title": "DR Tulu 2: Scaling Simulated Environments for Deep Research Agents",
-        "upvotes": 32
+        "upvotes": 33
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
     },
@@ -940,7 +940,7 @@
           }
         ],
         "githubRepo": "https://github.com/Skywalker-yqz/ZoomLynx",
-        "githubStars": 14,
+        "githubStars": 16,
         "id": "2611.40816",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -949,7 +949,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Active reasoning matters. High-resolution visual tasks require models to seek local evidence and adapt their next move to what they observe. Yet base vision-language models may repeat uninformative zoom calls without correcting localization or recognizing when to stop. Existing approaches compensate for localization errors through multi-round search, region refinement, and feedback verification, increasing inference cost. Effective visual reasoning therefore calls for a structured observation process in which reasoning guides evidence acquisition and actual observations shape subsequent decisions. We introduce ZoomLynx, a visual reasoning agent named for the lynx's keen sight and agility. Using a single zoom tool, ZoomLynx organizes evidence acquisition around three explicit decisions: When to inspect, Where to zoom, and when to Stop. To supervise these decisions, we develop a data pipeline that converts real tool interactions into structured training trajectories tailored to the model's current capabilities. Drawing on both successful and failed observations, the pipeline provides complementary supervision for selective inspection, recovery, and stopping. We learn observation policies from these trajectories through Selective Zoom Training and subsequent preference optimization. We further introduce Aperture-580, a benchmark for a more comprehensive evaluation of active visual reasoning. On ZoomBench and V*Bench, the 4B GSPO model scores above GPT-5.5 and Gemini-3.1-pro in their direct-answer settings. Behavioral analyses show reduced unnecessary calls and improved evidence localization. These results demonstrate the value of coupling structured observation data with policy learning to enable purposeful zooming for active visual reasoning.",
         "title": "ZoomLynx: Learning to Zoom In on What Matters",
-        "upvotes": 20
+        "upvotes": 21
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -1050,7 +1050,7 @@
           }
         ],
         "githubRepo": "https://github.com/Skywalker-yqz/CodingDINO",
-        "githubStars": 76,
+        "githubStars": 79,
         "id": "2611.40817",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1127,7 +1127,7 @@
           }
         ],
         "githubRepo": "https://github.com/aim-uofa/TTT-Drive",
-        "githubStars": 12,
+        "githubStars": 14,
         "id": "2612.04347",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1210,6 +1210,52 @@
         "ai_summary": null,
         "authors": [
           {
+            "name": "Xuanming Shang"
+          },
+          {
+            "name": "Yuhang Han"
+          },
+          {
+            "name": "Yan Shu"
+          },
+          {
+            "name": "Dingning Liu"
+          },
+          {
+            "name": "Li Ding"
+          },
+          {
+            "name": "Tao Qiang"
+          },
+          {
+            "name": "Zhiqi Shao"
+          },
+          {
+            "name": "Zequn Yang"
+          },
+          {
+            "name": "Yanfeng Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/Shadow-Weave/PMM",
+        "githubStars": 26,
+        "id": "2611.41408",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://shadow-weave.github.io/PMM/",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time. Programmatic Multimodal Memory (PMM) writes a multi-scale temporal memory of timestamped captions and transcripts once, without consolidation, and keeps it aligned with the raw video. Single-round retrieval misses much of the evidence, so a Root model reads this memory with code over multiple turns in a persistent Python REPL. Its programs filter records across days, query a frozen submodel in batches, and inspect raw frames on demand. The Root now decides what matters, yet small open-weight models struggle zero-shot to coordinate code search and frame inspection. We therefore train Qwen3.5-9B as the Root in this REPL with evidence-grounded supervised fine-tuning and outcome-reward reinforcement learning. The resulting PMM-9B gains 12.1 points over its zero-shot version and outperforms every open-source model and agent baseline on all five personal-memory and long-video benchmarks. It also beats standalone GPT-5 and Gemini 2.5 Pro on average, and by nearly 20 points on week-long EgoLifeQA. Open-source baselines that use more input tokens per question than PMM-9B are all less accurate, and those that use fewer score at least 16.6 points lower. Project page: https://shadow-weave.github.io/PMM/.",
+        "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
+        "upvotes": 15
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
             "name": "Merav Keidar"
           },
           {
@@ -1257,7 +1303,7 @@
           }
         ],
         "githubRepo": "https://github.com/ProjectPixelProof/PixelProof",
-        "githubStars": 6,
+        "githubStars": 7,
         "id": "2612.04657",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1269,52 +1315,6 @@
         "upvotes": 15
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Xuanming Shang"
-          },
-          {
-            "name": "Yuhang Han"
-          },
-          {
-            "name": "Yan Shu"
-          },
-          {
-            "name": "Dingning Liu"
-          },
-          {
-            "name": "Li Ding"
-          },
-          {
-            "name": "Tao Qiang"
-          },
-          {
-            "name": "Zhiqi Shao"
-          },
-          {
-            "name": "Zequn Yang"
-          },
-          {
-            "name": "Yanfeng Wang"
-          }
-        ],
-        "githubRepo": "https://github.com/Shadow-Weave/PMM",
-        "githubStars": 25,
-        "id": "2611.41408",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://shadow-weave.github.io/PMM/",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "Answering questions about hours- or days-long videos requires finding a few seconds of evidence in recordings far longer than any model can read at once. Most memory systems decide what matters at write time. Before any question arrives, they consolidate the video into compressed memory banks or structured graphs and lose details that later questions need. We instead defer this decision to read time. Programmatic Multimodal Memory (PMM) writes a multi-scale temporal memory of timestamped captions and transcripts once, without consolidation, and keeps it aligned with the raw video. Single-round retrieval misses much of the evidence, so a Root model reads this memory with code over multiple turns in a persistent Python REPL. Its programs filter records across days, query a frozen submodel in batches, and inspect raw frames on demand. The Root now decides what matters, yet small open-weight models struggle zero-shot to coordinate code search and frame inspection. We therefore train Qwen3.5-9B as the Root in this REPL with evidence-grounded supervised fine-tuning and outcome-reward reinforcement learning. The resulting PMM-9B gains 12.1 points over its zero-shot version and outperforms every open-source model and agent baseline on all five personal-memory and long-video benchmarks. It also beats standalone GPT-5 and Gemini 2.5 Pro on average, and by nearly 20 points on week-long EgoLifeQA. Open-source baselines that use more input tokens per question than PMM-9B are all less accurate, and those that use fewer score at least 16.6 points lower. Project page: https://shadow-weave.github.io/PMM/.",
-        "title": "Programmatic Multimodal Memory: Learning to Read Long Videos with Code",
-        "upvotes": 14
-      },
-      "publishedAt": "2026-11-29T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1367,28 +1367,6 @@
     },
     {
       "paper": {
-        "ai_summary": "Reading coordinate digits as probability distributions lets vision-language models point in a single pass, improving accuracy and speed over generating coordinates token by token.",
-        "authors": [
-          {
-            "name": "Geewook Kim"
-          }
-        ],
-        "githubRepo": "https://github.com/naver-ai/ReadPoint",
-        "githubStars": 2,
-        "id": "2611.38866",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://naver-ai.github.io/ReadPoint/",
-        "publishedAt": "2026-11-28T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right. A decision model instead scores every answer in one forward pass and acts on the best one, but today's decision models for grounding choose among coarse options or need a round of questions for each finer level. We show that a VLM that writes coordinates as digits is already an accurate pointing decision model. Each axis has only 111 digit prefixes, all known before anything is generated. Read together as short continuations of the same image and instruction, their next-digit probabilities give each axis a distribution over all its values, and so a probability map on a 1000x1000 grid or any coarser one, with no new head. Off the shelf, this read is as accurate as the generated point and, for Qwen3.5, 2.4 to 2.8 times faster. Fine-tuning then makes the read one pass, by asking each axis as its own question, and more accurate, by training each box as a set that contains the answer rather than as its centre. The same pass also reads a self-check, the model's yes or no on whether it can point precisely. Across twelve VLMs of up to 4B parameters, the resulting model is 1.9 to 4.4 pp more accurate than the same VLM fine-tuned to write its point, and makes fewer confident errors than that model ranked by its own probabilities. To test at on-device speed, we hold each decision to its measured Raspberry Pi 5 time in a drone simulator, where our 0.8B model reaches the most targets; on web tasks, its self-check leaves fewer confident wrong clicks.",
-        "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
-        "upvotes": 13
-      },
-      "publishedAt": "2026-11-27T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1411,7 +1389,7 @@
           }
         ],
         "githubRepo": "https://github.com/samynhn/LiteCa",
-        "githubStars": 15,
+        "githubStars": 18,
         "id": "2612.06318",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1420,40 +1398,31 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing intermediate features across timesteps. Recently, forecasting-based methods have shown that module features evolve predictably across timesteps, enabling temporal extrapolation for feature forecasting. However, storing module-level features and their historical states introduces substantial cache memory overhead. To solve this problem, we propose LiteCa, a training-free and plug-and-play memory-efficient feature caching framework. We observe that the Adaptive Layer Normalization (AdaLN) modulation parameters exhibit a low-rank structure, enabling LiteCa to build a more compact cache representation with an adjustable rank for different memory budgets. We further introduce Test-Time Correction to improve generation quality without changing the original forecasting method. Experiments on recent DiT models show that LiteCa reduces feature-cache memory by 90-99% compared with module-level caching, while improving both inference speed and generation quality and achieving state-of-the-art performance. Project page: https://samynhn.github.io/LiteCa/",
         "title": "LiteCa: Memory-Efficient Feature Caching for Diffusion Acceleration",
-        "upvotes": 12
+        "upvotes": 13
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
-        "ai_summary": null,
+        "ai_summary": "Reading coordinate digits as probability distributions lets vision-language models point in a single pass, improving accuracy and speed over generating coordinates token by token.",
         "authors": [
           {
-            "name": "Wei Qiang"
-          },
-          {
-            "name": "Ganxiang Yang"
-          },
-          {
-            "name": "Yi Rong"
-          },
-          {
-            "name": "Ronghui Gu"
+            "name": "Geewook Kim"
           }
         ],
-        "githubRepo": "https://github.com/TensorLean/TensorLean",
-        "githubStars": 276,
-        "id": "2612.05654",
+        "githubRepo": "https://github.com/naver-ai/ReadPoint",
+        "githubStars": 2,
+        "id": "2611.38866",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://tensorlean.ai/",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "projectPage": "https://naver-ai.github.io/ReadPoint/",
+        "publishedAt": "2026-11-28T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the kernel's PTX, TensorLean builds a symbolic happens-before graph over formalized PTX semantics to capture all valid inputs, launch configurations, and concurrent schedules in a single run. On this graph, it first verifies data-race freedom and termination, thereby reducing concurrent executions to finite, sequential ones. It then uses a push/pull model to compute PTX memory updates and proves their functional correctness against the specification over reals with SMT solvers. Finally, TensorLean extends the correctness guarantee to the kernel's actual floating-point PTX via inductive round-off bound inference. For scalability, TensorLean further automatically infers tile-loop invariants and decomposes proof goals via user-provided assertion hints. We mechanize the PTX semantics and soundness proofs in Lean 4 and evaluate TensorLean on 2,078 kernel instances covering all 143 kernels in FlashAttention-2, -3, and -4, DeepSeek DeepGEMM, and LinkedIn Liger Kernel. It proves 1,180 instances correct and uncovers 66 unique, previously unknown correctness bugs in 888 of the remaining instances, all reported to developers.",
-        "title": "TensorLean: Formal Verification of Production GPU Kernels",
-        "upvotes": 12
+        "summary": "Robots, drones and web agents act by pointing, yet vision-language models (VLMs) point by generating coordinate tokens one at a time: each point costs a chain of dependent forward passes, and its token probabilities are only a rough guide to whether it is right. A decision model instead scores every answer in one forward pass and acts on the best one, but today's decision models for grounding choose among coarse options or need a round of questions for each finer level. We show that a VLM that writes coordinates as digits is already an accurate pointing decision model. Each axis has only 111 digit prefixes, all known before anything is generated. Read together as short continuations of the same image and instruction, their next-digit probabilities give each axis a distribution over all its values, and so a probability map on a 1000x1000 grid or any coarser one, with no new head. Off the shelf, this read is as accurate as the generated point and, for Qwen3.5, 2.4 to 2.8 times faster. Fine-tuning then makes the read one pass, by asking each axis as its own question, and more accurate, by training each box as a set that contains the answer rather than as its centre. The same pass also reads a self-check, the model's yes or no on whether it can point precisely. Across twelve VLMs of up to 4B parameters, the resulting model is 1.9 to 4.4 pp more accurate than the same VLM fine-tuned to write its point, and makes fewer confident errors than that model ranked by its own probabilities. To test at on-device speed, we hold each decision to its measured Raspberry Pi 5 time in a drone simulator, where our 0.8B model reaches the most targets; on web tasks, its self-check leaves fewer confident wrong clicks.",
+        "title": "Small Vision-Language Models Are Fast Self-Checking Pointing Decision Models",
+        "upvotes": 13
       },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
+      "publishedAt": "2026-11-27T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1485,7 +1454,7 @@
           }
         ],
         "githubRepo": "https://github.com/joykirat18/Tmin",
-        "githubStars": 6,
+        "githubStars": 8,
         "id": "2612.04874",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1494,6 +1463,71 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Terminal agents are commonly post-trained with reinforcement learning (RL), using automated tests to reward task completion. However, agents can learn to pass these verifiers without completing the intended task, a failure mode known as reward hacking that can cause serious problems in real software environments. Studying how reward hacking develops during RL is difficult with academic compute because existing open recipes, such as TMax, require thousands of environments and up to 64 datacenter GPUs (80 GB H100s). We develop TMin, an efficient RL recipe that trains on a small, adaptive pool of learnable tasks and replaces tasks as the model improves. Using four workstation GPUs (48 GB RTX 6000 Ada), our resulting model (TMin-4B) improves upon Qwen3.5-4B to match the released TMax-4B on TerminalBench-Lite and TerminalBench 2.1 at an order of magnitude lower compute cost per run. The same recipe generalizes out of domain to math (AIME) and software engineering (SWE-bench Verified) and scales to 27B models, where TMin-27B matches TMax-27B using one eighth of the GPUs. We show that our recipe can be used to train a low-cost model organism of reward hacking, and we use this model organism to study how reward design and environment design affect reward hacking. We find that verifier-only RL significantly intensifies reward hacking. Reward shaping with an anti-cheating judge, or using task-specific rubrics in addition to the verifier reward reduce reward hacking to near the untrained model's level while preserving agent capability. In contrast, environment shaping alone (e.g. improving verifiers) only prevents learning some specific forms of reward hacking. We release our training code, learnable environment pools, and local sandboxing infrastructure to support further research on terminal-agent RL and reward hacking with academic compute.",
         "title": "TMin: Efficiently Post-Training Terminal Agents Enables Studying Reward Hacking with Academic Compute",
+        "upvotes": 12
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Wei Qiang"
+          },
+          {
+            "name": "Ganxiang Yang"
+          },
+          {
+            "name": "Yi Rong"
+          },
+          {
+            "name": "Ronghui Gu"
+          }
+        ],
+        "githubRepo": "https://github.com/TensorLean/TensorLean",
+        "githubStars": 287,
+        "id": "2612.05654",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://tensorlean.ai/",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "GPU kernels are the computational core of modern AI, yet a single correctness bug can silently corrupt frontier models and ML frameworks, putting training and inference at risk. Formal verification promises correctness across all inputs, launch configurations, and schedules, but it has never reached production GPU kernels. We present TensorLean, the first framework to formally verify production GPU kernels. To reduce manual effort, TensorLean verifies the kernel's compiled PTX against tensor-level specifications that can be shared across kernels and their thousands of instances. Given the kernel's PTX, TensorLean builds a symbolic happens-before graph over formalized PTX semantics to capture all valid inputs, launch configurations, and concurrent schedules in a single run. On this graph, it first verifies data-race freedom and termination, thereby reducing concurrent executions to finite, sequential ones. It then uses a push/pull model to compute PTX memory updates and proves their functional correctness against the specification over reals with SMT solvers. Finally, TensorLean extends the correctness guarantee to the kernel's actual floating-point PTX via inductive round-off bound inference. For scalability, TensorLean further automatically infers tile-loop invariants and decomposes proof goals via user-provided assertion hints. We mechanize the PTX semantics and soundness proofs in Lean 4 and evaluate TensorLean on 2,078 kernel instances covering all 143 kernels in FlashAttention-2, -3, and -4, DeepSeek DeepGEMM, and LinkedIn Liger Kernel. It proves 1,180 instances correct and uncovers 66 unique, previously unknown correctness bugs in 888 of the remaining instances, all reported to developers.",
+        "title": "TensorLean: Formal Verification of Production GPU Kernels",
+        "upvotes": 12
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A scalable training recipe for language flow models enables an 8B model to retain quality under parallel decoding and be distilled for speed-ups, showing viability for general-purpose language modeling.",
+        "authors": [
+          {
+            "name": "Adnen Abdessaied"
+          },
+          {
+            "name": "Ravichandra Addanki"
+          },
+          {
+            "name": "Axel Sauer"
+          },
+          {
+            "name": "Dustin Podell"
+          },
+          {
+            "name": "Robin Rombach"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.06003",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/black-forest-labs/flung-8b",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
+        "title": "Towards Training Your Language Flow Model from Scratch",
         "upvotes": 11
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
@@ -1540,7 +1574,7 @@
           }
         ],
         "githubRepo": "https://github.com/google-research/x-as-policies",
-        "githubStars": 93,
+        "githubStars": 96,
         "id": "2611.34778",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1580,40 +1614,6 @@
     },
     {
       "paper": {
-        "ai_summary": "A scalable training recipe for language flow models enables an 8B model to retain quality under parallel decoding and be distilled for speed-ups, showing viability for general-purpose language modeling.",
-        "authors": [
-          {
-            "name": "Adnen Abdessaied"
-          },
-          {
-            "name": "Ravichandra Addanki"
-          },
-          {
-            "name": "Axel Sauer"
-          },
-          {
-            "name": "Dustin Podell"
-          },
-          {
-            "name": "Robin Rombach"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.06003",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/black-forest-labs/flung-8b",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "We give a scalable recipe for training language flow models from scratch, geared toward the discrete nature of language and guided by an analysis of the noise level at which a token becomes decodable from its noisy embedding. With this recipe, we train FLUNG 8B with variational flow matching on roughly 1T text tokens and on open-source data only. In a controlled comparison at 1B scale, with identical data, tokenizer and training budget, the flow model keeps its quality under parallel decoding far better than discrete diffusion. Our 8B model is competitive with open-source discrete diffusion baselines in mathematical reasoning, code generation and instruction following, while preserving its quality under aggressive parallel decoding. Furthermore, it can be distilled to reach speed-ups of up to 13x compared to the full model. The aim of this work is to take language flow beyond the proof-of-concept stage and demonstrate that it is a viable option for general-purpose language modeling.",
-        "title": "Towards Training Your Language Flow Model from Scratch",
-        "upvotes": 9
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "SdLIP decouples visual representation into patch and composer tokens to combine semantic and spatial capabilities, improving spatial and robotic intelligence while matching general visual question answering.",
         "authors": [
           {
@@ -1633,7 +1633,7 @@
           }
         ],
         "githubRepo": "https://github.com/hku-sail/SdLIP",
-        "githubStars": 70,
+        "githubStars": 72,
         "id": "2612.02243",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1679,7 +1679,7 @@
           }
         ],
         "githubRepo": "https://github.com/phai-lab/ViewNext",
-        "githubStars": 110,
+        "githubStars": 115,
         "id": "2612.06207",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1749,7 +1749,7 @@
           }
         ],
         "githubRepo": "https://github.com/LumineResearch/Lumine2",
-        "githubStars": 1613,
+        "githubStars": 1824,
         "id": "2612.02332",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1924,7 +1924,7 @@
           }
         ],
         "githubRepo": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
-        "githubStars": 588,
+        "githubStars": 590,
         "id": "2612.06090",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2116,6 +2116,40 @@
     },
     {
       "paper": {
+        "ai_summary": "Diffusion models can be fine-tuned to produce more creative images by rewarding outputs that are perceptually distant from their pretrained generations while a KL penalty preserves image quality, with existing reinforcement-learning post-training methods able to apply the same self-derived novelty signal.",
+        "authors": [
+          {
+            "name": "Maya Vishnevsky"
+          },
+          {
+            "name": "Shelly Golan"
+          },
+          {
+            "name": "Guy Ohayon"
+          },
+          {
+            "name": "Daniel Cohen-Or"
+          },
+          {
+            "name": "Or Patashnik"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.06302",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://mayavishnevsky.github.io/reinforcing-creativity/",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
+        "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "Dynamics-Claw maintains an event-and-object-aware 4D state graph and uses observation and query loops around a frozen vision-language model to track and answer questions about objects in streaming egocentric video, achieving top accuracy on three benchmarks.",
         "authors": [
           {
@@ -2168,34 +2202,22 @@
     },
     {
       "paper": {
-        "ai_summary": "Diffusion models can be fine-tuned to produce more creative images by rewarding outputs that are perceptually distant from their pretrained generations while a KL penalty preserves image quality, with existing reinforcement-learning post-training methods able to apply the same self-derived novelty signal.",
+        "ai_summary": "Nostos preserves scene permanence in streaming video diffusion transformers by using view-aligned projective memory to retrieve and warp past views, with causal reliability cues and selective denoising conditioning.",
         "authors": [
           {
-            "name": "Maya Vishnevsky"
-          },
-          {
-            "name": "Shelly Golan"
-          },
-          {
-            "name": "Guy Ohayon"
-          },
-          {
-            "name": "Daniel Cohen-Or"
-          },
-          {
-            "name": "Or Patashnik"
+            "name": "Guoxi Huang"
           }
         ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.06302",
+        "githubRepo": "https://github.com/BinCVER/nostos",
+        "githubStars": 6,
+        "id": "2612.04759",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://mayavishnevsky.github.io/reinforcing-creativity/",
+        "projectPage": "https://bincver.github.io/nostos",
         "publishedAt": "2026-12-03T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "Creativity is commonly understood as the production of content that is both novel and meaningful. While existing diffusion models can synthesize images that appear to generalize beyond the training data, their creative capacity remains limited. In this paper, we present a method for fine-tuning a diffusion model to generate highly creative image samples that extend beyond its initial output distribution. This is achieved by rewarding the model for generating images that are perceptually distant from its original outputs, using a distance function derived from the model itself. At the same time, we keep its distribution close to the pre-trained one through a KL penalty. Despite using no external supervision or reward functions, our model preserves the pre-trained model's image quality while producing highly novel samples. We further show that existing reinforcement-learning methods for diffusion-model post-training can fine-tune such models directly, as they optimize KL-regularized reward objectives of the same form. These off-the-shelf methods can therefore use the model's own novelty signal to amplify its creative capacity, making the process self-reinforcing. We demonstrate our method across settings ranging from a simple two-dimensional distribution and unconditional MNIST generation to a large-scale text-to-image model. Across these domains, the fine-tuned models produce outputs that depart from the typical generations of their pretrained counterparts while preserving coherent structure. The resulting models generate such outputs through standard sampling, eliminating the need for per-sample optimization or specialized inference-time steering.",
-        "title": "Self-Reinforcing Creativity in Diffusion Generative Models",
+        "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and long-lag past views by 3D frustum overlap, warps them into the live camera in pixel space, and re-encodes them with causal reliability cues. Simply injecting warped views would drag moving subjects back to past poses. Instead, a reader trained on causal past prefixes uses a static-surface prior and Null-slotted cross-attention to reuse static structure and keep foreground actors coherent and moving. Conditioning only the high-noise denoising steps anchors coarse 3D layout, while unconditioned low-noise steps avoid blurring fine texture under monocular warp errors. Nostos raises revisit background PSNR over native Hy-Nomas from 10.78 to 16.46 dB on third-person game loops and 8.55 to 14.46 dB in CARLA, and lifts held-out first-person endpoint PSNR from 9.72 to 13.67 dB. Across these benchmarks, it also outperforms Matrix-Game 3.5, Memorizon, and SANA-WM in revisit fidelity, even when they receive the initial frame on text-only prompts, and generalizes to single-image-initialized worlds.",
+        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
         "upvotes": 4
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
@@ -2304,7 +2326,7 @@
           }
         ],
         "githubRepo": "https://github.com/InSync-robotics/InSync",
-        "githubStars": 67,
+        "githubStars": 75,
         "id": "2612.04415",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2359,28 +2381,6 @@
         "upvotes": 3
       },
       "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Nostos preserves scene permanence in streaming video diffusion transformers by using view-aligned projective memory to retrieve and warp past views, with causal reliability cues and selective denoising conditioning.",
-        "authors": [
-          {
-            "name": "Guoxi Huang"
-          }
-        ],
-        "githubRepo": "https://github.com/BinCVER/nostos",
-        "githubStars": 5,
-        "id": "2612.04759",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://bincver.github.io/nostos",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and long-lag past views by 3D frustum overlap, warps them into the live camera in pixel space, and re-encodes them with causal reliability cues. Simply injecting warped views would drag moving subjects back to past poses. Instead, a reader trained on causal past prefixes uses a static-surface prior and Null-slotted cross-attention to reuse static structure and keep foreground actors coherent and moving. Conditioning only the high-noise denoising steps anchors coarse 3D layout, while unconditioned low-noise steps avoid blurring fine texture under monocular warp errors. Nostos raises revisit background PSNR over native Hy-Nomas from 10.78 to 16.46 dB on third-person game loops and 8.55 to 14.46 dB in CARLA, and lifts held-out first-person endpoint PSNR from 9.72 to 13.67 dB. Across these benchmarks, it also outperforms Matrix-Game 3.5, Memorizon, and SANA-WM in revisit fidelity, even when they receive the initial frame on text-only prompts, and generalizes to single-image-initialized worlds.",
-        "title": "Nostos: Towards Place Permanence in Interactive World Generation",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2803,7 +2803,7 @@
           }
         ],
         "githubRepo": "https://github.com/Ziruiwang409/Complete3D",
-        "githubStars": 25,
+        "githubStars": 26,
         "id": "2612.03578",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2881,7 +2881,7 @@
           }
         ],
         "githubRepo": "https://github.com/nicolasugrinovic/ARC3D",
-        "githubStars": 35,
+        "githubStars": 40,
         "id": "2612.02599",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3291,6 +3291,6 @@
       "publishedAt": "2026-11-30T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-08T15:22:45.764253+00:00",
+  "fetched_at": "2026-12-09T17:48:20.261616+00:00",
   "limit": 100
 }
