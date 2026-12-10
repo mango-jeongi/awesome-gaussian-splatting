@@ -50,7 +50,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "GUI tasks require repeated visual grounding, whose efficiency is key to completion time. Efficiency relative to humans matters for agents' practical value and adoption. High-performing agents often pursue accuracy through extended reasoning, zooming, and cropping at substantial latency costs, yet this trade-off lacks systematic human-referenced evaluation. We introduce ScreenSpot-Efficiency (SS-E), the most comprehensive GUI grounding efficiency benchmark to date. Its 9,160 tasks from real screen recordings span 36 scenario types across diverse devices, covering the vast majority of everyday work and life scenarios. These tasks cover routine grounding for fast localization in common operations and time-sensitive grounding for timely responses to interface changes and other participants' actions. We annotate every task in SS-E and 4 influential grounding benchmarks with human expert completion times. We propose Human-referenced Grounding Accuracy-Time Efficiency (H-GATE), a metric jointly evaluating accuracy and latency against per-task references. Our evaluation spans 5 benchmarks, 7 GPU types, 14 model families, 38 models, and 87 inference configurations. State-of-the-art agents approach human expert efficiency on simple tasks, yet all evaluated agents lag substantially behind on tasks involving small targets, complex interfaces, and stringent response-time requirements, as in SS-E. Extended reasoning and zooming generally reduce efficiency. Moderate reductions in visual-token budgets improve efficiency for some models. Some reduced budgets increase latency relative to the default setting, while aggressive reductions sharply lower grounding accuracy. The most efficient model varies across hardware, and mixture-of-experts models show strong efficiency potential. SS-E and H-GATE support human-referenced efficiency evaluation and guide the development of accurate, responsive GUI agents.",
         "title": "Time to Ground: Can GUI Grounding Match Human Efficiency?",
-        "upvotes": 214
+        "upvotes": 144
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
     },
@@ -90,7 +90,7 @@
           }
         ],
         "githubRepo": "https://github.com/zgcagi/Recurloop",
-        "githubStars": 101,
+        "githubStars": 102,
         "id": "2612.03907",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -99,7 +99,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Scaling large language models has relied on growing parameters, data, and compute together, leaving open how far efficiency can be pushed at fixed parameter count, in both finite-data and fresh-data regimes. A natural route is superposition, reusing shared weights for multiple computation steps along the two orthogonal dimensions of autoregressive modeling. Vertical depth loops iterate shared layers within each token, while horizontal cross-token loops pass each position's final state to the next token. Unifying both promises compounding gains, yet naive single-stream composition creates a representational conflict between token identity and carried history, trailing a plain Looped baseline at matched compute. Guided by ablations and mechanistic analysis, we introduce the Recurloop Transformer, combining gated RMS-rescaled feedback, asymmetric two-stream multiplexing, and a periodic multi-pass schedule, where preserving an unperturbed token pathway enables cleaner information fusion between current tokens and carried history. Across 113M-1.3B parameters, Recurloop outperforms standard and looped baselines at every scale under matched tokens and FLOPs, delivering up to 2.39x FLOP efficiency (2.0x without data repetition), higher effective dense capacity, and 1.64x-1.85x H100 wall-clock training speedups. At 1.3B, Recurloop also achieves substantially stronger entity tracking and scratchpad-free code execution while surpassing Qwen3.5-2B-Base on the ten-task mean and all four math and coding benchmarks. Full-prefix decoding with Parallel KV caching aligns inference with training, adding +7.6 points at 1.3B while retaining 87%-93% of single-pass decode speed. We release all models, data, and code.",
         "title": "Recurloop Transformer: Superposition Across Depth and Tokens",
-        "upvotes": 134
+        "upvotes": 143
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
     },
@@ -139,7 +139,7 @@
           }
         ],
         "githubRepo": "https://github.com/naver-ai/seoul-world-model-2",
-        "githubStars": 134,
+        "githubStars": 151,
         "id": "2612.05086",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -148,7 +148,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we present Seoul World Model 2 (SWM2), an agentic world simulator that makes these decisions from a natural-language query and observes the city from street level to aerial views. Its agentic workflow derives scenario constraints from terrain, building, and other geospatial records, and plans a camera route at the altitude the scenario calls for. It then edits the retrieved references into a simulation draft that shows the scenario's extent and progression while preserving the surrounding cityscape, and the world model synthesizes the dynamics between these states. To observe the city from above, we synthesize flight videos from sparse aerial panoramas. The world model is trained jointly on aerial and street-level videos, with camera motion normalized to a shared scale so that the same camera control applies at both altitudes. SWM2 reduces street-level FVD by 27.3% and aerial camera error by 65.9% relative to SWM1. It also achieves the best simulation performance among the evaluated video world models and video editing models.",
         "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
-        "upvotes": 117
+        "upvotes": 118
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -215,7 +215,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motion from visual observations, where images and videos captured in the wild may require different sources of evidence and reasoning strategies. Existing methods, whether feed-forward, optimization-based, or their combination, follow inference procedures designed in advance, limiting their ability to handle unexpected inputs and to correct errors. We introduce Agentic Geometric Perception, a formulation in which an agent uses test-time computation to search over the inference procedure itself. We instantiate this formulation with an off-the-shelf coding agent that, given images or video, a natural language task description, and existing methods as tools, writes and executes a program tailored to each sample without task-specific training. Across 12 tasks spanning camera and object pose estimation, point tracking, and view synthesis, this minimal instantiation outperforms the strongest existing method in 15 of 16 benchmark settings, with accuracy improvements of up to 5.8x. Beyond improving accuracy, the programs constructed by the agent reveal useful combinations of information and geometric reasoning, suggesting directions for future geometric perception methods.",
         "title": "Agentic Geometric Perception",
-        "upvotes": 91
+        "upvotes": 92
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -319,7 +319,7 @@
           }
         ],
         "githubRepo": "https://github.com/NVlabs/USDCraft",
-        "githubStars": 293,
+        "githubStars": 307,
         "id": "2612.03411",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -328,7 +328,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Simulation-ready everyday objects are essential for robot learning in simulation, where policies must handle objects that combine physically different parts. Existing generators cannot give every part of an object its own physical model. Even with the right physical models, an asset often fails to simulate stably, and prior methods repair it by simulating each object separately, so a fix found for one object does not help the next. To address these limitations, we introduce USDCraft v2, which formulates everyday-object generation as self-improving physics-typed programmatic modeling with a coding agent. We build a self-improving loop that keeps every fix for a simulation failure in the harness system, where it improves the generation of all later objects. The loop improves three modules of this system, namely stability rules that set the solver parameters of each part from its material and geometry, simulation-free validation that statically checks the physical validity of each edit, and in-simulation validation, which the loop runs on development assets under a library of everyday actions. To represent everyday objects, the agent writes an executable part program in which every part is typed as a rigid body, rod, shell or volume, and the parts are joined by couplings. We further build DailyAct, a benchmark that tests the stability and function of generated assets under everyday actions. Experiments show that USDCraft v2 generates more stable and functional objects than prior generators, and that policies trained in simulation on our generated deformable objects transfer successfully to a real robot. We also test the self-improving loop on deformable objects and liquids, and show that the improvements the agent makes by itself carry over to objects it has not seen.",
         "title": "USDCraft v2: Self-Improving Physics-Typed Programmatic Modeling of Everyday Objects for Simulation",
-        "upvotes": 48
+        "upvotes": 47
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
     },
@@ -408,7 +408,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Embodied agents must acquire and interpret visual evidence to act reliably in changing environments. While perception and spatial tools can supply such evidence, effective use requires learning when to invoke them, how to combine their outputs, and how to respond to execution feedback. We introduce EviPilot, a VLM trained through a unified code-based harness that connects visual reasoning and environment interaction. A persistent Python workspace enables the model to compose tools, compute over their outputs, and reuse intermediate results. Training combines cold-start supervised fine-tuning with agentic reinforcement learning guided by verifiable answer rewards. Visual inputs remain fixed during training, but reasoning is interactive: the model executes code, inspects feedback, and revises its computations. The resulting policy transfers to VIGIL and EmbodiedBench without simulator rollouts during post-training. Across 12 visual benchmarks and closed-loop embodied evaluations, EviPilot improves results over the base VLM using the same harness. Trajectory analyses reveal task-dependent tool use, feedback-guided revision, and evidence acquisition from updated observations. Additional RL on VIGIL training tasks further improves performance. These results establish visual-question training as a practical route to learning evidence-use capabilities for embodied execution.",
         "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-        "upvotes": 43
+        "upvotes": 42
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -466,7 +466,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Tool-using agents run multi-step workflows under varying risk tolerances, yet existing monitors couple context handling with verdict generation: growing or truncated transcripts drop early constraints and raise false alarms, while slow autoregressive decoding hardcodes one blocking policy. We present PrismGuard, a runtime protection framework built around structured risk signals rather than monolithic verdicts. A State Tracker incrementally summarizes confirmed history into two isolated, verdict-free fields: Task Intent (user goals and restrictions) and Execution Environment (action progress and source-tagged observations), keeping pending tool arguments literal. A question-conditioned Signal Guard reads this state, the pending call, and typed safety questions in one forward pass, scoring all legal answer options in parallel with zero decoded tokens. Deterministic rules combine these signals, letting operators tune blocking strictness or append questions for unseen domains without retraining. Across four offline action-safety benchmarks, PrismGuard reaches up to 91.02% F1 and outperforms baselines by up to 10.60 F1 points on multi-step STAC attacks, while generative state compression cuts false-positive rates (FPR) on every benchmark by up to 22.95 percentage points over fixed truncation. On unseen contextual privacy risks (PrivacyLens), appending three questions to the frozen TS-Bench Guard yields 75.13% F1 at 10.73% FPR, outperforming prompt-adapted baselines by 3.89 to 49.75 F1 points with 57.63 points lower FPR than persistent security memory. In closed-loop deployments with host replanning, the same frozen Guard cuts Qwen3.6 attack success from 36.58% to 8.26% on AgentDojo and 36.36% to 15.19% on AgentDyn, retaining 89.41% AgentDojo benign utility at 138.7 ms mean Guard wait time, 5.2x to 115x faster than baselines.",
         "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-        "upvotes": 41
+        "upvotes": 40
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -497,7 +497,7 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional computation to process the source video, even though source tokens encode content that is given and need not be synthesized from scratch. In this work, we uncover a consistent computational asymmetry between the source and target tokens, finding that source features are more redundant than target features across both denoising steps and neighboring frames. Motivated by this observation, we introduce DnA, a training-free, role-aware acceleration framework that independently optimizes feature caching and temporal token reduction for source and target tokens under a given compute budget. Across diverse video editors, editing tasks, and acceleration methods, our approach consistently improves the quality-compute trade-off, preserving visual fidelity even at aggressive acceleration rates of up to 10x in FLOPs.",
         "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-        "upvotes": 37
+        "upvotes": 38
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -608,7 +608,7 @@
           }
         ],
         "githubRepo": "https://github.com/allenai/dr-tulu2",
-        "githubStars": 101,
+        "githubStars": 105,
         "id": "2612.02821",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -797,6 +797,9 @@
             "name": "Wenlin Liu"
           },
           {
+            "name": "Yuhong Zhang"
+          },
+          {
             "name": "Yun Wang"
           },
           {
@@ -818,12 +821,6 @@
             "name": "Yandan Yang"
           },
           {
-            "name": "Fei Yu"
-          },
-          {
-            "name": "Zengye Ge"
-          },
-          {
             "name": "Mingchao Sun"
           },
           {
@@ -834,9 +831,6 @@
           },
           {
             "name": "Zhicheng Liu"
-          },
-          {
-            "name": "Zhe Gao"
           },
           {
             "name": "Tingbing Xu"
@@ -872,13 +866,13 @@
         "linkedSpaces": null,
         "numTotalSpaces": null,
         "projectPage": "https://amap-cvlab.github.io/ABot-World/",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "publishedAt": "2026-12-04T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity into consistent behavior. At 1.2M, data alone brings both models together on local contact, whereas multi-agent reactions and long-term memory plateau at 5B and are unlocked by Halo-30B, which also surpasses Iris-5B's 1.2M score with 37.5% less data. Sustaining this scaling requires a closed-loop stack across data, training, and live interaction: PhysTracer curates temporally annotated causal events, EventAlign binds local prompts to audiovisual latents across shared context, and physics-guided recursive self-improvement turns rollout failures into targeted training data. At inference, few-step causal distillation and FantasyDecoder stream Halo at 720p and 24 FPS with synchronized audio, while FantasyEvo refines offline prompt harnesses for single-pass live steering. Together, these advances chart a full-stack path toward Reliable Physical Intelligence in worlds where users can anticipate the effects of every action.",
         "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
         "upvotes": 25
       },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
+      "publishedAt": "2026-12-03T19:00:00.000Z"
     },
     {
       "paper": {
@@ -992,6 +986,83 @@
     },
     {
       "paper": {
+        "ai_summary": "A continual learning method stores task-specific bequests of retrieved images, generated questions, and model answers so that a new base model can replace an old one without original data, retain skills, and outperform the unadapted model.",
+        "authors": [
+          {
+            "name": "Marco Garosi"
+          },
+          {
+            "name": "Niccolò Biondi"
+          },
+          {
+            "name": "Tatiana Tommasi"
+          },
+          {
+            "name": "Massimiliano Mancini"
+          },
+          {
+            "name": "Elisa Ricci"
+          }
+        ],
+        "githubRepo": "https://github.com/marco-garosi/CoBe",
+        "githubStars": 16,
+        "id": "2612.05233",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://cobe.marcogarosi.com/",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement: retaining acquired skills, improving general abilities over the old system, and outperforming the unadapted new model on prior tasks. Transferring knowledge at replacement time risks propagating the forgetting accumulated by the old model. To address this, we propose CoBe, which captures behavior when each task is learned, before it can be forgotten. After every task, CoBe writes a task bequest of web-retrieved images, generated questions, and model answers, storing no original examples. At replacement, training on bequests requires neither the retired model nor architectural correspondence. Across 72 configurations (three benchmarks, eight model upgrades, three CL methods), CoBe achieves 38 compatible replacements (vs. at most 10 for baselines) and outperforms the old system in 61 cases.",
+        "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+        "upvotes": 19
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Duochao Shi"
+          },
+          {
+            "name": "Weijie Wang"
+          },
+          {
+            "name": "Donny Y. Chen"
+          },
+          {
+            "name": "Huanyi Zheng"
+          },
+          {
+            "name": "Jia-Wang Bian"
+          },
+          {
+            "name": "Bohan Zhuang"
+          },
+          {
+            "name": "Hao Chen"
+          },
+          {
+            "name": "Chunhua Shen"
+          }
+        ],
+        "githubRepo": "https://github.com/aim-uofa/TTT-Drive",
+        "githubStars": 17,
+        "id": "2612.04347",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://aim-uofa.github.io/TTT-Drive/",
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronized at each timestep first exchange spatial evidence, and the resulting features are then aggregated into a TTT fast-weight memory. This hierarchy bounds explicit attention while enabling long-range temporal aggregation. To model motion, we separate static and dynamic Gaussians, propagate dynamic instances using object-motion cues, and apply dynamic-region and temporal-warp supervision. On long-horizon nuScenes and zero-shot Waymo and Argoverse 2 evaluations, TTT-Drive outperforms the evaluated baselines in full-image and dynamic-region quality while remaining feasible at horizons where several attention-based methods run out of memory. Our project page: https://aim-uofa.github.io/TTT-Drive/",
+        "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
+        "upvotes": 18
+      },
+      "publishedAt": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1050,7 +1121,7 @@
           }
         ],
         "githubRepo": "https://github.com/Skywalker-yqz/CodingDINO",
-        "githubStars": 79,
+        "githubStars": 80,
         "id": "2611.40817",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1059,86 +1130,9 @@
         "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
         "summary": "Representations matter. Frontier LLMs increasingly solve complex tasks by writing and executing code, raising the question of how visual inputs can be represented in the same medium. Reconstructing images and videos as executable programs makes appearance, geometry, and temporal dynamics explicit, yielding compositional representations that LLMs can directly inspect, reason over, and edit. Existing vision-to-code methods largely emphasize single-pass generation or inference-time refinement, leaving a gap between using visual feedback and learning from it. We introduce CodingDINO, a unified agentic reinforcement learning (RL) framework for learning internal visual representations through code-based reconstruction. Inspired by DINO, our approach uses observation-to-render consistency as a general learning principle across 2D and 3D images and videos. A unified harness executes and renders SVG, HTML, Three.js, Blender, and animation programs, returning visual renders alongside execution diagnostics. Starting from supervised fine-tuning on verified teacher trajectories, multi-turn RL trains the agent to write, render, inspect, and revise code in this harness. Each trajectory is rewarded by execution validity and visual consistency with the target, measured using frozen DINO features and relative depth. Across six image-to-code and video-to-code benchmarks, CodingDINO rivals frontier LLMs such as Opus 5.5 and GPT-6 Astra, ranking first on 10 of 12 headline metrics and in the top three on 10. With no rendering feedback at all, its single-pass variant CodingDINO-Single retains 85.4% of this quality on average. These results position code-based reconstruction as a route to learning reusable internal visual representations, extending DINO's representational ambition to language models that reason and act through code.",
         "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-        "upvotes": 18
+        "upvotes": 17
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A continual learning method stores task-specific bequests of retrieved images, generated questions, and model answers so that a new base model can replace an old one without original data, retain skills, and outperform the unadapted model.",
-        "authors": [
-          {
-            "name": "Marco Garosi"
-          },
-          {
-            "name": "Niccolò Biondi"
-          },
-          {
-            "name": "Tatiana Tommasi"
-          },
-          {
-            "name": "Massimiliano Mancini"
-          },
-          {
-            "name": "Elisa Ricci"
-          }
-        ],
-        "githubRepo": "https://github.com/marco-garosi/CoBe",
-        "githubStars": 15,
-        "id": "2612.05233",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://cobe.marcogarosi.com/",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "Continual learning systems are built to last, but their base models are not. As Multimodal Large Language Models improve, deployed systems must transfer acquired capabilities to new models without original task data. We introduce a new Continual Learning (CL) setting in which the base model is replaced mid-stream without past task data, and learning resumes. A successful upgrade achieves a compatible replacement: retaining acquired skills, improving general abilities over the old system, and outperforming the unadapted new model on prior tasks. Transferring knowledge at replacement time risks propagating the forgetting accumulated by the old model. To address this, we propose CoBe, which captures behavior when each task is learned, before it can be forgotten. After every task, CoBe writes a task bequest of web-retrieved images, generated questions, and model answers, storing no original examples. At replacement, training on bequests requires neither the retired model nor architectural correspondence. Across 72 configurations (three benchmarks, eight model upgrades, three CL methods), CoBe achieves 38 compatible replacements (vs. at most 10 for baselines) and outperforms the old system in 61 cases.",
-        "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-        "upvotes": 18
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Duochao Shi"
-          },
-          {
-            "name": "Weijie Wang"
-          },
-          {
-            "name": "Donny Y. Chen"
-          },
-          {
-            "name": "Huanyi Zheng"
-          },
-          {
-            "name": "Jia-Wang Bian"
-          },
-          {
-            "name": "Bohan Zhuang"
-          },
-          {
-            "name": "Hao Chen"
-          },
-          {
-            "name": "Chunhua Shen"
-          }
-        ],
-        "githubRepo": "https://github.com/aim-uofa/TTT-Drive",
-        "githubStars": 14,
-        "id": "2612.04347",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://aim-uofa.github.io/TTT-Drive/",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "Feed-forward reconstruction of urban driving scenes must aggregate synchronized multi-camera observations over long temporal horizons while preserving moving traffic participants. Existing methods often rely on global cross-view attention, whose quadratic cost becomes prohibitive for long driving clips. We present TTT-Drive, a local-to-global framework tailored to this structure: views synchronized at each timestep first exchange spatial evidence, and the resulting features are then aggregated into a TTT fast-weight memory. This hierarchy bounds explicit attention while enabling long-range temporal aggregation. To model motion, we separate static and dynamic Gaussians, propagate dynamic instances using object-motion cues, and apply dynamic-region and temporal-warp supervision. On long-horizon nuScenes and zero-shot Waymo and Argoverse 2 evaluations, TTT-Drive outperforms the evaluated baselines in full-image and dynamic-region quality while remaining feasible at horizons where several attention-based methods run out of memory. Our project page: https://aim-uofa.github.io/TTT-Drive/",
-        "title": "TTT-Drive: Test-Time Scene Memory for Feed-Forward Dynamic Urban Reconstruction",
-        "upvotes": 18
-      },
-      "publishedAt": "2026-12-01T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1192,7 +1186,7 @@
           }
         ],
         "githubRepo": "https://github.com/Hleephilip/ProbFormer_public",
-        "githubStars": 17,
+        "githubStars": 19,
         "id": "2612.05810",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1238,7 +1232,7 @@
           }
         ],
         "githubRepo": "https://github.com/Shadow-Weave/PMM",
-        "githubStars": 26,
+        "githubStars": 27,
         "id": "2611.41408",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1454,7 +1448,7 @@
           }
         ],
         "githubRepo": "https://github.com/joykirat18/Tmin",
-        "githubStars": 8,
+        "githubStars": 9,
         "id": "2612.04874",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1485,7 +1479,7 @@
           }
         ],
         "githubRepo": "https://github.com/TensorLean/TensorLean",
-        "githubStars": 287,
+        "githubStars": 297,
         "id": "2612.05654",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1574,7 +1568,7 @@
           }
         ],
         "githubRepo": "https://github.com/google-research/x-as-policies",
-        "githubStars": 96,
+        "githubStars": 101,
         "id": "2611.34778",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1679,7 +1673,7 @@
           }
         ],
         "githubRepo": "https://github.com/phai-lab/ViewNext",
-        "githubStars": 115,
+        "githubStars": 120,
         "id": "2612.06207",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1749,7 +1743,7 @@
           }
         ],
         "githubRepo": "https://github.com/LumineResearch/Lumine2",
-        "githubStars": 1824,
+        "githubStars": 1951,
         "id": "2612.02332",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1924,7 +1918,7 @@
           }
         ],
         "githubRepo": "https://github.com/Sage-PhysicalAI/SageVLA-A-series",
-        "githubStars": 590,
+        "githubStars": 593,
         "id": "2612.06090",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2016,7 +2010,7 @@
           }
         ],
         "githubRepo": "https://github.com/FofGofx/sol3",
-        "githubStars": 29,
+        "githubStars": 30,
         "id": "2611.32562",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2209,7 +2203,7 @@
           }
         ],
         "githubRepo": "https://github.com/BinCVER/nostos",
-        "githubStars": 6,
+        "githubStars": 10,
         "id": "2612.04759",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2221,6 +2215,68 @@
         "upvotes": 4
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Jinbin Bai"
+          },
+          {
+            "name": "Yuanzhi Zhu"
+          },
+          {
+            "name": "Zheng Lu"
+          },
+          {
+            "name": "Aosong Feng"
+          },
+          {
+            "name": "Zijian Zhou"
+          },
+          {
+            "name": "Jason Li"
+          },
+          {
+            "name": "Ming-Hsuan Yang"
+          }
+        ],
+        "githubRepo": "https://github.com/viiika/DDMD-V",
+        "githubStars": 6,
+        "id": "2612.06298",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/spaces/MeissonFlow/Mei",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame 320times512 video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.",
+        "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "LoongForge Team"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.25460",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://baidu-baige.github.io/LoongForge/",
+        "publishedAt": "2026-11-19T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
+        "summary": "Training Vision-Language-Action (VLA) models and World-Action Models (WAMs) is computationally expensive, while their heterogeneous architectures and fragmented training stacks make system optimizations difficult to reuse across models. To address these challenges, we present LoongForge-Embodied, a native-PyTorch framework that unifies and accelerates the training of heterogeneous embodied models. At its core, LoongForge-Embodied introduces a common abstraction layer that decouples model-specific implementations from shared training infrastructure, enabling cross-model reuse without constraining individual architectures or execution requirements. Buildingon this unified infrastructure, the framework combines reusable acceleration mechanisms with model-specific and hardware-aware optimization strategies across computation, execution, memory, data I/O, and distributed communication, including FP8-based communication optimizations for DDP and FSDP. Beyond training acceleration, LoongForge-Embodied integrates a unified data infrastructure with a pipeline for synthesizing robot data from egocentric data, and an efficient evaluation framework that supports concurrency and optimized computation in simulator. Experiments across representative VLA and WAM models demonstrate 1.47x-4.38x end-to-end training throughput improvements over their corresponding open-source baselines, as well as 4.1x-23.2x faster evaluation under the same protocols.",
+        "title": "LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-11-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2326,7 +2382,7 @@
           }
         ],
         "githubRepo": "https://github.com/InSync-robotics/InSync",
-        "githubStars": 75,
+        "githubStars": 84,
         "id": "2612.04415",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2369,7 +2425,7 @@
           }
         ],
         "githubRepo": "https://github.com/dyfcalid/Lost-on-Campus",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2611.33145",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2470,68 +2526,6 @@
         "upvotes": 3
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Jinbin Bai"
-          },
-          {
-            "name": "Yuanzhi Zhu"
-          },
-          {
-            "name": "Zheng Lu"
-          },
-          {
-            "name": "Aosong Feng"
-          },
-          {
-            "name": "Zijian Zhou"
-          },
-          {
-            "name": "Jason Li"
-          },
-          {
-            "name": "Ming-Hsuan Yang"
-          }
-        ],
-        "githubRepo": "https://github.com/viiika/DDMD-V",
-        "githubStars": 6,
-        "id": "2612.06298",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/spaces/MeissonFlow/Mei",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is particularly challenging for video, where tens of thousands of categorical variables must jointly establish coherent spatial structure and temporal dynamics without subsequent correction. In this work, we present DDMD-V, to our knowledge the first one-step distillation framework for uniform discrete diffusion video generation. DDMD-V extends on-policy distribution matching to the uniform discrete diffusion setting, using student-induced intermediate states along the teacher's metric-dependent corruption path. To complement token-level distribution matching, we further introduce spatiotemporal adversarial regularization in the FSQ embedding space, providing a learned signal over multi-token spatial and temporal configurations. Distilled from URSA-1.7B, our student Mei generates a 49-frame 320times512 video comprising 33,280 discrete tokens in a single network forward pass. It achieves a VBench Total of 82.25 compared with 81.75 for the 50-step teacher, while reducing the number of function evaluations (NFEs) from 100 to one when counting the teacher's conditional and unconditional guidance branches. With BF16 inference, Mei reaches a generation throughput of more than 50 video frames per second on a single H200 GPU. These results demonstrate that a strong discrete video diffusion model can be distilled into a one-step generator with comparable performance, providing a promising path toward low-latency generative video models.",
-        "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "LoongForge Team"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.25460",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://baidu-baige.github.io/LoongForge/",
-        "publishedAt": "2026-11-19T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-04T00:00:00.000Z",
-        "summary": "Training Vision-Language-Action (VLA) models and World-Action Models (WAMs) is computationally expensive, while their heterogeneous architectures and fragmented training stacks make system optimizations difficult to reuse across models. To address these challenges, we present LoongForge-Embodied, a native-PyTorch framework that unifies and accelerates the training of heterogeneous embodied models. At its core, LoongForge-Embodied introduces a common abstraction layer that decouples model-specific implementations from shared training infrastructure, enabling cross-model reuse without constraining individual architectures or execution requirements. Buildingon this unified infrastructure, the framework combines reusable acceleration mechanisms with model-specific and hardware-aware optimization strategies across computation, execution, memory, data I/O, and distributed communication, including FP8-based communication optimizations for DDP and FSDP. Beyond training acceleration, LoongForge-Embodied integrates a unified data infrastructure with a pipeline for synthesizing robot data from egocentric data, and an efficient evaluation framework that supports concurrency and optimized computation in simulator. Experiments across representative VLA and WAM models demonstrate 1.47x-4.38x end-to-end training throughput improvements over their corresponding open-source baselines, as well as 4.1x-23.2x faster evaluation under the same protocols.",
-        "title": "LoongForge-Embodied: A Unified Framework for Training Heterogeneous Embodied Models",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-11-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2643,7 +2637,7 @@
           }
         ],
         "githubRepo": "https://github.com/phai-lab/IPE",
-        "githubStars": 6,
+        "githubStars": 7,
         "id": "2612.06280",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2825,7 +2819,7 @@
           }
         ],
         "githubRepo": "https://github.com/Manifestro/caesura",
-        "githubStars": 12,
+        "githubStars": 13,
         "id": "2612.05410",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2881,7 +2875,7 @@
           }
         ],
         "githubRepo": "https://github.com/nicolasugrinovic/ARC3D",
-        "githubStars": 40,
+        "githubStars": 41,
         "id": "2612.02599",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3291,6 +3285,6 @@
       "publishedAt": "2026-11-30T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-09T17:48:20.261616+00:00",
+  "fetched_at": "2026-12-10T19:28:53.306211+00:00",
   "limit": 100
 }
