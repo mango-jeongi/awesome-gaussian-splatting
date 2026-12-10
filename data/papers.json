@@ -1,8 +1,457 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-09T14:19:15Z",
-  "total_count": 4342,
+  "last_updated": "2026-12-10T16:25:12Z",
+  "total_count": 4352,
   "papers": [
+    {
+      "id": "2612.14184",
+      "arxiv_id": "2612.14184",
+      "doi": null,
+      "source": "arxiv",
+      "title": "PUG: Prior-Guided Anisotropy for Expressive 3D Gaussian Human Avatars",
+      "authors": [
+        "Zhaoxin Shi",
+        "Shutong Zhou",
+        "Zhongyi Zhang",
+        "Yanpu Yu",
+        "Tianyi Wei",
+        "Weiming Zhang"
+      ],
+      "first_author": "Shi et al.",
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "venue": "AAAI 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.14184",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.14184v1",
+            "value": "2026-12-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.14184",
+            "value": "AAAI 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.14184",
+      "pdf_url": "https://arxiv.org/pdf/2612.14184.pdf",
+      "code_url": "https://github.com/ZhaoxinShi-beep/PUG",
+      "project_url": null,
+      "abstract": "Creating photorealistic and animatable human avatars with 3D Gaussian Splatting remains challenging under large articulated motion, where photometric optimization can trade off Gaussian center offsets against anisotropic rendered footprints and produce pose-specific geometry. We find that the deformation field used for animation already encodes local geometric cues about how Gaussian support should rotate, contract, and remain oriented. Based on this observation, we present PUG, a prior-guided framework that converts this LBS geometry into detached guidance for pose-dependent anisotropy while retaining residual prediction for non-kinematic effects. For expressive full-body avatars, PUG further combines local pose and global expression conditioning with higher-resolution deformation fields in articulation-dense hands and face regions. Experiments on three multi-view capture datasets show that PUG improves fidelity and perceptual quality over representative baselines. Driven-pose diagnostics show reduced non-geometric anisotropy, while monocular-video-driven and cross-pose animation demonstrate generalization to unseen poses. Our code is available at https://github.com/ZhaoxinShi-beep/PUG.",
+      "tldr": "Based on this observation, we present PUG, a prior-guided framework that converts this LBS geometry into detached guidance for pose-dependent anisotropy while retaining residual prediction for non-kinematic...",
+      "primary_category": "Human Avatars & VR",
+      "categories": [
+        "Human Avatars & VR",
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "4DGS",
+        "Avatars",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted by AAAI 2027. 16 pages, 14 figures (extended version with appendix). Code: https://github.com/ZhaoxinShi-beep/PUG",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.14645",
+      "arxiv_id": "2612.14645",
+      "doi": null,
+      "source": "arxiv",
+      "title": "PIGS: Sparse-View Urban Asset Mining with Pretrained Geometry and Promptable Segmentation",
+      "authors": [
+        "Zuan Gu",
+        "Boyang Li",
+        "Tianhan Gao"
+      ],
+      "first_author": "Gu et al.",
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.14645",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.14645v1",
+            "value": "2026-12-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.14645",
+      "pdf_url": "https://arxiv.org/pdf/2612.14645.pdf",
+      "code_url": "https://github.com/GzaIcebreak/PIGS",
+      "project_url": null,
+      "abstract": "Mining structured urban assets (windows, doors, roof surfaces, facades) from a handful of aerial photographs is a foundational data-mining task for automated digital-twin construction, yet existing pipelines either solve geometry without semantics (sparse-view reconstruction systems) or require per-scene semantic optimisation on dense captures (open-vocabulary Gaussian-splatting systems). We introduce PIGS, a zero-shot semantic mining pipeline that handles both constraints simultaneously by combining a pretrained visual-geometry transformer, a promptable instance segmentor, and a 2D Gaussian-Splatting substrate, with no semantic parameters trained. A depth-tested footprint lift attributes per-image instance masks to per-disk semantic entries, and a spatial-semantic octree exposes the resulting attributes through four mining operators (retrieval, counting, clustering, anomaly detection) on a single shared substrate. On a 40-view urban aerial scene anchored against CityGML LoD3 ground truth, PIGS delivers a +13.83 dB PSNR improvement over the strongest sparse-view geometry baseline in the strict 12-view input regime, and retrieves 15-28x more ground-truth structured disks than the strongest semantic-Gaussian baselines across four out of five evaluated prompts. End-to-end inference on an unseen scene completes in under one hour on a single NVIDIA RTX 4090.",
+      "tldr": "Introduces PIGS, a zero-shot semantic mining pipeline that handles both constraints simultaneously by combining a pretrained visual-geometry transformer, a promptable instance segmentor, and a 2D...",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes",
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "2DGS",
+        "Sparse-View",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted at the IEEE International Conference on Data Mining (ICDM 2026), Applied Track. Zuan Gu and Boyang Li contributed equally. Code and data: https://github.com/GzaIcebreak/PIGS",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.14568",
+      "arxiv_id": "2612.14568",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Mono4D: Lifting Single-Image 3D Gaussian Reconstruction to Coherent 4D Scenes from Monocular Videos",
+      "authors": [
+        "Jingrui Ye",
+        "Ziqi Zhang",
+        "Linjie Guan",
+        "Zhongang Qi",
+        "Lixin Gao",
+        "Kanzhi Wu",
+        "Wei Li",
+        "Yuhuan Xie",
+        "Yuzhi Huang",
+        "Chao Wang",
+        "Ronggang Wang",
+        "Yujiu Yang"
+      ],
+      "first_author": "Ye et al.",
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.14568",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.14568v1",
+            "value": "2026-12-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.14568",
+      "pdf_url": "https://arxiv.org/pdf/2612.14568.pdf",
+      "code_url": null,
+      "project_url": "https://muses0229.github.io/mono4d",
+      "abstract": "Monocular 4D scene reconstruction is a challenging yet important task for immersive 3D applications. Existing optimization-based methods require multi-view inputs and costly per-scene optimization, while camera-controlled video generation lacks explicit 3D representations and demands repeated inference for new camera trajectories; recent feedforward 3D reconstruction models perform well on static scenes but suffer from severe geometric and inter-frame inconsistencies on dynamic scenes. To address these challenges, we introduce Mono4D, a framework built upon geometry-aligned temporal Gaussian consolidation that lifts single-image feedforward 3DGS models to monocular dynamic videos without extra 4D training or per-scene optimization, enabling efficient nearby novel view rendering. Given a monocular video, Mono4D first estimates camera poses and obtains frame-wise 3DGS predictions from the feedforward backbone, then aligns per-frame Gaussian primitives into a shared world coordinate via geometry alignment and cross-frame correspondence. Background Gaussians across frames are aggregated into a globally coherent representation via spatial fusion, while foregrounds are modeled as temporally indexed Gaussian sequences. A boundary-aware Gaussian assignment strategy reduces edge artifacts near fine structures. We further propose motion-aware spatiotemporal Gaussian encoding leveraging spatial sparsity and temporal redundancy via Gaussian pruning, cluster-level motion encoding and residual coding for compact 4D scene representation. Experiments on novel view synthesis benchmarks show that Mono4D outperforms existing approaches for monocular 4D reconstruction in visual fidelity and inference efficiency.",
+      "tldr": "To address these challenges, we introduce Mono4D, a framework built upon geometry-aligned temporal Gaussian consolidation that lifts single-image feedforward 3DGS models to monocular dynamic videos without...",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "21 pages, including the supplementary material. Project page: https://muses0229.github.io/mono4d",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.14477",
+      "arxiv_id": "2612.14477",
+      "doi": null,
+      "source": "arxiv",
+      "title": "HeteroGS : Heterogeneous GPU-DLA Acceleration for Real-Time 3D Gaussian Splatting on Edge Devices",
+      "authors": [
+        "Sewoong Park",
+        "Geonhui Lee",
+        "Yaesop Lee"
+      ],
+      "first_author": "Park et al.",
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.14477",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.14477v1",
+            "value": "2026-12-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.14477",
+      "pdf_url": "https://arxiv.org/pdf/2612.14477.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "3D Gaussian Splatting (3DGS) represents 3D scenes using millions of explicit Gaussian primitives, enabling high-quality real-time novel view synthesis with superior efficiency compared to NeRF-based approaches. Despite its effectiveness, deploying 3DGS on resource-constrained embedded platforms remains challenging. A major bottleneck arises during rasterization, where sequential alpha blending operations must be performed across all pixels covered by projected Gaussian primitives, resulting in substantial memory bandwidth consumption and pixel processing overhead that hinder real-time performance. To address this challenge, we propose a heterogeneous GPU-Deep Learning Accelerator (DLA) pipeline for real-time 3DGS on embedded platforms. The proposed framework reduces rasterization workload through low-resolution rendering while preserving image quality using asynchronous DLA-based superresolution. To further improve execution efficiency, we introduce low-level renderer optimizations that reduce framework overhead, improve memory utilization, and enable efficient overlap between rendering and super-resolution inference. Furthermore, zero-copy memory binding and asynchronous pipelining minimize communication overhead and maximize hardware utilization across the GPU and DLA. Experimental results on an NVIDIA Jetson AGX Orin demonstrate that our method outperforms LightGaussian, a representative optimization-based 3DGS acceleration method, by up to 2.76x in rendering throughput while maintaining comparable rendering quality.",
+      "tldr": "To address this challenge, we propose a heterogeneous GPU-Deep Learning Accelerator (DLA) pipeline for real-time 3DGS on embedded platforms.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.AI",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.14840",
+      "arxiv_id": "2612.14840",
+      "doi": null,
+      "source": "arxiv",
+      "title": "DUO: Detailing Unknown Objects via Active Mapping on Online Semantic Gaussian Splatting",
+      "authors": [
+        "Valerio Spagnoli",
+        "Lorenzo De Rebotti",
+        "Emanuele Giacomini",
+        "Giorgio Grisetti",
+        "Luca Di Giammarino"
+      ],
+      "first_author": "Spagnoli et al.",
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.14840",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.14840v1",
+            "value": "2026-12-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.14840",
+      "pdf_url": "https://arxiv.org/pdf/2612.14840.pdf",
+      "code_url": null,
+      "project_url": "https://rvp-group.github.io/duo-detailing-unknown-objects/",
+      "abstract": "Active mapping decides how a camera should move to reconstruct an unknown environment with a limited number of views. Existing methods value all the surfaces of the environment in the same way and end the flight regardless of how well the details of the scene and its objects have been observed. A flight can thus end with the environment covered and its objects still coarse or under-reconstructed. We propose DUO, an object-centric active mapping framework that maps the objects in detail without sacrificing the quality of the environment. DUO plans on a semantic 3D Gaussian Splatting map optimized online from the RGB-D frames. The object classes stored in this map guide the choice of the next best view. Unlike the surface coverage gain, which values a surface only until it is first observed, we value what a view still adds to each object, so the camera keeps seeking closer views and new directions until the object is complete. The quality reached on each class also decides when the flight ends. Since existing protocols evaluate unknown environments only as a whole, we also propose an object-level protocol with dedicated test views around each object. On Replica and Matterport3D, DUO reconstructs scenes and objects better than state-of-the-art active semantic mapping systems, with a fraction of their views. Project page: https://rvp-group.github.io/duo-detailing-unknown-objects/",
+      "tldr": "Proposes DUO, an object-centric active mapping framework that maps the objects in detail without sacrificing the quality of the environment.",
+      "primary_category": "Active Perception, SLAM & Robotics",
+      "categories": [
+        "Active Perception, SLAM & Robotics"
+      ],
+      "tags": [
+        "Active Perception",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "36 pages, 25 figures, 19 tables. Project page: https://rvp-group.github.io/duo-detailing-unknown-objects/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.15426",
+      "arxiv_id": "2612.15426",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Conformal Uncertainty Calibration for 3D Gaussian Splatting",
+      "authors": [
+        "Melis Ocal",
+        "Alexander Timans",
+        "Putri A. van der Linden",
+        "Christian A. Naesseth",
+        "Eric Nalisnick",
+        "Sezer Karaoglu",
+        "Theo Gevers"
+      ],
+      "first_author": "Ocal et al.",
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.15426",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.15426v1",
+            "value": "2026-12-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.15426",
+      "pdf_url": "https://arxiv.org/pdf/2612.15426.pdf",
+      "code_url": "https://github.com/basakmelisocal/conformal-3dgs",
+      "project_url": null,
+      "abstract": "3D reconstruction from images is a fundamentally ambiguous task. Ground-truth 3D representations are rarely available, and reconstructions are vulnerable to errors and uncertainties arising from multiple sources, including sparse views, occlusions, and optimization effects. Existing uncertainty methods provide a variety of scores, but are often designed around particular sources of error or downstream applications. We instead propose conformal prediction as a flexible and unifying approach for calibrating such scores in the predictive image space, where ground-truth views are available. Our approach accommodates a wide range of uncertainty scores and yields pixel-wise prediction sets for novel views with finite-sample, distribution-free coverage guarantees. Applied to 3D Gaussian Splatting, we demonstrate its use through calibrated uncertainty maps and downstream tasks such as active view selection, free-space assertion, and risk-controlled pruning. Overall, our results position conformal prediction as a convenient framework for uncertainty-aware decision-making in 3D reconstruction.",
+      "tldr": "3D reconstruction from images is a fundamentally ambiguous task.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "23 pages, 10 figures, 8 tables (incl. appendix). Public code at https://github.com/basakmelisocal/conformal-3dgs",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.15166",
+      "arxiv_id": "2612.15166",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Chord: Unifying Gaussian Splat and Point Cloud Pretraining via Semantics and Instance Grouping",
+      "authors": [
+        "Yue Li",
+        "Linning Xu",
+        "Martin R. Oswald",
+        "Theo Gevers"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-12-09",
+      "updated_date": "2026-12-09",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.15166",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.15166v1",
+            "value": "2026-12-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.15166",
+      "pdf_url": "https://arxiv.org/pdf/2612.15166.pdf",
+      "code_url": null,
+      "project_url": "https://unique1i.github.io/Chord/",
+      "abstract": "We introduce Chord, a joint pretraining framework that learns semantic features from image foundation models together with explicit 3D instance grouping across Gaussian splats and point clouds. The encoder combines a common attribute stream with a Gaussian-specific stream and learns from heterogeneous real and synthetic data using the supervision available from each source. Inference is feed-forward on either representation alone. With joint pretraining, the instance head leads seven of eight promptable point-cloud segmentation tasks, and the language head leads all four open-vocabulary segmentation benchmarks. Ablations show that the joint model achieves language and instance performance comparable to models trained with either objective alone. Beyond the pretrained heads, the encoder's features improve downstream instance and functional-part segmentation and 3D vision-language understanding.",
+      "tldr": "Introduces Chord, a joint pretraining framework that learns semantic features from image foundation models together with explicit 3D instance grouping across Gaussian splats and point clouds.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "Feed-Forward",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Project page: https://unique1i.github.io/Chord/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2612.12850",
       "arxiv_id": "2612.12850",
@@ -277,7 +726,7 @@
       ],
       "first_author": "Olender et al.",
       "published_date": "2026-12-08",
-      "updated_date": "2026-12-08",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -292,6 +741,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.13496v1",
+            "value": "2026-12-08",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.13496v2",
             "value": "2026-12-08",
             "observed_at": null,
             "reviewed_by": null,
@@ -570,6 +1027,131 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Association for the Advancement of Artificial Intelligence (AAAI 2027)",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.13812",
+      "arxiv_id": "2612.13812",
+      "doi": null,
+      "source": "arxiv",
+      "title": "C-WARP: Confidence-Aware World-Action-Reward Prediction for Long-Range Visual Servoing on Nonholonomic Robots",
+      "authors": [
+        "Sumin Hu",
+        "Yukang Cao",
+        "Rahul Moorthy Mahesh",
+        "Volkan Isler"
+      ],
+      "first_author": "Hu et al.",
+      "published_date": "2026-12-08",
+      "updated_date": "2026-12-08",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.13812",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.13812v1",
+            "value": "2026-12-08",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.13812",
+      "pdf_url": "https://arxiv.org/pdf/2612.13812.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Imagine a mobile robot equipped with a camera is given a single image and must drive to the pose implicitly specified by the image. As the robot moves, the scene in the image can go out of sight, and non-holonomic motion constraints make this problem hard for classical visual servoing methods. We present C-WARP (Confidence-Aware World-Action-Reward Prediction), a long-range visual servoing method that decides when to pursue an estimated goal pose, when to seek better visual evidence, and when to stop. C-WARP localizes the goal image in a visual SLAM map, so the estimate survives visibility loss and improves as views accumulate. Early estimates can be wrong, however, and neither match count nor pose covariance tells the robot which ones to trust. We therefore learn a model that predicts the probability that an estimate lies within a given distance of the goal. The robot pursues an estimate when it is confident of the goal pose. When no estimate qualifies, the robot uses monocular depth from the goal image as a world model to predict the information-gain reward of each candidate action, and takes the most informative one. In contrast to existing methods which focus solely on the target-pose covariance, C-WARP actively seeks out poses which simultaneously improve feature quality and reduce goal-pose uncertainty. Across 1,200 start-goal pairs in two Gaussian Splatting scenes, C-WARP succeeds 15.0 percentage points (pp) (84.3% vs. 69.3%) and 16.7 pp (77.7% vs. 61.0%) more often than our baseline method. We also deploy C-WARP on a 1/5-scale car-like robot with all computation onboard and demonstrate its practical applicability.",
+      "tldr": "Presents C-WARP (Confidence-Aware World-Action-Reward Prediction), a long-range visual servoing method that decides when to pursue an estimated goal pose, when to seek better visual evidence, and when to stop.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Active Perception, SLAM & Robotics"
+      ],
+      "tags": [
+        "SLAM",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.RO",
+      "comment": "30 pages, 19 figures, 14 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.13794",
+      "arxiv_id": "2612.13794",
+      "doi": "10.1109/TPAMI.2026.3753018",
+      "source": "arxiv",
+      "title": "2D Gaussian Splatting for Semantic Segmentation via Discrete-to-Continuous Representation toward Boundary-Preserving Feature Upsampling",
+      "authors": [
+        "Gaocheng Zhang",
+        "Qi Li",
+        "Longxi Zheng",
+        "Junjie Huang",
+        "Jiaxin Cai",
+        "Xingsi Xue",
+        "Wenxi Liu",
+        "Chunhua Shen"
+      ],
+      "first_author": "Zhang et al.",
+      "published_date": "2026-12-08",
+      "updated_date": "2026-12-08",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.13794",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.13794v1",
+            "value": "2026-12-08",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.13794",
+      "pdf_url": "https://arxiv.org/pdf/2612.13794.pdf",
+      "code_url": "https://github.com/chichengfengxue/GSSeg",
+      "project_url": null,
+      "abstract": "High-quality semantic segmentation requires not only rich semantic understanding but also precise delineation of object boundaries. While prevailing methods rely on discrete feature representations that often lead to boundary misalignment, jagged contours, and blurry edges along complex contours,we present GSSeg, a novel semantic segmentation paradigm based on Gaussian Splatting that has been successfully applied to 3D scene reconstruction. Specifically, GSSeg reformulates the discrete feature space as continuous Gaussian fields, thereby rendering spatial continuity modeling to produce high-quality segmentation results. However, directly adapting 2DGS to existing pipelines suffers from the structural granularity loss in low-resolution features and the inherent low-pass limitations of Gaussian rendering. To address the insufficient structural granularity available for discrete-to-continuous transformation, we propose the cross-layer neighborhood interaction scheme utilizing alternating global scanning, which establishes cross-scale contextual cues to enhance adaptive Gaussian kernel generation. Additionally, addressing the inherent low-pass limitations of Gaussian rendering, we introduce spatial uncertainty-aware resampling driven by resolution bias estimation, which selectively compensates for high-frequency details attenuated during Gaussian rendering.Furthermore, we introduce an effective Gaussian kernel initialization strategy that approximates Gaussian radial basis function interpolation, ensuring model training stability. Comprehensive experiments on standard benchmarks, especially high-resolution matting-level dataset MaSS13K, demonstrate that GSSeg achieves state-of-the-art performance. The source code will be released at https://github.com/chichengfengxue/GSSeg.",
+      "tldr": "While prevailing methods rely on discrete feature representations that often lead to boundary misalignment, jagged contours, and blurry edges along complex contours,we present GSSeg, a novel semantic...",
+      "primary_category": "2D Gaussians, Geometry & Compression",
+      "categories": [
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "2DGS",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
       "citation_count": 0,
       "influential_citation_count": 0,
       "openalex_id": null,
@@ -1768,7 +2350,7 @@
       ],
       "first_author": "Luo et al.",
       "published_date": "2026-12-05",
-      "updated_date": "2026-12-08",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -1791,6 +2373,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.08790v2",
+            "value": "2026-12-05",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.08790v3",
             "value": "2026-12-05",
             "observed_at": null,
             "reviewed_by": null,
@@ -2090,7 +2680,7 @@
       ],
       "first_author": "Rebotti et al.",
       "published_date": "2026-12-04",
-      "updated_date": "2026-12-04",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -2109,13 +2699,21 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.08286v2",
+            "value": "2026-12-04",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2612.08286",
       "pdf_url": "https://arxiv.org/pdf/2612.08286.pdf",
       "code_url": "https://github.com/rvp-group/tgam-gs",
-      "project_url": null,
+      "project_url": "https://rvp-group.github.io/tgam-gs/",
       "abstract": "The most accurate surface reconstruction methods built on 3D Gaussian Splatting use the multi-view loss of Multi-View Stereo (MVS). However, they select neighbor views by camera pose alone and compare small, unweighted patches. The depth is thus poorly constrained along camera paths, where adjacent views have a short baseline, and on textureless surfaces. Classical MVS addresses these problems with view selection and weighted windows, but not for a geometry that evolves during training. We propose to adapt both to the evolving Gaussian geometry. First, once the geometry has formed, we select the neighbor views that together triangulate most of the rendered depth at a wide angle. Second, we compare patches with a wide bilateral window, which gathers faint texture without crossing intensity edges while the geometry forms, and then narrows to recover curved detail. With one set of parameters for every dataset, we reconstruct the most accurate surfaces among the compared methods without monocular priors on object, outdoor, and indoor scenes. On textureless rooms, a method with a monocular prior leads, and our loss improves it.",
       "tldr": "Proposes to adapt both to the evolving Gaussian geometry.",
       "primary_category": "Human Avatars & VR",
@@ -2800,10 +3398,10 @@
       ],
       "first_author": "Wu et al.",
       "published_date": "2026-12-03",
-      "updated_date": "2026-12-03",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 12,
-      "venue": null,
+      "venue": "AAAI",
       "published_date_precision": "day",
       "date_placement": "observed",
       "publication_date": null,
@@ -2816,6 +3414,24 @@
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.05243v1",
             "value": "2026-12-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.05243v2",
+            "value": "2026-12-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.05243",
+            "value": "AAAI",
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
@@ -3762,7 +4378,7 @@
       ],
       "first_author": "Kwak et al.",
       "published_date": "2026-12-02",
-      "updated_date": "2026-12-02",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -3777,6 +4393,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.03230v1",
+            "value": "2026-12-02",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.03230v2",
             "value": "2026-12-02",
             "observed_at": null,
             "reviewed_by": null,
@@ -6638,7 +7262,7 @@
       ],
       "first_author": "Xiao et al.",
       "published_date": "2026-11-29",
-      "updated_date": "2026-11-29",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -6657,6 +7281,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.39885v2",
+            "value": "2026-11-29",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -6664,8 +7296,8 @@
       "pdf_url": "https://arxiv.org/pdf/2611.39885.pdf",
       "code_url": "https://github.com/Xin-YuXiao/AsteroidModeling",
       "project_url": null,
-      "abstract": "Global asteroid shape models are needed within days of spacecraft arrival from only a few dozen images. Gaussian splatting reconstructs surfaces in tens of minutes, but its view-dependent colours can absorb topographic shading. We propose photometrically constrained Gaussian splatting (PCGS), in which planar surfels carry a view-independent scalar albedo shaded by a lunar-Lambert law under known solar illumination. A scaled night-side band excludes unlit terrain from the silhouette loss. A phase-dependent strategy applies albedo total-variation regularisation below 15 degrees and detached Sun-view cast shadows at higher phase angles, followed by reference-free depth-consensus meshing. We evaluate PCGS against six baselines on five spacecraft image datasets of Itokawa, Ryugu, and Bennu spanning phase angles of 7 to 60 degrees. PCGS achieves mean shape errors of 0.59 m on Itokawa, 0.62 m on Ryugu (19 degrees), and 0.50 m on Bennu, compared with 0.85, 1.13, and 0.53 m for COLMAP dense MVS, respectively. On Bennu, reverting to view-dependent colour or removing night-side protection increases the first-split mean error from 0.51 m to 4.7 m and 4.2 m, respectively. Enclosed volumes agree with mission references within 0.38% after registration and 3.4% at nominal trajectory scale. PCGS produces watertight sub-metre global shape models from roughly 50 early-rendezvous images with about 30 min of training on a single GPU.",
-      "tldr": "Proposes photometrically constrained Gaussian splatting (PCGS), in which planar surfels carry a view-independent scalar albedo shaded by a lunar-Lambert law under known solar illumination.",
+      "abstract": "Global asteroid shape models are required within days of spacecraft arrival, often from sparse imagery. Existing Gaussian splatting methods enable rapid reconstruction, but can absorb topographic shading into view-dependent colours and struggle with cast shadows and unilluminated terrain. We therefore present photometrically constrained Gaussian splatting (PCGS), incorporating lunar-Lambert reflectance into two-dimensional Gaussian splatting to constrain surface normals explicitly via view-independent scalar albedo and known solar directions. A phase-scaled nightside band prevents silhouette carving of unilluminated limbs. We apply albedo total-variation regularisation at phase angles below 15 degrees and model cast shadows with detached occluder depths at phase angles of 15 degrees or greater. With depth-consensus meshing, PCGS reconstructs watertight global models from 50 images in approximately 30 minutes on a single GPU. Across observational campaigns of Itokawa, Ryugu and Bennu at phase angles ranging from 7 to 60 degrees, PCGS achieves mean surface distances of 0.50 to 0.75 m (0.59 m on Itokawa), with volume discrepancies within 0.38% after registration and 3.4% at nominal trajectory scale. On Ryugu, at a phase angle of 19 degrees, its error of 0.62 m is 15% lower than that of PGSR, 45% lower than that of COLMAP dense multi-view stereo, and one-fifth that of RaDe-GS. On Bennu, PCGS reaches 0.50 m against the laser-altimeter model, comparable to COLMAP (0.53 m), while better preserving boulder surface area and synthesising novel views. Other Gaussian splatting methods exceed 1.2 m in mean surface distance and 3.7 m in Chamfer distance. In ablations, restoring view-dependent colours increases the Itokawa error by 30% and the Bennu error to 4.7 m. Removing the nightside band raises the Bennu error to 4.2 m.",
+      "tldr": "Across observational campaigns of Itokawa, Ryugu and Bennu at phase angles ranging from 7 to 60 degrees, PCGS achieves mean surface distances of 0.50 to 0.75 m (0.59 m on Itokawa), with volume discrepancies...",
       "primary_category": "Generative Priors & 3D Reconstruction",
       "categories": [
         "Generative Priors & 3D Reconstruction",
@@ -8349,7 +8981,7 @@
       ],
       "first_author": "Jiang et al.",
       "published_date": "2026-11-26",
-      "updated_date": "2026-11-26",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -8364,6 +8996,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2611.36334v1",
+            "value": "2026-11-26",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.36334v2",
             "value": "2026-11-26",
             "observed_at": null,
             "reviewed_by": null,
@@ -14300,7 +14940,7 @@
       ],
       "first_author": "Shramko et al.",
       "published_date": "2026-11-09",
-      "updated_date": "2026-11-09",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -14315,6 +14955,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2611.12716v1",
+            "value": "2026-11-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.12716v2",
             "value": "2026-11-09",
             "observed_at": null,
             "reviewed_by": null,
@@ -49108,7 +49756,7 @@
       ],
       "first_author": "Jiang et al.",
       "published_date": "2026-08-03",
-      "updated_date": "2026-12-08",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 8,
       "venue": "AAAI 2027",
@@ -49131,6 +49779,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2608.02191v2",
+            "value": "2026-08-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2608.02191v3",
             "value": "2026-08-03",
             "observed_at": null,
             "reviewed_by": null,
@@ -51498,7 +52154,7 @@
       ],
       "first_author": "Carvalho et al.",
       "published_date": "2026-07-24",
-      "updated_date": "2026-07-24",
+      "updated_date": "2026-12-09",
       "year": 2026,
       "month": 7,
       "venue": null,
@@ -51517,6 +52173,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2607.22890v2",
+            "value": "2026-07-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -51524,8 +52188,8 @@
       "pdf_url": "https://arxiv.org/pdf/2607.22890.pdf",
       "code_url": null,
       "project_url": null,
-      "abstract": "Domain Randomization (DR) is a standard technique for closing the Sim-to-Real gap, yet traditional DR pipelines rely on classical computer graphics rendering driven by polygon meshes. For complex organic subjects, such as insect specimens, extracting and rendering textured meshes is challenging. To address this issue, we propose a meshless DR framework that operates on the parameter space of 3D Gaussian Splatting (3DGS). Our method employs two independent perturbation pipelines to synthesize randomized training datasets. First, a Photometric DR pipeline alters the baked illumination and color balance by modulating the Spherical Harmonics (SH) coefficients. Second, a Procedural DR pipeline isolates the subject's geometric shape by replacing its original textures with 3D spatial noise. Finally, these perturbed radiance fields are composited over stochastically varied backgrounds using a rasterization engine. Our parameter manipulation provides a meshless alternative for generating robust datasets for complex geometries.",
-      "tldr": "Proposes a meshless DR framework that operates on the parameter space of 3D Gaussian Splatting (3DGS).",
+      "abstract": "Biological species identification relies on annotated data and natural history collections. Among megadiverse groups, insects are one of the most challenging for automated identification methods. Meshing complex organic subjects with filamentary antennae and semi-transparent wings is laborious and prone to loss. To address this, we present a work-in-progress meshless Domain Randomization (DR) framework that operates on the parameter space of 3D Gaussian Splatting (3DGS). From a single smartphone video, we generate a base 3DGS model and use two independent perturbation branches to synthesize labeled, randomized training datasets. One is a Photometric DR pipeline that alters the baked illumination and color balance by modulating the Spherical Harmonics (SH) coefficients, while the alternative is a Procedural DR pipeline that overrides the canonical appearance with 3D spatial noise, decoupling morphology from texture. These perturbed radiance fields are composited over stochastically varied backgrounds using a dedicated rasterization engine in Unity, which extracts 2D bounding boxes at no manual annotation cost. Here, we present the pipeline, qualitative results, and a preliminary feature-space characterization.",
+      "tldr": "To address this, we present a work-in-progress meshless Domain Randomization (DR) framework that operates on the parameter space of 3D Gaussian Splatting (3DGS).",
       "primary_category": "Foundations & Acceleration",
       "categories": [
         "Foundations & Acceleration",
@@ -57569,7 +58233,7 @@
       ],
       "first_author": "Szczepański et al.",
       "published_date": "2026-07-02",
-      "updated_date": "2026-07-02",
+      "updated_date": "2026-12-08",
       "year": 2026,
       "month": 7,
       "venue": null,
@@ -57588,6 +58252,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2607.02099v2",
+            "value": "2026-07-02",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -57595,10 +58267,11 @@
       "pdf_url": "https://arxiv.org/pdf/2607.02099.pdf",
       "code_url": "https://github.com/tomek1911/X-Splat",
       "project_url": null,
-      "abstract": "Generating a 3D dental volume from a single panoramic radiograph (PXR) could provide a low-radiation alternative to Cone-Beam Computed Tomography (CBCT), but the problem is highly underdetermined: panoramic acquisition integrates 3D attenuation along curved X-ray paths into a 2D image, leaving depth-resolved anatomy unobserved. Existing implicit and generative approaches often produce oversmoothed geometry or anatomically inconsistent hallucinations, lacking geometry-driven supervision and relying on smooth representations unable to precisely localize sharp anatomical boundaries. We propose X-Splat, the first Gaussian Splatting framework for generating CBCT-like 3D dental volumes from a single PXR. X-Splat uses the known panoramic acquisition geometry as a generation scaffold: learnable anisotropic Gaussian primitives are initialized along the X-ray paths that formed the input image and adjusted in a single feed-forward pass, constrained by Beer-Lambert reprojection and multi-view radiographic training supervision. A lightweight residual refiner adds dataset-level anatomical priors without overriding the geometry already resolved by the Gaussians. We train on synthetic PXR-CBCT pairs, enabling direct volumetric supervision without paired real scans. We further introduce segmentation-based geometry-aware metrics, providing the first evaluation of PXR-based generation over maxillofacial anatomy. X-Splat outperforms NeRF- and GAN-based baselines, recovering individual teeth, cortical boundaries, and alveolar structure, including the mandibular canal which prior methods fail to reconstruct. Code will be available at https://github.com/tomek1911/X-Splat",
-      "tldr": "Proposes X-Splat, the first Gaussian Splatting framework for generating CBCT-like 3D dental volumes from a single PXR.",
-      "primary_category": "Generative Priors & 3D Reconstruction",
+      "abstract": "Generating 3D anatomy from a single panoramic X-ray (PXR) could turn widely available dental radiographs into volumetric representations, offering 3D anatomical context without dedicated 3D imaging. However, this is a severely underdetermined inverse problem, since X-ray attenuation is integrated along projection paths and depth remains ambiguous. Unlike conventional planar radiographs, panoramic images are acquired through a defined moving source-detector geometry that provides a spatial constraint largely underexploited by existing methods. We introduce X-Splat, the first feed-forward Gaussian Splatting framework for generating cone-beam CT (CBCT)-like volumes from a single PXR, which incorporates this acquisition geometry into 3D volume generation. Anisotropic 3D Gaussians are initialized along X-ray paths, conditioned on the PXR features of their rays, and displaced only along them. Voxelizing the Gaussians yields a dense volume, which allows us to supervise it through multi-view differentiable projections matched to the reference CBCT to guide how structures are placed in depth. A lightweight residual refiner, designed to keep the geometry carried by the Gaussians, then adds fine detail. As global metrics of prior work do not assess individual structures, we evaluate with geometry-aware metrics that pair volumetric agreement with surface distance, revealing that existing methods often fail to produce key anatomical structures. On synthetic panoramic radiographs generated from held-out CBCT volumes, X-Splat is the only method that generates every major maxillofacial structure in all test volumes, and it outperforms all five comparable NeRF-, GAN-, and CNN-based baselines in surface accuracy and mandibular canal generation. Code will be available at https://github.com/tomek1911/X-Splat",
+      "tldr": "Introduces X-Splat, the first feed-forward Gaussian Splatting framework for generating cone-beam CT (CBCT)-like volumes from a single PXR, which incorporates this acquisition geometry into 3D volume generation.",
+      "primary_category": "Human Avatars & VR",
       "categories": [
+        "Human Avatars & VR",
         "Generative Priors & 3D Reconstruction",
         "Medical, Defense & Multimodal Sensors"
       ],
@@ -116202,6 +116875,69 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2512.25073",
+      "arxiv_id": "2512.25073",
+      "doi": null,
+      "source": "arxiv",
+      "title": "GaMO: Geometry-aware Multi-view Diffusion Outpainting for Sparse-View 3D Reconstruction",
+      "authors": [
+        "Yi-Chuan Huang",
+        "Hao-Jen Chien",
+        "Chin-Yang Lin",
+        "Chih-Yu Chang",
+        "Ying-Huan Chen",
+        "Yu-Lun Liu"
+      ],
+      "first_author": "Huang et al.",
+      "published_date": "2025-12-31",
+      "updated_date": "2026-12-09",
+      "year": 2025,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2512.25073",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2512.25073v3",
+            "value": "2025-12-31",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2512.25073",
+      "pdf_url": "https://arxiv.org/pdf/2512.25073.pdf",
+      "code_url": null,
+      "project_url": "https://yichuanh.github.io/GaMO/",
+      "abstract": "Sparse-view 3D reconstruction methods recover the observed part of a scene well but fail just outside the input views, where test views routinely look: renderings show holes, blur, and artifacts near the image border. Diffusion-based methods add supervision by generating novel views, yet their poses come from heuristics that do not target these regions. We introduce GaMO (Geometry-aware Multi-view Outpainter), a training-free method that supplies this missing supervision by widening the input views instead of inventing new ones: GaMO keeps every input pose, enlarges its field of view (FOV), and outpaints all views jointly with a frozen multi-view diffusion model. Since the center of each widened view is the observed image, the generated periphery stays anchored to observed pixels. A coarse 3D Gaussian Splatting (3DGS) reconstruction guides the denoising through augmented conditioning and scheduled mask latent blending, which keeps the new content consistent across views and with the scene. GaMO is plug-and-play: its outpainted views can be appended to the training views of existing reconstruction methods without changing them. Added to Difix3D, GenFusion, and GuidedVD-3DGS, they lower LPIPS in every setting, by 11% on average, and raise PSNR by up to 3.4 dB; 3DGS trained on them (GaMO-GS) is competitive with recent sparse-view methods on Replica, ScanNet++, and Mip-NeRF 360 at about 10 minutes per scene. These results show that widening the input views is a simple source of supervision that complements novel-view generation. Project page: https://yichuanh.github.io/GaMO/",
+      "tldr": "Introduces GaMO (Geometry-aware Multi-view Outpainter), a training-free method that supplies this missing supervision by widening the input views instead of inventing new ones: GaMO keeps every input pose,...",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "Diffusion",
+        "Sparse-View",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Project page: https://yichuanh.github.io/GaMO/",
       "citation_count": 0,
       "influential_citation_count": 0,
       "openalex_id": null,
@@ -300978,6 +301714,7 @@
     "arxiv:2512.24742": "2512.24742",
     "arxiv:2512.24763": "2512.24763",
     "arxiv:2512.24986": "2512.24986",
+    "arxiv:2512.25073": "2512.25073",
     "arxiv:2601.00285": "2601.00285",
     "arxiv:2601.00678": "2601.00678",
     "arxiv:2601.00705": "2601.00705",
@@ -302745,6 +303482,15 @@
     "arxiv:2612.12890": "2612.12890",
     "arxiv:2612.13194": "2612.13194",
     "arxiv:2612.13496": "2612.13496",
+    "arxiv:2612.13794": "2612.13794",
+    "arxiv:2612.13812": "2612.13812",
+    "arxiv:2612.14184": "2612.14184",
+    "arxiv:2612.14477": "2612.14477",
+    "arxiv:2612.14568": "2612.14568",
+    "arxiv:2612.14645": "2612.14645",
+    "arxiv:2612.14840": "2612.14840",
+    "arxiv:2612.15166": "2612.15166",
+    "arxiv:2612.15426": "2612.15426",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -303123,6 +303869,7 @@
     "doi:10.1109/tpami.2026.3665650": "2603.02986",
     "doi:10.1109/tpami.2026.3688658": "2503.20066",
     "doi:10.1109/tpami.2026.3729984": "2609.19716",
+    "doi:10.1109/tpami.2026.3753018": "2612.13794",
     "doi:10.1109/tro.2025.3626627": "2411.17982",
     "doi:10.1109/tro.2026.3672537": "paper:2026-3995de4f15",
     "doi:10.1109/tro.2026.3754505": "2611.23930",
@@ -305812,6 +306559,7 @@
     "doi:10.48550/arxiv.2512.24742": "2512.24742",
     "doi:10.48550/arxiv.2512.24763": "2512.24763",
     "doi:10.48550/arxiv.2512.24986": "2512.24986",
+    "doi:10.48550/arxiv.2512.25073": "2512.25073",
     "doi:10.48550/arxiv.2601.00285": "2601.00285",
     "doi:10.48550/arxiv.2601.00678": "2601.00678",
     "doi:10.48550/arxiv.2601.00705": "2601.00705",
@@ -307575,6 +308323,15 @@
     "doi:10.48550/arxiv.2612.12890": "2612.12890",
     "doi:10.48550/arxiv.2612.13194": "2612.13194",
     "doi:10.48550/arxiv.2612.13496": "2612.13496",
+    "doi:10.48550/arxiv.2612.13794": "2612.13794",
+    "doi:10.48550/arxiv.2612.13812": "2612.13812",
+    "doi:10.48550/arxiv.2612.14184": "2612.14184",
+    "doi:10.48550/arxiv.2612.14477": "2612.14477",
+    "doi:10.48550/arxiv.2612.14568": "2612.14568",
+    "doi:10.48550/arxiv.2612.14645": "2612.14645",
+    "doi:10.48550/arxiv.2612.14840": "2612.14840",
+    "doi:10.48550/arxiv.2612.15166": "2612.15166",
+    "doi:10.48550/arxiv.2612.15426": "2612.15426",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",

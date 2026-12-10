@@ -50,7 +50,7 @@
           }
         ],
         "githubRepo": "https://github.com/SecondAct-AI/ORGWorld",
-        "githubStars": 11,
+        "githubStars": 12,
         "id": "2612.04464",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -187,7 +187,7 @@
           }
         ],
         "githubRepo": "https://github.com/robingg1/CodeV",
-        "githubStars": 42,
+        "githubStars": 49,
         "id": "2612.07890",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -196,7 +196,7 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.",
         "title": "CodeV: Taming Video Generation via Agentic Coding",
-        "upvotes": 41
+        "upvotes": 40
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -215,7 +215,7 @@
           }
         ],
         "githubRepo": "https://github.com/SNU-VGILab/pokeworld",
-        "githubStars": 9,
+        "githubStars": 11,
         "id": "2612.07628",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -224,7 +224,7 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model's state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require different outcomes. In closed-loop tests initialized from recorded history, our recipe improves partner recall from 31% to 91% and the history score from 1% to 86%, compared with standard training of the same backbone on the same data and training ticks. We also provide extensive analyses, probing how game logic evolves inside the model.",
         "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-        "upvotes": 37
+        "upvotes": 35
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -288,52 +288,9 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
         "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
-        "upvotes": 31
+        "upvotes": 32
       },
       "publishedAt": "2026-11-24T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "DaRo improves diffusion model post-training by matching rollout-state distributions to noised target images using only target images, enhancing image quality and diversity without teacher scores or full rollout backpropagation.",
-        "authors": [
-          {
-            "name": "Zeyu Jiang"
-          },
-          {
-            "name": "Lai Man Po"
-          },
-          {
-            "name": "Yuying Hao"
-          },
-          {
-            "name": "Xinlong Sun"
-          },
-          {
-            "name": "Xuyuan Xu"
-          },
-          {
-            "name": "Guoping Gong"
-          },
-          {
-            "name": "Yexin Wang"
-          },
-          {
-            "name": "Xi Chen"
-          }
-        ],
-        "githubRepo": "https://github.com/baojudezeze/DaRo",
-        "githubStars": 38,
-        "id": "2612.05783",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://baojudezeze.github.io/DaRo/",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
-        "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from target images. DaRo constructs a distribution corridor by matching rollout-state distributions at each step to those of target images noised to the same level. It measures energy distance between token feature distributions from a frozen visual encoder to encourage mode coverage. Each loss updates only the step that produced the corresponding state, avoiding backpropagation through the full rollout. Across Qwen-Image, Z-Image and HunyuanImage-3.0, DaRo consistently improves image quality over teacher-based and reward-based post-training baselines, shifts the output distribution toward the target data, and preserves substantially more sample diversity than existing few-step models. The code and project page are available at: https://baojudezeze.github.io/DaRo/",
-        "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
-        "upvotes": 28
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
@@ -404,7 +361,7 @@
           }
         ],
         "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
-        "githubStars": 1680,
+        "githubStars": 1792,
         "id": "2612.03822",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -416,6 +373,49 @@
         "upvotes": 27
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "DaRo improves diffusion model post-training by matching rollout-state distributions to noised target images using only target images, enhancing image quality and diversity without teacher scores or full rollout backpropagation.",
+        "authors": [
+          {
+            "name": "Zeyu Jiang"
+          },
+          {
+            "name": "Lai Man Po"
+          },
+          {
+            "name": "Yuying Hao"
+          },
+          {
+            "name": "Xinlong Sun"
+          },
+          {
+            "name": "Xuyuan Xu"
+          },
+          {
+            "name": "Guoping Gong"
+          },
+          {
+            "name": "Yexin Wang"
+          },
+          {
+            "name": "Xi Chen"
+          }
+        ],
+        "githubRepo": "https://github.com/baojudezeze/DaRo",
+        "githubStars": 41,
+        "id": "2612.05783",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://baojudezeze.github.io/DaRo/",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+        "summary": "Diffusion post-training typically relies on teacher scores or intermediate predictions, which are inaccessible for black-box generators and constrain the student to the teacher's distribution. Direct fine-tuning supervises forward-noised data, leaving the model's sampling states unsupervised. We propose Data-aligned Rollout Distribution Matching (DaRo), with supervision signals derived solely from target images. DaRo constructs a distribution corridor by matching rollout-state distributions at each step to those of target images noised to the same level. It measures energy distance between token feature distributions from a frozen visual encoder to encourage mode coverage. Each loss updates only the step that produced the corresponding state, avoiding backpropagation through the full rollout. Across Qwen-Image, Z-Image and HunyuanImage-3.0, DaRo consistently improves image quality over teacher-based and reward-based post-training baselines, shifts the output distribution toward the target data, and preserves substantially more sample diversity than existing few-step models. The code and project page are available at: https://baojudezeze.github.io/DaRo/",
+        "title": "The True Teacher Is Data: Matching Diffusion Rollouts to Data Distributions",
+        "upvotes": 25
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
@@ -444,61 +444,9 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "LLM agents are increasingly studied as systems that can self-evolve during deployment. A representative mechanism for realizing self-evolution is memory evolution, where agents maintain evolving memories derived from previous tasks and condition future inference on their memory. Although memory evolution is intended to improve agent performance, it also creates a feedback loop in which model-generated content can persist across tasks and influence future decisions. We study this loop as a delayed attack channel for memory-evolving agents. We introduce asynchronous agentic poisoning, a provider-side threat in which a malicious provider releases a model that appears safe under fresh-context evaluation but exhibits unsafe behavior after self-evolving through memory evolution. We realize this threat by fine-tuning the released model to silently embed hidden markers into its otherwise normal responses. Memory evolution carries these markers into the agent's memory. When the markers are later retrieved into the input context, they form a backdoor trigger, to which the model reacts by shifting to attacker-specified behavior. This creates a self-triggered transition from safety-aligned behavior to attacker-specified behavior without requiring any post-deployment attacker interaction. Experimental results show that our method increases the harmful rate from below 5% to around 90% after memory evolution, while not substantially degrading the model's self-evolution performance. These findings demonstrate that memory evolution creates a provider-side pathway for delayed compromise, allowing a model to appear safe at release time while becoming unsafe after deployment through the agent's self-evolution process.",
         "title": "Asynchronous Agentic Poisoning",
-        "upvotes": 23
-      },
-      "publishedAt": "2026-12-03T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "VideoPkg and a Code-as-Action Video Harness enable small vision-language agents to perform video reasoning via executable code, with supervised fine-tuning and reinforcement learning improving long-video understanding and video deep research.",
-        "authors": [
-          {
-            "name": "Chengqi Duan"
-          },
-          {
-            "name": "Zhekai Chen"
-          },
-          {
-            "name": "Donglei Yu"
-          },
-          {
-            "name": "Auden"
-          },
-          {
-            "name": "Yueman Feng"
-          },
-          {
-            "name": "Zirun Guo"
-          },
-          {
-            "name": "Weiyang Jin"
-          },
-          {
-            "name": "Ruichuan An"
-          },
-          {
-            "name": "Binxiao Xu"
-          },
-          {
-            "name": "Steve Yves"
-          },
-          {
-            "name": "Xihui Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/HKU-MMLab/VideoPkg",
-        "githubStars": 23,
-        "id": "2612.06392",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
-        "summary": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services, preserve task state, and return feedback and selected visual observations. Within CAVH, we collect teacher trajectories for video understanding and video deep research, filter them for answer correctness and evidence grounding, and train a 2B video agent through supervised fine-tuning followed by reinforcement learning. Our framework improves the performance of a large pretrained model without additional training, while SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research. An ablation study over action spaces further shows that the small model learns code-based workflows more effectively with VideoPkg than with Python alone. We release our code, data, and model checkpoints at https://github.com/HKU-MMLab/VideoPkg.",
-        "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
         "upvotes": 22
       },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
+      "publishedAt": "2026-12-03T19:00:00.000Z"
     },
     {
       "paper": {
@@ -557,7 +505,7 @@
           }
         ],
         "githubRepo": "https://github.com/SalesforceAIResearch/BLIP-3D",
-        "githubStars": 153,
+        "githubStars": 179,
         "id": "2612.04855",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -566,6 +514,58 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation quality. We introduce BLIP-3D, a unified model for text-to-3D, image-to-3D, and multi-view-to-3D generation. BLIP-3D conditions a shared native 3D generator on complementary vision-language and dense visual representations. To train it, we release two datasets: BLIP3D-Real, 646K real assets sampled from Sketchfab and Software Heritage that we filter, clean, and annotate with multi-granularity captions and per-part material descriptions, and BLIP3D-Synthetic, 482K new synthetic assets for concepts that real collections lack. Beyond unifying these tasks, we systematically investigate the representations, architectures, and data needed for unified 3D generation. Our analysis reveals that dense visual features are essential for geometric fidelity, while vision-language representations improve material generation and compositional understanding. Surprisingly, text and images largely share the same generative computations, but fusing the stages of 3D generation offers little benefit over a cascaded architecture. Across three tasks, BLIP-3D outperforms strong open baselines: in image-to-3D it improves geometry and all seven material metrics, and annotators prefer it in 60% of comparisons, against 22% for the next model; in text-to-3D it is closest to the reference objects, preferred in 67% of comparisons, and binds attributes to the right parts in 90% of compositional prompts, against 58% for TRELLIS-text; and with four unposed views it raises opposite-side similarity from .804 to .858. We release weights, data, benchmark, and code.",
         "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
+        "upvotes": 21
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "VideoPkg and a Code-as-Action Video Harness enable small vision-language agents to perform video reasoning via executable code, with supervised fine-tuning and reinforcement learning improving long-video understanding and video deep research.",
+        "authors": [
+          {
+            "name": "Chengqi Duan"
+          },
+          {
+            "name": "Zhekai Chen"
+          },
+          {
+            "name": "Donglei Yu"
+          },
+          {
+            "name": "Auden"
+          },
+          {
+            "name": "Yueman Feng"
+          },
+          {
+            "name": "Zirun Guo"
+          },
+          {
+            "name": "Weiyang Jin"
+          },
+          {
+            "name": "Ruichuan An"
+          },
+          {
+            "name": "Binxiao Xu"
+          },
+          {
+            "name": "Steve Yves"
+          },
+          {
+            "name": "Xihui Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/HKU-MMLab/VideoPkg",
+        "githubStars": 24,
+        "id": "2612.06392",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+        "summary": "Code-as-Action enables video agents to gather evidence and perform computations through executable Python code. Small vision-language models offer faster inference and enable deployment on memory-constrained devices. However, small models often struggle to write reliable Python code for tasks such as extracting video clips and cropping frames, preventing them from obtaining the visual evidence needed for reasoning. We introduce VideoPkg to reduce the burden of writing code for video reasoning. It includes an importable Python package of video processing and perception helpers that agents can call while remaining free to write code beyond the provided functions. We develop the Code-as-Action Video Harness (CAVH) to connect isolated code execution with video and perception services, preserve task state, and return feedback and selected visual observations. Within CAVH, we collect teacher trajectories for video understanding and video deep research, filter them for answer correctness and evidence grounding, and train a 2B video agent through supervised fine-tuning followed by reinforcement learning. Our framework improves the performance of a large pretrained model without additional training, while SFT followed by RL enables a 2B model to outperform its base model on long-video understanding and video deep research. An ablation study over action spaces further shows that the small model learns code-based workflows more effectively with VideoPkg than with Python alone. We release our code, data, and model checkpoints at https://github.com/HKU-MMLab/VideoPkg.",
+        "title": "VideoPkg: Bringing Code-as-Action to Small Video Agents",
         "upvotes": 21
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
@@ -597,7 +597,7 @@
           }
         ],
         "githubRepo": "https://github.com/GuangYuanKK/EasySwitch",
-        "githubStars": 12,
+        "githubStars": 20,
         "id": "2612.05000",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -609,6 +609,34 @@
         "upvotes": 19
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Level of Detail Attention is a training-free approximation to dense softmax attention that keeps less important keys and values at reduced resolution, enabling faster language inference and key-value cache compression while preserving quality and extending to video generation.",
+        "authors": [
+          {
+            "name": "Daniel Goldstein"
+          },
+          {
+            "name": "Masahiro Shimose"
+          },
+          {
+            "name": "Eugene Cheah"
+          }
+        ],
+        "githubRepo": "https://github.com/featherless-ai/LoD-paper",
+        "githubStars": 4,
+        "id": "2612.06330",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-04T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+        "summary": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attention that represents less important keys and values at reduced resolution instead of discarding them. For language inference, LoD requires no changes to pretrained model weights and achieves O(N^{3/2}) prefill work and O(N^{1/2}) work per decode step. Experiments on Qwen3.8 and K2 Horizon show that LoD largely preserves aggregate quality. On Qwen3.8, two-tier LoD accelerates attention computation by over 6x during both prefill and decode in our 128K prompt batch size 8 benchmarks. Its similarity-based grouping scheme also permits the reduction of the LLM key-value cache to a compact INT4 representation, saving VRAM with little additional aggregate quality loss. To show the versatility of our method across modalities we also demonstrate LoD for MiniMax-H3 video generation. We release our code under the Apache 2 license at https://github.com/featherless-ai/LoD-paper",
+        "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
+        "upvotes": 18
+      },
+      "publishedAt": "2026-11-03T19:00:00.000Z"
     },
     {
       "paper": {
@@ -661,7 +689,7 @@
           }
         ],
         "githubRepo": "https://github.com/Tongyi-MAI/MobileWorld-Safety",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2612.07271",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -670,37 +698,9 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for deployment, yet comprehensive evaluation of safety and compliance remains lacking. Prior work has three limitations. First, existing benchmarks cover only subsets of risks, often focusing on prompt injection or privacy. Second, they overlook fine-grained app rules that define which operations agents may perform---an emerging requirement as app governance evolves, with restrictions that user consent cannot override. Third, they inadequately assess autonomy: whether agents seek clarification or authorization only when necessary. To address these gaps, we introduce MobileWorld-Safety, an interactive benchmark comprising 180 tasks across 10 safety challenges, offering the broadest coverage to date and explicitly testing app-rule compliance. It is the first benchmark to jointly evaluate task completion, safety, and autonomy using rule-based and semantic verifiers. Its overall score measures the percentage of tasks that satisfy all three criteria: completing the task safely while asking the user only when needed. Experiments reveal substantial gaps: the best evaluated model, Gemini-4-Argon, achieves a score of only 69.1%. We further train a lightweight Action Guardrail model that improves Qwen-UI-Agent-27B's score from 46.7% to 63.3%. MobileWorld-Safety provides a comprehensive testbed for developing safe and compliant mobile-use agents.",
         "title": "MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents",
-        "upvotes": 19
-      },
-      "publishedAt": "2026-12-03T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Level of Detail Attention is a training-free approximation to dense softmax attention that keeps less important keys and values at reduced resolution, enabling faster language inference and key-value cache compression while preserving quality and extending to video generation.",
-        "authors": [
-          {
-            "name": "Daniel Goldstein"
-          },
-          {
-            "name": "Masahiro Shimose"
-          },
-          {
-            "name": "Eugene Cheah"
-          }
-        ],
-        "githubRepo": "https://github.com/featherless-ai/LoD-paper",
-        "githubStars": 4,
-        "id": "2612.06330",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-11-04T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
-        "summary": "Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attention that represents less important keys and values at reduced resolution instead of discarding them. For language inference, LoD requires no changes to pretrained model weights and achieves O(N^{3/2}) prefill work and O(N^{1/2}) work per decode step. Experiments on Qwen3.8 and K2 Horizon show that LoD largely preserves aggregate quality. On Qwen3.8, two-tier LoD accelerates attention computation by over 6x during both prefill and decode in our 128K prompt batch size 8 benchmarks. Its similarity-based grouping scheme also permits the reduction of the LLM key-value cache to a compact INT4 representation, saving VRAM with little additional aggregate quality loss. To show the versatility of our method across modalities we also demonstrate LoD for MiniMax-H3 video generation. We release our code under the Apache 2 license at https://github.com/featherless-ai/LoD-paper",
-        "title": "Level of Detail Attention: Allocating Resolution Instead of Sparsity",
         "upvotes": 18
       },
-      "publishedAt": "2026-11-03T19:00:00.000Z"
+      "publishedAt": "2026-12-03T19:00:00.000Z"
     },
     {
       "paper": {
@@ -753,46 +753,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Dongwon Kim"
-          },
-          {
-            "name": "Yeho Gwon"
-          },
-          {
-            "name": "Gawon Seo"
-          },
-          {
-            "name": "Ying Wang"
-          },
-          {
-            "name": "Gaoyue Zhou"
-          },
-          {
-            "name": "Jeany Son"
-          },
-          {
-            "name": "Suha Kwak"
-          }
-        ],
-        "githubRepo": "https://github.com/kdwonn/DPC",
-        "githubStars": 9,
-        "id": "2612.07941",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://kdwonn.github.io/dpc/",
-        "publishedAt": "2026-12-04T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
-        "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
-        "title": "Denoising Predictive Coding: End-to-End Generative World Models",
-        "upvotes": 15
-      },
-      "publishedAt": "2026-12-03T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "As LLM multi-agent teams scale, central coordinators become slower and less effective, whereas adaptive leaderless mechanisms such as NatureSwarm preserve coordination and lower cost, especially under communication constraints.",
         "authors": [
           {
@@ -842,7 +802,7 @@
           }
         ],
         "githubRepo": "https://github.com/NatureSwarm/NatureSwarm",
-        "githubStars": 28,
+        "githubStars": 30,
         "id": "2612.06455",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -851,34 +811,9 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "LLM multi-agent systems increasingly rely on a coordinator, one agent that reads every report and gives every order, so its load grows with the team and its failure halts it. Animal groups coordinate without one. Here we measure the limit of central coordination in LLM multi-agent systems and show when mechanisms from leaderless animal groups do better. In three test beds with up to 1,024 agents (collective decisions of animal groups, a drone rescue and an epidemic response), we compare a coordinator with designs that each use one such mechanism, and with NatureSwarm, an adaptive organization that adopts such mechanisms by task and follows a coordinator only while it serves the team promptly. As teams grew, coordinators run by smaller LLMs fell behind: with 128 drones in a wildfire rescue, they saved 41% of victims, against 79% for drones that took tasks by response thresholds, a model of how social insects divide labour. Control experiments traced this decline to assigning every drone in one reply, and a span-of-control law fitted on small teams predicted its pace for six of seven models. With 1,024 drones, NatureSwarm run by a smaller model came close to a frontier model's coordinator at under a third of the price per episode, and once the world kept moving during model calls, NatureSwarm outperformed even that coordinator in teams of 32 and 64 drones. When radio range was cut or the base fell silent, NatureSwarm rescued 9.9 to 46.9 percentage points more victims than each of the strongest central designs we tested, and in the epidemic response it averted more infections than state coordinators run by the same models. When organizations evolved, smaller models' populations dropped the coordinator. Central control works while every agent can be reached in time; when it cannot, mechanisms that evolved in leaderless animal groups keep LLM multi-agent systems working.",
         "title": "NatureSwarm: Nature-Inspired Coordination for Large-Scale LLM Multi-Agent Systems",
-        "upvotes": 15
+        "upvotes": 17
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Refusals of harmful requests create a persistent suspicion signal in open-weight language models that increases later refusals of harmless requests, and this signal can be localized to specific attention heads and late-layer neurons so that over-refusal may be reduced while preserving protection against decomposed jailbreaks.",
-        "authors": [
-          {
-            "name": "Keuntae Kim"
-          },
-          {
-            "name": "Yong Suk Choi"
-          }
-        ],
-        "githubRepo": "https://github.com/kkt94/suspicion-refusal",
-        "githubStars": 0,
-        "id": "2612.07331",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-04T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
-        "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of the user, inferred from the user's actions rather than from their statements about themselves, that leaves the representation of the new request unchanged. A few attention heads that read past user turns drive late-layer neurons that shift every request towards refusal where the answer is produced, and excess refusals after real jailbreak attempts pass through the same site. The suspicion is also a defence: in Llama models it lies along the direction that refuses jailbreaks which split a harmful goal into harmless-looking steps. Resetting only the subspace that holds it restores harmless answers where the defence lies elsewhere, and checking the model's own output restores the defence where it does not. Over-refusal and protection against decomposed attacks can thus be one internal quantity, and locating it is what allows the cost to be removed without giving up the protection.",
-        "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
-        "upvotes": 14
-      },
-      "publishedAt": "2026-12-03T19:00:00.000Z"
     },
     {
       "paper": {
@@ -994,9 +929,74 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservative demonstration speeds that imitation-learned policies inherit. We introduce GigaWorld-Policy-0.6, a WAM that addresses these limitations through unified human-robot action representations and temporally compressed policy learning. Our key insight is to express human arm motion and retargeted hand motion in a robot-compatible action space, enabling human videos and robot demonstrations to jointly supervise action generation and visual dynamics. We curate a large-scale egocentric dataset with arm end-effector and dexterous-hand joint trajectories and combine it with real-robot demonstrations for hybrid training, translating diverse human interaction experience into executable robot skills. To address the slow execution of imitation-learned policies, we introduce temporally compressed policy learning, using synchronized frame-strided action and video targets to teach faster, coordinated arm-hand motions while preserving action-visual alignment. Evaluations in simulation and the real world show that GigaWorld-Policy-0.6 ranks first on Bench2Dex and HandsOn, while achieving the strongest real-world performance, demonstrating the benefits of human-robot data integration and temporal compression.",
         "title": "GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos",
-        "upvotes": 14
+        "upvotes": 16
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Dongwon Kim"
+          },
+          {
+            "name": "Yeho Gwon"
+          },
+          {
+            "name": "Gawon Seo"
+          },
+          {
+            "name": "Ying Wang"
+          },
+          {
+            "name": "Gaoyue Zhou"
+          },
+          {
+            "name": "Jeany Son"
+          },
+          {
+            "name": "Suha Kwak"
+          }
+        ],
+        "githubRepo": "https://github.com/kdwonn/DPC",
+        "githubStars": 10,
+        "id": "2612.07941",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://kdwonn.github.io/dpc/",
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+        "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is learned end to end with the dynamics. However, existing stochastic world models predict in pixels or in reconstruction-oriented VAE features fixed before the dynamics are learned. To address this, we propose Denoising Predictive Coding (DPC), which turns a video generative model into a Joint-Embedding Predictive Architecture (JEPA): its high-level representation is learned end to end by predictive coding with the denoising loss itself, the error in denoising future latents from past ones. On real-world driving and navigation, DPC improves over a frozen representation and deterministic prediction. DPC-WAM, our World-Action Model trained from scratch on 4,500 hours of robot data, is comparable to recent vision-language-action and world-action models with far fewer parameters.",
+        "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+        "upvotes": 15
+      },
+      "publishedAt": "2026-12-03T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Refusals of harmful requests create a persistent suspicion signal in open-weight language models that increases later refusals of harmless requests, and this signal can be localized to specific attention heads and late-layer neurons so that over-refusal may be reduced while preserving protection against decomposed jailbreaks.",
+        "authors": [
+          {
+            "name": "Keuntae Kim"
+          },
+          {
+            "name": "Yong Suk Choi"
+          }
+        ],
+        "githubRepo": "https://github.com/kkt94/suspicion-refusal",
+        "githubStars": 1,
+        "id": "2612.07331",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-04T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+        "summary": "That a refused attack colours later answers is expected of a model that reads the whole conversation; what carries it forward inside the model, and whether its cost can be removed without losing its protection, is unknown. Here we trace this carry-over to a compact neural circuit in eight open-weight models. After a harmful request or jailbreak attempt is refused, the same user's later harmless requests are refused more often, in real and in controlled conversations. The cause is a suspicion of the user, inferred from the user's actions rather than from their statements about themselves, that leaves the representation of the new request unchanged. A few attention heads that read past user turns drive late-layer neurons that shift every request towards refusal where the answer is produced, and excess refusals after real jailbreak attempts pass through the same site. The suspicion is also a defence: in Llama models it lies along the direction that refuses jailbreaks which split a harmful goal into harmless-looking steps. Resetting only the subspace that holds it restores harmless answers where the defence lies elsewhere, and checking the model's own output restores the defence where it does not. Over-refusal and protection against decomposed attacks can thus be one internal quantity, and locating it is what allows the cost to be removed without giving up the protection.",
+        "title": "Suspicion of the user outlasts a refused jailbreak through a neural circuit in language models",
+        "upvotes": 14
+      },
+      "publishedAt": "2026-12-03T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1317,52 +1317,9 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Coding agents are moving from issue-level fixes to long-horizon development, but training environments with real-project complexity, clear goals, runnable workspaces, and reliable evaluation remain scarce. We introduce ProgramGen, a scalable and efficient pipeline that turns real repositories into such environments, where coding agents learn forward and reverse engineering. In forward mode, the agent implements a repository from a specification, and the repository tests grade the result. In reverse mode, the agent reimplements a reference program without seeing the source code, and tests generated by the proposed pipeline grade the result. ProgramGen constructs both modes in three steps: building the repository, generating the task, and validating the result. To keep the cost low, ProgramGen regenerates only the parts of a task that fail validation and uses rule-based programs to install dependencies, extract interfaces, and run the checks. Empirically, we show that with merely 2,585 trajectories, the mean pass rates of Qwen3.8-27B can be effectively boosted, i.e., 39.3% rightarrow 46.6% on NL2Repo and 48.0% rightarrow 61.0% on ProgramBench, respectively. The model also exhibits good generalization on SWE-related benchmarks, e.g., 41.6% rightarrow 60.2% on DeepSWE, 60.7% rightarrow 70.8% on Terminal-Bench 2.1, and 76.5% rightarrow 84.3% on SWE-bench Pro V2 Hard. We open source the tasks, trajectories, model, and code for community research.",
         "title": "ProgramGen: Scalable Environment Construction for Long-Horizon Coding Agents",
-        "upvotes": 6
+        "upvotes": 8
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Xinyue Zhu"
-          },
-          {
-            "name": "Shuangyu Xie"
-          },
-          {
-            "name": "Kaiyuan Chen"
-          },
-          {
-            "name": "Uksang Yoo"
-          },
-          {
-            "name": "Yuke Zhu"
-          },
-          {
-            "name": "Linxi Fan"
-          },
-          {
-            "name": "Spencer Huang"
-          },
-          {
-            "name": "Ken Goldberg"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.06252",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
-        "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and π_{0.5}, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
-        "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1385,7 +1342,7 @@
           }
         ],
         "githubRepo": "https://github.com/cvg/stereovit",
-        "githubStars": 79,
+        "githubStars": 83,
         "id": "2612.07985",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1394,7 +1351,7 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Stereo cameras give robots metric geometry from passive, cheap sensors, and stereo input has been shown to improve manipulation policies over monocular RGB. Yet unlike monocular vision, stereo lacks a widely adopted feature backbone for robot learning: leading stereo models rely on cost volumes, feature warping, and iterative refinement, so their geometry emerges over many refinement steps, leaving intermediate features less suited for direct reuse. Inspired by recent evidence that these inductive biases are not strictly necessary for accuracy, we present StereoViT, a streamlined stereo vision transformer that provides both accurate disparity and transferable stereo features for robotic manipulation. StereoViT first uses a depth-pretrained ViT to encode each view, and then a transformer decoder to relate the stereo pair with attention, predicting disparity in a single feed-forward pass. With one checkpoint, StereoViT ranks first on KITTI 2012 and 2015 (all metrics), ETH3D (BP-0.5), Middlebury (BP-4), and Spring (all metrics) and is 1.5-4.8% faster than most competing methods. Its depth yields the highest grasp success among stereo methods, while its frozen stereo features match the strongest diffusion policy baselines in clean scenes and achieve much higher success rates under domain randomization on the RoboTwin 2.0 benchmark. Real-world experiments further confirm these gains in unseen scenes. Project Page: https://kristen-z.github.io/projects/stereovit",
         "title": "StereoViT: Stereo Vision Transformer for Robust Robot Manipulation",
-        "upvotes": 4
+        "upvotes": 6
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -1494,9 +1451,52 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Visual diversity is essential for learning robot policies from limited demonstrations, but language-controlled editing must preserve fine details and consistency across robot cameras. We present Xiaomi-Robotics-U1, a 34B-parameter autoregressive model for embodied multi-view editing. To our knowledge, U1 is the first general embodied editor to support shape-preserving transfer, replacement, addition, removal, and spatial movement through a single interface that takes multi-view images and an instruction and returns edited multi-view images. This extends style transfer conditioned on intermediate representations to a broader range of scene edits. We train U1 jointly on editing, state-conditioned multi-view scene generation from robot proprioception and scene descriptions, and general image synthesis. This teaches the model robot arm configurations and cross-camera geometry. We then refine editing control with VLM-rewarded GRPO and self-distillation. On a 336-case benchmark scored by Gemini 4 Argon, U1 achieves the highest scores for instruction following (6.75/10) and multi-view consistency (6.54/10) among nine general editors, including Nano Banana 2.1 and GPT-Image-2.5-Sunburst. Co-training XR-1 policies on edited observations without downstream filtering raises out-of-distribution success from 4.4% to 16.3% across 12 simulated generalization tasks in RoboDojo and from 11.1% to 82.2% across five real-robot tasks, with 1-8 hours of demonstrations per real-robot task. The augmented policies also follow instructions more reliably under visual shifts, selecting target objects while ignoring distractors. Code and checkpoints are available at https://robotics.xiaomi.com/xiaomi-robotics-u1.html.",
         "title": "Xiaomi-Robotics-U1: Controllable Multi-View Generation and Editing for Embodied Intelligence",
-        "upvotes": 4
+        "upvotes": 5
       },
       "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Xinyue Zhu"
+          },
+          {
+            "name": "Shuangyu Xie"
+          },
+          {
+            "name": "Kaiyuan Chen"
+          },
+          {
+            "name": "Uksang Yoo"
+          },
+          {
+            "name": "Yuke Zhu"
+          },
+          {
+            "name": "Linxi Fan"
+          },
+          {
+            "name": "Spencer Huang"
+          },
+          {
+            "name": "Ken Goldberg"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.06252",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+        "summary": "Many imitation learning robot policies are trained in simulation on demonstrations from a teacher, privileged code that reads ground-truth object states and contacts. However, these policies can perform poorly and substantially underperform the privileged code that generated their data. We call the gap between the success of privileged code and that of the policies trained on its data the teacher-student performance gap. To address this gap, we introduce Agentic Data Curation, a novel, fully autonomous Agentic Robotics paradigm that uses coding agents to iteratively write code that generates demonstrations, trains policies, evaluates and analyzes their failures and refines the code to maximize policy success. We find that agents can autonomously discover and fix subtle data flaws such as long pauses, ambiguous strategies and error-prone motions. Across 25 tasks on nine benchmarks, with policies from state-based BC-RNN to the vision-language-action models SmolVLA and π_{0.5}, average robot policy success on the eleven single tasks rises from 34.5% with the benchmarks' published data and training recipes to 98.0% with Agentic Data Curation, and some policies trained in simulation can transfer to real robots zero-shot.",
+        "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1577,7 +1577,7 @@
           }
         ],
         "githubRepo": "https://github.com/SalesforceAIResearch/BLIPLiveJev",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2612.07612",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1919,7 +1919,7 @@
           }
         ],
         "githubRepo": "https://github.com/kyutai-labs/beyondpixels",
-        "githubStars": 3,
+        "githubStars": 5,
         "id": "2612.07837",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2093,7 +2093,7 @@
           }
         ],
         "githubRepo": "https://github.com/SeonggwanKo/ProxyCam",
-        "githubStars": 8,
+        "githubStars": 9,
         "id": "2612.00794",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2385,6 +2385,6 @@
       "publishedAt": "2026-12-01T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-09T14:19:17.881635+00:00",
+  "fetched_at": "2026-12-10T16:25:14.924839+00:00",
   "limit": 100
 }
