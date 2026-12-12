@@ -147,7 +147,7 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, special-function hardware throughput, and the orchestration of computation, communication, and memory access. We present MiniMax Sparse Attention 2 (MSA2), which is co-designed with these hardware constraints. The Main Branch introduces a shared-KV MQA with expanded query heads and larger head dimensions, which elevates arithmetic intensity, amortizes softmax exponential costs, and enables fine-grained block selection. The Index Branch scores blocks by a simple maximum over multi-head logits using only low-precision matrix multiplications and max reductions, and compresses its keys with a learned softmax pooling. A 2-layer lookahead further feeds each indexer from earlier hidden states, moving index scoring and KV loading off the critical path and enabling full KV-cache offloading during decoding. On the systems side, we develop highly efficient kernels for sparse attention, Top-k selection, and the KL loss that achieve high hardware utilization. For training, our context-parallel system, MagiSparse, balances causal workloads and overlaps mask-aware, hierarchical KV communication with computation at low compute-unit cost. Deployed in every attention layer of MiniMax-M4, MSA2 reduces the per-token, per-layer KV cache by 4 times over MiniMax-M3 and achieves 4.48 times and 8.00 times the sparse attention TFLOP/s of MSA in FP8 prefill and decoding.",
         "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-        "upvotes": 58
+        "upvotes": 59
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -187,7 +187,7 @@
           }
         ],
         "githubRepo": "https://github.com/robingg1/CodeV",
-        "githubStars": 51,
+        "githubStars": 61,
         "id": "2612.07890",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -196,7 +196,7 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment, accurate and expressive motion dynamics, and persistent scene--state consistency across shots and viewpoints. To address these challenges, we propose CodeV, a framework that couples code-driven spatiotemporal proxy generation with diffusion-based photorealistic video synthesis. To construct accurate proxies under intricate constraints, we develop Hierarchical Agent Orchestration for coordinated constraint interpretation, spatiotemporal planning, adaptive motion modeling, and code generation, together with Constraint-Aware Adaptive Refinement for execution-based verification and targeted iterative correction. We further introduce a Generalized Proxy Renderer that combines Cross-Granularity Proxy Training with proxy-prompt alignment, enabling precise spatiotemporal control and robust generalization across proxies of varying geometric complexity. Its versatility extends beyond agentic coding to broader 3D content creation and animation workflows. Furthermore, we introduce CodeVid-Bench, a comprehensive benchmark featuring intertwined action, camera, and scene-state constraints. Extensive experiments on CodeVid-Bench and a public benchmark demonstrate that CodeV substantially outperforms state-of-the-art open-source video generation models and achieves performance comparable to leading closed-source models in constraint satisfaction, motion quality, and scene-state consistency.",
         "title": "CodeV: Taming Video Generation via Agentic Coding",
-        "upvotes": 41
+        "upvotes": 42
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -224,7 +224,7 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Video world models show plausible generation following interactive inputs, yet their outcomes can disagree with distant history. To our knowledge, we are the first to study this gap over hours of play: in Pokémon Emerald, choices made minutes to hours earlier determine what appears on screen or whether a story event should occur. Lacking such a benchmark, we construct PokéLogic from gameplay annotated with program state, testing input effects, persistence and history-dependent events, including whether the model recalls the Pokémon chosen at the start (the partner) and starts story events consistent with past gameplay. Using this benchmark, we find that standard training fails on long-context game logic and propose PokéWorld, a three-stage training recipe: (1) pretraining on short clips, (2) stateful training and (3) paired rollout training. Stateful training carries the model's state through whole playthroughs to train recall of past facts, and paired rollout training teaches their use in story events by letting it continue from its own frames after two histories that require different outcomes. In closed-loop tests initialized from recorded history, our recipe improves partner recall from 31% to 91% and the history score from 1% to 86%, compared with standard training of the same backbone on the same data and training ticks. We also provide extensive analyses, probing how game logic evolves inside the model.",
         "title": "PokéWorld: Training Video World Models for an Hours-Long Role-Playing Game",
-        "upvotes": 36
+        "upvotes": 37
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -361,7 +361,7 @@
           }
         ],
         "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
-        "githubStars": 1841,
+        "githubStars": 1854,
         "id": "2612.03822",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -404,7 +404,7 @@
           }
         ],
         "githubRepo": "https://github.com/baojudezeze/DaRo",
-        "githubStars": 43,
+        "githubStars": 48,
         "id": "2612.05783",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -505,7 +505,7 @@
           }
         ],
         "githubRepo": "https://github.com/SalesforceAIResearch/BLIP-3D",
-        "githubStars": 199,
+        "githubStars": 215,
         "id": "2612.04855",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -514,7 +514,7 @@
         "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
         "summary": "Generating 3D assets from text, images, or multiple views requires reconciling semantic understanding with geometric precision. Yet existing 3D generators largely specialize in individual input modalities, and it remains unclear how to unify them without sacrificing generation quality. We introduce BLIP-3D, a unified model for text-to-3D, image-to-3D, and multi-view-to-3D generation. BLIP-3D conditions a shared native 3D generator on complementary vision-language and dense visual representations. To train it, we release two datasets: BLIP3D-Real, 646K real assets sampled from Sketchfab and Software Heritage that we filter, clean, and annotate with multi-granularity captions and per-part material descriptions, and BLIP3D-Synthetic, 482K new synthetic assets for concepts that real collections lack. Beyond unifying these tasks, we systematically investigate the representations, architectures, and data needed for unified 3D generation. Our analysis reveals that dense visual features are essential for geometric fidelity, while vision-language representations improve material generation and compositional understanding. Surprisingly, text and images largely share the same generative computations, but fusing the stages of 3D generation offers little benefit over a cascaded architecture. Across three tasks, BLIP-3D outperforms strong open baselines: in image-to-3D it improves geometry and all seven material metrics, and annotators prefer it in 60% of comparisons, against 22% for the next model; in text-to-3D it is closest to the reference objects, preferred in 67% of comparisons, and binds attributes to the right parts in 90% of compositional prompts, against 58% for TRELLIS-text; and with four unposed views it raises opposite-side similarity from .804 to .858. We release weights, data, benchmark, and code.",
         "title": "BLIP-3D: Fully Open Recipe and Data for Unified Text-to-3D and Image-to-3D Generation",
-        "upvotes": 21
+        "upvotes": 22
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -625,7 +625,7 @@
           }
         ],
         "githubRepo": "https://github.com/GuangYuanKK/EasySwitch",
-        "githubStars": 24,
+        "githubStars": 33,
         "id": "2612.05000",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -635,6 +635,55 @@
         "summary": "Although existing streaming avatar methods support continuous audio-visual generation, they still face challenges in applications such as e-commerce advertising. These applications require avatars to switch between reference subjects and faithfully reproduce them when revisited, while maintaining avatar and background consistency. However, reference subject information may be lost as temporal context evolves, and its use during generation may unintentionally alter the avatar or background, leading to long-horizon inconsistency. To address these challenges, we propose EasySwitch, which decouples persistent reference storage from content-dependent reference use. Specifically, we design a persistent reference memory that retains semantic and appearance features by reference ID across video chunks. Meanwhile, we introduce a content-adaptive reference modulator that selectively fuses these features according to the content being generated. We construct EasySwitch-bench to evaluate reference switching and revisiting. Experiments on this benchmark and two public datasets show improved reference fidelity, avatar similarity, and visual quality over the evaluated baselines. Our code will be made publicly available.",
         "title": "EasySwitch: Flexible Reference Switching for Long-Horizon Consistent Streaming Avatars",
         "upvotes": 19
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Zeyu Lou"
+          },
+          {
+            "name": "Yanhong Zeng"
+          },
+          {
+            "name": "Shaohan Yu"
+          },
+          {
+            "name": "Yong Wang"
+          },
+          {
+            "name": "Ken Li"
+          },
+          {
+            "name": "Jiazhe Wei"
+          },
+          {
+            "name": "Wende Tan"
+          },
+          {
+            "name": "Yujun Shen"
+          },
+          {
+            "name": "Yukang Cao"
+          },
+          {
+            "name": "Chenyang Si"
+          }
+        ],
+        "githubRepo": "https://github.com/robbyant-research/Agentic-SnowBall",
+        "githubStars": 6,
+        "id": "2612.05284",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://robbyant-research.github.io/Agentic-SnowBall/",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
+        "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional cases and reusable knowledge, supplying the VLM with applicability conditions and supporting evidence. Using this context, the VLM determines how past experience applies to the current scene and takes new measurements where needed to adapt its actions. Feedback from these actions then informs the memory agent's revisions, closing a recursive loop in which experience guides execution and execution refines experience. Evaluations in simulation and on real robots demonstrate the value of carrying experience forward: SnowBall achieves an average success rate of 56.50% on RoboDojo, while fixed libraries raise task-averaged success on held-out settings from 27.3% to 35.5%. Further evaluations show fewer control decisions in later successful Franka trials and reuse across tasks and embodiments. Together, these results show why robots should not start over with every new task.",
+        "title": "Robots Should Not Start Over",
+        "upvotes": 18
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -701,55 +750,6 @@
         "upvotes": 18
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Zeyu Lou"
-          },
-          {
-            "name": "Yanhong Zeng"
-          },
-          {
-            "name": "Shaohan Yu"
-          },
-          {
-            "name": "Yong Wang"
-          },
-          {
-            "name": "Ken Li"
-          },
-          {
-            "name": "Jiazhe Wei"
-          },
-          {
-            "name": "Wende Tan"
-          },
-          {
-            "name": "Yujun Shen"
-          },
-          {
-            "name": "Yukang Cao"
-          },
-          {
-            "name": "Chenyang Si"
-          }
-        ],
-        "githubRepo": "https://github.com/robbyant-research/Agentic-SnowBall",
-        "githubStars": 6,
-        "id": "2612.05284",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://robbyant-research.github.io/Agentic-SnowBall/",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-07T00:00:00.000Z",
-        "summary": "A new task episode is not always a new problem. Past attempts may already hold the key to the robot's next success. Successes offer strategies to build on; failures, lessons to carry forward. Carrying these experiences into similar tasks lets the robot build on what came before, instead of starting over. We present SnowBall, a framework that turns past robot executions into reusable experience for a frozen vision-language model (VLM). A memory agent first turns execution records into conditional cases and reusable knowledge, supplying the VLM with applicability conditions and supporting evidence. Using this context, the VLM determines how past experience applies to the current scene and takes new measurements where needed to adapt its actions. Feedback from these actions then informs the memory agent's revisions, closing a recursive loop in which experience guides execution and execution refines experience. Evaluations in simulation and on real robots demonstrate the value of carrying experience forward: SnowBall achieves an average success rate of 56.50% on RoboDojo, while fixed libraries raise task-averaged success on held-out settings from 27.3% to 35.5%. Further evaluations show fewer control decisions in later successful Franka trials and reuse across tasks and embodiments. Together, these results show why robots should not start over with every new task.",
-        "title": "Robots Should Not Start Over",
-        "upvotes": 17
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1231,7 +1231,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/autoformbench",
-        "githubStars": 20,
+        "githubStars": 21,
         "id": "2611.33165",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1685,7 +1685,7 @@
           }
         ],
         "githubRepo": "https://github.com/miyang-ai/synthetic-triangulation-matting",
-        "githubStars": 5,
+        "githubStars": 6,
         "id": "2612.02063",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2133,7 +2133,7 @@
           }
         ],
         "githubRepo": "https://github.com/cchoi1/fuzzy-decision-bench",
-        "githubStars": 1,
+        "githubStars": 2,
         "id": "2612.02437",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2385,6 +2385,6 @@
       "publishedAt": "2026-12-01T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-11T17:42:16.476000+00:00",
+  "fetched_at": "2026-12-12T19:28:15.357244+00:00",
   "limit": 100
 }
