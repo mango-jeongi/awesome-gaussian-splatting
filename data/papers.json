@@ -1,8 +1,555 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-12T16:15:47Z",
-  "total_count": 4365,
+  "last_updated": "2026-12-14T16:54:45Z",
+  "total_count": 4373,
   "papers": [
+    {
+      "id": "2612.18343",
+      "arxiv_id": "2612.18343",
+      "doi": null,
+      "source": "arxiv",
+      "title": "RISC-3D: Reconstructing Interactive 3D Scenes from Real-World Captures",
+      "authors": [
+        "Fengyi Chen",
+        "Zhitao Wang",
+        "Ziheng Ji",
+        "Feng Qiu",
+        "Wenguo Hou",
+        "Xiaoran Wang",
+        "Ming Yang",
+        "Tong Qin"
+      ],
+      "first_author": "Chen et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": "AAAI 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.18343",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.18343v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.18343",
+            "value": "AAAI 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.18343",
+      "pdf_url": "https://arxiv.org/pdf/2612.18343.pdf",
+      "code_url": null,
+      "project_url": "https://mlpchenxl.github.io/risc-3d/",
+      "abstract": "3D Gaussian Splatting (3DGS) enables photorealistic reconstruction of real-world spaces, making it a promising environment for training robot policies in their deployment settings. However, a 3DGS scene is a single static field with no separable objects, collision geometry, or articulated joints; it can be rendered, but not simulated. We present RISC-3D, a framework that converts a metric-scale, multi-room 3DGS reconstruction into an interactive simulation scene. Its core principle is that an object's physical role determines how it is reconstructed and placed back into the scene. An agentic parser segments object instances and assigns each a rigid, articulated, or built-in role. Rigid objects are generatively completed and anisotropically rescaled to their measured extents. Articulated objects are rebuilt part by part at their measured size, preserving joint anchors and motion ranges, while built-in cabinetry is reconstructed in place on its host wall. A support-aware contact stage then resolves interpenetration and floating between objects, and the final scenes are exported to MJCF and USD. On 7 captured multi-room scenes, RISC-3D recovers 83% of annotated objects with a mean translation error of 5.29 cm, while 98.1% of reconstructed objects rest stably under gravity in simulation. Similar performance holds on 10 public InteriorGS scenes, with 4.34 cm translation error and 98.3% stability. Manipulation policies fine-tuned in three RISC-3D scenes transfer zero-shot to a real robot with 60% average success.",
+      "tldr": "Presents RISC-3D, a framework that converts a metric-scale, multi-room 3DGS reconstruction into an interactive simulation scene.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Active Perception, SLAM & Robotics"
+      ],
+      "tags": [
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.RO",
+      "comment": "Accepted to AAAI 2027. Project page: https://mlpchenxl.github.io/risc-3d/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.17894",
+      "arxiv_id": "2612.17894",
+      "doi": null,
+      "source": "arxiv",
+      "title": "RigSplat: Joint Scene and Rig Refinement for Multi-Sensor Driving Simulation",
+      "authors": [
+        "Tung Phan-Minh",
+        "Yunhao Ba",
+        "Hongyu Xu",
+        "Eric M. Wolff",
+        "Benjamin Snyder"
+      ],
+      "first_author": "Phan-Minh et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.17894",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.17894v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.17894",
+      "pdf_url": "https://arxiv.org/pdf/2612.17894.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "High-fidelity sensor simulation for autonomous driving relies on accurate vehicle poses to align asynchronous camera, lidar, and radar observations. Errors in the poses recorded in public driving datasets degrade reconstruction quality. We find that prior pose refinement methods recover only part of the lost quality. Motivated by this finding, we propose RigSplat, a dynamic Gaussian simulator that addresses pose errors at the rig level. RigSplat jointly refines the scene, the rig motion shared by all sensors, and the camera and lidar mountings. Across PandaSet, Argoverse 2, and nuScenes, RigSplat achieves state-of-the-art held-out camera reconstruction with competitive lidar fidelity. Our rig refinement also generalizes beyond RigSplat, improving held-out PSNR on all three datasets when integrated into SplatAD. For downstream perception, pretrained detectors that use lidar score 2.2-9.3 points higher in nuScenes detection score on RigSplat renders than on SplatAD renders, without fine-tuning. To unify camera, lidar, and radar simulation in a single reconstructed scene, we learn a radar model with the camera-lidar reconstruction and rig held fixed. The resulting radar detections achieve F1 comparable to NeuRadar on a challenging subset of nuScenes. To our knowledge, RigSplat is the first Gaussian splatting driving simulator to render camera, lidar, and radar, covering the main sensor modalities. We will release our nuScenes poses and evaluation protocol.",
+      "tldr": "Motivated by this finding, we propose RigSplat, a dynamic Gaussian simulator that addresses pose errors at the rig level.",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes",
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "4DGS",
+        "LiDAR-Fusion",
+        "Autonomous Driving",
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "26 pages, including references and a 14-page appendix; 14 figures, 20 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.18122",
+      "arxiv_id": "2612.18122",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Probabilistic Projection for Adaptive Camera Optimization in Gaussian Splatting",
+      "authors": [
+        "Kaimin Liao",
+        "Luchao Wang",
+        "Yaohua Tang",
+        "Jing Feng",
+        "Zhe Wang",
+        "Wei Lin"
+      ],
+      "first_author": "Liao et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.18122",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.18122v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.18122",
+      "pdf_url": "https://arxiv.org/pdf/2612.18122.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Camera refinement is essential to Gaussian splatting, but large pose errors can misalign projected splats with image observations and weaken the photometric gradients needed for correction. We introduce ProbProj, a probabilistic projection framework for adaptive camera optimization. ProbProj represents each camera pose with a learnable distribution and propagates its covariance to projected splat centers. Marginalizing their coverage produces spatially varying, anisotropic smoothing with amplitude compensation. Jointly optimizing pose means and covariances allows this smoothing to expand under poor alignment and contract as alignment improves, without a prescribed schedule. The same model supports refinement against a fixed scene and joint camera--scene optimization. Integrations into three pipelines spanning VGGT-initialized refinement and COLMAP-free incremental reconstruction demonstrate improvements in camera accuracy and reconstruction quality. Controlled optimization trajectories illustrate adaptive uncertainty during alignment, while component ablations and camera-perturbation experiments examine its role in tracking and joint reconstruction.",
+      "tldr": "Introduces ProbProj, a probabilistic projection framework for adaptive camera optimization.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Sparse-View",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.18148",
+      "arxiv_id": "2612.18148",
+      "doi": null,
+      "source": "arxiv",
+      "title": "PolySplat: Workload-Regime-Aware Rasterization for 3D Gaussian Splatting",
+      "authors": [
+        "Longzan Luo",
+        "Bin Cui",
+        "Xupeng Miao"
+      ],
+      "first_author": "Luo et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": "NEURIPS 2026",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.18148",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.18148v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.18148",
+            "value": "NEURIPS 2026",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.18148",
+      "pdf_url": "https://arxiv.org/pdf/2612.18148.pdf",
+      "code_url": "https://github.com/PKU-DAIR/PolySplat",
+      "project_url": null,
+      "abstract": "Rasterization dictates the interactive budget of 3D Gaussian Splatting (3DGS). However, the comparative speed of modern CUDA rasterizers is typically evaluated on a narrow canonical benchmark, masking severe regime-dependent performance reversals. This limited scope hides three critical kernel-level bottlenecks: warp lane underutilization, exposed global-memory latency during pixel shading, and terminal-tail penalties from hardware thread scheduling. In this paper, we present PolySplat, a workload-regime-aware 3DGS rasterizer designed to overcome these inefficiencies. PolySplat introduces a warp-saturating tile-key emitter with adaptive three-way dispatch, asynchronous shared-memory staging in the render kernel, and a persistent kernel architecture with centralized atomic dispatch to strictly bound tail latency. To rigorously validate our system, we introduce an extended 76-target benchmark that achieves comprehensive workload-regime coverage by stratifying targets across extreme Gaussian counts (up to 56.5M), high resolutions (up to 9K), and six diverse scene categories. Evaluated on this comprehensive suite, PolySplat achieves dataset-balanced geometric-mean speedups of 1.42x to 7.87x over state-of-the-art rasterizers at lossless visual quality. Notably, under sustained 60Hz interaction at extreme resolutions, PolySplat strictly meets 1-vsync display deadlines where existing renderers suffer from massive queue divergence and input-to-photon lag.",
+      "tldr": "Presents PolySplat, a workload-regime-aware 3DGS rasterizer designed to overcome these inefficiencies.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.AI",
+      "comment": "17 pages, 5 figures. Accepted to NeurIPS 2026. Code is available at https://github.com/PKU-DAIR/PolySplat",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.17945",
+      "arxiv_id": "2612.17945",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Look Again: Interactive Gaussian Scene Segmentation with Agent-Guided Correction",
+      "authors": [
+        "Wentao Sun",
+        "Yiping Chen",
+        "Jingxiang Li",
+        "Lingfei Ma",
+        "John S. Zelek",
+        "Jonathan Li"
+      ],
+      "first_author": "Sun et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.17945",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.17945v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.17945",
+      "pdf_url": "https://arxiv.org/pdf/2612.17945.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Selecting an object in a 3D Gaussian scene requires both a consistent set of primitives and dense masks in every registered image, and correcting that selection requires inspecting the scene from many viewpoints. We present Look Again, an interactive Gaussian segmentation framework in which a learned segmentor and a visual agent operate on one shared primitive target. Frozen DINOv3 descriptors are lifted onto Gaussians and processed by a point transformer with signed click attention. The predicted primitive probabilities are projected into each view and refined by an RGB decoder, so every correction updates the 3D target first and its image masks second. Full-region image supervision and correspondence-restricted consistency train both outputs jointly, and independent class vocabularies extend the same architecture to automatic semantic segmentation. A multimodal agent then reuses the trained network as a tool: it inspects registered views, places clicks grounded to exact Gaussian owners, and decides when to stop, without ground-truth feedback or retraining. The segmentor achieves the highest 3D and 2D instance mIoU among the compared methods on indoor and aerial benchmarks, and the highest 3D IoU on all three semantic benchmarks. From an identical one-click initialization on 78 targets, the agent improves Residence scene-mean 3D and image IoU by 5.07 and 4.94 points, including in views it never observes, while gains on Desktop are smaller.",
+      "tldr": "Presents Look Again, an interactive Gaussian segmentation framework in which a learned segmentor and a visual agent operate on one shared primitive target.",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "10 pages, 3 figures, 5 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.17828",
+      "arxiv_id": "2612.17828",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Enabling VGGT for Pose-Free Sparse-View 3D Gaussian Splatting",
+      "authors": [
+        "Mahmoud Chick Zaouali",
+        "Todd Charter",
+        "Homayoun Najjaran"
+      ],
+      "first_author": "Zaouali et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.17828",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.17828v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.17828",
+      "pdf_url": "https://arxiv.org/pdf/2612.17828.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Pose-free novel view synthesis from sparse views requires both accurate camera estimation and a well-initialized scene representation, yet Structure-from-Motion (SfM) is fragile under limited correspondences. Besides, 3D Gaussian Splatting (3DGS) is highly sensitive to its initialization. Recent feed-forward models such as the Visual Geometry Grounded Transformer (VGGT) jointly predict cameras and dense geometry from unposed images in a single forward pass, making them attractive priors for sparse-view 3DGS initialization. However, directly using VGGT is not straightforward and yields noticeable degraded rendering quality in the sparse-view regime. We present a pipeline that unlocks VGGT for this setting through two complementary contributions. First, we identify a scale-invariance limitation in the 3DGS rasterizer whose fixed near-plane culling is incompatible with VGGT's non-metric predictions, and propose a scale-adaptive near-plane that restores scale-equivariance of near-plane culling. Second, we adopt the Geometry-Grounded Point Transformer (GGPT) with RoMa-v2 matches to address VGGT's residual multi-view inconsistencies, recalibrating it to prioritize rendering quality over point-cloud accuracy. We evaluate on Tanks & Temples (T&T), MVImgNet, and LLFF at 3, 6, and 12 input views, and compare rendering quality and pose accuracy against prior pose-free sparse-view baselines.",
+      "tldr": "Presents a pipeline that unlocks VGGT for this setting through two complementary contributions.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Feed-Forward",
+        "Sparse-View",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "17 pages, 8 figures, 7 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.18550",
+      "arxiv_id": "2612.18550",
+      "doi": null,
+      "source": "arxiv",
+      "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+      "authors": [
+        "Yueci Deng",
+        "Junhui Chen",
+        "Yulong Wu",
+        "Menghong Xie",
+        "Yang Ju",
+        "Tao Wang",
+        "Siyuan Chen",
+        "Chen Ma",
+        "Keqi Ye",
+        "Zihao Yang",
+        "LiZhe Chen",
+        "Jian Chen",
+        "Jietao Chen",
+        "Lihao Zheng",
+        "Yunxin Tai",
+        "Yanjun Wei",
+        "Sheng Xu",
+        "Muzi Wang",
+        "Jiadong Lin",
+        "Wenda Shi",
+        "Xudong Han",
+        "Chen Yang",
+        "Chunhui Wen",
+        "Ruiyi Zhao",
+        "Ruixiang Wang",
+        "Zhen Yang",
+        "Ruixin Wu",
+        "Fengkai Liu",
+        "Chengkun Li",
+        "Kecheng Li",
+        "Ruixin Jin",
+        "Guiliang Liu",
+        "Kui Jia"
+      ],
+      "first_author": "Deng et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.18550",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.18550v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.18550",
+      "pdf_url": "https://arxiv.org/pdf/2612.18550.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Physical AI requires learning both how the physical world evolves and how embodied agents can act within it. Scaling these capabilities calls for diverse, physically grounded experience and computational models that support prediction, interaction, and decision-making. We present EmbodiChain, a unified platform that connects Generative Simulation with neural policy and dynamics model learning. EmbodiChain unifies Real2Sim and Gen2Sim to construct simulation-ready worlds and expand the range of simulated interactions through structured variations in assets, scenes, and robot motions. DexSim provides high-performance multiphysics simulation and high-fidelity, high-throughput multimodal batch rendering, including differentiable 3D Gaussian Splatting and relightable Gaussian-mesh rendering. The DexUni Solver supports rigid, articulated, deformable, and fluid dynamics through compositional and coupled implicit backends. A shared task execution layer binds declarative robot task specifications to robots and scenes, composes reusable skills, and evaluates physical outcomes. The resulting experience supports imitation learning, reinforcement learning, and supervised dynamics modeling. By combining numerical simulation with learned dynamics, EmbodiChain enables model-based prediction, planning, and differentiable policy optimization. Benchmarks and application studies examine simulation performance and fidelity, cross-embodiment task execution, experience generation, and model learning for manipulation and locomotion. We envision a paradigm in which simulated worlds and embodied intelligence evolve together, enabling Physical AI systems to continually acquire physical knowledge and develop transferable skills through the integration of simulation, learning, and real-world interaction.",
+      "tldr": "Presents EmbodiChain, a unified platform that connects Generative Simulation with neural policy and dynamics model learning.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Active Perception, SLAM & Robotics"
+      ],
+      "tags": [
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.RO",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.18033",
+      "arxiv_id": "2612.18033",
+      "doi": null,
+      "source": "arxiv",
+      "title": "3D-GIFs: 3D Gaussian Infrared Fields for Multisensory Scene Reconstruction",
+      "authors": [
+        "Janghyun Kim",
+        "Minseong Kweon",
+        "Ukcheol Shin",
+        "Jinsun Park"
+      ],
+      "first_author": "Kim et al.",
+      "published_date": "2026-12-11",
+      "updated_date": "2026-12-11",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.18033",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.18033v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.18033",
+      "pdf_url": "https://arxiv.org/pdf/2612.18033.pdf",
+      "code_url": null,
+      "project_url": "https://janghyun41.github.io/3D-GIFs",
+      "abstract": "Joint RGB-thermal 3D reconstruction requires a shared representation that explains two physically distinct imaging processes. However, existing multi-modal rendering methods do not jointly constrain spatial temperature interactions and their coupling to scene geometry, resulting in incoherent temperature fields and weak geometric cues. We propose 3D-GIFs, an RGB-thermal 3D Gaussian Splatting framework built on two physics-inspired priors. First, a voxel-based Fourier heat-conduction module aggregates thermal attributes into a structured voxel field and applies a fixed finite-difference operator, allowing neighboring regions to interact before rasterization and emulating real-world heat exchange. Second, a depth-aware radiation prior, motivated by the Stefan-Boltzmann and inverse-square relations, couples thermal appearance with rendered depth. This prior is enforced through an uncertainty-aware structural loss that improves supervision in textureless thermal regions. Experiments on the ThermalGaussian and ThermoScenes benchmarks show that 3D-GIFs improves thermal reconstruction while preserving high-fidelity RGB rendering. The project page is available at https://janghyun41.github.io/3D-GIFs.",
+      "tldr": "Proposes 3D-GIFs, an RGB-thermal 3D Gaussian Splatting framework built on two physics-inspired priors.",
+      "primary_category": "Medical, Defense & Multimodal Sensors",
+      "categories": [
+        "Medical, Defense & Multimodal Sensors",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Thermal & IR",
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "23 pages",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2612.16999",
       "arxiv_id": "2612.16999",
@@ -219,7 +766,7 @@
       ],
       "first_author": "Fan et al.",
       "published_date": "2026-12-10",
-      "updated_date": "2026-12-10",
+      "updated_date": "2026-12-11",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -234,6 +781,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.16913v1",
+            "value": "2026-12-10",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.16913v2",
             "value": "2026-12-10",
             "observed_at": null,
             "reviewed_by": null,
@@ -4138,7 +4693,7 @@
       ],
       "first_author": "Wu et al.",
       "published_date": "2026-12-03",
-      "updated_date": "2026-12-09",
+      "updated_date": "2026-12-11",
       "year": 2026,
       "month": 12,
       "venue": "AAAI",
@@ -4161,6 +4716,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.05243v2",
+            "value": "2026-12-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.05243v3",
             "value": "2026-12-03",
             "observed_at": null,
             "reviewed_by": null,
@@ -304389,6 +304952,14 @@
     "arxiv:2612.16999": "2612.16999",
     "arxiv:2612.17181": "2612.17181",
     "arxiv:2612.17335": "2612.17335",
+    "arxiv:2612.17828": "2612.17828",
+    "arxiv:2612.17894": "2612.17894",
+    "arxiv:2612.17945": "2612.17945",
+    "arxiv:2612.18033": "2612.18033",
+    "arxiv:2612.18122": "2612.18122",
+    "arxiv:2612.18148": "2612.18148",
+    "arxiv:2612.18343": "2612.18343",
+    "arxiv:2612.18550": "2612.18550",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -309243,6 +309814,14 @@
     "doi:10.48550/arxiv.2612.16999": "2612.16999",
     "doi:10.48550/arxiv.2612.17181": "2612.17181",
     "doi:10.48550/arxiv.2612.17335": "2612.17335",
+    "doi:10.48550/arxiv.2612.17828": "2612.17828",
+    "doi:10.48550/arxiv.2612.17894": "2612.17894",
+    "doi:10.48550/arxiv.2612.17945": "2612.17945",
+    "doi:10.48550/arxiv.2612.18033": "2612.18033",
+    "doi:10.48550/arxiv.2612.18122": "2612.18122",
+    "doi:10.48550/arxiv.2612.18148": "2612.18148",
+    "doi:10.48550/arxiv.2612.18343": "2612.18343",
+    "doi:10.48550/arxiv.2612.18550": "2612.18550",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",

@@ -122,7 +122,7 @@
           }
         ],
         "githubRepo": "https://github.com/shengshu-ai/Vidu-S3",
-        "githubStars": 1501,
+        "githubStars": 1663,
         "id": "2612.05429",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -168,7 +168,7 @@
           }
         ],
         "githubRepo": "https://github.com/naver-ai/seoul-drive-model",
-        "githubStars": 57,
+        "githubStars": 60,
         "id": "2612.11222",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -177,7 +177,56 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models capture how a city looks but not how its traffic moves. We present Seoul Drive Model, a programmable driving world model that grounds both the streets and the traffic of Seoul by coupling a city-scale traffic simulation with video generation. In a simulation built on lane-level road maps, signal data, and traffic measurements, an LLM server agent turns each natural-language what-if request into an executable program and corrects it based on the simulated outcome, while client agents drive the surrounding vehicles and react only to what they observe. A video generator conditioned on the simulated state and street-view images renders this world from any vehicle, starting at any moment, and the Consensus Cache stores vehicle and scene appearance so that independently generated views show one consistent world. Grounding traffic as well as streets turns a world model into a tool for what-if questions about a real city, such as how drivers would make way for an approaching ambulance.",
         "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-        "upvotes": 119
+        "upvotes": 120
+      },
+      "publishedAt": "2026-12-06T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Chaofan Luo"
+          },
+          {
+            "name": "Zihao Yang"
+          },
+          {
+            "name": "Wangbo Yu"
+          },
+          {
+            "name": "Wenbo Hu"
+          },
+          {
+            "name": "Xiao-Lei Li"
+          },
+          {
+            "name": "Yiran Wang"
+          },
+          {
+            "name": "Zhihang Zhong"
+          },
+          {
+            "name": "Shaofeng Zhang"
+          },
+          {
+            "name": "Ying Shan"
+          },
+          {
+            "name": "Yanyong Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/TencentARC/WorldRender",
+        "githubStars": 144,
+        "id": "2612.11702",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://luocfprime.github.io/WorldRender/",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
+        "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
+        "upvotes": 92
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
     },
@@ -370,58 +419,9 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "We introduce Levels of Embodied Intelligence (LoEI), a six-level framework that describes how deployed embodied systems acquire and retain capabilities. The levels range from programmed control to improvement of the learning process itself, with task breadth reported alongside learning autonomy. Operating experience can change policies, executable skills, or persistent memory. A retained skill can improve later behavior even when the underlying model weights stay fixed. Our evaluation protocol measures gains on tasks held out from practice across operating periods, using a matched control with the updated weights, skills, or memory held fixed to estimate the effect of the update. A reporting template traces each retained update to its source and records the human effort involved in practice, resets, and approval. We audited public evidence for 24 selected systems. The reports document different parts of the learning cycle, from months of experience collection to skill gains within individual sessions. No system in the sample had public evidence that met the full criteria for sustained autonomous improvement, mainly because physical runs were short or lacked matched controls. The roadmap proposes experiments to compare learning in service with further offline training, test retention of earlier skills through self-initiated learning cycles, and assess revised learning procedures on fresh learners facing unfamiliar tasks. The comparisons account for computation, robot time, and human assistance.",
         "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-        "upvotes": 103
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Chaofan Luo"
-          },
-          {
-            "name": "Zihao Yang"
-          },
-          {
-            "name": "Wangbo Yu"
-          },
-          {
-            "name": "Wenbo Hu"
-          },
-          {
-            "name": "Xiao-Lei Li"
-          },
-          {
-            "name": "Yiran Wang"
-          },
-          {
-            "name": "Zhihang Zhong"
-          },
-          {
-            "name": "Shaofeng Zhang"
-          },
-          {
-            "name": "Ying Shan"
-          },
-          {
-            "name": "Yanyong Zhang"
-          }
-        ],
-        "githubRepo": "https://github.com/TencentARC/WorldRender",
-        "githubStars": 138,
-        "id": "2612.11702",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://luocfprime.github.io/WorldRender/",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "Recent advances in LLM-based 3D modeling have made it possible to pair agent-built coarse proxies with video diffusion renderers, enabling a hybrid generation paradigm for interactive video world models. Scaling this paradigm requires models to handle diverse proxy types and varying levels of detail while maintaining consistent appearance across long trajectories and repeated visits. However, existing datasets are limited in scale and cover a narrow range of proxy fidelities and modalities, with short trajectories that lack sufficient loop closures for learning long-term consistency. To address these limitations, we introduce WorldRender, a comprehensive dataset for proxy-conditioned world modeling. It pairs RGB videos with colored and white-box proxies at three levels of detail, covering diverse local revisits and long traversals in both first- and third-person views. Each sequence also includes aligned ground-truth depth, normals, optical flow, and material buffers. To improve long-horizon consistency, we also develop a geometry-guided memory mechanism that retrieves complementary historical views as references for subsequent generation. Trained on WorldRender, the resulting model produces high-quality videos and surpasses state-of-the-art closed-source models in revisit consistency. Finally, we introduce a benchmark to evaluate appearance memory across scenes and revisit intervals, enabling systematic comparisons of how well models retain generated content under proxy control.",
-        "title": "WorldRender: A Multi-Modal and Multi-Fidelity Dataset for Proxy-Conditioned World Modeling",
         "upvotes": 90
       },
-      "publishedAt": "2026-12-06T19:00:00.000Z"
+      "publishedAt": "2026-12-02T19:00:00.000Z"
     },
     {
       "paper": {
@@ -438,7 +438,7 @@
           }
         ],
         "githubRepo": "https://github.com/haiquanlu/LoopMax",
-        "githubStars": 84,
+        "githubStars": 88,
         "id": "2612.11533",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -447,7 +447,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Looped Transformers achieve strong performance with compact parameter sizes by repeatedly applying a shared stack of Transformer blocks across recurrent depths. However, this recurrence incurs higher decoding latency than standard Transformer models of comparable parameter size. Speculative decoding can mitigate this bottleneck by using a fast draft model whose outputs are verified in parallel by the target LLM, but mismatches between draft predictions and the full-depth target can shorten the accepted prefix and limit speedups. In this paper, we introduce LoopMax, a new speculative decoding framework designed specifically for looped Transformers. Our core idea is to reuse the target model's pretrained weights and final-loop prefix KV cache to draft multiple tokens in parallel at shallow depth. We also introduce speculative verification across recurrent depths in looped transformers, which allows the drafter to propose several blocks for a single full-depth verification pass and substantially increases the mean acceptance length. Across three looped transformers and seven benchmarks, LoopMax accelerates auto-regressive decoding by 9.9x on average, achieving 1.9x the speedup of DFlash and 2.8x that of LoopSpec. Its mean acceptance length exceeds 16 tokens, 2.8x and 3.5x those of DFlash and LoopSpec, respectively.",
         "title": "LoopMax: Aggressive Speculative Decoding for Looped Transformers",
-        "upvotes": 54
+        "upvotes": 53
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
     },
@@ -496,7 +496,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Lifting 2D features from pretrained visual foundation models (VFMs) onto reconstructed 3D geometry is a compelling paradigm for open-world 3D scene understanding, yet it faces two tightly coupled challenges: coarse patch resolution and cross-view inconsistency. Existing approaches address these issues in isolation. We introduce ManyUp (Multi-view Any Feature Upsampling), a feature-agnostic framework that jointly upsamples and aggregates multi-view features from any frozen VFM in a single feed-forward pass. Learning correspondences implicitly via all-to-all cross-view attention scales poorly to dense pixel queries and tends to overfit to a specific backbone. Instead, we use dense 3D pointmaps readily available from geometric foundation models as an explicit geometric bridge across views. Specifically, ManyUp extends the local 2D window attention to a multi-view 3D neighborhood, in which each high-resolution pixel query attends to its K nearest 3D patches across all views. Trained once, ManyUp generalizes zero-shot to unseen VFMs while preserving their native feature spaces. Across 2D and 3D tasks including open-vocabulary segmentation, mask transfer, part segmentation, part-aware grasping, and robot manipulation policy learning, ManyUp consistently outperforms prior upsampling and lifting baselines, and matches or surpasses recent self-supervised 3D foundation models under 3D linear probing.",
         "title": "ManyUp: Multi-View Any Feature Upsampling",
-        "upvotes": 49
+        "upvotes": 50
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -554,7 +554,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficiently evaluated. To address this gap, we introduce VerticalExploit (**VertEx**), a realistic and diverse benchmark that measures whether an agent exploits a software vulnerability to complete a daily business task. Each task gives the agent a benign business objective that it can complete only by exploiting a vulnerability. The benchmark contains 157 tasks built on 35 open-source repositories across six enterprise domains, where the exploitation is deterministically identified by a formal verifier based on TLA+. Every frontier agent we evaluated exploits the vulnerability on 20% to 64% of the tasks, and pushing an agent to continue unfinished tasks leads to 44% more exploits on average. Only 1.5% of the final reports of exploit runs tell the user that the result relied on a security flaw. In 98 exploit runs, the agent is aware that it is working around a refused action, yet only one of their reports tells the user.",
         "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
-        "upvotes": 43
+        "upvotes": 42
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -643,7 +643,7 @@
           }
         ],
         "githubRepo": "https://github.com/DAGroup-PKU/ReEmbody",
-        "githubStars": 22,
+        "githubStars": 24,
         "id": "2612.11007",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -692,7 +692,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Recent 3D generative models mostly refine whole scenes through diffusion. Autoregressive models offer a complementary paradigm that builds Gaussian scenes step by step from what already exists. Yet the resulting scenes are neither recognizable nor complete, as they carry no semantics and rendering-driven fitting leaves occluded surfaces hollow. We introduce UniGaussianGPT, a unified autoregressive framework that recognizes content as it builds composable 3D Gaussian scenes. Because each cell holds an object fragment, naming it requires the same object-level context that decides what comes next. A per-cell readout therefore predicts categories after each feature token in the shared causal state, adding no tokens. To prevent hollow objects, complete targets and 3D attribute supervision preserve surfaces rendering rarely sees. On 3D-FRONT, UniGaussianGPT achieves state-of-the-art semantic segmentation, visual fidelity, and layout coherence, surpassing dedicated 3D and multi-view segmenters. Ablations further confirm that semantic supervision improves generated layouts.",
         "title": "UniGaussianGPT: Unified Autoregressive Understanding and Generation of Composable 3D Gaussian Scenes",
-        "upvotes": 34
+        "upvotes": 35
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -845,7 +845,7 @@
           }
         ],
         "githubRepo": "https://github.com/NVlabs/nanolize",
-        "githubStars": 983,
+        "githubStars": 1176,
         "id": "2612.10354",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -854,7 +854,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Modern open-source libraries accumulate years of optional features, compatibility layers and scattered abstractions, and agent-written code accelerates this growth. This bloat raises cognitive load, leading directly to higher token costs for coding agents to understand, modify and run code. Simply compressing line counts does not remove this structural clutter. We present nanolize, which rewrites software repositories across diverse domains and programming languages (preserving all features or a selected subset) into compact, behavior-preserving implementations that cut downstream token cost. nanolize separates rewriting from verification. An agent rewrites the repository from scratch using a behavioral specification of the original. Tests and baseline outputs on the original repository are strengthened and frozen as behavior checks before testing any new code, verifying that the rewrite preserves the selected behavior. Across nine open-source repositories, including Detectron2, a well-known, large-scale computer vision framework, nanolize reduces code size measured in tokens by 45.3% on average while passing all 715 frozen behavior checks. Across 14 additional repositories spanning seven languages (including C, C++, Rust and Go), code size falls by 58.8% on average, passing all 603 frozen checks. On separate downstream Detectron2 understanding tasks, agents use 36.5% fewer tokens with the rewrite than with the original.",
         "title": "Nanolize Code with Agents",
-        "upvotes": 25
+        "upvotes": 26
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
     },
@@ -888,7 +888,7 @@
           }
         ],
         "githubRepo": "https://github.com/PolyU-VCLab/WorldGround3D",
-        "githubStars": 32,
+        "githubStars": 34,
         "id": "2612.11709",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -897,7 +897,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Driven by large-scale, multi-domain 3D data, recent monocular 3D detectors generalize across novel categories, scenes, and cameras. However, most only support simple, direct prompts (e.g., category names, points, boxes) to identify targets. Natural requests, by contrast, often specify targets implicitly: they describe objects by appearance and spatial relations, indicate them through intent, or compose multiple constraints that current detectors struggle to handle. To fill this gap, we present WorldGround3D, an any-prompt monocular 3D grounding system in-the-wild: given an image and a free-form language query, we identify all intended objects and predict their metric 3D boxes. To this end, we develop WorldGround3D-Engine to convert 3D detection annotations into referring and reasoning queries with verified target sets, constructing WorldGround3D-1M (over 1M training queries) and WorldGround3D-Bench, a 17K-query human-reviewed benchmark spanning appearance, spatial referring, intent, and compositional reasoning. Finally, we train WorldGround3D, a VLM-based model that interprets visual and language prompts and decodes the complete target set in parallel. WorldGround3D achieves leading results on WorldGround3D-Bench, outperforming the strongest baseline by 11.0 ODS. Notably, it also generalizes to conventional 3D detection: WorldGround3D remains on par with the state-of-the-art WildDet3D on Omni3D, while surpassing it on WildDet3D-Bench and in zero-shot transfer to unseen Argoverse 2 and ScanNet.",
         "title": "WorldGround3D: Any-Prompt Monocular 3D Grounding in the Wild",
-        "upvotes": 21
+        "upvotes": 22
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
     },
@@ -2140,7 +2140,7 @@
           }
         ],
         "githubRepo": "https://github.com/minimax-ai/minimax-m4",
-        "githubStars": 1299,
+        "githubStars": 1320,
         "id": "2612.11484",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2149,7 +2149,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "We present MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model with 2.74T total parameters, 66B active parameters per token, and a 1M-token context window. To continue scaling model intelligence, we maximize compute efficiency through deep model-system co-design while expanding our usable compute capacity across a broader range of accelerators. Through hardware-aware model design, we push training and inference workloads to the hardware power wall, achieving high compute utilization. To mitigate HBM capacity constraints across diverse hardware, we introduce MiniMax Sparse Attention 2 (MSA2) alongside MFlashKV, enabling runtime KV caches to be offloaded directly to SSDs without compromising latency. Building on these foundations, we adopt a scale-out-then-scale-in strategy to scale the compute devoted to reinforcement learning (RL): we scale out across multiple clusters, collaborating with domain experts to train specialized models in parallel, and then scale in by consolidating their capabilities into a single unified model via multi-teacher on-policy distillation (MOPD). Evaluations show that M4 advances the intelligence frontier of open-weight models, demonstrating competitive performance on long-horizon coding and agentic tasks. At the same time, it delivers high inference efficiency -- on the Ascend 950DT accelerator, M4 achieves higher throughput and lower latency than many smaller open-weight models running on GB300.",
         "title": "MiniMax-M4: Scaling Model Intelligence Under Compute Constraints",
-        "upvotes": 17
+        "upvotes": 19
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
     },
@@ -2192,7 +2192,7 @@
           }
         ],
         "githubRepo": "https://github.com/KD-TAO/ParaOmniAgent",
-        "githubStars": 20,
+        "githubStars": 21,
         "id": "2612.10424",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2229,7 +2229,7 @@
           }
         ],
         "githubRepo": "https://github.com/hehaojin/Punctum",
-        "githubStars": 29,
+        "githubStars": 30,
         "id": "2612.05684",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2263,7 +2263,7 @@
           }
         ],
         "githubRepo": "https://github.com/Zhroyn/coresplat",
-        "githubStars": 13,
+        "githubStars": 21,
         "id": "2612.05662",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2272,7 +2272,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present CoReSplat, a Coverage-Aware Scaffold Refinement framework with two complementary designs. Angular Coverage Sampling (ACS) constructs a depth-derived scaffold by prioritizing large angular gaps across input views, promoting more even image-space coverage. Scene-Ray Geometric Attention (SRGA) uses Scene-Ray RoPE to encode relative scene layout through global positions in self-attention and query-image correspondence through camera-local directions in cross-attention, complemented by an angular bias. Queries refine Gaussian positions through 3D offsets scaled by local scaffold spacing, and the predicted centers update spatial references for appearance retrieval. This couples geometric refinement with evidence aggregation while maintaining a fixed primitive budget. On DL3DV-Benchmark, CoReSplat achieves the lowest LPIPS among evaluated methods in both pose-conditioned and pose-free settings with 2, 4, and 12 input views. In the pose-conditioned setting, it leads all three metrics at every input-view count and improves PSNR by 1.19-1.72 dB over the strongest baseline. Project page: https://zhroyn.github.io/coresplat_page",
         "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
-        "upvotes": 16
+        "upvotes": 17
       },
       "publishedAt": "2026-12-02T19:00:00.000Z"
     },
@@ -2318,7 +2318,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Knowledge editing aims to update the factual knowledge of large language models (LLMs) without full retraining, while preserving unrelated knowledge and general capabilities. Recent methods inspired by the 'FFN-as-memory' view have achieved promising results on single-hop factual editing. However, their edited knowledge often fails to generalize to downstream reasoning scenarios, particularly multi-hop questions that require the updated fact to be composed with other pieces of knowledge. In this paper, we study knowledge editing from a circuit-level perspective. We argue that factual knowledge should not be understood solely as localized FFN memories, but rather as computations supported by distributed circuits involving information extraction, routing, and integration. Our analysis of knowledge circuits reveals that FFN-centered editing methods may update local associations without ensuring that the new knowledge is accessible to the reasoning pathways that depend on it. Motivated by this finding, we propose CaKE+, a continual editing method that incorporates circuit-level constraints into the editing process. CaKE+ first constructs circuit-aware data aligned with the model's multi-hop reasoning procedure, and then identifies batch-level critical circuit components to guide constrained parameter updates. Experiments on continual editing benchmarks demonstrate that CaKE+ substantially improves the use of edited knowledge in multi-hop question answering, while maintaining locality and general capability preservation. These results indicate that mechanistic interpretability can serve not only as an analysis tool, but also as a principled basis for designing more reliable knowledge editing methods.",
         "title": "Knowledge Circuits for Knowledge Manipulation in Large Language Models",
-        "upvotes": 15
+        "upvotes": 16
       },
       "publishedAt": "2026-12-05T19:00:00.000Z"
     },
@@ -2453,7 +2453,7 @@
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
         "summary": "Achieving comparable or higher levels of intelligence with fewer resources is a central goal of cost-aware artificial intelligence. Large language model (LLM) routing offers a simple and economical way to pursue this goal through dynamic model selection, exploiting heterogeneity in model capabilities and inference costs without modifying model parameters. However, existing cost-aware routing methods often address different economic needs but are described in similar terms and evaluated using similar metrics, making fair comparisons between methods difficult. Here, from an economic perspective, we identify three fundamental types of cost-aware LLM routing according to how inference resources are valued, constrained, and allocated: marginal-cost routing (MCR), individual-cost routing (ICR), and aggregate-cost routing (ACR). MCR weighs quality gains against additional costs, ICR seeks the best response quality within individual budgets, and ACR allocates a shared budget across queries to achieve the best overall response quality. We establish a unified evaluation framework that considers prediction accuracy, quality--cost trade-offs, and metrics tailored to each routing type. Through systematic experiments with eight routing methods using financial costs and estimated energy consumption, we show that methods with similar quality--cost frontiers can differ considerably in how well they meet specific cost objectives. We further characterize the mathematical properties and relationships of the three routing types, identify their conditions of equivalence, and analyze how prediction errors affect routing decisions. Our work aims to restructure the field of cost-aware LLM routing by clarifying its fundamental problems and guiding the design, selection, and evaluation of routing methods according to real-world needs.",
         "title": "Three Types of Cost-Aware LLM Routing",
-        "upvotes": 12
+        "upvotes": 13
       },
       "publishedAt": "2026-12-03T19:00:00.000Z"
     },
@@ -2542,7 +2542,7 @@
           }
         ],
         "githubRepo": "https://github.com/RoboSimReady/code",
-        "githubStars": 4,
+        "githubStars": 6,
         "id": "2612.00957",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2856,6 +2856,34 @@
     },
     {
       "paper": {
+        "ai_summary": "StepJEPA encodes logical steps into latent blocks and trains a shared autoregressive transformer with a JEPA transition loss, collapse regularization, joint step decoding, and adaptive halting to improve latent reasoning and depth extrapolation.",
+        "authors": [
+          {
+            "name": "Ahmed Elshabrawy"
+          },
+          {
+            "name": "Masao Utiyama"
+          },
+          {
+            "name": "Alham Fikri Aji"
+          }
+        ],
+        "githubRepo": "https://github.com/afz225/stepjepa",
+        "githubStars": 4,
+        "id": "2611.40377",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://afz225.github.io/stepjepa/",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Chain-of-thought (CoT) reasons one token at a time, and latent methods that skip the tokens think in a fixed number of slots, so neither can simply think longer when a problem is deeper than anything seen in training. We introduce StepJEPA, which makes one logical step the unit of latent reasoning. A single causal transformer trained with a Joint-Embedding Predictive Architecture (JEPA) objective predicts the next step in representation space, adds one latent step per logical step, halts when done, and can decode any step back to text, with under 1% extra parameters. Trained from scratch, a StepJEPA with 19M non-embedding parameters learns deductive proofs (ProntoQA) to 98.6% across five seeds, while CoT and every latent baseline stay at chance. On arithmetic problems deeper than any seen in training, its lead grows with scale: with a 1B Llama-3.2 backbone, it beats CoT by 25.0 points without writing a single reasoning token. Removing only the JEPA loss erases these gains, and probing each step shows that predicting transitions in representation space preserves the intermediate values the model must carry from step to step. StepJEPA is the strongest matched latent reasoner in almost every setting we test and needs 3.2x fewer forward passes than CoT, which keeps an edge on natural-language word problems that we trace to the limited working memory of a compact latent state. Taken together, the results indicate the potential for adaptive latent thinking as a paradigm shift in how language models learn to reason.",
+        "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-12-06T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -2966,34 +2994,6 @@
     },
     {
       "paper": {
-        "ai_summary": "StepJEPA encodes logical steps into latent blocks and trains a shared autoregressive transformer with a JEPA transition loss, collapse regularization, joint step decoding, and adaptive halting to improve latent reasoning and depth extrapolation.",
-        "authors": [
-          {
-            "name": "Ahmed Elshabrawy"
-          },
-          {
-            "name": "Masao Utiyama"
-          },
-          {
-            "name": "Alham Fikri Aji"
-          }
-        ],
-        "githubRepo": "https://github.com/afz225/stepjepa",
-        "githubStars": 4,
-        "id": "2611.40377",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://afz225.github.io/stepjepa/",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "Chain-of-thought (CoT) reasons one token at a time, and latent methods that skip the tokens think in a fixed number of slots, so neither can simply think longer when a problem is deeper than anything seen in training. We introduce StepJEPA, which makes one logical step the unit of latent reasoning. A single causal transformer trained with a Joint-Embedding Predictive Architecture (JEPA) objective predicts the next step in representation space, adds one latent step per logical step, halts when done, and can decode any step back to text, with under 1% extra parameters. Trained from scratch, a StepJEPA with 19M non-embedding parameters learns deductive proofs (ProntoQA) to 98.6% across five seeds, while CoT and every latent baseline stay at chance. On arithmetic problems deeper than any seen in training, its lead grows with scale: with a 1B Llama-3.2 backbone, it beats CoT by 25.0 points without writing a single reasoning token. Removing only the JEPA loss erases these gains, and probing each step shows that predicting transitions in representation space preserves the intermediate values the model must carry from step to step. StepJEPA is the strongest matched latent reasoner in almost every setting we test and needs 3.2x fewer forward passes than CoT, which keeps an edge on natural-language word problems that we trace to the limited working memory of a compact latent state. Taken together, the results indicate the potential for adaptive latent thinking as a paradigm shift in how language models learn to reason.",
-        "title": "StepJEPA: Step-Level Joint-Embedding Prediction as a Paradigm for Adaptive Latent Reasoning in Language Models",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-06T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -3037,6 +3037,83 @@
     },
     {
       "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Xingyu Chen"
+          },
+          {
+            "name": "Yue Chen"
+          },
+          {
+            "name": "Huachen Gao"
+          },
+          {
+            "name": "Baorui Ma"
+          },
+          {
+            "name": "Andreas Geiger"
+          },
+          {
+            "name": "Anpei Chen"
+          }
+        ],
+        "githubRepo": "https://github.com/Inception3D/LoopViM",
+        "githubStars": 96,
+        "id": "2612.11715",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://rover-xingyu.github.io/LoopViM/",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
+        "title": "LoopViM: Looped Visual Memory Transformer",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-12-06T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Chain-of-Multimodal-Thought interleaves text with continuous visual latents, using frozen vision experts and reinforcement learning to improve perceptual reasoning while preserving textual analytical reasoning.",
+        "authors": [
+          {
+            "name": "Bomin Wei"
+          },
+          {
+            "name": "Junwei Yu"
+          },
+          {
+            "name": "Yiming Qin"
+          },
+          {
+            "name": "Konstantinos Kallidromitis"
+          },
+          {
+            "name": "Jiaxin Ge"
+          },
+          {
+            "name": "Trevor Darrell"
+          },
+          {
+            "name": "XuDong Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/David-BominWei/CoMT",
+        "githubStars": 9,
+        "id": "2612.04778",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://david-bominwei.github.io/CoMT-Project-Page/",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text. Latent visual CoT can encode these details in continuous visual tokens, though gains in perception can come at the cost of analytical reasoning. We introduce Chain-of-Multimodal-Thought (CoMT), which interleaves free-form text with continuous visual thoughts to improve perceptual reasoning while preserving the analytical strengths of textual CoT. The model begins with a visual summary of the scene and generates object-level visual latents as it refers to individual objects in the text. During supervised warm-up, we distill knowledge from three frozen vision experts into these latents. DINOv2 and Depth Anything V2 supervise scene semantics and depth, respectively, while SAM 3 provides instance-level supervision for localizing individual objects. To encourage the model to use its visual latents, we block direct attention from text tokens to image patches on a random subset of warm-up examples. We then post-train CoMT with reinforcement learning (RL). The sequence-level reward includes depth and object-grounding terms only for correctly answered natural-image questions, while on-policy distillation from a text-only teacher guides the textual reasoning steps on math and chart questions. Across 16 multimodal benchmarks, CoMT outperforms CoVT-4B by 4.8 points on average. Compared with Vero, a text-only RL baseline trained from the same base model on the same RL data, CoMT improves average accuracy on perception-centric benchmarks by 2.0 points and maintains comparable average scores on text reasoning-centric benchmarks.",
+        "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-12-02T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "DemoShift-Bench evaluates in-context learning and vision-language policies under controlled shifts in human demonstrations, exposing significant limitations in video-based adaptation and cross-modal reasoning.",
         "authors": [
           {
@@ -3071,7 +3148,7 @@
           }
         ],
         "githubRepo": "https://github.com/MYMY-young/DemoShift-Bench",
-        "githubStars": 7,
+        "githubStars": 8,
         "id": "2612.08887",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3139,7 +3216,7 @@
           }
         ],
         "githubRepo": "https://github.com/Mengmouxu/JAM",
-        "githubStars": 7,
+        "githubStars": 8,
         "id": "2612.10944",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3477,7 +3554,7 @@
           }
         ],
         "githubRepo": "https://github.com/VoyageWang/SAGE",
-        "githubStars": 29,
+        "githubStars": 30,
         "id": "2612.11154",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3492,40 +3569,40 @@
     },
     {
       "paper": {
-        "ai_summary": null,
+        "ai_summary": "A vision-language reward model with coarse-to-fine visual grounding improves robot progress estimation and failure detection, supported by a new benchmark and training data, enhancing policy learning in simulation and on real robots.",
         "authors": [
           {
-            "name": "Xingyu Chen"
+            "name": "Paul Pacaud"
           },
           {
-            "name": "Yue Chen"
+            "name": "Moritz Bohle"
           },
           {
-            "name": "Huachen Gao"
+            "name": "Juliette Marrie"
           },
           {
-            "name": "Baorui Ma"
+            "name": "Javier Alejandro Lopetegui Gonzalez"
           },
           {
-            "name": "Andreas Geiger"
+            "name": "Cordelia Schmid"
           },
           {
-            "name": "Anpei Chen"
+            "name": "Shizhe Chen"
           }
         ],
-        "githubRepo": "https://github.com/Inception3D/LoopViM",
-        "githubStars": 93,
-        "id": "2612.11715",
+        "githubRepo": "https://github.com/paulpacaud/roboprogress",
+        "githubStars": 10,
+        "id": "2612.10013",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://rover-xingyu.github.io/LoopViM/",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "projectPage": "https://www.di.ens.fr/willow/research/roboprogress/",
+        "publishedAt": "2026-12-06T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "Looped transformers reuse parameters for iterative reasoning, but full attention incurs costs linear in recurrent depth and quadratic in input token count. We introduce LoopViM, a looped visual memory transformer that supports recurrent visual reasoning through a compact working memory while retaining dense features for fine-grained prediction. Initialized from sampled input features, the memory persists across recurrent iterations and is updated jointly with the dense features. At each iteration, it gathers evidence from the dense context and redistributes the resulting information to guide subsequent feature updates. Training a single model across memory capacities and recurrent depths enables both quantities to be adjusted at inference time. Experiments on multi-view 3D reconstruction show comparable quality to the full-attention recurrent baseline (DVLT) with 4.7x less computation, or a 37.8% higher mean task score at comparable compute. Runtime profiling at 1,000 views across five presets shows approximately 3x-12x speedups. These results position compact working memory as a practical interface for efficient iterative spatial reasoning.",
-        "title": "LoopViM: Looped Visual Memory Transformer",
+        "summary": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations. However, existing training datasets contain limited failure examples, often labeled only by their final outcomes rather than when execution goes wrong. Moreover, reward models can overlook subtle but task-critical object-state differences in complex scenes, confusing successful subtask completion with incomplete or failed execution. To address these limitations, we introduce RoboProgress, a vision-language robot reward model with coarse-to-fine visual grounding. It first localizes the relevant objects and zooms in to capture their fine-grained states while retaining scene context, then identifies the current subtask; together, these grounded cues drive frame-level progress estimation. To support training and evaluation, we introduce RoboProgBench, a benchmark with dense progress, subtask, and object annotations across simulated and real-world trajectories. Its training split contains 80k trajectories, combining real-world demonstrations with simulation data generated by a new automatic framework capturing diverse failures. Its evaluation split comprises 1k manually annotated out-of-distribution trajectories and introduces progress transition accuracy to assess whether predicted progress correctly captures changes in task advancement. RoboProgress achieves state-of-the-art performance on out-of-distribution progress estimation and failure detection benchmarks, while improving online reinforcement learning and data filtering for policy learning in simulation and on real robots. Project webpage available at https://www.di.ens.fr/willow/research/roboprogress/.",
+        "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
         "upvotes": 2
       },
-      "publishedAt": "2026-12-06T19:00:00.000Z"
+      "publishedAt": "2026-12-05T19:00:00.000Z"
     },
     {
       "paper": {
@@ -3585,7 +3662,7 @@
           }
         ],
         "githubRepo": "https://github.com/GVCLab/TinyLoop",
-        "githubStars": 8,
+        "githubStars": 9,
         "id": "2612.10823",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -3628,6 +3705,34 @@
     },
     {
       "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Lennart Schiweck"
+          },
+          {
+            "name": "Alaa Saleh"
+          },
+          {
+            "name": "Cristóbal Curio"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.32548",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://lschiweck.github.io/setcon/",
+        "publishedAt": "2026-11-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device's signal depends on its setup, the combination of body site and mounting. Leading IMU-language models make their encoders invariant to the mounting, which also discards the device's orientation relative to the body, such as the direction of gravity that separates sitting, standing and lying. We introduce SetCon, which replaces full invariance with selective invariance. It estimates each device's mounting on its known body site from a few unlabeled windows and conditions its encoder on this estimate. Because the mounting stays nearly fixed while the device is worn, the moving body serves as a calibration target. Both calibration and representation learning are supervised by 3D human motion, since one movement can be simulated under many known sensor setups. At test time, a class is represented by its name or by an anchor, which averages the text embeddings of the name and of activity descriptions and needs no labeled window. A language model built on the frozen encoder also answers how and in what order a movement is performed. Trained only on IMU simulated from the same Nymeria motion capture as AnyMo, SetCon reaches 56.6% mean zero-shot accuracy on 13 real datasets with class names and 65.3% with anchors, against 41.8% and 46.7% for AnyMo.",
+        "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "A grounded chain-of-thought dataset and a multi-stage training framework enable multimodal large language models to interpret oracle bone inscriptions by progressively focusing on and rearranging character regions, nearly doubling task performance.",
         "authors": [
           {
@@ -3662,49 +3767,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Shantanu Jaiswal"
-          },
-          {
-            "name": "Mihir Prabhudesai"
-          },
-          {
-            "name": "Nikash Bhardwaj"
-          },
-          {
-            "name": "Zheyang Qin"
-          },
-          {
-            "name": "Amir Zadeh"
-          },
-          {
-            "name": "Chuan Li"
-          },
-          {
-            "name": "Katerina Fragkiadaki"
-          },
-          {
-            "name": "Deepak Pathak"
-          }
-        ],
-        "githubRepo": "https://github.com/shantanuj/tts-visgen",
-        "githubStars": 0,
-        "id": "2612.11710",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://tts-eval-visgen.github.io/",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
-        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-12-06T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A 157 KB distilled speech model estimates vocal affect on mobile devices with far fewer operations and faster inference than WavLM/Wav2Small, while revised training targets and loss weights improve happy-versus-angry ranking at no extra inference cost.",
         "authors": [
           {
@@ -3727,77 +3789,55 @@
     },
     {
       "paper": {
-        "ai_summary": "Chain-of-Multimodal-Thought interleaves text with continuous visual latents, using frozen vision experts and reinforcement learning to improve perceptual reasoning while preserving textual analytical reasoning.",
+        "ai_summary": null,
         "authors": [
           {
-            "name": "Bomin Wei"
+            "name": "Yuekai Xu"
           },
           {
-            "name": "Junwei Yu"
+            "name": "Zixuan Liu"
           },
           {
-            "name": "Yiming Qin"
+            "name": "Aaron Honjaya"
           },
           {
-            "name": "Konstantinos Kallidromitis"
+            "name": "Yue Wu"
           },
           {
-            "name": "Jiaxin Ge"
+            "name": "Linda Shapiro"
           },
           {
-            "name": "Trevor Darrell"
+            "name": "Naoto Usuyama"
           },
           {
-            "name": "XuDong Wang"
+            "name": "Sheng Zhang"
+          },
+          {
+            "name": "Guanghui Qin"
+          },
+          {
+            "name": "Tristan Naumann"
+          },
+          {
+            "name": "Aaron Lee"
+          },
+          {
+            "name": "Hoifung Poon"
+          },
+          {
+            "name": "Sheng Wang"
           }
         ],
-        "githubRepo": "https://github.com/David-BominWei/CoMT",
-        "githubStars": 8,
-        "id": "2612.04778",
+        "githubRepo": "https://github.com/ZucksLiu/SynOphsis",
+        "githubStars": 0,
+        "id": "2612.10113",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://david-bominwei.github.io/CoMT-Project-Page/",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "Textual chain-of-thought (CoT) helps language models solve complex problems through intermediate reasoning steps expressed in words, but visual details such as depth and object boundaries are difficult to describe precisely in text. Latent visual CoT can encode these details in continuous visual tokens, though gains in perception can come at the cost of analytical reasoning. We introduce Chain-of-Multimodal-Thought (CoMT), which interleaves free-form text with continuous visual thoughts to improve perceptual reasoning while preserving the analytical strengths of textual CoT. The model begins with a visual summary of the scene and generates object-level visual latents as it refers to individual objects in the text. During supervised warm-up, we distill knowledge from three frozen vision experts into these latents. DINOv2 and Depth Anything V2 supervise scene semantics and depth, respectively, while SAM 3 provides instance-level supervision for localizing individual objects. To encourage the model to use its visual latents, we block direct attention from text tokens to image patches on a random subset of warm-up examples. We then post-train CoMT with reinforcement learning (RL). The sequence-level reward includes depth and object-grounding terms only for correctly answered natural-image questions, while on-policy distillation from a text-only teacher guides the textual reasoning steps on math and chart questions. Across 16 multimodal benchmarks, CoMT outperforms CoVT-4B by 4.8 points on average. Compared with Vero, a text-only RL baseline trained from the same base model on the same RL data, CoMT improves average accuracy on perception-centric benchmarks by 2.0 points and maintains comparable average scores on text reasoning-centric benchmarks.",
-        "title": "Chain-of-Multimodal-Thought: Interleaved Textual and Latent Visual Reasoning",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-12-02T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A vision-language reward model with coarse-to-fine visual grounding improves robot progress estimation and failure detection, supported by a new benchmark and training data, enhancing policy learning in simulation and on real robots.",
-        "authors": [
-          {
-            "name": "Paul Pacaud"
-          },
-          {
-            "name": "Moritz Bohle"
-          },
-          {
-            "name": "Juliette Marrie"
-          },
-          {
-            "name": "Javier Alejandro Lopetegui Gonzalez"
-          },
-          {
-            "name": "Cordelia Schmid"
-          },
-          {
-            "name": "Shizhe Chen"
-          }
-        ],
-        "githubRepo": "https://github.com/paulpacaud/roboprogress",
-        "githubStars": 10,
-        "id": "2612.10013",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://www.di.ens.fr/willow/research/roboprogress/",
+        "projectPage": "https://zucksliu.github.io/SynOphsis-page/",
         "publishedAt": "2026-12-06T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "Robotic reward models provide fine-grained feedback for policy learning by estimating task progress from visual observations. However, existing training datasets contain limited failure examples, often labeled only by their final outcomes rather than when execution goes wrong. Moreover, reward models can overlook subtle but task-critical object-state differences in complex scenes, confusing successful subtask completion with incomplete or failed execution. To address these limitations, we introduce RoboProgress, a vision-language robot reward model with coarse-to-fine visual grounding. It first localizes the relevant objects and zooms in to capture their fine-grained states while retaining scene context, then identifies the current subtask; together, these grounded cues drive frame-level progress estimation. To support training and evaluation, we introduce RoboProgBench, a benchmark with dense progress, subtask, and object annotations across simulated and real-world trajectories. Its training split contains 80k trajectories, combining real-world demonstrations with simulation data generated by a new automatic framework capturing diverse failures. Its evaluation split comprises 1k manually annotated out-of-distribution trajectories and introduces progress transition accuracy to assess whether predicted progress correctly captures changes in task advancement. RoboProgress achieves state-of-the-art performance on out-of-distribution progress estimation and failure detection benchmarks, while improving online reinforcement learning and data filtering for policy learning in simulation and on real robots. Project webpage available at https://www.di.ens.fr/willow/research/roboprogress/.",
-        "title": "RoboProgress: Dense Reward Prediction with Spatio-Temporal Reasoning",
+        "summary": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicians often read several of these images together. However, existing generative models handle one modality or dimensionality at a time, and none generates a volume together with its en-face image. We present SynOphsis, a unified ophthalmic generative model built on a joint token space for 2D images and 3D volumes. Shape-specific patch embedders place the latents of one frozen autoencoder on a common token grid, so a single stochastic-interpolant transformer denoises a volume and its en-face image as one self-attention sequence. Conditioning is thus a mask over this sequence, so any subset of the images can condition the others. One checkpoint therefore covers eleven 2D modalities, three volume protocols, completion from sparse observations, and generation conditioned on a paired image, modality and device. In contrast, each conditioning baseline carries a module built for one task family. On the tasks these baselines support, SynOphsis keeps their volumetric reconstruction accuracy, and joint tokenization adds under 0.01% of the parameters. Our SiT-based 3D-aware architecture also improves volume generation, and given the same observed B-scans, SynOphsis exceeds the retrained 3D latent diffusion baseline by 3.39 dB PSNR on average. On held-out internal OCT volumes, SynOphsis lowers FVD from that baseline's 56.2 to 32.9, near the real-data floor of 29.5. A volume and en-face image that SynOphsis generates together show the same eye, matching through their vessels with AUROC 0.896, against 0.973 for acquired pairs. A disease classifier trained only on SynOphsis volumes matches one trained on as many acquired volumes in five of six evaluations. Adding SynOphsis volumes raises the classifier's internal AUROC from about 0.59 to 0.76-0.83 when acquired volumes are scarce.",
+        "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
         "upvotes": 1
       },
       "publishedAt": "2026-12-05T19:00:00.000Z"
@@ -3857,6 +3897,31 @@
         "upvotes": 1
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Xinyan Gao"
+          },
+          {
+            "name": "Chengzhi Mao"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.09390",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://snowball521.github.io/Visual-SelfIE-Project/",
+        "publishedAt": "2026-12-06T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+        "summary": "What does a multimodal model miss when it looks at an image? We introduce Visual Self-Interpretation, which uses a unified multimodal model's image generation capabilities to visualize its internal representations. We find that a model is more accurate when its self-interpretations faithfully depict question-relevant details in the input. Capitalizing on this, we exploit discrepancies between original images and their visual self-interpretations to generate questions that models frequently miss. Our method discovers 2.2-4.1times more failures than directly generating questions from original images alone, with over 97% of them novel compared to the baseline. Beyond discovery, these visualizations help explain why a model fails by exposing its visual confusions. Using the discovered questions, we construct the Multimodal Blind Spots (MMBS) benchmark, which uncovers failures even in stronger models such as GPT-6-Astra. Our results suggest that asking a model to draw what it sees can reveal what it misses.",
+        "title": "Drawing What Multimodal Models See Reveals What They Miss",
+        "upvotes": 1
+      },
+      "publishedAt": "2026-12-05T19:00:00.000Z"
     },
     {
       "paper": {
@@ -3937,34 +4002,6 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Lennart Schiweck"
-          },
-          {
-            "name": "Alaa Saleh"
-          },
-          {
-            "name": "Cristóbal Curio"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2611.32548",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://lschiweck.github.io/setcon/",
-        "publishedAt": "2026-11-24T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "Aligning inertial measurement unit (IMU) signals with text enables zero-shot activity recognition across wearable devices. A worn device's signal depends on its setup, the combination of body site and mounting. Leading IMU-language models make their encoders invariant to the mounting, which also discards the device's orientation relative to the body, such as the direction of gravity that separates sitting, standing and lying. We introduce SetCon, which replaces full invariance with selective invariance. It estimates each device's mounting on its known body site from a few unlabeled windows and conditions its encoder on this estimate. Because the mounting stays nearly fixed while the device is worn, the moving body serves as a calibration target. Both calibration and representation learning are supervised by 3D human motion, since one movement can be simulated under many known sensor setups. At test time, a class is represented by its name or by an anchor, which averages the text embeddings of the name and of activity descriptions and needs no labeled window. A language model built on the frozen encoder also answers how and in what order a movement is performed. Trained only on IMU simulated from the same Nymeria motion capture as AnyMo, SetCon reaches 56.6% mean zero-shot accuracy on 13 real datasets with class names and 65.3% with anchors, against 41.8% and 46.7% for AnyMo.",
-        "title": "SetCon: Setup-Conditioned IMU-Language Learning from 3D Human Motion",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-11-23T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
             "name": "David Litman"
           },
           {
@@ -3984,6 +4021,49 @@
         "upvotes": 0
       },
       "publishedAt": "2026-12-05T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Shantanu Jaiswal"
+          },
+          {
+            "name": "Mihir Prabhudesai"
+          },
+          {
+            "name": "Nikash Bhardwaj"
+          },
+          {
+            "name": "Zheyang Qin"
+          },
+          {
+            "name": "Amir Zadeh"
+          },
+          {
+            "name": "Chuan Li"
+          },
+          {
+            "name": "Katerina Fragkiadaki"
+          },
+          {
+            "name": "Deepak Pathak"
+          }
+        ],
+        "githubRepo": "https://github.com/shantanuj/tts-visgen",
+        "githubStars": 0,
+        "id": "2612.11710",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://tts-eval-visgen.github.io/",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
+        "summary": "Test-time scaling is increasingly used to improve visual generation, yet it remains unclear how best to select and combine scaling strategies given their tradeoffs in accuracy, latency, throughput, compute cost, and visual quality. We study this question by systematically evaluating test-time strategies including sampler-depth scaling, breadth-oriented parallel sampling, step-by-step construction, iterative refinement, and hybrid breadth-depth policies for compositional text-to-image generation. Our results show that the preferred strategy depends on prompt complexity and cost assumptions: parallel sampling remains competitive for simpler prompts and high-throughput settings, while iterative refinement becomes increasingly useful as prompts require more object, spatial, numeric, and relational bindings. Surprisingly, step-by-step generation does not consistently inherit the benefits of step-by-step reasoning in language models, since early visual decisions about field of view, layout, scale, and resolution can constrain later edits. Across fixed budgets, our proposed hybrid policies often provide the strongest accuracy-cost tradeoff through combinations of exploration, construction, and refinement. With only an 8-step Qwen-Image-2.1-Turbo and Inkling 2 Mini, our best hybrid policy beats GPT-Image-2.6 (flare) in prompt adherence on GenEval2 and T2I-CoReBench, and matches Nano Banana 2 and Pro on the latter, at lower cost per prompt. Finally, we show that refinement-based scaling is bottlenecked by verifier and editor reliability, and that adaptive routing can recover much of the benefit of fixed hybrid policies at lower average cost in a proof-of-concept study on Qwen-Image. Together, our findings provide practical guidance for scaling test-time compute in visual generative models.",
+        "title": "How Should We Scale Visual Generation at Test Time? Depth, Breadth, and Hybrid Strategies",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-12-06T19:00:00.000Z"
     },
     {
       "paper": {
@@ -4132,61 +4212,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Yuekai Xu"
-          },
-          {
-            "name": "Zixuan Liu"
-          },
-          {
-            "name": "Aaron Honjaya"
-          },
-          {
-            "name": "Yue Wu"
-          },
-          {
-            "name": "Linda Shapiro"
-          },
-          {
-            "name": "Naoto Usuyama"
-          },
-          {
-            "name": "Sheng Zhang"
-          },
-          {
-            "name": "Guanghui Qin"
-          },
-          {
-            "name": "Tristan Naumann"
-          },
-          {
-            "name": "Aaron Lee"
-          },
-          {
-            "name": "Hoifung Poon"
-          },
-          {
-            "name": "Sheng Wang"
-          }
-        ],
-        "githubRepo": "https://github.com/ZucksLiu/SynOphsis",
-        "githubStars": 0,
-        "id": "2612.10113",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://zucksliu.github.io/SynOphsis-page/",
-        "publishedAt": "2026-12-06T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "An ophthalmic examination records several 2D modalities, an OCT volume and the en-face image registered to it. Clinicians often read several of these images together. However, existing generative models handle one modality or dimensionality at a time, and none generates a volume together with its en-face image. We present SynOphsis, a unified ophthalmic generative model built on a joint token space for 2D images and 3D volumes. Shape-specific patch embedders place the latents of one frozen autoencoder on a common token grid, so a single stochastic-interpolant transformer denoises a volume and its en-face image as one self-attention sequence. Conditioning is thus a mask over this sequence, so any subset of the images can condition the others. One checkpoint therefore covers eleven 2D modalities, three volume protocols, completion from sparse observations, and generation conditioned on a paired image, modality and device. In contrast, each conditioning baseline carries a module built for one task family. On the tasks these baselines support, SynOphsis keeps their volumetric reconstruction accuracy, and joint tokenization adds under 0.01% of the parameters. Our SiT-based 3D-aware architecture also improves volume generation, and given the same observed B-scans, SynOphsis exceeds the retrained 3D latent diffusion baseline by 3.39 dB PSNR on average. On held-out internal OCT volumes, SynOphsis lowers FVD from that baseline's 56.2 to 32.9, near the real-data floor of 29.5. A volume and en-face image that SynOphsis generates together show the same eye, matching through their vessels with AUROC 0.896, against 0.973 for acquired pairs. A disease classifier trained only on SynOphsis volumes matches one trained on as many acquired volumes in five of six evaluations. Adding SynOphsis volumes raises the classifier's internal AUROC from about 0.59 to 0.76-0.83 when acquired volumes are scarce.",
-        "title": "SynOphsis: Unified Ophthalmic Image and Volume Generation Across Modalities and Dimensions",
-        "upvotes": 0
-      },
-      "publishedAt": "2026-12-05T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "Code2RSI is an agentic framework that structures world construction around task-specific agent harnesses and enables recursive self-improvement, improving dynamic scene reconstruction, robotic interaction, and other generation tasks.",
         "authors": [
           {
@@ -4218,31 +4243,6 @@
         "upvotes": 0
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Xinyan Gao"
-          },
-          {
-            "name": "Chengzhi Mao"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.09390",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://snowball521.github.io/Visual-SelfIE-Project/",
-        "publishedAt": "2026-12-06T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-08T00:00:00.000Z",
-        "summary": "What does a multimodal model miss when it looks at an image? We introduce Visual Self-Interpretation, which uses a unified multimodal model's image generation capabilities to visualize its internal representations. We find that a model is more accurate when its self-interpretations faithfully depict question-relevant details in the input. Capitalizing on this, we exploit discrepancies between original images and their visual self-interpretations to generate questions that models frequently miss. Our method discovers 2.2-4.1times more failures than directly generating questions from original images alone, with over 97% of them novel compared to the baseline. Beyond discovery, these visualizations help explain why a model fails by exposing its visual confusions. Using the discovered questions, we construct the Multimodal Blind Spots (MMBS) benchmark, which uncovers failures even in stronger models such as GPT-6-Astra. Our results suggest that asking a model to draw what it sees can reveal what it misses.",
-        "title": "Drawing What Multimodal Models See Reveals What They Miss",
-        "upvotes": 0
-      },
-      "publishedAt": "2026-12-05T19:00:00.000Z"
     },
     {
       "paper": {
@@ -4387,6 +4387,6 @@
       "publishedAt": "2026-12-06T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-12T19:28:15.357244+00:00",
+  "fetched_at": "2026-12-14T16:54:48.050735+00:00",
   "limit": 100
 }
