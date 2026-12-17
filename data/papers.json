@@ -1,8 +1,356 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-16T13:13:09Z",
-  "total_count": 4398,
+  "last_updated": "2026-12-17T08:05:22Z",
+  "total_count": 4405,
   "papers": [
+    {
+      "id": "2612.26984",
+      "arxiv_id": "2612.26984",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Ω-GS: Learned Directional Culling for 3D Gaussian Splatting",
+      "authors": [
+        "Ziqi Li",
+        "Zilong Hu",
+        "Ruihan Hu",
+        "Ngai Wong",
+        "Runpeng Wang"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.26984",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.26984v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.26984",
+      "pdf_url": "https://arxiv.org/pdf/2612.26984.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Global pruning speeds up 3D Gaussian Splatting (3DGS) by reducing the set of primitives shared across all views. Yet a primitive that preserves detail in one view may contribute little in another. To save more work through per-view culling, we need to skip primitives that still contribute while limiting quality loss. We present Omega-GS, which gives each primitive a first-order spherical harmonic gate. The gate defines a cone of viewing directions and skips the primitive before projection when the direction falls outside the cone. Starting from a pruned model, we train soft gates and Gaussian attributes together. A tile-weighted penalty pushes gates closed, and the remaining primitives learn to recover lost contributions. We then switch to hard gates, freeze their parameters, and refine the Gaussian attributes. In the projection kernel, the gate adds 0.4-2.5% to frame time compared with rendering the same subset prepared in advance. At matched 8K rendering speeds (an average 1.50x speedup over the fine-tuned model without gates), Omega-GS achieves 0.50 dB higher mean PSNR than further pruning from the same starting point (13 scenes, evaluation resolution). On nine Mip-NeRF 360 scenes, gating high-resolution MaskGaussian models gives a 1.87x speedup at 4K over ungated refits, with a 0.15 dB PSNR loss on the original photographs. With global pruning and HiGS, Omega-GS achieves a speedup of up to 11.9x over unpruned 3DGS on gsplat (evaluation resolution).",
+      "tldr": "Presents Omega-GS, which gives each primitive a first-order spherical harmonic gate.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "11 pages, 7 figures (main paper). 28 pages, 21 figures (supplementary material)",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.25685",
+      "arxiv_id": "2612.25685",
+      "doi": null,
+      "source": "arxiv",
+      "title": "ReSurf-Endo: Relightable 2D Gaussian Splatting with Progressive Normal Refinement and Cross-Surfel Coupling for Endoscopy",
+      "authors": [
+        "Jiawei Zhang",
+        "Xiaogang Du",
+        "Tao Lei",
+        "Tongfei Liu",
+        "Yingbo Wang"
+      ],
+      "first_author": "Zhang et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": "AAAI 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.25685",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.25685v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.25685",
+            "value": "AAAI 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.25685",
+      "pdf_url": "https://arxiv.org/pdf/2612.25685.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Relightable endoscopic reconstruction supports simulation, augmented-reality-assisted intervention, and post-operative review. Near-field, camera-mounted illumination produces rapidly varying specular highlights on wet tissue, coupling local appearance to surface orientation and target-view visibility and making stable Bidirectional Reflectance Distribution Function (BRDF) shading difficult. To address this issue, we propose a relightable 2D Gaussian Splatting (2DGS) framework with progressive normal Refinement and cross-Surfel coupling for Endoscopy (ReSurf-Endo). First, we employ 2DGS to provide explicit, view-consistent geometric normals and surface-aligned rasterization, establishing a geometric basis for per-surfel BRDF evaluation. Second, we design a Frequency-Progressive Normal Residual Field (FPNRF) that predicts bounded, view-conditioned shading-normal corrections through low- and high-frequency residual branches. FPNRF models coarse shading structure and progressively introduces high-frequency detail as surfel geometry stabilizes. Third, we design SurfelLink, a cross-surfel coupling module that rasterizes per-surfel features into a target-view screen-space map and resamples visible-surface evidence at each surfel to condition diffuse shading. Experiments on C3VD and RotateColon demonstrate that ReSurf-Endo achieves state-of-the-art quality for fixed-light reconstruction and coherent novel-view relighting under decoupled illumination.",
+      "tldr": "Proposes a relightable 2D Gaussian Splatting (2DGS) framework with progressive normal Refinement and cross-Surfel coupling for Endoscopy (ReSurf-Endo).",
+      "primary_category": "2D Gaussians, Geometry & Compression",
+      "categories": [
+        "2D Gaussians, Geometry & Compression",
+        "Medical, Defense & Multimodal Sensors"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "2DGS",
+        "Medical & Healthcare",
+        "Relighting & BRDF",
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted at AAAI 2027. 16 pages, 8 figures",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.26485",
+      "arxiv_id": "2612.26485",
+      "doi": null,
+      "source": "arxiv",
+      "title": "RASplat: Reliability-Aware Gaussian Splatting for Generalizable Human Novel View Synthesis",
+      "authors": [
+        "Tao Wang",
+        "He Wang",
+        "Liting Ma",
+        "Liang Qiao",
+        "Jingyu Peng",
+        "Yong Chen",
+        "Xiuquan Qiao"
+      ],
+      "first_author": "Wang et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": "AAAI 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.26485",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.26485v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.26485",
+            "value": "AAAI 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.26485",
+      "pdf_url": "https://arxiv.org/pdf/2612.26485.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Generalizable human novel-view synthesis aims to generate RGB images of unseen humans from novel viewpoints using RGB observations captured from known views. Existing depth-driven human Gaussian Splatting methods typically convert predicted depths directly into Gaussian centers, implicitly assuming reliable geometry. However, depth estimation is inherently uncertain, especially in ambiguous regions such as human boundaries and occlusions, causing unreliable geometry to propagate into Gaussian representations and produce floaters, surface misalignment, and duplicated structures. To address this issue, we propose \\textbf{RASplat}, a reliability-aware human Gaussian Splatting framework that establishes an explicit reliability propagation pathway from geometric estimation to Gaussian attribute prediction. RASplat characterizes geometric reliability from multi-candidate responses and cross-view consistency, and incorporates this information with primary geometry in a unified 3D space to construct reliability-aware features for Gaussian prediction. Experiments on THuman2.0 and THumanSit demonstrate improved novel-view rendering quality, with fewer floating and ghosting artifacts and cleaner human boundaries. Evaluations on real-world captures further validate its robustness, particularly around human boundaries and occluded regions.",
+      "tldr": "Proposes \\textbf{RASplat}, a reliability-aware human Gaussian Splatting framework that establishes an explicit reliability propagation pathway from geometric estimation to Gaussian attribute prediction.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "Feed-Forward",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "14pages, Accepted by AAAI2027",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.26152",
+      "arxiv_id": "2612.26152",
+      "doi": null,
+      "source": "arxiv",
+      "title": "PuzzleGS: Learning Editable Texture Atlases from Object-Centric 3D Gaussian Splatting",
+      "authors": [
+        "Chengkun Li",
+        "Kai Chen",
+        "Shi Qiu",
+        "Jason Ying-Kuen Chan",
+        "Qi Dou"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": "AAAI 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.26152",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.26152v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.26152",
+            "value": "AAAI 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.26152",
+      "pdf_url": "https://arxiv.org/pdf/2612.26152.pdf",
+      "code_url": null,
+      "project_url": "https://chengkunli96.github.io/PuzzleGS/",
+      "abstract": "3D Gaussian Splatting (3DGS) supports high-quality reconstruction and real-time rendering, but its appearance is stored in unstructured per-primitive attributes rather than a coherent texture map, making object-level texture editing difficult. We present PuzzleGS, an editable representation that organizes surface-aligned Gaussians as adaptive puzzle pieces in a shared canonical texture atlas. Starting from a pretrained 3DGS, we learn a distortion-aware bidirectional mapping between its frozen reconstructed geometry and the atlas domain. A customized rasterizer performs per-pixel atlas queries within each surfel footprint using a Jacobian-based texture-coordinate approximation. PuzzleGS factorizes appearance into shared albedo, per-surfel shading, and view-dependent spherical-harmonics residuals, while local alpha textures control surfel support. A residual surfel layer recovers localized details that are poorly represented by a single atlas. Texture replacement and painting therefore modify only the global atlas, preserving geometry and the remaining appearance factors without retraining. Experiments demonstrate more coherent multi-view editing and visibly lower texture distortion than Texture-GS, while retaining rendering fidelity close to reconstruction-oriented Gaussian baselines.",
+      "tldr": "Presents PuzzleGS, an editable representation that organizes surface-aligned Gaussians as adaptive puzzle pieces in a shared canonical texture atlas.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "2DGS",
+        "Relighting & BRDF",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted at AAAI 2027 (Main Track). 9 pages, 8 figures, 4 tables. Project page: https://chengkunli96.github.io/PuzzleGS/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.27041",
+      "arxiv_id": "2612.27041",
+      "doi": null,
+      "source": "arxiv",
+      "title": "GXSplat: High performance GPU accelerated 3DGS-based X-ray imaging",
+      "authors": [
+        "Utkarsh Verma",
+        "Klaus J. Engel",
+        "H. Peter Hofstee",
+        "Zaid Al-Ars"
+      ],
+      "first_author": "Verma et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.27041",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.27041v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.27041",
+      "pdf_url": "https://arxiv.org/pdf/2612.27041.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "In this paper we present GXSplat, a system-level restructuring of the R$^2$-Gaussian forward pass for hardware-accelerated X-ray cone-beam computed tomography (CBCT). Recent adaptations of 3D Gaussian splatting (3DGS) to computed tomography, including X-Gaussian, R$^2$-Gaussian, Volumetric 3DGS, and X-Field, prioritise reconstruction fidelity and differentiability. They inherit the rasterisation structure of RGB 3DGS without reconsidering its suitability for transmissive physics. GXSplat, on the other hand, focuses on forward projection performance. By analysing the 3DGS rasterisation pipeline for order-independent X-ray attenuation, we identify three optimisations for the R$^2$-Gaussian CUDA implementation: coalesced Gaussian-tile key generation, removal of depth sorting, and improved Gaussian-tile intersection culling. We implement the culling using AccuTile. These changes follow the principles of memory coalescing and workload reduction while preserving the Gaussian attenuation model, and are applicable to other 3DGS-based X-ray renderers. The first two optimisations are lossless with respect to the R$^2$-Gaussian forward renderer and together yield about 1.6$\\times$ speedup, while AccuTile culling achieves a 3-4.5$\\times$ over the same baseline, with forward-pass peak signal-to-noise ratio (PSNR) falling to 68.7 dB on Chest and 70.9 dB on BrainWeb. These changes move Gaussian-based CBCT projection toward real-time performance on commodity GPUs.",
+      "tldr": "Presents GXSplat, a system-level restructuring of the R$^2$-Gaussian forward pass for hardware-accelerated X-ray cone-beam computed tomography (CBCT).",
+      "primary_category": "Medical, Defense & Multimodal Sensors",
+      "categories": [
+        "Medical, Defense & Multimodal Sensors",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Medical & Healthcare",
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2612.24753",
       "arxiv_id": "2612.24753",
@@ -430,6 +778,125 @@
       "categories": [
         "Autonomous Driving & Urban Scenes",
         "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.25479",
+      "arxiv_id": "2612.25479",
+      "doi": null,
+      "source": "arxiv",
+      "title": "DeltaTwin-GS for Rate-Constrained Updates to 3D Gaussian Digital Twins",
+      "authors": [
+        "Jaroslav Venjarski",
+        "Gregor Rozinaj",
+        "Marek Vančo",
+        "Šimon Tibenský"
+      ],
+      "first_author": "Venjarski et al.",
+      "published_date": "2026-12-15",
+      "updated_date": "2026-12-15",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.25479",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.25479v1",
+            "value": "2026-12-15",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.25479",
+      "pdf_url": "https://arxiv.org/pdf/2612.25479.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "A receiver that retains a 3D Gaussian scene can update it even when the complete change exceeds its byte budget. DeltaTwin-GS groups edits, deletions, and additions into chunks tied to the receiver's checkpoint. The encoder estimates the reduction in image error per encoded byte, penalizes damage to unchanged regions, and rescores groups as the packet grows. The receiver applies complete chunks without training images or optimization. At a cap of 25% of the complete lossless update size, the selected prefix achieved higher full-image peak signal-to-noise ratio (PSNR) than the complete update on six synthetic transitions and the CL-Splats desk scene. On changed pixels, its PSNR was higher than a parameter-magnitude baseline on three of six synthetic transitions, including a 0.002 dB difference on L1 deletion. Differences ranged from -0.46 to +1.93 dB. The baseline led on five of six transitions at both the 5% and 10% caps. Across the seven benchmark cases, encoding the same selected edits with 8-bit residuals saved 68.2-71.6% of bytes, with absolute full-image PSNR changes below 0.018 dB. On a separate physical object insertion requiring silhouette-assisted reconstruction, the baseline led by 0.021 dB in full-image PSNR. These measurements distinguish the scene-dependent benefit of selection from the consistent byte savings observed at fixed selection.",
+      "tldr": "A receiver that retains a 3D Gaussian scene can update it even when the complete change exceeds its byte budget.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "eess.IV",
+      "comment": "14 pages, 7 figures, 12 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.25372",
+      "arxiv_id": "2612.25372",
+      "doi": null,
+      "source": "arxiv",
+      "title": "AutoCOLMAP: An Agentic Harness for Tuning SfM in 3D Gaussian Splatting",
+      "authors": [
+        "Hairong Yin",
+        "Srujan Deolasee",
+        "Jonathan Huang",
+        "Raymond A. Yeh"
+      ],
+      "first_author": "Yin et al.",
+      "published_date": "2026-12-15",
+      "updated_date": "2026-12-15",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.25372",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.25372v1",
+            "value": "2026-12-15",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.25372",
+      "pdf_url": "https://arxiv.org/pdf/2612.25372.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "3D Gaussian Splatting (3DGS) relies on Structure from Motion (SfM), typically COLMAP, to estimate camera poses. COLMAP has $\\approx$100 parameters for feature extraction, matching, and incremental mapping. 3DGS pipelines rarely tune these parameters, and instead rely on default configurations or poses from the dataset/device when available. In this work, we introduce AutoCOLMAP, an agentic harness that automatically tunes COLMAP for each capture. The harness first diagnoses the capture by measuring image statistics and inspecting the capture's metadata. This diagnosis is then used to set an initial configuration and a search space. An LLM agent then explores this space, scoring each candidate configuration by training a short 3DGS run and evaluating it on held-out views. Empirically, on handheld mobile captures, e.g., ARKitScenes, ScanNet++, and MuSHRoom, AutoCOLMAP registers over 91% of frames and yields the best rendering quality among all COLMAP baselines across five 3DGS-based backbones.",
+      "tldr": "Introduces AutoCOLMAP, an agentic harness that automatically tunes COLMAP for each capture.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS"
       ],
       "tags": [
         "Foundations"
@@ -2287,7 +2754,7 @@
       ],
       "first_author": "Zheng et al.",
       "published_date": "2026-12-10",
-      "updated_date": "2026-12-10",
+      "updated_date": "2026-12-16",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -2302,6 +2769,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.16838v1",
+            "value": "2026-12-10",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.16838v2",
             "value": "2026-12-10",
             "observed_at": null,
             "reviewed_by": null,
@@ -2686,7 +3161,7 @@
       ],
       "first_author": "Guo et al.",
       "published_date": "2026-12-10",
-      "updated_date": "2026-12-10",
+      "updated_date": "2026-12-16",
       "year": 2026,
       "month": 12,
       "venue": "AAAI 2027",
@@ -2701,6 +3176,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.16541v1",
+            "value": "2026-12-10",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.16541v2",
             "value": "2026-12-10",
             "observed_at": null,
             "reviewed_by": null,
@@ -9043,7 +9526,7 @@
       ],
       "first_author": "Yang et al.",
       "published_date": "2026-12-01",
-      "updated_date": "2026-12-01",
+      "updated_date": "2026-12-15",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -9058,6 +9541,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.02454v1",
+            "value": "2026-12-01",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.02454v2",
             "value": "2026-12-01",
             "observed_at": null,
             "reviewed_by": null,
@@ -306776,6 +307267,13 @@
     "arxiv:2612.24555": "2612.24555",
     "arxiv:2612.24706": "2612.24706",
     "arxiv:2612.24753": "2612.24753",
+    "arxiv:2612.25372": "2612.25372",
+    "arxiv:2612.25479": "2612.25479",
+    "arxiv:2612.25685": "2612.25685",
+    "arxiv:2612.26152": "2612.26152",
+    "arxiv:2612.26485": "2612.26485",
+    "arxiv:2612.26984": "2612.26984",
+    "arxiv:2612.27041": "2612.27041",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -311666,6 +312164,13 @@
     "doi:10.48550/arxiv.2612.24555": "2612.24555",
     "doi:10.48550/arxiv.2612.24706": "2612.24706",
     "doi:10.48550/arxiv.2612.24753": "2612.24753",
+    "doi:10.48550/arxiv.2612.25372": "2612.25372",
+    "doi:10.48550/arxiv.2612.25479": "2612.25479",
+    "doi:10.48550/arxiv.2612.25685": "2612.25685",
+    "doi:10.48550/arxiv.2612.26152": "2612.26152",
+    "doi:10.48550/arxiv.2612.26485": "2612.26485",
+    "doi:10.48550/arxiv.2612.26984": "2612.26984",
+    "doi:10.48550/arxiv.2612.27041": "2612.27041",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",
