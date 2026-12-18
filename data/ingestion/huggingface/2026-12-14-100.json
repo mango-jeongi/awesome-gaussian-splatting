@@ -20,7 +20,7 @@
         "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
         "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
         "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-        "upvotes": 119
+        "upvotes": 120
       },
       "publishedAt": "2026-12-09T19:00:00.000Z"
     },
@@ -150,7 +150,7 @@
         "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
         "summary": "Robot developers accumulate valuable experience when implementing and debugging tasks. To transfer this experience to a new embodiment, camera, or scene, learning-based approaches typically require new data and retraining of model weights. Instead, we investigate whether coding agents can distill this experience into explicit task skills, which another agent can adapt to a different robot without new data or retraining. To validate this possibility, we introduce OpenSauce, a framework and sharing platform that separates platform-agnostic task skills from platform-bound environment MCPs (interfaces that tell the agent how to operate each platform). We evaluate OpenSauce on sim-to-sim, sim-to-real, and real-to-real transfer across eight simulation platforms and two real robot embodiments. Relative to developing from scratch, skills reduce adaptation time by 33.5-46.5% and token use by 29.8-47.7%, and raise mean test success from 41.1% to 93.3% in sim-to-sim, from 30.0% to 89.4% in sim-to-real, and from 30.0% to 94.4% in real-to-real transfer. Compared with representative vision-language-action and world action models, OpenSauce transfers better across platforms (100% vs. at most 61.3% mean success) and generalizes better under scene perturbations (83.3% vs. at most 70.7%), without demonstrations or GPU training and at over 100x lower adaptation cost (0.88 vs. 192). Moreover, a low-cost open-weight model can adapt a distilled skill at 73.9% lower cost while largely maintaining test success. We also observe that choices familiar from model training, such as when to stop, joint learning across tasks, and example order, affect cost and transfer in distillation. These results suggest that explicit skills are a promising complement to model weights. We release OpenSauce as an open-source robot skill platform and encourage the community to explore this shift from weights to skills.",
         "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
-        "upvotes": 77
+        "upvotes": 79
       },
       "publishedAt": "2026-12-10T19:00:00.000Z"
     },
@@ -299,7 +299,7 @@
           }
         ],
         "githubRepo": "https://github.com/worv-ai/collaparte",
-        "githubStars": 4,
+        "githubStars": 5,
         "id": "2612.17541",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -308,7 +308,7 @@
         "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
         "summary": "A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of π_{0.5} falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it learns to predict already contains the departure that follows the wait, so it learns to guess when to move on instead of waiting for its partner. We propose Fermata, three simple remedies that prevent early departures: they replace the leaked departure with the held waiting pose, mask it from the loss, or hold the left arm with a learned wait detector. Each remedy more than doubles the success rate of π_{0.5} under long pauses, from 10% to between 27% and 34%. On a physical bimanual robot, replacing this departure with the held waiting pose raises success under an 8 s pause from 22% to 50%.",
         "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
-        "upvotes": 45
+        "upvotes": 46
       },
       "publishedAt": "2026-12-09T19:00:00.000Z"
     },
@@ -366,7 +366,7 @@
           }
         ],
         "githubRepo": "https://github.com/WayneJin0918/Echo-RoboWorld",
-        "githubStars": 17,
+        "githubStars": 20,
         "id": "2612.18985",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -412,7 +412,7 @@
         "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
         "summary": "Superquadric decomposition provides compact and interpretable representations of 3D objects. Recent works have explored superquadrics for jointly modeling the geometry and motion of articulated objects through per-instance optimization. Meanwhile, current feed-forward methods process point clouds from each articulation state independently, making it difficult to obtain consistent decompositions and recover motion. To this end, we present SuperArt, a framework that jointly recovers a shared superquadric decomposition and articulated motion from multi-state point clouds. It alternates attention within and across states to predict shared geometry and groups superquadrics that move together. Each group is assigned a shared screw axis and state-specific joint parameters. On PartNet-Mobility, it achieves competitive L1 Chamfer errors with less variation across states than per-state decomposition methods. Beyond reconstruction, our superquadric representation yields more accurate articulation estimates than the baselines without primitive representations. We further demonstrate its applicability to robotic manipulation and rearticulable object generation.",
         "title": "SuperArt: Articulated Object Decomposition with Consistent Superquadrics",
-        "upvotes": 30
+        "upvotes": 31
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
     },
@@ -663,7 +663,7 @@
           }
         ],
         "githubRepo": "https://github.com/QwenLM/Qwen-Image-2.1",
-        "githubStars": 2364,
+        "githubStars": 2373,
         "id": "2612.18943",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -767,7 +767,7 @@
           }
         ],
         "githubRepo": "https://github.com/hypervolve-ai/rsi-compass",
-        "githubStars": 29,
+        "githubStars": 33,
         "id": "2612.18769",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -877,7 +877,7 @@
           }
         ],
         "githubRepo": "https://github.com/robota-ai/robota",
-        "githubStars": 75,
+        "githubStars": 139,
         "id": "2612.13193",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1034,7 +1034,7 @@
           }
         ],
         "githubRepo": "https://github.com/JusenD/FrameAttention",
-        "githubStars": 17,
+        "githubStars": 18,
         "id": "2612.16349",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1098,6 +1098,40 @@
     },
     {
       "paper": {
+        "ai_summary": "A scalable index measures how well models predict their own behavior across tasks and reveals stable model rankings and a general self-awareness component.",
+        "authors": [
+          {
+            "name": "Pengrui Han"
+          },
+          {
+            "name": "Peiyang Song"
+          },
+          {
+            "name": "Xueqiang Xu"
+          },
+          {
+            "name": "Ge Liu"
+          },
+          {
+            "name": "Jiaxuan You"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.18003",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ulab-uiuc.github.io/self-awareness-index/",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
+        "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index, a scalable framework that measures the alignment between a model's predictions and observed behavior. It requires no reference answers and can be seamlessly generalized to new behaviors, tasks, and models. We evaluate 18 frontier models on five behavioral categories using 12 datasets spanning six general task domains, measuring accuracy, discrimination, and privilege. Our evaluation reveals three core patterns. First, models often predict the direction of differences in their behavior across questions even when their numerical predictions are inaccurate. Second, results on a single task vary substantially, but a stable ordering of models emerges once tasks and behaviors are combined. Third, models that predict these differences well for one behavior tend to do so for the others, suggesting a general component of self-awareness.",
+        "title": "Self-Awareness in Frontier Language Models",
+        "upvotes": 9
+      },
+      "publishedAt": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1158,40 +1192,6 @@
         "summary": "Linearizing causal softmax attention using random features (RFs) is a promising approach for reducing the computational and memory costs that grow with sequence length in autoregressive models. Since RF approximation replaces the exponential kernel with an inner product of random feature maps without modifying pretrained model parameters, it can in principle enable training-free attention linearization. Nevertheless, existing RF-based linearization methods have struggled to preserve pretrained model performance without additional training. To understand this gap, we theoretically analyze the limitations of approximating the exponential kernel in softmax attention with RFs. We prove that unbiased RF-based linearization suffers from unavoidable kernel-approximation errors that grow exponentially, even under practical input configurations. Furthermore, we empirically validate our theoretical results and investigate how kernel-approximation errors affect downstream task performance in training-free linearization. We find that a small number of unbiased RF-based kernel approximations with large errors can substantially contribute to downstream performance degradation.",
         "title": "Can We Linearize Transformers without Training? An Analysis of Random Feature Approximation for Attention Maps",
         "upvotes": 9
-      },
-      "publishedAt": "2026-12-10T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A scalable index measures how well models predict their own behavior across tasks and reveals stable model rankings and a general self-awareness component.",
-        "authors": [
-          {
-            "name": "Pengrui Han"
-          },
-          {
-            "name": "Peiyang Song"
-          },
-          {
-            "name": "Xueqiang Xu"
-          },
-          {
-            "name": "Ge Liu"
-          },
-          {
-            "name": "Jiaxuan You"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.18003",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://ulab-uiuc.github.io/self-awareness-index/",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
-        "summary": "A model that can predict its own behavior can help users decide when to rely on it and help researchers monitor its behavior. Prior work has studied self-prediction on a limited amount of individual tasks using fixed datasets, limiting the generality of any finding derived and of measurement framework itself. We argue that this form of self-awareness should be a top-level dimension of model evaluation, parallel to, for example, robustness and generalization. We introduce the Self-Awareness Index, a scalable framework that measures the alignment between a model's predictions and observed behavior. It requires no reference answers and can be seamlessly generalized to new behaviors, tasks, and models. We evaluate 18 frontier models on five behavioral categories using 12 datasets spanning six general task domains, measuring accuracy, discrimination, and privilege. Our evaluation reveals three core patterns. First, models often predict the direction of differences in their behavior across questions even when their numerical predictions are inaccurate. Second, results on a single task vary substantially, but a stable ordering of models emerges once tasks and behaviors are combined. Third, models that predict these differences well for one behavior tend to do so for the others, suggesting a general component of self-awareness.",
-        "title": "Self-Awareness in Frontier Language Models",
-        "upvotes": 8
       },
       "publishedAt": "2026-12-10T19:00:00.000Z"
     },
@@ -1360,7 +1360,7 @@
           }
         ],
         "githubRepo": "https://github.com/HengtaoWu/xlive",
-        "githubStars": 47,
+        "githubStars": 49,
         "id": "2612.14829",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1409,6 +1409,61 @@
         "upvotes": 6
       },
       "publishedAt": "2026-12-08T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Sheng Yin"
+          },
+          {
+            "name": "Rui Li"
+          },
+          {
+            "name": "Jiabao Tang"
+          },
+          {
+            "name": "Yingzhu Wang"
+          },
+          {
+            "name": "Hanfang Liang"
+          },
+          {
+            "name": "Qingyao Xu"
+          },
+          {
+            "name": "Zibo Zhou"
+          },
+          {
+            "name": "Jiayue Du"
+          },
+          {
+            "name": "Weixin Li"
+          },
+          {
+            "name": "Yue Hu"
+          },
+          {
+            "name": "Yunhong Wang"
+          },
+          {
+            "name": "Siheng Chen"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.18396",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://shengyin1224.github.io/sigma0-humanoid/",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
+        "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the robot, while controller-native interfaces such as SONIC's motion tokens are tied to their source robot-controller configuration and require frequent re-adaptation as that configuration changes. This limits direct pooling of demonstrations across systems. To address this limitation, we present Σ-0, which learns from achieved geometry: head, root, and wrist poses and ten fingertip positions, computed from measured states by forward kinematics or from human motion tracking. Each source provides these labels without matching hardware or converting data into a controller's action space. To make such lossy labels sufficient, Σ-0 supervises fingertips where they act in the scene and executes predicted chunks continuously under inference and tracking delays, using one whole-body controller fixed across all tasks and sources. On three local G1 tasks, adding human demonstrations and a second teleoperation source raises mean success from 53.3% to 83.3% in distribution and from 8.3% to 61.7% on objects unseen in the initial teleoperation pool. Policies trained entirely on public demonstrations achieve 65-100% success across five evaluated tasks, including the first stage of a longer sorting sequence. These results show that dexterous whole-body demonstrations can be reused across collection systems without matching hardware or controllers.",
+        "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-12-10T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1517,61 +1572,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Sheng Yin"
-          },
-          {
-            "name": "Rui Li"
-          },
-          {
-            "name": "Jiabao Tang"
-          },
-          {
-            "name": "Yingzhu Wang"
-          },
-          {
-            "name": "Hanfang Liang"
-          },
-          {
-            "name": "Qingyao Xu"
-          },
-          {
-            "name": "Zibo Zhou"
-          },
-          {
-            "name": "Jiayue Du"
-          },
-          {
-            "name": "Weixin Li"
-          },
-          {
-            "name": "Yue Hu"
-          },
-          {
-            "name": "Yunhong Wang"
-          },
-          {
-            "name": "Siheng Chen"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.18396",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://shengyin1224.github.io/sigma0-humanoid/",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
-        "summary": "Humanoid demonstrations now come from diverse sources, including teleoperation through different whole-body controllers, wearable human motion capture, and public online datasets. However, existing interfaces tie each demonstration to how it was collected: hardware-matched geometric interfaces such as UMI transfer across robots only when the capture gripper and wrist camera are replicated on the robot, while controller-native interfaces such as SONIC's motion tokens are tied to their source robot-controller configuration and require frequent re-adaptation as that configuration changes. This limits direct pooling of demonstrations across systems. To address this limitation, we present Σ-0, which learns from achieved geometry: head, root, and wrist poses and ten fingertip positions, computed from measured states by forward kinematics or from human motion tracking. Each source provides these labels without matching hardware or converting data into a controller's action space. To make such lossy labels sufficient, Σ-0 supervises fingertips where they act in the scene and executes predicted chunks continuously under inference and tracking delays, using one whole-body controller fixed across all tasks and sources. On three local G1 tasks, adding human demonstrations and a second teleoperation source raises mean success from 53.3% to 83.3% in distribution and from 8.3% to 61.7% on objects unseen in the initial teleoperation pool. Policies trained entirely on public demonstrations achieve 65-100% success across five evaluated tasks, including the first stage of a longer sorting sequence. These results show that dexterous whole-body demonstrations can be reused across collection systems without matching hardware or controllers.",
-        "title": "Σ-0: Learning Humanoid Dexterous Whole-Body Manipulation from Any Demonstration",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-10T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "SwingState evaluates AI forecasting agents on 2026 U.S. midterm elections, showing that prediction market prices outperform all language models and that agent forecasts can be improved by additional search and model pairing.",
         "authors": [
           {
@@ -1616,7 +1616,7 @@
           }
         ],
         "githubRepo": "https://github.com/robinborth/Mosaic4D",
-        "githubStars": 43,
+        "githubStars": 46,
         "id": "2612.18685",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1681,7 +1681,7 @@
           }
         ],
         "githubRepo": "https://github.com/Soul-AILab/Loxi-Edit",
-        "githubStars": 250,
+        "githubStars": 257,
         "id": "2612.12697",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1767,6 +1767,52 @@
         "upvotes": 4
       },
       "publishedAt": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Latent Transform Attention models latent actions as orthogonal matrices used as relative transformations in attention, yielding compositional camera-controllable video world models trained via reconstruction and transferable to pretrained video diffusion models.",
+        "authors": [
+          {
+            "name": "Youngjoon Jeong"
+          },
+          {
+            "name": "Hyunwoo Ryu"
+          },
+          {
+            "name": "Jinwoo Kim"
+          },
+          {
+            "name": "Thomas W. Mitchel"
+          },
+          {
+            "name": "Floor Eijkelboom"
+          },
+          {
+            "name": "Gihoon Kim"
+          },
+          {
+            "name": "Takeru Miyato"
+          },
+          {
+            "name": "Vincent Sitzmann"
+          },
+          {
+            "name": "Taesup Kim"
+          }
+        ],
+        "githubRepo": "https://github.com/joon-stack/LTA",
+        "githubStars": 11,
+        "id": "2612.15909",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://joon-stack.github.io/LTA",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
+        "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
+        "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-08T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1912,52 +1958,6 @@
     },
     {
       "paper": {
-        "ai_summary": "Latent Transform Attention models latent actions as orthogonal matrices used as relative transformations in attention, yielding compositional camera-controllable video world models trained via reconstruction and transferable to pretrained video diffusion models.",
-        "authors": [
-          {
-            "name": "Youngjoon Jeong"
-          },
-          {
-            "name": "Hyunwoo Ryu"
-          },
-          {
-            "name": "Jinwoo Kim"
-          },
-          {
-            "name": "Thomas W. Mitchel"
-          },
-          {
-            "name": "Floor Eijkelboom"
-          },
-          {
-            "name": "Gihoon Kim"
-          },
-          {
-            "name": "Takeru Miyato"
-          },
-          {
-            "name": "Vincent Sitzmann"
-          },
-          {
-            "name": "Taesup Kim"
-          }
-        ],
-        "githubRepo": "https://github.com/joon-stack/LTA",
-        "githubStars": 11,
-        "id": "2612.15909",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://joon-stack.github.io/LTA",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
-        "summary": "Latent actions learned from unlabeled video are a promising alternative to action labels for training controllable video world models. However, a latent action only relates a pair of views, so a set of latent actions can be locally sound yet globally unsound: each is valid for its own pair of views, but together they may not correspond to any globally consistent whole. Recent methods address this by regularizing latent actions to be compositional, but such regularization is often too strict and does not necessarily make the model exploit this structure. We instead let compositionality emerge from the way the model uses latent actions. To this end, we introduce Latent Transform Attention (LTA), which represents latent actions as orthogonal matrices and uses them inside attention as relative transformations between views. In this way, reconstruction itself depends on compositions of latent actions, which encourages compositionality without explicit regularization. We learn compositional, order-dependent actions through novel view synthesis with only a reconstruction loss and transfer them to a pretrained video diffusion model to train the camera-controllable video world model. Across novel view synthesis and video world models, LTA controls camera motion more accurately than prior latent action models, with larger gains for more views and longer videos than seen in training. It is also competitive with conditioning on estimated SE(3) camera poses, suggesting that an explicit SE(3) parameterization may not be required.",
-        "title": "Self-Supervised Camera-Controllable World Models with Latent Transform Attention",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-12-08T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -2030,7 +2030,7 @@
           }
         ],
         "githubRepo": "https://github.com/LangShiyun/TRACER",
-        "githubStars": 20,
+        "githubStars": 30,
         "id": "2612.18922",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2143,7 +2143,7 @@
           }
         ],
         "githubRepo": "https://github.com/primorLee/JEV-WAM",
-        "githubStars": 6,
+        "githubStars": 18,
         "id": "2612.09104",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2247,6 +2247,6 @@
       "publishedAt": "2026-11-26T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-17T08:05:25.344053+00:00",
+  "fetched_at": "2026-12-18T10:27:24.937565+00:00",
   "limit": 100
 }
