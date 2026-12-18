@@ -1,8 +1,245 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-17T08:05:22Z",
-  "total_count": 4405,
+  "last_updated": "2026-12-18T07:47:23Z",
+  "total_count": 4412,
   "papers": [
+    {
+      "id": "2612.29054",
+      "arxiv_id": "2612.29054",
+      "doi": null,
+      "source": "arxiv",
+      "title": "SceneRoll: Stable Unbounded 3D Gaussian Scene Generation with Diffusion Forcing",
+      "authors": [
+        "Leo Keber",
+        "Matthias Nießner",
+        "Yu Chi"
+      ],
+      "first_author": "Keber et al.",
+      "published_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.29054",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.29054v1",
+            "value": "2026-12-17",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.29054",
+      "pdf_url": "https://arxiv.org/pdf/2612.29054.pdf",
+      "code_url": null,
+      "project_url": "https://leokeber.github.io/projects/SceneRoll/",
+      "abstract": "We propose SceneRoll, a Diffusion Forcing model for unbounded indoor 3D Gaussian scene generation. Existing methods for large-scale 3D scene generation generate scenes by conditioning each new window on previously generated content that remains fixed. Errors in earlier windows therefore cannot be corrected and propagate to later ones. To generate scenes of arbitrary size, we apply Diffusion Forcing to a dense latent canvas of 3D scenes, assigning an individual noise level to every token. This allows overlapping regions to remain partially noisy, such that existing content can still be refined while new windows are generated. To this end, we introduce a wavefront sampler that traverses the scene at a constant cost per window, together with Wavefront Forcing, a training scheme that matches the noise levels seen during training to those of the sampler. As a result, a single model supports unconditional generation, scene completion, and scene extension. Through extensive experiments, we demonstrate that SceneRoll significantly improves visual quality over prior work, with substantially reduced drift over the evaluated distances from the initial window.",
+      "tldr": "Proposes SceneRoll, a Diffusion Forcing model for unbounded indoor 3D Gaussian scene generation.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction",
+        "Autonomous Driving & Urban Scenes"
+      ],
+      "tags": [
+        "Diffusion",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Project page: https://leokeber.github.io/projects/SceneRoll/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.27679",
+      "arxiv_id": "2612.27679",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Pantin: Predicting 3D Articulations From Continuous Representations",
+      "authors": [
+        "Louis Martinez",
+        "Maks Ovsjanikov"
+      ],
+      "first_author": "Martinez et al.",
+      "published_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.27679",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.27679v1",
+            "value": "2026-12-17",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.27679",
+      "pdf_url": "https://arxiv.org/pdf/2612.27679.pdf",
+      "code_url": null,
+      "project_url": "https://lmartinez2001.github.io/pantin/",
+      "abstract": "Predicting the kinematics of objects from a single static pose is an ambiguous problem. When it stands still, a closet door may slide or swing. Recent methods resolve this ambiguity with the semantic knowledge of Vision-Language Models (VLMs), which look at the objects through rendered views. In this paper, we ask how much of the articulated structure can be recovered from 3D geometry alone. To address this question, we present Pantin, an encoder that sees motion only during training, through a contrastive objective on two poses of the same object. Two points that move together get similar features, while the features of two parts drift apart with the number of joints between them. At test time, Pantin derives all the kinematic properties of an object from a single static shape. Features are clustered to recover the articulated parts, joints are read from a predicted twist field, and motion limits from a barrier function that can be plotted and inspected. Given the number of parts, Pantin recovers parts more accurately than geometry-only baselines on three benchmarks, and competes with VLM-guided models on this task. On nested moving parts, it captures the kinematic structure more accurately than both. Pantin also generalizes to real-world data such as back-projected Gaussian splats without retraining, and its features split an object into finer parts along its kinematic chain.",
+      "tldr": "To address this question, we present Pantin, an encoder that sees motion only during training, through a contrastive objective on two poses of the same object.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Project page: https://lmartinez2001.github.io/pantin/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.29009",
+      "arxiv_id": "2612.29009",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Multi-Part Triplane-based Gaussian Splatting for Efficient Articulable Object Modeling",
+      "authors": [
+        "Pingping Cai",
+        "Guan-Ming Su"
+      ],
+      "first_author": "Cai et al.",
+      "published_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.29009",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.29009v1",
+            "value": "2026-12-17",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.29009",
+      "pdf_url": "https://arxiv.org/pdf/2612.29009.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Articulable object modeling is fundamental for interactive digital twins in VR/AR, robotics, and simulation. While 3D Gaussian Splatting enables high-fidelity novel-view rendering, existing methods are largely designed for static scenes and struggle to provide controllable, part-level articulation with compact model size. This gap is especially critical for real-world objects, where multi-part structures, cross-state occlusion, and mixed joint types make joint learning and geometry reconstruction difficult. In this work, we present Multi-Part Triplane-based Gaussian Splatting (MP-TVGS), a unified framework for efficient and controllable articulated-object modeling from multi-state, multi-view images. Our key idea is to leverage a triplane-based representation for efficiency while decoupling the canonical representation from motion. Specifically, we learn anchors and triplane features in a canonical space and apply explicit part-wise forward kinematics to generate articulated states. This design mitigates feature inconsistency during motion and supports stable optimization for both revolute and prismatic joints. To further improve stability and performance, we introduce regularization losses that encourage meaningful joint position and geometric consistency. The proposed framework jointly optimizes appearance, geometry, and motion parameters in an end-to-end manner, producing compact representations that remain structurally interpretable and articulation-ready.",
+      "tldr": "Presents Multi-Part Triplane-based Gaussian Splatting (MP-TVGS), a unified framework for efficient and controllable articulated-object modeling from multi-state, multi-view images.",
+      "primary_category": "Active Perception, SLAM & Robotics",
+      "categories": [
+        "Active Perception, SLAM & Robotics",
+        "Dynamic & 4DGS"
+      ],
+      "tags": [
+        "Physics & Simulation",
+        "VR & XR",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.28181",
+      "arxiv_id": "2612.28181",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Graft: Scaling Gaussian Splatting Training through Gradient Factorization",
+      "authors": [
+        "Sungju Kim",
+        "Seongtae Bang",
+        "Minho Kim",
+        "Jeasuk Woo",
+        "Daehoon Kim"
+      ],
+      "first_author": "Kim et al.",
+      "published_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.28181",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.28181v1",
+            "value": "2026-12-17",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.28181",
+      "pdf_url": "https://arxiv.org/pdf/2612.28181.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Host offloading enables 3D Gaussian Splatting (3DGS) training beyond GPU memory capacity by storing appearance parameters (81% of all Gaussian parameters) and their optimizer states in host memory. However, full-gradient transfers and coarse-grained synchronization leave the GPU compute-idle for 79.8% and 48.8% of a training step in GS-Scale (batch size 1) and CLM (batch size 8), respectively, on a 28.2M-Gaussian scene. We present Graft, a host-offloading system that aligns gradient representation and scheduling with the per-primitive dependencies of sparse 3DGS training. Graft reduces each per-view appearance gradient from 48 to 6 FP32 values and fuses gradient reconstruction with host optimizer updates to reduce host memory traffic. It further overlaps host updates with backward computation and first-use appearance restoration with the subsequent forward pass. Across six scenes with up to 39.4M Gaussians, Graft achieves geometric-mean throughput speedups of 3.27x over GS-Scale and 1.87x over CLM at matched batch sizes, without stale updates or changes to optimizer semantics, while maintaining comparable GPU memory usage and rendering quality.",
+      "tldr": "Presents Graft, a host-offloading system that aligns gradient representation and scheduling with the per-primitive dependencies of sparse 3DGS training.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.LG",
+      "comment": "14 pages, 15 figures, 8 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2612.26984",
       "arxiv_id": "2612.26984",
@@ -289,6 +526,90 @@
       "db_references": []
     },
     {
+      "id": "2612.27264",
+      "arxiv_id": "2612.27264",
+      "doi": null,
+      "source": "arxiv",
+      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+      "authors": [
+        "Qi Zhu",
+        "Deyi Ji",
+        "Hanjie Xu",
+        "Jun Liao",
+        "Lingyu Lu",
+        "Haowei Wang",
+        "Siqi Li",
+        "Pei Liu",
+        "Kaiwen Zheng",
+        "Shuo Wang",
+        "Chengji Qiu",
+        "Shanwen Tan",
+        "Qiqi Wang",
+        "Yuxiang Xu",
+        "Xin Zhang",
+        "Zihao Xie",
+        "Jiale Yang",
+        "Yixiang Zhou",
+        "Dayi Zhu",
+        "Yifan Ye",
+        "Cheng Chen",
+        "Jiayi Ji",
+        "Shaofeng Zhang",
+        "Zhihang Zhong",
+        "Xue Yang",
+        "Yan Wang",
+        "Tianrun Chen"
+      ],
+      "first_author": "Zhu et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.27264",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.27264v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.27264",
+      "pdf_url": "https://arxiv.org/pdf/2612.27264.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered methods constrain spatial consistency, geometric fidelity, and inference costs. In this work, we introduce a reconstruction-native world model, MoWorld-1.5, which unifies generative observation expansion and explicit 3D reconstruction, producing a persistent, navigable, and renderable spatial representation rather than transient video frames. Specifically, MoWorld-1.5 is realized through a multi-stage pipeline. First, we perform World Prior Initialization with MoPano-360 to enhance panorama fidelity and object richness, laying the foundation for the initial structure of the 3D scene. Next, MoLM carries out World Interpretation, grounding the world in semantic understanding and reasoning, upon which MoNav plans exploratory World Navigation. Then, in World Generation, we upgrade the geometric memory mechanism of MoWorld to explicitly enforce cross-view spatial consistency, expanding into unobserved regions. Finally, MoSpace performs World Reconstruction, lifting world observations into a 3D Gaussian Splatting representation with outlier correction, supporting real-time rendering. Extensive experiments across benchmarks show that MoWorld-1.5 delivers strong performance while achieving lower deployment costs than both open-source and commercial methods.",
+      "tldr": "Introduces a reconstruction-native world model, MoWorld-1.5, which unifies generative observation expansion and explicit 3D reconstruction, producing a persistent, navigable, and renderable spatial...",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "Active Perception, SLAM & Robotics"
+      ],
+      "tags": [
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
       "id": "2612.27041",
       "arxiv_id": "2612.27041",
       "doi": null,
@@ -343,6 +664,149 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.27441",
+      "arxiv_id": "2612.27441",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Efficient Conversion of 3D PBR Meshes to a Relightable Triplane-Based 3D Gaussian Splatting Representation for Transmission",
+      "authors": [
+        "Dae Yeol Lee",
+        "Anshul Rai",
+        "Birendra Kathariya",
+        "Guan-Ming Su"
+      ],
+      "first_author": "Lee et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": "CVPR 2026",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.27441",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.27441v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.27441",
+            "value": "CVPR 2026",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.27441",
+      "pdf_url": "https://arxiv.org/pdf/2612.27441.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "We propose a framework for converting physically based rendering (PBR) mesh assets into a relightable triplane-based 3D Gaussian Splatting (3DGS) representation compatible with existing video transmission pipelines. The proposed representation augments triplane-based neural Gaussians with bidirectional reflectance distribution function (BRDF) material attributes, including albedo, roughness, and metallicity, enabling physically based rendering under novel viewpoints and environment lighting. To avoid the costly multi-view, multi-illumination render-and-retrain pipeline used in prior approaches, we introduce a mesh-direct supervision strategy that optimizes triplanes and MLPs directly from mesh geometry and UV-aligned material textures via mesh-intersecting ray supervision. Experimental results show that the proposed method enables high-fidelity conversion of mesh material properties while yielding a more compact representation than existing direct mesh-to-3DGS conversion approaches. The proposed framework provides a practical pathway toward a common representation for synthetic and real-captured 3D assets, enabling efficient composition and transmission.",
+      "tldr": "Proposes a framework for converting physically based rendering (PBR) mesh assets into a relightable triplane-based 3D Gaussian Splatting (3DGS) representation compatible with existing video transmission...",
+      "primary_category": "2D Gaussians, Geometry & Compression",
+      "categories": [
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Relighting & BRDF",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "9 pages, 5 figures, 1 table. Published in CVPR 2026 Workshops (AIGENS)",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.27421",
+      "arxiv_id": "2612.27421",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Coordinate-Reshaped Triplane Video Representation for Dynamic Gaussian Splatting Compression",
+      "authors": [
+        "Dae Yeol Lee",
+        "Birendra Kathariya",
+        "Tsung-Wei Huang",
+        "Guan-Ming Su",
+        "Peng Yin"
+      ],
+      "first_author": "Lee et al.",
+      "published_date": "2026-12-16",
+      "updated_date": "2026-12-16",
+      "year": 2026,
+      "month": 12,
+      "venue": "CVPR 2026",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.27421",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.27421v1",
+            "value": "2026-12-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.27421",
+            "value": "CVPR 2026",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.27421",
+      "pdf_url": "https://arxiv.org/pdf/2612.27421.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Triplane-based representations enable efficient compression of dynamic 3D Gaussian Splatting (3DGS) by encoding Gaussian attributes as structured 2D feature videos. However, standard triplane projection under limited resolution fails to provide sufficient feature separability in dense regions while underutilizing sparse areas, leading to limited representation capacity. We propose a coordinate-reshaped triplane representation that adapts the projection of 3D anchor coordinates according to local scene complexity, enabling more efficient use of fixed-resolution triplanes. The coordinate mapping is parameterized using compact metadata stored in a lightweight lookup table (LUT), introducing minimal transmission overhead. To ensure temporal stability as the LUT is updated to reflect changes in local anchor density across refresh periods, we map triplane features to a common coordinate space and introduce an inter-consistency loss to maintain feature coherence within and across LUT updates. Experiments demonstrate that the proposed method delivers high-quality novel-view rendering while maintaining strong compression efficiency, achieving competitive performance against state-of-the-art methods.",
+      "tldr": "Proposes a coordinate-reshaped triplane representation that adapts the projection of 3D anchor coordinates according to local scene complexity, enabling more efficient use of fixed-resolution triplanes.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "4DGS",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "10 pages, 7 figures. Published in CVPR 2026 Workshops (3DMV). Author-accepted manuscript",
       "citation_count": 0,
       "influential_citation_count": 0,
       "openalex_id": null,
@@ -1464,7 +1928,7 @@
       ],
       "first_author": "Sun et al.",
       "published_date": "2026-12-14",
-      "updated_date": "2026-12-14",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 12,
       "venue": "AAAI 2027",
@@ -1479,6 +1943,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.21627v1",
+            "value": "2026-12-14",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.21627v2",
             "value": "2026-12-14",
             "observed_at": null,
             "reviewed_by": null,
@@ -10208,7 +10680,7 @@
       ],
       "first_author": "Levy et al.",
       "published_date": "2026-11-30",
-      "updated_date": "2026-11-30",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -10227,13 +10699,21 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.41893v2",
+            "value": "2026-11-30",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2611.41893",
       "pdf_url": "https://arxiv.org/pdf/2611.41893.pdf",
       "code_url": null,
-      "project_url": null,
+      "project_url": "https://guy-levy.github.io/flowsplat-page/",
       "abstract": "Gaussian Splatting has become a widely adopted 3D scene representation, combining high visual fidelity with fast rendering. Although the local appearance of primitives is relatively straightforward to optimize, allocating a finite set of primitives across an entire scene is a challenging global optimization problem. Per-scene optimization techniques typically address this through heuristics for initialization, densification, and pruning. In feed-forward reconstruction, where these heuristics are difficult to apply, primitive allocation often relies on pixel-aligned prediction or decoders with learned queries that have fixed budgets. We introduce FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space. We represent this distribution using normalizing flows, trained end-to-end from rendering losses without direct 3D supervision. By sampling primitive positions from a continuous distribution, FlowSplat decouples the primitive count from the model architecture, allowing a single model to operate across a wide range of inference-time sampling budgets. FlowSplat achieves state-of-the-art reconstruction quality with fewer primitives than prior methods, and further improves with larger primitive counts at inference time, without additional training.",
       "tldr": "Introduces FlowSplat, a feed-forward scene reconstruction model that learns to predict a global primitive allocation by modeling a scene-conditioned continuous distribution over 3D space.",
       "primary_category": "Foundations & Acceleration",
@@ -49650,7 +50130,7 @@
       ],
       "first_author": "Ren et al.",
       "published_date": "2026-08-16",
-      "updated_date": "2026-08-16",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 8,
       "venue": null,
@@ -49669,6 +50149,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2608.15651v2",
+            "value": "2026-08-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -49676,8 +50164,8 @@
       "pdf_url": "https://arxiv.org/pdf/2608.15651.pdf",
       "code_url": null,
       "project_url": "https://amazingren.github.io/Gaussian-JEPA/",
-      "abstract": "3D Gaussian Splatting (3DGS) represents 3D content with anisotropic primitives that jointly encode geometry and appearance. Fixed-budget encoders consume sampled observations of Gaussian assets, so the same object may be observed through different primitive realizations. Existing self-supervised methods mainly reconstruct masked Gaussian attributes, tying supervision to one sampled realization and requiring an input-space decoder. Latent prediction offers an alternative, but its application to Gaussian tokens requires targets that accommodate coupled attributes and heterogeneous spatial support. We introduce Gaussian-JEPA, which predicts representations of held-out Gaussian token blocks from visible context. An online encoder processes the context, while a shared exponential-moving-average encoder supplies stop-gradient features for multi-scale targets. Complementary target projections and feature-space grounding provide latent supervision without reconstructing Gaussian attributes. We evaluate the features under Gaussian resampling, partial observations, and renderable shape completion, together with transfer to part segmentation and object classification. Compared with matched reconstruction pretraining, Gaussian-JEPA is more consistent across resampled inputs, retains more instance information under partial observations, and provides stronger frozen features for Gaussian completion. These results support latent prediction as an effective objective for reusable 3D Gaussian representations. Code is on the project page (https://amazingren.github.io/Gaussian-JEPA/).",
-      "tldr": "Introduces Gaussian-JEPA, which predicts representations of held-out Gaussian token blocks from visible context.",
+      "abstract": "3D Gaussian Splatting is becoming a standard format for 3D assets, yet it is unclear what a self-supervised encoder of object-level splats should learn. Unlike a point cloud, which samples a surface, a splat is the solution of an inverse-rendering problem, and one object admits many solutions. We show that this makes masked reconstruction, the prevailing pretext for splats, parameterization-dependent: its target changes with the parameterization even when the object does not. Predicting representations reduces this dependence but exposes a second difficulty: a hidden region is genuinely uncertain, and a regressor returns the average of the possibilities without saying how far the visible part determines it. We therefore propose Gaussian-JEPA, which predicts a distribution over the representation of each hidden region; its mean has the direct gradient of latent regression, and its variance tracks prediction error, measuring how predictable the region is. Its target is three to five times less sensitive to the parameterization than the reconstruction target, and its representation is more stable under resampling and approximately render-preserving splits. With the same encoder, data and epochs as masked reconstruction, it matches it after fine-tuning and surpasses it in frozen classification and category retrieval, doubling retrieval accuracy with 55% missing (42.8% vs. 19.8%), while a direct port of point-cloud latent prediction recovers only a fraction of these gains. Our results suggest that for 3D data that are estimates rather than measurements, a pretext should predict what the data depict, not how they are parameterized.",
+      "tldr": "3D Gaussian Splatting is becoming a standard format for 3D assets, yet it is unclear what a self-supervised encoder of object-level splats should learn.",
       "primary_category": "Foundations & Acceleration",
       "categories": [
         "Foundations & Acceleration"
@@ -307274,6 +307762,13 @@
     "arxiv:2612.26485": "2612.26485",
     "arxiv:2612.26984": "2612.26984",
     "arxiv:2612.27041": "2612.27041",
+    "arxiv:2612.27264": "2612.27264",
+    "arxiv:2612.27421": "2612.27421",
+    "arxiv:2612.27441": "2612.27441",
+    "arxiv:2612.27679": "2612.27679",
+    "arxiv:2612.28181": "2612.28181",
+    "arxiv:2612.29009": "2612.29009",
+    "arxiv:2612.29054": "2612.29054",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -312171,6 +312666,13 @@
     "doi:10.48550/arxiv.2612.26485": "2612.26485",
     "doi:10.48550/arxiv.2612.26984": "2612.26984",
     "doi:10.48550/arxiv.2612.27041": "2612.27041",
+    "doi:10.48550/arxiv.2612.27264": "2612.27264",
+    "doi:10.48550/arxiv.2612.27421": "2612.27421",
+    "doi:10.48550/arxiv.2612.27441": "2612.27441",
+    "doi:10.48550/arxiv.2612.27679": "2612.27679",
+    "doi:10.48550/arxiv.2612.28181": "2612.28181",
+    "doi:10.48550/arxiv.2612.29009": "2612.29009",
+    "doi:10.48550/arxiv.2612.29054": "2612.29054",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",
