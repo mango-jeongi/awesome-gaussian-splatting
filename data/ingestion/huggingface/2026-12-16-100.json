@@ -47,7 +47,7 @@
           }
         ],
         "githubRepo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-        "githubStars": 16,
+        "githubStars": 867,
         "id": "2612.22573",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -105,7 +105,7 @@
           }
         ],
         "githubRepo": "https://github.com/TencentARC/JiT-World",
-        "githubStars": 100,
+        "githubStars": 102,
         "id": "2612.22951",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -114,7 +114,7 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state to preserve such changes, whereas coding agents can build and update explicit worlds but cannot practically model every surface and motion in real time. Combining the two requires an interface that agents can construct fast enough to stay ahead of the user and video models can learn from, yet existing proxies such as coarse meshes are slow to build online and costly to pair with real videos for training. Our key insight is that agents only need to specify object-level spatial intent, leaving detailed geometry, appearance, and motion to video priors. Based on this insight, we propose JiT-World, an agentic world model that connects coding agents and a streaming video model through 2D boxes. Agents build 3D boxes and programs for NPCs on demand, and a world engine executes them and projects the boxes into 2D under the user's camera. The video model generates each clip from these 2D boxes together with past clips retrieved by camera pose. Because 2D boxes can be tracked from in-the-wild videos, the video model learns this without expensive 3D annotations or scene reconstruction. Experiments show that JiT-World brings on-demand world construction, persistent user and NPC interaction, and out-of-sight dynamics into one continuously explorable world, which neither video models nor coding agents achieve alone. By delegating world construction and behavior to coding agents and visual realization to video models, JiT-World can directly benefit from future progress in both, with stronger agents building richer and more interactive worlds and stronger video models rendering them more realistically.",
         "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-        "upvotes": 77
+        "upvotes": 76
       },
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
@@ -163,7 +163,7 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and when to preserve it. However, existing benchmarks capture only partial interaction dynamics and lack a unified evaluation of both behavioral change and preservation across assistant states and cue modalities. To address this gap, we introduce AV-DuplexBench, a unified benchmark for full-duplex audio-visual interaction. AV-DuplexBench organizes interactions along three orthogonal dimensions: assistant state (speaking vs. silent), cue modality (audio vs. visual), and expected behavior (change vs. preserve), forming a 2x2x2 taxonomy. These eight combinations are further instantiated into nine interaction tasks across 845 curated audio-video clips. Across these tasks, our benchmark employs task-specific metrics to evaluate whether an assistant appropriately changes or preserves its behavior, and aggregates paired change-and-preservation performance via harmonic means into an overall interaction score. Comprehensive evaluations of existing real-time audio-visual interaction systems reveal substantial performance gaps: current models struggle to ground interaction decisions in continuous visual streams, especially while they are speaking, and fail to balance timely behavior change with robust behavior preservation. We hope AV-DuplexBench facilitates the development of more natural and capable full-duplex audio-visual interaction assistants.",
         "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-        "upvotes": 42
+        "upvotes": 41
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
@@ -230,7 +230,7 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "We introduce InnovatorVL-v2, a dense 9B-parameter multimodal model built on Qwen3.5-9B-Base that strengthens both general and scientific understanding through a training pipeline centred on systematic curation of public multimodal corpora. The training pipeline combines data selection, instruction synthesis, mixture optimisation, and token-level credit assignment. Recursive self-improvement guides data scoring and retention-range search for continued pre-training. For supervised fine-tuning, failure-guided synthesis creates evidence-grounded instructions for problem types identified from development-set errors. Accepted synthetic examples are combined with original instructions before joint selection using the same curation procedure. Rank-based mixture optimisation then adapts MergeMix's model-merging proxy to select proportions for the retained data using within-benchmark ranks. For reinforcement learning, we introduce Visual Evidence-Calibrated Reinforcement Learning (VEC-RL), which applies Outcome-Conditioned Visual Credit (OVC) to redistribute sequence-level advantages across tokens. Across 22 benchmarks, InnovatorVL-v2 achieves average scores of 80.18, 59.71, and 61.56 in general, scientific, and spatial understanding, respectively, leading all compared baselines in every category. Relative to Qwen3.5-9B, InnovatorVL-v2 improves general and scientific averages by 3.32 and 17.70 points, respectively, and outperforms it on 21 of the 22 benchmarks.",
         "title": "InnovatorVL-v2: A Multimodal Large Language Model for Scientific Discovery and Industry",
-        "upvotes": 40
+        "upvotes": 39
       },
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
@@ -279,7 +279,7 @@
           }
         ],
         "githubRepo": "https://github.com/InternLM/Sage-Evolve",
-        "githubStars": 42,
+        "githubStars": 44,
         "id": "2612.24800",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -288,7 +288,53 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side,  turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
         "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-        "upvotes": 38
+        "upvotes": 37
+      },
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Zhongxiang Sun"
+          },
+          {
+            "name": "Jiahao Zhao"
+          },
+          {
+            "name": "Haolang Lu"
+          },
+          {
+            "name": "Jiayuan Ding"
+          },
+          {
+            "name": "Qi Li"
+          },
+          {
+            "name": "Liang Pang"
+          },
+          {
+            "name": "Kun Wang"
+          },
+          {
+            "name": "Jun Xu"
+          },
+          {
+            "name": "Ji-Rong Wen"
+          }
+        ],
+        "githubRepo": "https://github.com/Jeryi-Sun/ai-science-navigator",
+        "githubStars": 4,
+        "id": "2612.23625",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://aisciencenavigator.top/",
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+        "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
+        "title": "Finding scientific opportunities for artificial intelligence",
+        "upvotes": 23
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
@@ -331,7 +377,7 @@
           }
         ],
         "githubRepo": "https://github.com/bl9cksheep/touch-in-the-loop-code",
-        "githubStars": 53,
+        "githubStars": 85,
         "id": "2612.13532",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -340,55 +386,9 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "We introduce TouchAtlas, a large-scale vision-tactile-language-action dataset of 32,081 multimodal trajectories across 105 tasks and 26 contact behaviors, capturing diverse within-task strategies, shared contact behaviors under different task constraints, and outcomes spanning success, recovery, partial success, and failure. We further propose TouchCompass, a hierarchical visuo-tactile world action modeling paradigm that closes the tactile feedback loop at both the execution and prediction levels. Specifically, touch is integrated across three timescales. A slow visuo-tactile world action model jointly predicts future visual observations, tactile signals, and actions. A fast module corrects current actions with live touch. An intermediate module aggregates live touch and the resulting corrections into an Interaction State that modulates the ongoing denoising of the next chunk. In real-world experiments, TouchCompass achieves an average task score of 73.75, outperforming the strongest baseline by 23 points, and additional pretraining on TouchAtlas further raises it to 79.75. Experiments show robustness to contact perturbations, as well as generalization to unseen objects and initial positions. Project Page (Data, Code & Models): https://bl9cksheep.github.io/touch-in-the-loop/",
         "title": "Touch in the Loop: Hierarchical Visuo-Tactile World Action Models for Contact-Rich Manipulation",
-        "upvotes": 30
+        "upvotes": 20
       },
       "publishedAt": "2026-12-07T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Zhongxiang Sun"
-          },
-          {
-            "name": "Jiahao Zhao"
-          },
-          {
-            "name": "Haolang Lu"
-          },
-          {
-            "name": "Jiayuan Ding"
-          },
-          {
-            "name": "Qi Li"
-          },
-          {
-            "name": "Liang Pang"
-          },
-          {
-            "name": "Kun Wang"
-          },
-          {
-            "name": "Jun Xu"
-          },
-          {
-            "name": "Ji-Rong Wen"
-          }
-        ],
-        "githubRepo": "https://github.com/Jeryi-Sun/ai-science-navigator",
-        "githubStars": 3,
-        "id": "2612.23625",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://aisciencenavigator.top/",
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-        "summary": "Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities in the scientific literature. Across 24,349 question records in 24 fields, most research plans prioritized establishing conditions for learning and validation. Among 5,261 records that met our AI readiness criteria and showed limited AI progress, 47.2% showed substantial progress when all scientific methods were considered. Most literature-supported proposals for AI addressed specific scientific subgoals. Task-specific evidence assembled by AI Science Navigator improved ratings of model-generated research plans. Studies of four questions selected from its candidate list yielded measurable performance gains. Our approach makes scientific target selection a systematic, evidence-informed step in AI-driven discovery.",
-        "title": "Finding scientific opportunities for artificial intelligence",
-        "upvotes": 23
-      },
-      "publishedAt": "2026-12-14T19:00:00.000Z"
     },
     {
       "paper": {
@@ -444,58 +444,6 @@
         "upvotes": 18
       },
       "publishedAt": "2026-12-09T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Daniel Wang"
-          },
-          {
-            "name": "Lan Wang"
-          },
-          {
-            "name": "Yu-Jhe Li"
-          },
-          {
-            "name": "Ayush Jain"
-          },
-          {
-            "name": "Phillip Lee"
-          },
-          {
-            "name": "Ruxiao Duan"
-          },
-          {
-            "name": "Patrick Rim"
-          },
-          {
-            "name": "Jui-Hsin Lai"
-          },
-          {
-            "name": "Leonidas Guibas"
-          },
-          {
-            "name": "Alex Wong"
-          },
-          {
-            "name": "Ming-Hsuan Yang"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.14252",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-        "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
-        "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-        "upvotes": 16
-      },
-      "publishedAt": "2026-12-10T19:00:00.000Z"
     },
     {
       "paper": {
@@ -593,9 +541,61 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "Modeled on the human hand, multi-fingered dexterous hands can directly reuse the tools and manipulation strategies designed for human hands, and are therefore regarded as the key end effector for general-purpose embodied manipulation, whether mounted on humanoid robots or on robot arms. In recent years, simulation-based reinforcement learning, learning from demonstration, and foundation models such as vision-language-action (VLA) models and world action models (WAMs) have each driven the development of dexterous manipulation; however, these works act on different levels of the system, and existing surveys have rarely examined them from a system perspective. This survey divides a dexterous manipulation system into System~2 for task decision-making, System~1 for motion generation, and System~0 for contact execution. We review representative methods at each layer and the interfaces linking adjacent layers, then examine how task annotations, motion trajectories and contact data support training at each layer. On this basis, we put forward three views: a dexterous manipulation system should be layered by responsibility and feedback-loop structure, with System~1 and System~0 separated by the interaction-feedback loop and System~2 and System~1 separated by responsibility; the capability bottleneck of dexterous manipulation is moving down from task understanding at the upper layers to contact execution at the lowest layer; and contact data will become the key resource constraining further progress. Finally, we discuss the construction of a reusable contact-execution layer and the corresponding data and evaluation infrastructure, with the aim of informing future research.",
         "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
-        "upvotes": 16
+        "upvotes": 17
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Daniel Wang"
+          },
+          {
+            "name": "Lan Wang"
+          },
+          {
+            "name": "Yu-Jhe Li"
+          },
+          {
+            "name": "Ayush Jain"
+          },
+          {
+            "name": "Phillip Lee"
+          },
+          {
+            "name": "Ruxiao Duan"
+          },
+          {
+            "name": "Patrick Rim"
+          },
+          {
+            "name": "Jui-Hsin Lai"
+          },
+          {
+            "name": "Leonidas Guibas"
+          },
+          {
+            "name": "Alex Wong"
+          },
+          {
+            "name": "Ming-Hsuan Yang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.14252",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+        "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
+        "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+        "upvotes": 16
+      },
+      "publishedAt": "2026-12-10T19:00:00.000Z"
     },
     {
       "paper": {
@@ -630,7 +630,7 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "Scaling dexterous robot manipulation from human egocentric video requires converting raw RGB recordings into frame-aligned supervision: metric 3D poses for both hands and the head camera, paired with per-hand action language on the same timeline. Existing multi-model pipelines chain independent detectors, SLAM, depth estimators, and VLMs that compound occlusion dropouts, scale drift, and cross-modal desynchronization. We present Anneal, a unified egocentric video annotator built by parameter-efficient adaptation of a single frozen Cosmos 3 Mixture-of-Transformers (MoT) world model to predict action language, bimanual 3D hand pose, and metric head-camera trajectory at once across monocular and synchronized stereo RGB streams. Processing a video clip at a time in one pass amortizes the 15.2B backbone into 6.7 s per 16-second clip on one GPU via deterministic single-forward action readout, while bidirectional temporal context and pretrained world priors provide implicit infilling against occlusion without any hand detector. The generation tower regresses continuous 3D hand skeletons and metric camera motion with camera-intrinsics conditioning; the understanding tower emits untimed macro activities interleaved with dual-slot per-hand timelines. Across ARCTIC, HOT3D, and EgoStandard, Anneal achieves 1.000 / 0.992 / 1.000 hand frame accuracy, 15.33 / 15.22 / 9.19 mm penalized 3D pose error (MP-p), and native metric camera trajectories (0.941 / 0.987 arc-length ratio; 14.4 and 13.3 mm translation RPE with lightweight KLT bundle adjustment). We introduce AnnealBench (49 egocentric manipulation clips), where Anneal scores 69.33 overall (+7.47 over unadapted Cosmos 3, comparable to GPT-6.3 Astra at 72.39, with top 0.820 transition precision). Scaling training data to 20,000 hours cuts wrist error by 61% (57.9 to 22.5 mm) and finger error by 48% (12.7 to 6.6 mm) log-linearly without saturation.",
         "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
-        "upvotes": 13
+        "upvotes": 14
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
@@ -698,7 +698,7 @@
           }
         ],
         "githubRepo": "https://github.com/kcz358/TileStream",
-        "githubStars": 7,
+        "githubStars": 9,
         "id": "2612.24502",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -732,7 +732,7 @@
           }
         ],
         "githubRepo": "https://github.com/jiangLLM/Poisson-Init",
-        "githubStars": 13,
+        "githubStars": 19,
         "id": "2612.12933",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -775,7 +775,7 @@
           }
         ],
         "githubRepo": "https://github.com/EonHao/CertMem",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2612.24625",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -872,8 +872,8 @@
             "name": "Rao Muhammad Anwer"
           }
         ],
-        "githubRepo": null,
-        "githubStars": null,
+        "githubRepo": "https://github.com/recursci/AstroWM",
+        "githubStars": 2,
         "id": "2612.24370",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1036,7 +1036,7 @@
           }
         ],
         "githubRepo": "https://github.com/baidu/Unlimited-SVG",
-        "githubStars": 5584,
+        "githubStars": 5735,
         "id": "2612.24780",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1196,7 +1196,7 @@
           }
         ],
         "githubRepo": "https://github.com/weightspacelabs/theta",
-        "githubStars": 807,
+        "githubStars": 817,
         "id": "2612.25075",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1358,6 +1358,40 @@
     },
     {
       "paper": {
+        "ai_summary": "SkillRefiner refines deployed agent skills offline from historical execution traces and observed outcomes, improving performance across spreadsheet manipulation, mathematical reasoning, and production pull-request review while using fewer refinement tokens than competing methods.",
+        "authors": [
+          {
+            "name": "Anirudh Khatry"
+          },
+          {
+            "name": "Calvin Smith"
+          },
+          {
+            "name": "Greg Durrett"
+          },
+          {
+            "name": "Isil Dillig"
+          },
+          {
+            "name": "Graham Neubig"
+          }
+        ],
+        "githubRepo": "https://github.com/OpenHands/SkillRefiner",
+        "githubStars": 9,
+        "id": "2612.22969",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-09-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+        "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
+        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-09-29T20:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "A roofline-based estimator with learned corrections can predict LLM serving latency for unseen GPUs and models, and a single measurement on the target GPU substantially improves accuracy.",
         "authors": [
           {
@@ -1457,40 +1491,6 @@
     },
     {
       "paper": {
-        "ai_summary": "SkillRefiner refines deployed agent skills offline from historical execution traces and observed outcomes, improving performance across spreadsheet manipulation, mathematical reasoning, and production pull-request review while using fewer refinement tokens than competing methods.",
-        "authors": [
-          {
-            "name": "Anirudh Khatry"
-          },
-          {
-            "name": "Calvin Smith"
-          },
-          {
-            "name": "Greg Durrett"
-          },
-          {
-            "name": "Isil Dillig"
-          },
-          {
-            "name": "Graham Neubig"
-          }
-        ],
-        "githubRepo": "https://github.com/OpenHands/SkillRefiner",
-        "githubStars": 9,
-        "id": "2612.22969",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-09-30T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-        "summary": "Skills capture procedural knowledge that helps agents solve complex tasks. Existing skill-refinement methods improve these instructions by generating new rollouts with candidate skills, which can be costly or impractical when environments are not replayable or supervision arrives only after deployment. We introduce SkillRefiner, an offline method that refines deployed agent skills from historical execution traces and observed outcomes. SkillRefiner summarizes long trajectories, clusters recurring behaviors and failure modes, and derives targeted edits from each cluster. Successful clusters reinforce effective behavior, while failure clusters produce guardrails and procedural corrections that are checked against supporting evidence. We evaluate SkillRefiner on spreadsheet manipulation, mathematical reasoning, and production pull-request review. SkillRefiner improves over both LLM- and human-authored skills across all settings while using 1.4-42x fewer refinement tokens than competing refinement methods.",
-        "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-09-29T20:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1522,7 +1522,7 @@
           }
         ],
         "githubRepo": "https://github.com/weikaih04/wildtrack3d",
-        "githubStars": 25,
+        "githubStars": 28,
         "id": "2612.12963",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1740,7 +1740,7 @@
           }
         ],
         "githubRepo": "https://github.com/3dlg-hcvc/fulldexart",
-        "githubStars": 9,
+        "githubStars": 11,
         "id": "2612.19799",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1782,6 +1782,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-18T07:47:26.493715+00:00",
+  "fetched_at": "2026-12-19T09:57:17.324888+00:00",
   "limit": 100
 }
