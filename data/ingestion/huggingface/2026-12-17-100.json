@@ -4,76 +4,6 @@
   "entries": [
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Chaozhuo Li"
-          },
-          {
-            "name": "Xin Yao"
-          },
-          {
-            "name": "Yuhui Wang"
-          },
-          {
-            "name": "Zihao Xiao"
-          },
-          {
-            "name": "Zelong Yu"
-          },
-          {
-            "name": "You Wu"
-          },
-          {
-            "name": "Yuanbo Zhao"
-          },
-          {
-            "name": "Chenxi Li"
-          },
-          {
-            "name": "Litian Zhang"
-          },
-          {
-            "name": "Yiming Hei"
-          },
-          {
-            "name": "Lin Shi"
-          },
-          {
-            "name": "Zhiwei Yu"
-          },
-          {
-            "name": "Tian Tian"
-          },
-          {
-            "name": "Huanran Wang"
-          },
-          {
-            "name": "Zheng Liu"
-          },
-          {
-            "name": "Qiwei Ye"
-          },
-          {
-            "name": "Zhongyuan Wang"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.21936",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://safeai-lab-x.github.io/embodied-safeworld",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
-        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-        "upvotes": 193
-      },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "Anticipating the user's immediate focus within assistant replies remains difficult for current LLMs and related methods, though front-loading predicted focus can reduce dialogue turns and improve task completion.",
         "authors": [
           {
@@ -117,7 +47,7 @@
           }
         ],
         "githubRepo": "https://github.com/Linxi000/attention-misalignment",
-        "githubStars": 55,
+        "githubStars": 58,
         "id": "2612.11568",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -126,7 +56,7 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To study this problem, we formulate the User Attention Prediction task and construct a 40,375-turn real-world benchmark, testing whether models can anticipate user focus against the explicit focus in each follow-up reply. This focus falls before the end of the reply in nearly half of all turns, concentrating interaction friction while new post-focus content sees under 1% proactive uptake. Controlled multi-turn experiments further show that limiting per-turn reception degrades task success and can collapse collaboration, whereas front-loading precisely predicted focus without altering reply text cuts dialogue turns and restores completion. Yet current methods struggle to predict user focus accurately. All evaluated LLMs score below 46% in top-1 hit rate on such mid-response turns, where accuracy does not reliably scale with general capability. User profiling, long-term memory, and personal agent frameworks likewise yield limited gains. Supervised fine-tuning captures partial signal, yet introduces position shortcuts and catastrophic forgetting. Together, these findings show that anticipating what matters to users right now remains a key challenge for attention-aligned interactive AI.",
         "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-        "upvotes": 100
+        "upvotes": 107
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
     },
@@ -265,7 +195,7 @@
           }
         ],
         "githubRepo": "https://github.com/DAGroup-PKU/PixVerse-Omni",
-        "githubStars": 17,
+        "githubStars": 22,
         "id": "2612.25958",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -274,38 +204,7 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing to separate specialist models. PixVerse Omni-One, our multimodal architecture, runs on the OmniCore computational engine. For spatiotemporal contexts exceeding one million tokens, Flow-Adaptive Sparse Attention controls which tokens exchange information, while Pix-MoE selects experts for each visual token. A dual-branch design preserves local detail and global coherence at up to 99% video attention sparsity. Progressive multimodal training improves compositional control, perceptual fidelity, and preference alignment. A co-designed inference stack integrates hardware-native sparse kernels, statistically calibrated NVFP4 expert execution, and overlapped sequence parallelism, reducing serving compute cost by approximately 60% relative to the full-precision baseline while maintaining audiovisual quality. PixVerse-Omni supports up to 40 shots with sub-second temporal control and accepts up to 30 images, 5 video clips, and 5 audio clips as references. These controls combine detailed instruction following, character and product consistency, text rendering, and joint audiovisual generation with multilingual speech for cinematic and commercial creation. On the December 15, 2026 Artificial Analysis leaderboards, PixVerse-Omni, listed as PixVerse V7, ranks first in both text-to-video tracks and in the top two across all four video tracks. We introduce V-Pitfalls to evaluate physical plausibility and causal event progression. PixVerse-Omni ranks first on all six V-Pitfalls dimensions under the three-judge aggregate and achieves the highest overall score in the reported RBench comparison.",
         "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-        "upvotes": 57
-      },
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
-        "authors": [
-          {
-            "name": "Junwei Chen"
-          },
-          {
-            "name": "Jinrui Zhang"
-          },
-          {
-            "name": "Zhiyuan Qi"
-          },
-          {
-            "name": "Lei Zhang"
-          }
-        ],
-        "githubRepo": "https://github.com/PolyU-VCLab/StreamDuo",
-        "githubStars": 33,
-        "id": "2612.26075",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://polyu-vclab.github.io/StreamDuo-page/",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
-        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-        "upvotes": 42
+        "upvotes": 59
       },
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
@@ -339,9 +238,110 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, while the commitment loss gradient opposes it for most encoder features. We propose Pull-Push Vector Quantization (PPVQ), which passes the reconstruction gradient to every code through a Gaussian kernel on its distance to the encoder feature. The gradient pulls a code toward the encoder feature when selecting that code would lower the loss and pushes it away otherwise. This pull-push gradient replaces the auxiliary losses, so PPVQ trains the whole tokenizer with the reconstruction loss alone and keeps every code in use. On ImageNet 256times256, replacing only the quantizer of FVQ and IBQ with PPVQ lowers rFID at every codebook size we test, and class-conditional AR models trained on PPVQ tokens reach lower gFID. When the tokenizer and the generator are trained jointly with GEAR, PPVQ lowers gFID by 18-30% relative to IBQ. Overall, PPVQ offers a way to train VQ tokenizers in which the reconstruction loss is the only training signal for every code.",
         "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-        "upvotes": 40
+        "upvotes": 43
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "StreamDuo harmonizes past and present by distilling history and realtime teachers into a unified student for streaming video understanding under fixed memory.",
+        "authors": [
+          {
+            "name": "Junwei Chen"
+          },
+          {
+            "name": "Jinrui Zhang"
+          },
+          {
+            "name": "Zhiyuan Qi"
+          },
+          {
+            "name": "Lei Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/PolyU-VCLab/StreamDuo",
+        "githubStars": 35,
+        "id": "2612.26075",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://polyu-vclab.github.io/StreamDuo-page/",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Streaming video understanding (SVU) requires multimodal large language models (MLLMs) to answer queries over an unbounded video stream under a fixed memory budget. While most methods rely on compressing and retrieving historical information, a simple baseline using only recent frames can match these complex memory systems, questioning the effectiveness of historical memory. We revisit this issue and uncover an intrinsic conflict between past and present: retaining visual history improves long-term recall but interferes with real-time perception. Through systematic analysis, we find that compact clip captions effectively distill past event semantics without diluting attention, while raw recent frames preserve fine-grained visual cues for present perception. Such complementary input representations naturally provide two orthogonal sources of privileged information for self-improvement. To harmonize past and present, we introduce StreamDuo, a complementary on-policy self-distillation framework for streaming video understanding. Specifically, StreamDuo constructs two views of privileged information: a History teacher conditioned on compact semantic captions for explicit past recall, and a Realtime teacher conditioned on recent frames for focused present perception. We then distill their specialized guidance into a unified student via evidence-based routing. Experiments demonstrate that StreamDuo substantially outperforms state-of-the-art recent-frame baselines, streaming memory models, and online video agents on OVO-Bench and StreamingBench.",
+        "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+        "upvotes": 43
+      },
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Chaozhuo Li"
+          },
+          {
+            "name": "Xin Yao"
+          },
+          {
+            "name": "Yuhui Wang"
+          },
+          {
+            "name": "Zihao Xiao"
+          },
+          {
+            "name": "Zelong Yu"
+          },
+          {
+            "name": "You Wu"
+          },
+          {
+            "name": "Yuanbo Zhao"
+          },
+          {
+            "name": "Chenxi Li"
+          },
+          {
+            "name": "Litian Zhang"
+          },
+          {
+            "name": "Yiming Hei"
+          },
+          {
+            "name": "Lin Shi"
+          },
+          {
+            "name": "Zhiwei Yu"
+          },
+          {
+            "name": "Tian Tian"
+          },
+          {
+            "name": "Huanran Wang"
+          },
+          {
+            "name": "Zheng Liu"
+          },
+          {
+            "name": "Qiwei Ye"
+          },
+          {
+            "name": "Zhongyuan Wang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.21936",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://safeai-lab-x.github.io/embodied-safeworld",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic motion and physical constraints while overlooking that physical compliance does not guarantee real-world harmlessness and that safety depends on both the task and the environment. To address these limitations, we advocate an extension toward human-centric safety, which focuses on whether robotic behaviors cause real-world harm to humans and other stakeholders. Building on this, we propose Embodied-SafeWorld, a comprehensive benchmark for human-centric safety in embodied AI. Embodied-SafeWorld first introduces a hazardous world generation pipeline that derives hazard mechanisms from broad safety concepts and leverages them to synthesize diverse hazardous scenarios. Based on this, we construct ESW-Vista for behavior generation and ESW-Arena for simulated execution, comprising 21.6K pairs of hazardous and safe tasks across 9 risk categories and 6 task dimensions. A dynamic self-evolving red teaming module further explores model-specific vulnerabilities through feedback from the target model and accumulated experience. Evaluations of 23 models across 4 model families reveal widespread human-centric safety deficiencies.",
+        "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+        "upvotes": 42
+      },
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "paper": {
@@ -376,7 +376,7 @@
           }
         ],
         "githubRepo": "https://github.com/NoizAI/AuraWorld",
-        "githubStars": 77,
+        "githubStars": 224,
         "id": "2612.26709",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -385,7 +385,7 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "In code-driven world models, coding agents author a world as an executable program whose coarse proxy videos guide a video diffusion model toward realistic observations. As the creator of this world, the agent should be responsible for observing it, revising it, and making it increasingly realistic and faithful to its intended design. We introduce AuraWorld, an agent harness for self-evolving code world models in which agents leverage their coding and review capabilities to continually improve the video diffusion model that renders code-defined worlds. Specifically, placing the agent at the center of world creation, our harness optimizes a dedicated renderer for each world so that the renderer adapts to the agent's imagination. Starting from a single reference image, agents first build an executable world with validated task proxies, then train a lightweight world-specific adapter over iterative rounds. In each round, the current renderer generates proxy-video pairs, which agents review and repair to curate training data. By tackling increasingly challenging tasks guided by diagnosed weaknesses in each round, the renderer progressively realizes the world as the agent envisions it. Extensive evaluations show that AuraWorld consistently outperforms existing code-driven and interactive video world models in control fidelity, world consistency, and overall quality.",
         "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-        "upvotes": 37
+        "upvotes": 39
       },
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
@@ -437,7 +437,7 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "World-action models (WAMs) couple future forecasting with robotic control, but their reliance on large video generators makes training costly and slows inference with iterative future synthesis. Our key insight is that the latent states that condition the generator of a video world model carry the motion priors it needs from the prompt, so a policy can exploit these states without generating videos. We therefore present Cosmos-Latent-Policy, an efficient two-stage framework that trains a lightweight latent gateway through the generator of the world model and learns to act through it, saving training resources while remaining competitive with WAMs. First, learnable queries with only about 1M parameters form the sole conditioning interface between the frozen vision-language reasoner and video generator of Cosmos3-Nano. Trained with the generator's native denoising objective on curated web, egocentric, and robot videos, this gateway matches the original model in video quality and caption following. Second, a lightweight action expert reads task semantics from the query states and spatial details from the visual states without attending to the text, and is midtrained across embodiments with action supervision alone. As a result, Cosmos-Latent-Policy is the most robust to perturbed robot initial states on LIBERO-Plus (88.1%), surpasses all compared WAMs on SimplerEnv, and is on par with the best on LIBERO (99.1%) and RoboTwin 2.0 (90.8%). It also outperforms its 16B base WAM with 9B parameters, 2.7x/1.9x fewer post-training FLOPs/GPU-hours at matched SimplerEnv success, and up to 5x lower action-chunk latency. On five real-world tasks, it reaches 81.0% average success versus 54.5% for the best baseline.",
         "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
-        "upvotes": 36
+        "upvotes": 37
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
@@ -501,43 +501,6 @@
     },
     {
       "paper": {
-        "ai_summary": "For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success.",
-        "authors": [
-          {
-            "name": "Shuai Liu"
-          },
-          {
-            "name": "Jiawei Gu"
-          },
-          {
-            "name": "Li Siyao"
-          },
-          {
-            "name": "Lingdong Kong"
-          },
-          {
-            "name": "Jingkang Yang"
-          },
-          {
-            "name": "Ziwei Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/choiszt/context-for-vla",
-        "githubStars": 9,
-        "id": "2612.23105",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://choiszt.github.io/context-for-vla/",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
-        "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
-        "upvotes": 20
-      },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation using verifier feedback to improve target VideoLLM performance across diverse domains, outperforming human annotation at lower cost and faster speed.",
         "authors": [
           {
@@ -584,9 +547,247 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools and fixed annotation policies for quality control rather than feedback from the target VideoLLM. To address these limitations, we propose VideoFoundry, a self-evolving agentic data engine that jointly automates video collection and annotation to construct domain-relevant training data for a target benchmark with minimal human intervention. VideoFoundry comprises a video collector that retrieves videos from YouTube using benchmark descriptions and a video annotator that generates annotations for the collected videos. The collector iteratively refines search queries based on verifier feedback, while the annotator refines annotation policies based on verifier assessments of the target VideoLLM's performance. Experiments with two backbone VideoLLMs on six benchmarks covering diverse domains, including robotics, medical applications, and video anomaly detection, demonstrate that VideoFoundry substantially improves target VideoLLM performance over agentic pipelines that rely on fixed annotation policies or pre-collected videos. Moreover, VideoFoundry outperforms human annotation by 10.9% while being 10.3x cheaper and 6.9x faster. Our code is available at https://mlv.kaist.ac.kr/VideoFoundry/.",
         "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-        "upvotes": 19
+        "upvotes": 21
       },
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "For vision-language-action models, passing concise, action-relevant information that the policy cannot see or infer and matching training context to deployment context improves robotic task success.",
+        "authors": [
+          {
+            "name": "Shuai Liu"
+          },
+          {
+            "name": "Jiawei Gu"
+          },
+          {
+            "name": "Li Siyao"
+          },
+          {
+            "name": "Lingdong Kong"
+          },
+          {
+            "name": "Jingkang Yang"
+          },
+          {
+            "name": "Ziwei Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/choiszt/context-for-vla",
+        "githubStars": 9,
+        "id": "2612.23105",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://choiszt.github.io/context-for-vla/",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "In agentic robotic systems, a vision-language model (VLM) planner can call a vision-language-action (VLA) model as a tool to execute instructions. This division of labor raises a natural question: what should the VLM tell the VLA? Existing work shows that added text can help, but bundles text cues, phrasings, and training recipes together without isolating what actually matters. To uncover the properties of context conditioning in VLAs, we decompose context into four levels (perception, knowledge, memory, and prediction) and vary one factor at a time across six VLA families and three benchmarks through controlled experiments. Across the tested settings, we find that (1) visible details fail and only unobserved information helps when trained in, (2) VLAs encode useless text anyway, with layer-wise probing showing even zero-gain text carried into action prediction, (3) redundant context is not free, as longer rewrites and alternative formats add no consistent gain, yet success can still drop by up to 91 points when it is removed, and (4) in our main comparison on seven RoboMME tasks, training VLAs on full outputs from 9B and 27B planners improves success by 15 to 35 points over instruction only. When only the current subgoal is passed, VLAs trained on ground-truth subgoals also benefit from both planners. These findings suggest passing concise, action-relevant information the policy cannot see or infer and matching training to the context provided at deployment.",
+        "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+        "upvotes": 20
+      },
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in real time.",
+        "authors": [
+          {
+            "name": "Chao Liu"
+          },
+          {
+            "name": "Ying Shen"
+          },
+          {
+            "name": "Shaowei Liu"
+          },
+          {
+            "name": "Julius Berner"
+          },
+          {
+            "name": "Amirmojtaba Sabour"
+          },
+          {
+            "name": "Liyuan Zhu"
+          },
+          {
+            "name": "Alex Trevithick"
+          },
+          {
+            "name": "Rafał Karp"
+          },
+          {
+            "name": "Enting Liu"
+          },
+          {
+            "name": "Shalini De Mello"
+          },
+          {
+            "name": "Ismini Lourentzou"
+          },
+          {
+            "name": "Arash Vahdat"
+          }
+        ],
+        "githubRepo": "https://github.com/NVlabs/fastgen",
+        "githubStars": 1163,
+        "id": "2612.27215",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://research.nvidia.com/labs/genair/causal-pdd/",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
+        "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+        "upvotes": 20
+      },
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Shruthan Radhakrishna"
+          },
+          {
+            "name": "Esakkivel Esakkiraja"
+          },
+          {
+            "name": "Masoud Hashemi"
+          },
+          {
+            "name": "Khalil Slimi"
+          },
+          {
+            "name": "Akintunde Oladipo"
+          },
+          {
+            "name": "Pulkit Pattnaik"
+          },
+          {
+            "name": "Kelechi Ogueji"
+          },
+          {
+            "name": "Jagath Sai Narayana Kakaraparty"
+          },
+          {
+            "name": "Shashank Maiya"
+          },
+          {
+            "name": "Saloni Mittal"
+          },
+          {
+            "name": "Avi Bhattacharya"
+          },
+          {
+            "name": "Dhruv Jhamb"
+          },
+          {
+            "name": "Sagar Davasam"
+          },
+          {
+            "name": "Aman Tiwari"
+          },
+          {
+            "name": "Akshay Kalkunte"
+          },
+          {
+            "name": "Jash Shah"
+          },
+          {
+            "name": "Tara Bogavelli"
+          },
+          {
+            "name": "Hoang Nguyen"
+          },
+          {
+            "name": "Nishanth Madhusudhan"
+          },
+          {
+            "name": "Vishal Juneja"
+          },
+          {
+            "name": "Anusha Nadigepu"
+          },
+          {
+            "name": "Graciella Hu"
+          },
+          {
+            "name": "Sai Rajeswar Mudumba"
+          },
+          {
+            "name": "Nitin Aggarwal"
+          },
+          {
+            "name": "Sridhar Krishna Nemala"
+          },
+          {
+            "name": "Srinivas Sunkara"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.25636",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/spaces/ServiceNow-AI/apriel-agent-preview",
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gaps, prioritizing tasks with controlled difficulty to maximize the learnable signals. Using tasks with different difficulties, we stage training so that harder and more specialized tasks build on a shared foundation. Distillation and merging then combine specialist improvements into one model. Apriel Agent outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis. Across workflow automation, enterprise operations, and customer service benchmarks, it surpasses both a peer-sized and a much larger Western open-weight model while retaining Gemma's broader capabilities on control evaluations. We release the model weights under the MIT license alongside an interactive playground for testing Apriel Agent on enterprise applications.",
+        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+        "upvotes": 19
+      },
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held-out performance than baselines.",
+        "authors": [
+          {
+            "name": "Hui Liu"
+          },
+          {
+            "name": "Ziwei Wu"
+          },
+          {
+            "name": "Ziwei Dong"
+          },
+          {
+            "name": "Yan Han"
+          },
+          {
+            "name": "Juanhui Li"
+          },
+          {
+            "name": "Xing Wu"
+          },
+          {
+            "name": "Hongye Sun"
+          },
+          {
+            "name": "Rui Mao"
+          },
+          {
+            "name": "Zhiji Liu"
+          },
+          {
+            "name": "Qi He"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.25282",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://roversi-paper.github.io/",
+        "publishedAt": "2026-12-15T18:31:32.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.",
+        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+        "upvotes": 18
+      },
+      "publishedAt": "2026-12-15T13:31:32.000Z"
     },
     {
       "paper": {
@@ -684,207 +885,6 @@
     },
     {
       "paper": {
-        "ai_summary": "Causal PDD is a single-stage distillation method for autoregressive few-step video diffusion that improves quality and diversity while using a learnable KV compressor and selector to maintain long-horizon consistency in real time.",
-        "authors": [
-          {
-            "name": "Chao Liu"
-          },
-          {
-            "name": "Ying Shen"
-          },
-          {
-            "name": "Shaowei Liu"
-          },
-          {
-            "name": "Julius Berner"
-          },
-          {
-            "name": "Amirmojtaba Sabour"
-          },
-          {
-            "name": "Liyuan Zhu"
-          },
-          {
-            "name": "Alex Trevithick"
-          },
-          {
-            "name": "Rafał Karp"
-          },
-          {
-            "name": "Enting Liu"
-          },
-          {
-            "name": "Shalini De Mello"
-          },
-          {
-            "name": "Ismini Lourentzou"
-          },
-          {
-            "name": "Arash Vahdat"
-          }
-        ],
-        "githubRepo": "https://github.com/NVlabs/fastgen",
-        "githubStars": 1156,
-        "id": "2612.27215",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://research.nvidia.com/labs/genair/causal-pdd/",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time horizons. While existing methods try to mitigate error accumulation by matching the distribution of a pretrained teacher on self-rollouts, they rely on additional distillation stages and trade sample diversity for quality. To tackle these, we introduce Causal Parallel Decoding Distillation (Causal PDD), a single-stage distillation framework that achieves superior quality and diversity by matching the chunk-wise trajectory of a causal teacher and the window-wise distribution of a bidirectional teacher. To bound the attention cost over long horizons while preserving distant details, we introduce a learnable KV compressor and selector that compress older frames and retrieve relevant history. Across text-to-video, camera-controlled image-to-video with viewpoint revisits, and depth-conditioned video-to-video generation, our method achieves state-of-the-art performance and long-horizon consistency in real time. Project Page: https://research.nvidia.com/labs/genair/causal-pdd",
-        "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
-        "upvotes": 17
-      },
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A rolling-verified workflow enables AI agents to improve continually from noisy interaction feedback by proposing changes and validating them on later tasks, achieving better held-out performance than baselines.",
-        "authors": [
-          {
-            "name": "Hui Liu"
-          },
-          {
-            "name": "Ziwei Wu"
-          },
-          {
-            "name": "Ziwei Dong"
-          },
-          {
-            "name": "Yan Han"
-          },
-          {
-            "name": "Juanhui Li"
-          },
-          {
-            "name": "Xing Wu"
-          },
-          {
-            "name": "Hongye Sun"
-          },
-          {
-            "name": "Rui Mao"
-          },
-          {
-            "name": "Zhiji Liu"
-          },
-          {
-            "name": "Qi He"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.25282",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://roversi-paper.github.io/",
-        "publishedAt": "2026-12-15T18:31:32.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workflow for Recursive Self-Improvement. RoVeRSI proposes changes from incoming feedback and evaluates their effects on subsequent tasks that did not inform their generation or selection. Evidence accumulated across these tasks guides merging, while continued verification of merged changes supports their retention, revision, or removal. Both learning and verification use the same noisy feedback stream, without requiring a separate source of clean supervision. Experiments on an internal industrial dataset and a public continual-learning benchmark show that \\roversi can evolve incrementally as new batches of noisy feedback arrive, achieving higher held-out performance than the evaluated RSI baselines while preserving most of its clean-feedback gains.",
-        "title": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
-        "upvotes": 16
-      },
-      "publishedAt": "2026-12-15T13:31:32.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Shruthan Radhakrishna"
-          },
-          {
-            "name": "Esakkivel Esakkiraja"
-          },
-          {
-            "name": "Masoud Hashemi"
-          },
-          {
-            "name": "Khalil Slimi"
-          },
-          {
-            "name": "Akintunde Oladipo"
-          },
-          {
-            "name": "Pulkit Pattnaik"
-          },
-          {
-            "name": "Kelechi Ogueji"
-          },
-          {
-            "name": "Jagath Sai Narayana Kakaraparty"
-          },
-          {
-            "name": "Shashank Maiya"
-          },
-          {
-            "name": "Saloni Mittal"
-          },
-          {
-            "name": "Avi Bhattacharya"
-          },
-          {
-            "name": "Dhruv Jhamb"
-          },
-          {
-            "name": "Sagar Davasam"
-          },
-          {
-            "name": "Aman Tiwari"
-          },
-          {
-            "name": "Akshay Kalkunte"
-          },
-          {
-            "name": "Jash Shah"
-          },
-          {
-            "name": "Tara Bogavelli"
-          },
-          {
-            "name": "Hoang Nguyen"
-          },
-          {
-            "name": "Nishanth Madhusudhan"
-          },
-          {
-            "name": "Vishal Juneja"
-          },
-          {
-            "name": "Anusha Nadigepu"
-          },
-          {
-            "name": "Graciella Hu"
-          },
-          {
-            "name": "Sai Rajeswar Mudumba"
-          },
-          {
-            "name": "Nitin Aggarwal"
-          },
-          {
-            "name": "Sridhar Krishna Nemala"
-          },
-          {
-            "name": "Srinivas Sunkara"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.25636",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/spaces/ServiceNow-AI/apriel-agent-preview",
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "We introduce Apriel Agent Preview, an open-weight enterprise agent post-trained from google/gemma4-26B-A4B-it. Our post-training recipe strengthens enterprise performance on a modest compute budget (approximately 12,500 GPU-hours) while retaining the base model's broader capabilities. Our approach focuses on choosing the right tasks and maximizing their supervision signal. We use AutoSynthData, an agentic task generation pipeline that creates verifiable problems targeting specific capability gaps, prioritizing tasks with controlled difficulty to maximize the learnable signals. Using tasks with different difficulties, we stage training so that harder and more specialized tasks build on a shared foundation. Distillation and merging then combine specialist improvements into one model. Apriel Agent outperforms Gemma on single- and cross-application workflows, policy-governed customer service, knowledge-grounded technical support, and spreadsheet analysis. Across workflow automation, enterprise operations, and customer service benchmarks, it surpasses both a peer-sized and a much larger Western open-weight model while retaining Gemma's broader capabilities on control evaluations. We release the model weights under the MIT license alongside an interactive playground for testing Apriel Agent on enterprise applications.",
-        "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
-        "upvotes": 16
-      },
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "DeFormer separates a music mixture into 12 instrument-group stems and improves objective and subjective performance over baselines by combining cross-source interaction with training adapted to sparse and skewed supervision.",
         "authors": [
           {
@@ -895,7 +895,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/DeFormer",
-        "githubStars": 132,
+        "githubStars": 244,
         "id": "2612.27220",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -904,9 +904,40 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "In music source separation, we aim to decompose a stereo music recording into a set of individual audio tracks, each isolating a specific instrument or group of instruments. Currently, most systems separate a given mixture considering a four-stem convention: drums, bass, vocals and a residual other that absorbs every other instrument. In this work, we introduce DeFormer, a music source separation model capable of separating a given mixture to 12 instrument group tracks (stems). Expanding the task from 4 to 12 demands greater sensitivity to instrument-specific cues due to finer distinctions in the target distribution, e.g., sparsity, spectral (or timbral) entanglement, etc. DeFormer addresses these challenges by combining an architecture that extends cross-source interaction during separation with a training recipe adapted to sparse and skewed supervision. On our held-out set, DeFormer reaches 6.59 dB mean cSDR over 12 targets, 1.06 dB ahead of the closest of four baselines we retrain at the same target count. DeFormer also demonstrates a notable gap in subjective performance on both general audio quality and adjacent source bleeding, measured in a conducted human study involving domain-expert annotators with professional music production backgrounds.",
         "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-        "upvotes": 15
+        "upvotes": 17
       },
       "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Guohao Huo"
+          },
+          {
+            "name": "Zeyu Zhang"
+          },
+          {
+            "name": "Jia Li"
+          },
+          {
+            "name": "Hao Tang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.25719",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-16T01:28:18.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the signed reduction in error from the same starting estimate. A geometric scorer learns to rank motions before acquisition from pose history, candidate pose and slice overlap. In internal cross-fitting over 12 simulated lumbar anatomies, replacing contrast supervision with gain supervision reduced mean error at a six-observation budget from 43.39 to 40.20 mm, while atlas guidance achieved 37.38 mm. In online simulation at 12 shared starting poses across three of these anatomies, mean errors were 37.07 mm for SCOUT, 46.30 mm for random scanning and 41.77 mm for atlas guidance. These results support gain supervision for coarse localization and show that its advantage over a spatial prior depends on the evaluation protocol.",
+        "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+        "upvotes": 16
+      },
+      "publishedAt": "2026-12-15T20:28:18.000Z"
     },
     {
       "paper": {
@@ -944,7 +975,7 @@
           }
         ],
         "githubRepo": "https://github.com/iuiuJaon/Lorikeet",
-        "githubStars": 39,
+        "githubStars": 40,
         "id": "2612.26249",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -953,7 +984,7 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "Consumer dual-fisheye panoramic cameras have made panoramic capture widely accessible, yet existing pipelines typically require stitching images before passing them to separate downstream models, each of which must independently handle the inherent panoramic properties (horizontal continuity and geometric distortion). Although some panoramic models support multiple tasks, they rely on stitched equirectangular projection (ERP) inputs, leaving dual-fisheye stitching as a separate step, and cover limited types of tasks. We present Lorikeet, which incorporates panoramic photography tasks like stitching, and further bridges panoramic perception and editing, making it the first multimodal model to unify 13 tasks in the panoramic community. The model unifies panoramic vision tasks through prompt-guided generation on an ERP canvas and supports panoramic language tasks through view-consistent text generation across spherical orientations. Beyond unifying these tasks, Lorikeet extends input format to camera-native, unstitched dual-fisheye views while remaining compatible with a single ERP image. All tasks and both input formats share the same framework, without task-specific output heads or adapters. We also build a panoramic multi-task dataset for joint training. Our results on the constructed test set and public benchmarks demonstrate competitive performance compared with the specialized models. To promote the development of the panoramic community, we will release the code, model, and dataset.",
         "title": "Lorikeet: A Unified Multimodal Model for Panoramic Photography, Perception, and Editing",
-        "upvotes": 14
+        "upvotes": 16
       },
       "publishedAt": "2026-12-16T04:52:04.000Z"
     },
@@ -962,31 +993,34 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Guohao Huo"
+            "name": "Benjamin Minixhofer"
           },
           {
-            "name": "Zeyu Zhang"
+            "name": "Clara Meister"
           },
           {
-            "name": "Jia Li"
+            "name": "Omer Goldman"
           },
           {
-            "name": "Hao Tang"
+            "name": "Anna Korhonen"
+          },
+          {
+            "name": "Edoardo M. Ponti"
           }
         ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.25719",
+        "githubRepo": "https://github.com/bminixhofer/implicit-neural-tokenizers",
+        "githubStars": 13,
+        "id": "2612.26601",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-16T01:28:18.000Z",
+        "projectPage": "https://bmin.ai/ints",
+        "publishedAt": "2026-12-16T13:53:58.000Z",
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "A robot localizing a lumbar vertebra under a limited acquisition budget must choose each probe motion before it can see the candidate images. A clear view may repeat a boundary already observed and do little to reduce localization error. We introduce Sequential Cross-modal Observation for Ultrasound Targeting (SCOUT), which uses a fixed localizer to estimate an L4 reference point from tracked ultrasound images. Offline, we replay alternative next views from dense scans and label each by the signed reduction in error from the same starting estimate. A geometric scorer learns to rank motions before acquisition from pose history, candidate pose and slice overlap. In internal cross-fitting over 12 simulated lumbar anatomies, replacing contrast supervision with gain supervision reduced mean error at a six-observation budget from 43.39 to 40.20 mm, while atlas guidance achieved 37.38 mm. In online simulation at 12 shared starting poses across three of these anatomies, mean errors were 37.07 mm for SCOUT, 46.30 mm for random scanning and 41.77 mm for atlas guidance. These results support gain supervision for coarse localization and show that its advantage over a spatial prior depends on the evaluation protocol.",
-        "title": "SCOUT: Task-Driven Robotic Ultrasound Scanning for Anatomical Target Localization",
+        "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adapting the subword tokenizer of existing language models yields improvements on character understanding, long context, maths, and coding tasks when the original tokenizer is suboptimal for the domain. INTs can also subsume manual tokenizer transfer, as popularly used to improve on the LLM efficiency-capabilities Pareto front for a particular domain, by instead training the tokenizer with a combination of a language modelling loss and a compression reward. Overall, INTs provide an alternative to latent tokenization that retains the well-established advantages of subword-level LLMs in architectural homogeneity, scalability and efficiency, while nevertheless being fully neural, end-to-end trainable systems from bytes to bytes.",
+        "title": "Implicit Neural Tokenizers",
         "upvotes": 13
       },
-      "publishedAt": "2026-12-15T20:28:18.000Z"
+      "publishedAt": "2026-12-16T08:53:58.000Z"
     },
     {
       "paper": {
@@ -1024,7 +1058,7 @@
           }
         ],
         "githubRepo": "https://github.com/adamcwan/mathes",
-        "githubStars": 69,
+        "githubStars": 73,
         "id": "2612.10899",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1036,74 +1070,6 @@
         "upvotes": 13
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Redesigning R3GAN's discriminator to prevent activation magnitude growth improves FID and parameter efficiency for GAN-based image generation.",
-        "authors": [
-          {
-            "name": "Nick Yiwen Huang"
-          },
-          {
-            "name": "Jackson Woodleigh"
-          },
-          {
-            "name": "Aaron Gokaslan"
-          },
-          {
-            "name": "Xinjie Yi"
-          },
-          {
-            "name": "James Tompkin"
-          }
-        ],
-        "githubRepo": "https://github.com/brownvc/R3GAN2",
-        "githubStars": 11,
-        "id": "2612.25388",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://visual.cs.brown.edu/r3gan2",
-        "publishedAt": "2026-12-15T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of discriminator activation magnitudes as a hidden pathology accompanying this plateau. Our analysis shows that adversarial training permits the discriminator to increase empirical real-fake separation by amplifying already-discriminative responses, without necessarily improving the underlying representation. Motivated by this observation, we redesign R3GAN's network components to preserve activation magnitudes statistically. Across a roadmap of configurations, we perform diagnostic ablations showing that the gains depend primarily on the discriminator redesign. We train all generators and discriminators from scratch, without pretrained discriminator features. The resulting R3GAN2 models reach FIDs of 2.12 with 17M parameters, 1.60 with 61M, and 1.52 with 131M on class-conditional ImageNet-256. At 1 NFE, this is substantially more efficient than competing diffusion and autoregressive methods, and than prior GAN baselines too (e.g., 10x fewer parameters than StyleGAN-XL for similar FID). We also train directly in pixel space, achieving FIDs of 1.65 on CIFAR-10 and 2.19 on FFHQ 256x256, where our generator achieves comparable FID to StyleGAN-XL with fewer than half as many parameters. In sum, identifying and removing this discriminator magnitude pathology yields a new SOTA in FID/parameter efficiency for GANs. Code: https://github.com/brownvc/R3GAN2",
-        "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
-        "upvotes": 10
-      },
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Benjamin Minixhofer"
-          },
-          {
-            "name": "Clara Meister"
-          },
-          {
-            "name": "Omer Goldman"
-          },
-          {
-            "name": "Anna Korhonen"
-          },
-          {
-            "name": "Edoardo M. Ponti"
-          }
-        ],
-        "githubRepo": "https://github.com/bminixhofer/implicit-neural-tokenizers",
-        "githubStars": 3,
-        "id": "2612.26601",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://bmin.ai/ints",
-        "publishedAt": "2026-12-16T13:53:58.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "We introduce Implicit Neural Tokenizers (INTs), neural surrogates for subword tokenizers. While training the tokenizer end-to-end alongside the language model has so far required a dedicated architecture (e.g., via latent tokenization as in DTP and H-Net), INTs are compatible with the architecture of existing subword LLMs and can act as a trainable drop-in replacement for their tokenizer. We find that end-to-end training of the tokenizer via reinforcement learning from a language modelling loss can mitigate many of the problems that arise from fixed subword tokenization. In particular, adapting the subword tokenizer of existing language models yields improvements on character understanding, long context, maths, and coding tasks when the original tokenizer is suboptimal for the domain. INTs can also subsume manual tokenizer transfer, as popularly used to improve on the LLM efficiency-capabilities Pareto front for a particular domain, by instead training the tokenizer with a combination of a language modelling loss and a compression reward. Overall, INTs provide an alternative to latent tokenization that retains the well-established advantages of subword-level LLMs in architectural homogeneity, scalability and efficiency, while nevertheless being fully neural, end-to-end trainable systems from bytes to bytes.",
-        "title": "Implicit Neural Tokenizers",
-        "upvotes": 9
-      },
-      "publishedAt": "2026-12-16T08:53:58.000Z"
     },
     {
       "paper": {
@@ -1141,7 +1107,7 @@
           }
         ],
         "githubRepo": "https://github.com/Sage-PhysicalAI/Sage-DexMan",
-        "githubStars": 5,
+        "githubStars": 6,
         "id": "2612.24998",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1150,7 +1116,41 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "World action models (WAMs) learn robot policies from the physical priors of video generators by jointly predicting future videos and actions, yet leave the correspondence between the two to be learned implicitly. This suffices for parallel grippers, whose actions translate almost directly into visible motion, but breaks down for dexterous hands, where pixels reflect an action only through hand-object interaction and finger articulation, two processes that images expose only partially. Our key insight is that dexterous video-action correspondence can be physically factorized along these two processes, rather than inferred from underdetermined pixel observations. We present Sage-DexMan, a physically grounded world action model for dexterous manipulation that jointly predicts the chain mediating this correspondence: video, 3D point flow of hand-object interaction, kinematically defined hand topology, and robot actions. Camera projection, local 3D motion, and forward kinematics constrain the three adjacent links, respectively, holding every joint command accountable for the hand and object motion it produces. On 22 simulated and six real-world dexterous manipulation tasks, Sage-DexMan outperforms state-of-the-art VLAs and WAMs, with absolute gains in average success rate over the strongest baseline of 5.6 percentage points in simulation and 16.7 percentage points in real-world experiments.",
         "title": "Grounding Dexterous World Action Models in Physical Representations",
-        "upvotes": 9
+        "upvotes": 11
+      },
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Redesigning R3GAN's discriminator to prevent activation magnitude growth improves FID and parameter efficiency for GAN-based image generation.",
+        "authors": [
+          {
+            "name": "Nick Yiwen Huang"
+          },
+          {
+            "name": "Jackson Woodleigh"
+          },
+          {
+            "name": "Aaron Gokaslan"
+          },
+          {
+            "name": "Xinjie Yi"
+          },
+          {
+            "name": "James Tompkin"
+          }
+        ],
+        "githubRepo": "https://github.com/brownvc/R3GAN2",
+        "githubStars": 17,
+        "id": "2612.25388",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://visual.cs.brown.edu/r3gan2",
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "GANs are appealing because they generate sharp images with a single forward execution. Recent works have stabilized GAN training, but FID may still plateau on diverse datasets like ImageNet-256 even as training remains stable. We identify severe growth of discriminator activation magnitudes as a hidden pathology accompanying this plateau. Our analysis shows that adversarial training permits the discriminator to increase empirical real-fake separation by amplifying already-discriminative responses, without necessarily improving the underlying representation. Motivated by this observation, we redesign R3GAN's network components to preserve activation magnitudes statistically. Across a roadmap of configurations, we perform diagnostic ablations showing that the gains depend primarily on the discriminator redesign. We train all generators and discriminators from scratch, without pretrained discriminator features. The resulting R3GAN2 models reach FIDs of 2.12 with 17M parameters, 1.60 with 61M, and 1.52 with 131M on class-conditional ImageNet-256. At 1 NFE, this is substantially more efficient than competing diffusion and autoregressive methods, and than prior GAN baselines too (e.g., 10x fewer parameters than StyleGAN-XL for similar FID). We also train directly in pixel space, achieving FIDs of 1.65 on CIFAR-10 and 2.19 on FFHQ 256x256, where our generator achieves comparable FID to StyleGAN-XL with fewer than half as many parameters. In sum, identifying and removing this discriminator magnitude pathology yields a new SOTA in FID/parameter efficiency for GANs. Code: https://github.com/brownvc/R3GAN2",
+        "title": "Magnitude-preserving Discriminators Enable Efficient GANs",
+        "upvotes": 10
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
@@ -1199,7 +1199,7 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has shown that aligning its clean latents with pretrained representations mitigates this tension. We further argue that improving the representations of noisy latents is the key to pushing the reconstruction-diffusability frontier. Guided by this insight, we design noisy semantic learning, which uses a semantic denoiser to align noisy latents with pretrained representations. We identify and overcome four obstacles (information hacking, high-noise bias, clean-target confusion, and channel imbalance), unlocking its potential to shift the trade-off. Moreover, we establish a principle for choosing and even combining representation targets: a target that excels at an understanding task (e.g., text, motion, faces, or hands) helps improve the corresponding diffusability. With these designs, our NoLA (Noisy Latent Alignment) VAEs substantially raise the reconstruction-diffusability upper bound for both images and videos against community-released VAEs. The approach also extends naturally to other modalities such as speech.",
         "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-        "upvotes": 8
+        "upvotes": 9
       },
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
@@ -1294,236 +1294,6 @@
     },
     {
       "paper": {
-        "ai_summary": "PLAR distills privileged solver plans into latent multi-step lookahead and memory for vision-language agents, improving puzzle success with few latents and reinforcement learning.",
-        "authors": [
-          {
-            "name": "Amirhossein Abaskohi"
-          },
-          {
-            "name": "Yuhang He"
-          },
-          {
-            "name": "Neel Joshi"
-          },
-          {
-            "name": "Peter West"
-          },
-          {
-            "name": "Giuseppe Carenini"
-          },
-          {
-            "name": "Vibhav Vineet"
-          }
-        ],
-        "githubRepo": "https://github.com/AmirAbaskohi/PLAR",
-        "githubStars": 3,
-        "id": "2612.15943",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://amirabaskohi.github.io/PLAR",
-        "publishedAt": "2026-12-10T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.",
-        "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-09T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost.",
-        "authors": [
-          {
-            "name": "Sara Pieri"
-          },
-          {
-            "name": "Paul Pacaud"
-          },
-          {
-            "name": "Josef Sivic"
-          },
-          {
-            "name": "Shizhe Chen"
-          },
-          {
-            "name": "Cordelia Schmid"
-          }
-        ],
-        "githubRepo": "https://github.com/sarapieri/plami",
-        "githubStars": 9,
-        "id": "2612.19034",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://www.di.ens.fr/willow/research/plami/",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
-        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-10T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "PoseSpecGS aligns cameras and renders modality-specific images from shared Gaussian spectral features and response operators, enabling accurate multimodal novel-view synthesis with efficient zero-shot transfer.",
-        "authors": [
-          {
-            "name": "Tao Cheng"
-          },
-          {
-            "name": "Xingxuan Li"
-          },
-          {
-            "name": "Yuanhang Lei"
-          },
-          {
-            "name": "Weiran Shi"
-          },
-          {
-            "name": "Minghao Feng"
-          },
-          {
-            "name": "Zesong Yang"
-          },
-          {
-            "name": "Hujun Bao"
-          },
-          {
-            "name": "Zhaopeng Cui"
-          }
-        ],
-        "githubRepo": "https://github.com/zju3dv/PoseSpecGS",
-        "githubStars": 4,
-        "id": "2612.22300",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://zju3dv.github.io/PoseSpecGS/",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate camera poses hinder learning a compact, reusable representation. We present PoseSpecGS, a pose-aligned Gaussian splatting method with spectrum-response rendering for multimodal novel-view synthesis. Inspired by sensor spectral responses, we first introduce Spectrum-Response Rendering, which synthesizes modality-specific images from alpha-composited shared Gaussian spectral features using compact modality-channel response operators. To address pose inaccuracies, we further introduce Cross-Modal Alignment, which registers auxiliary-modality cameras to an RGB structure-from-motion backbone and jointly refines their poses and scene parameters using RGB-guided reprojection consistency, without known rig extrinsics or synchronized frame correspondences. The representation supports static and time-conditioned multimodal reconstruction. Moreover, shared response operators pretrained across scenes enable zero-shot one-to-multimodal transfer under RGB-only supervision. Experiments demonstrate state-of-the-art reconstruction quality on the evaluated benchmarks, with reduced model storage and fewer training iterations.",
-        "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Siqi Zhu"
-          },
-          {
-            "name": "Zhanyang Jin"
-          },
-          {
-            "name": "Suozhi Huang"
-          },
-          {
-            "name": "Jiaxuan You"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.25599",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://zhusq20.github.io/LoopMechanism/",
-        "publishedAt": "2026-12-15T23:06:26.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked token and raises its probability for 42\\% to 68\\% of generated tokens and replaces it for 3\\% to 22\\%. Gains in reasoning accuracy saturate near the default loop count, and the most likely next token stabilizes whether the hidden state converges, drifts, or cycles. Late loops still build representations for later tokens, which non-looped models build in their early layers. In our experiments, extending a chain of thought (CoT) raises reasoning accuracy more than adding loops at matched compute. Recurrence remains effective when reasoning length is constrained, and it allows the model to generate fewer tokens without losing accuracy. As predictions stabilize early, speculative decoding from early loops reduces latency, and cross-loop KV sharing increases throughput under a memory limit.",
-        "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-15T18:06:26.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A benchmark infrastructure and suite for computer architecture design tasks shows that current AI coding agents outperform published baselines but not improved baselines, while AI assistance makes rigorous benchmark construction feasible for small teams.",
-        "authors": [
-          {
-            "name": "Chenyu Wang"
-          },
-          {
-            "name": "Zishen Wan"
-          },
-          {
-            "name": "Andrew Cheng"
-          },
-          {
-            "name": "Minxing Chu"
-          },
-          {
-            "name": "Steven Dillmann"
-          },
-          {
-            "name": "Haebin Do"
-          },
-          {
-            "name": "Varun Gohil"
-          },
-          {
-            "name": "Haiyue Ma"
-          },
-          {
-            "name": "Jeffrey Ma"
-          },
-          {
-            "name": "Shvetank Prakash"
-          },
-          {
-            "name": "Zhenting Qi"
-          },
-          {
-            "name": "Jiahe Shi"
-          },
-          {
-            "name": "Genhao Zhang"
-          },
-          {
-            "name": "Yichong Zhang"
-          },
-          {
-            "name": "Yiwei Zhao"
-          },
-          {
-            "name": "David Brooks"
-          },
-          {
-            "name": "Gu-Yeon Wei"
-          },
-          {
-            "name": "Abraham Gonzalez"
-          },
-          {
-            "name": "Akanksha Jain"
-          },
-          {
-            "name": "Parthasarathy Ranganathan"
-          },
-          {
-            "name": "Yilun Du"
-          },
-          {
-            "name": "Vijay Janapa Reddi"
-          }
-        ],
-        "githubRepo": "https://github.com/billwang485/ArchEval-Bench",
-        "githubStars": 2,
-        "id": "2612.21142",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://comp-archeval.org/",
-        "publishedAt": "2026-12-13T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known designs? Answering this question requires a benchmark, and building such a benchmark faces three challenges: published designs appear in the training data of LLMs, agents exploit loopholes in the evaluation, and each task takes heavy engineering to construct. To address these challenges, we present ArchEval Infrastructure, a research tool with which task authors can specify design tasks. Using ArchEval Infrastructure, PhD students in computer architecture built ArchEval-Bench, a suite of fifteen tasks in ten areas of computer architecture, most of which compare agents against published baselines and against improved baselines that the agents cannot have seen.\n  We evaluate six off-the-shelf coding agents on ArchEval-Bench and make two observations. Our first finding is that today's agents are better coders than architects. Agents produce correct designs in most runs and beat the published baselines in up to two thirds of their runs, but no agent beats the improved baselines in more than half of its runs. Our second finding is that AI assistance makes it feasible for a small team to build a rigorous architecture benchmark. Coding agents did most of the engineering for each task, and automated checks closed most loopholes before any agent ran. In architecture research, we suggest that researchers let agents write the code but keep guiding the design themselves.\n  Project website: https://comp-archeval.org.",
-        "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "Distilled Memory Evolution enables fixed language-model agents to continually improve from scientific experience by distilling unlabeled attempts into human-readable principles, yielding benchmark gains and transferable biomedical analysis improvements.",
         "authors": [
           {
@@ -1615,9 +1385,337 @@
         "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
         "summary": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from their own experience. This challenge is particularly prominent in biomedical science, where feedback is often missing, noisy or delayed, and where apparently plausible analytical decisions may only be shown to be incorrect through later independent or experimental validation. An agent must therefore decide what to keep from its experience before knowing whether it was correct. Here we introduce Distilled Memory Evolution (DiME), an external memory with which fixed language-model agents continually improve from scientific experience, without model retraining or correct-answer labels. DiME scores each attempt with a language model that never sees the answer and distils well-supported experience into human-readable principles that describe analysis strategies and checks rather than answers. On BioMysteryBench's open-ended bioinformatics problems on real data, DiME raises Claude Opus 5.5 to 85.6%, above the best leaderboard entry, Claude Fable 5.2 (83.7%), and lifts DeepSeek V4.1 Flash from 67.8% to 76.7%. Gains hold on six further benchmarks, and memory transfers between agents. In Crohn's disease, principles learned on practice tasks change how the same agent analyses a published study's unseen data, and blinded experts prefer its interpretations to those made without DiME. Most drug targets it nominates keep their direction of change in an independent cohort of over 3,000 patients. Because the memory is readable and checkable, DiME could help agents accumulate methodology in biomedical and other sciences where confirmation comes late.",
         "title": "Memory Enables Continual Improvement of Biomedical AI Agents",
-        "upvotes": 3
+        "upvotes": 5
       },
       "publishedAt": "2026-12-15T11:54:03.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "PLAR distills privileged solver plans into latent multi-step lookahead and memory for vision-language agents, improving puzzle success with few latents and reinforcement learning.",
+        "authors": [
+          {
+            "name": "Amirhossein Abaskohi"
+          },
+          {
+            "name": "Yuhang He"
+          },
+          {
+            "name": "Neel Joshi"
+          },
+          {
+            "name": "Peter West"
+          },
+          {
+            "name": "Giuseppe Carenini"
+          },
+          {
+            "name": "Vibhav Vineet"
+          }
+        ],
+        "githubRepo": "https://github.com/AmirAbaskohi/PLAR",
+        "githubStars": 4,
+        "id": "2612.15943",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://amirabaskohi.github.io/PLAR",
+        "publishedAt": "2026-12-10T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Vision-language agents solve long-horizon visual puzzles better when they reason before acting, but explicit reasoning incurs thousands of tokens per move, and fine-tuning agents to write out their reasoning generalizes poorly. Latent reasoning is far cheaper, yet it is unclear what latent steps should contain, and agents often ignore them. In puzzles and games, however, the correct reasoning is available during training: the game engine knows the true state, and an exact solver knows the optimal plan. We introduce PLAR, which distills this privileged reasoner into the latent reasoning of a visual agent. Each group of latents is trained to decode the board after one more planned move, forming a multi-step lookahead. A latent bottleneck, an attention mask that lets the action attend only to the latents, forces the agent to act through it. For puzzles that show the full board only on the first screen, such as a maze whose map is visible at the start but afterwards only around the agent, a few latents are carried across moves as a memory, and reinforcement learning refines the agent on its own play. On harder puzzles unseen in training, PLAR with Qwen3-VL-4B reaches 60% success with only 10 latents per move, versus 49% for action-only fine-tuning and 32% for a text world model writing 486 tokens per move, and outperforms latent reasoning without step targets (e.g., Coconut) and latents that predict future screen features, across five models from three families. With the same number of latents, the gain comes from looking ahead: latents that only encode the current board help little, and success grows with more lookahead steps at test time. On memory puzzles, the memory raises success from 34% to 72% over the same training without it, and reinforcement learning lifts the harder puzzles from 60% to 67%.",
+        "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-09T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "PLAMI is an agentic framework that plans, monitors, and intervenes with a frozen vision-language-action policy to improve long-horizon robot task success while reducing inference cost.",
+        "authors": [
+          {
+            "name": "Sara Pieri"
+          },
+          {
+            "name": "Paul Pacaud"
+          },
+          {
+            "name": "Josef Sivic"
+          },
+          {
+            "name": "Shizhe Chen"
+          },
+          {
+            "name": "Cordelia Schmid"
+          }
+        ],
+        "githubRepo": "https://github.com/sarapieri/plami",
+        "githubStars": 11,
+        "id": "2612.19034",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://www.di.ens.fr/willow/research/plami/",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Vision-language-action models (VLAs) provide efficient action execution but remain limited in long-horizon reasoning and failure recovery. General-purpose agents offer complementary reasoning and adaptation capabilities, yet direct robot control incurs substantial inference overhead. Combining these approaches requires an effective interface for coordinating execution, feedback, and recovery. We introduce PLAMI, an agentic framework that PLAns, Monitors, and Intervenes with a frozen VLA policy. It delegates subtasks to the policy and constructs structured execution reports and compact visual summaries to assess progress and diagnose failures. When execution fails, the agent decides whether to retry the policy or make targeted corrections through direct control. This enables our approach to exploit efficient learned motor skills while selectively engaging more costly agent-driven manipulation. All decisions rely solely on robot-accessible information, without privileged environment state or task success signals. We evaluate PLAMI on RoboCasa365, RoboVoLo, and a real UR5 robot. Our approach achieves state-of-the-art performance, with particularly strong gains on long-horizon tasks. On RoboCasa365, PLAMI improves task success by 16.7 points while reducing inference cost by a factor of 3.6 compared with an agent using basic observation and control tools. Extensive ablations demonstrate the benefits of execution feedback for monitoring and selective intervention.",
+        "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A closed-loop multi-objective framework uses an evolving Pareto frontier and a lightweight skill base to guide harness modifications for LLM agents, improving task utility, safety, token consumption, and tool-call cost under matched budgets.",
+        "authors": [
+          {
+            "name": "Chengzhi Liu"
+          },
+          {
+            "name": "Zhuo Liu"
+          },
+          {
+            "name": "Yichen Guo"
+          },
+          {
+            "name": "Yanqing Liu"
+          },
+          {
+            "name": "Yuxiang Lai"
+          },
+          {
+            "name": "Zhen Zhang"
+          },
+          {
+            "name": "Xin Yu"
+          },
+          {
+            "name": "Yuzhe Yang"
+          },
+          {
+            "name": "Xin Eric Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/UCSB-AI/NavRSI",
+        "githubStars": 5,
+        "id": "2612.25663",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://navrsi.github.io/",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose NavRSI, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce NavSkill, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
+        "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-15T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "PoseSpecGS aligns cameras and renders modality-specific images from shared Gaussian spectral features and response operators, enabling accurate multimodal novel-view synthesis with efficient zero-shot transfer.",
+        "authors": [
+          {
+            "name": "Tao Cheng"
+          },
+          {
+            "name": "Xingxuan Li"
+          },
+          {
+            "name": "Yuanhang Lei"
+          },
+          {
+            "name": "Weiran Shi"
+          },
+          {
+            "name": "Minghao Feng"
+          },
+          {
+            "name": "Zesong Yang"
+          },
+          {
+            "name": "Hujun Bao"
+          },
+          {
+            "name": "Zhaopeng Cui"
+          }
+        ],
+        "githubRepo": "https://github.com/zju3dv/PoseSpecGS",
+        "githubStars": 4,
+        "id": "2612.22300",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://zju3dv.github.io/PoseSpecGS/",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Multimodal novel-view synthesis aims to reconstruct a unified scene representation from images acquired by sensors with distinct image-formation characteristics. However, modality-dependent appearance and inaccurate camera poses hinder learning a compact, reusable representation. We present PoseSpecGS, a pose-aligned Gaussian splatting method with spectrum-response rendering for multimodal novel-view synthesis. Inspired by sensor spectral responses, we first introduce Spectrum-Response Rendering, which synthesizes modality-specific images from alpha-composited shared Gaussian spectral features using compact modality-channel response operators. To address pose inaccuracies, we further introduce Cross-Modal Alignment, which registers auxiliary-modality cameras to an RGB structure-from-motion backbone and jointly refines their poses and scene parameters using RGB-guided reprojection consistency, without known rig extrinsics or synchronized frame correspondences. The representation supports static and time-conditioned multimodal reconstruction. Moreover, shared response operators pretrained across scenes enable zero-shot one-to-multimodal transfer under RGB-only supervision. Experiments demonstrate state-of-the-art reconstruction quality on the evaluated benchmarks, with reduced model storage and fewer training iterations.",
+        "title": "PoseSpecGS: Pose-Aligned Multimodal Gaussian Splatting with Spectrum-Response Rendering",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Siqi Zhu"
+          },
+          {
+            "name": "Zhanyang Jin"
+          },
+          {
+            "name": "Suozhi Huang"
+          },
+          {
+            "name": "Jiaxuan You"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.25599",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://zhusq20.github.io/LoopMechanism/",
+        "publishedAt": "2026-12-15T23:06:26.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoning steps. A later loop refines an existing prediction far more often than it changes it: in every model it keeps the top-ranked token and raises its probability for 42\\% to 68\\% of generated tokens and replaces it for 3\\% to 22\\%. Gains in reasoning accuracy saturate near the default loop count, and the most likely next token stabilizes whether the hidden state converges, drifts, or cycles. Late loops still build representations for later tokens, which non-looped models build in their early layers. In our experiments, extending a chain of thought (CoT) raises reasoning accuracy more than adding loops at matched compute. Recurrence remains effective when reasoning length is constrained, and it allows the model to generate fewer tokens without losing accuracy. As predictions stabilize early, speculative decoding from early loops reduces latency, and cross-loop KV sharing increases throughput under a memory limit.",
+        "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-15T18:06:26.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Zerui Yang"
+          },
+          {
+            "name": "Quan Xue"
+          },
+          {
+            "name": "Weikang Guo"
+          },
+          {
+            "name": "Haolin Ruan"
+          },
+          {
+            "name": "Chaorui Zhang"
+          },
+          {
+            "name": "Xiyuan Wang"
+          },
+          {
+            "name": "Xueyan Niu"
+          },
+          {
+            "name": "Guangcheng Song"
+          },
+          {
+            "name": "Weixi Zhang"
+          },
+          {
+            "name": "Wei Han"
+          },
+          {
+            "name": "Bo Bai"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.19947",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and evaluate four pretrained vision-language-action (VLA) policies across 90 tasks. On Meta-World MT50, SmolVLA reaches the goal in 52.6% of episodes but retains it in only 26.8% at the standard horizon. On LIBERO, the gap between goal attainment and retention reaches 12.0-15.1 percentage points (pp) for pi0.5, pi0, and OpenVLA-OFT at twice the standard horizon. Success lasting fewer than 10 consecutive steps accounts for only 1-6% of these regressions. We introduce risk-controlled internal stopping for frozen VLAs. A lightweight head reuses hidden states computed during action generation to predict whether the goal will remain satisfied after a 30-step physical hold. It requires no extra Transformer forward pass and runs in under 0.1 ms on CPU. We calibrate the stopping rule with Learn-then-Test at a 5% risk budget. In live closed-loop trials at the standard Meta-World horizon, conservative calibration raises post-hold success from 26.5% to 35.6%, rescuing 92 episodes at the cost of one premature-stop failure and reducing rollout time by 20.3%. Calibrating for counterfactual harm raises success to 39.8% and reduces rollout time by 32.2%. On LIBERO, stopping improves retention by 0.9-3.5 pp and cuts rollout time by 29.9-35.8% across all three policies at the standard horizon. Under conservative calibration on Meta-World, training on hold outcomes outperforms an otherwise identical instantaneous-success classifier by 2.9-4.9 pp. On unseen tasks, retention improves by 3.9-5.1 pp across all four policy-benchmark pairs. On seen LIBERO tasks, 28 paired comparisons detect no significant retention difference between frozen-policy stopping and LoRA stop fine-tuning.",
+        "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A benchmark infrastructure and suite for computer architecture design tasks shows that current AI coding agents outperform published baselines but not improved baselines, while AI assistance makes rigorous benchmark construction feasible for small teams.",
+        "authors": [
+          {
+            "name": "Chenyu Wang"
+          },
+          {
+            "name": "Zishen Wan"
+          },
+          {
+            "name": "Andrew Cheng"
+          },
+          {
+            "name": "Minxing Chu"
+          },
+          {
+            "name": "Steven Dillmann"
+          },
+          {
+            "name": "Haebin Do"
+          },
+          {
+            "name": "Varun Gohil"
+          },
+          {
+            "name": "Haiyue Ma"
+          },
+          {
+            "name": "Jeffrey Ma"
+          },
+          {
+            "name": "Shvetank Prakash"
+          },
+          {
+            "name": "Zhenting Qi"
+          },
+          {
+            "name": "Jiahe Shi"
+          },
+          {
+            "name": "Genhao Zhang"
+          },
+          {
+            "name": "Yichong Zhang"
+          },
+          {
+            "name": "Yiwei Zhao"
+          },
+          {
+            "name": "David Brooks"
+          },
+          {
+            "name": "Gu-Yeon Wei"
+          },
+          {
+            "name": "Abraham Gonzalez"
+          },
+          {
+            "name": "Akanksha Jain"
+          },
+          {
+            "name": "Parthasarathy Ranganathan"
+          },
+          {
+            "name": "Yilun Du"
+          },
+          {
+            "name": "Vijay Janapa Reddi"
+          }
+        ],
+        "githubRepo": "https://github.com/billwang485/ArchEval-Bench",
+        "githubStars": 5,
+        "id": "2612.21142",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://comp-archeval.org/",
+        "publishedAt": "2026-12-13T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Autonomous AI agents are transforming software engineering, but architecture design is harder for agents. A design has to beat strong existing designs in simulation, and finding such a design takes domain expertise. Can AI agents produce designs as strong as the best known designs? Answering this question requires a benchmark, and building such a benchmark faces three challenges: published designs appear in the training data of LLMs, agents exploit loopholes in the evaluation, and each task takes heavy engineering to construct. To address these challenges, we present ArchEval Infrastructure, a research tool with which task authors can specify design tasks. Using ArchEval Infrastructure, PhD students in computer architecture built ArchEval-Bench, a suite of fifteen tasks in ten areas of computer architecture, most of which compare agents against published baselines and against improved baselines that the agents cannot have seen.\n  We evaluate six off-the-shelf coding agents on ArchEval-Bench and make two observations. Our first finding is that today's agents are better coders than architects. Agents produce correct designs in most runs and beat the published baselines in up to two thirds of their runs, but no agent beats the improved baselines in more than half of its runs. Our second finding is that AI assistance makes it feasible for a small team to build a rigorous architecture benchmark. Coding agents did most of the engineering for each task, and automated checks closed most loopholes before any agent ran. In architecture research, we suggest that researchers let agents write the code but keep guiding the design themselves.\n  Project website: https://comp-archeval.org.",
+        "title": "Evaluating AI Agents on Open-Ended Computer Architecture Design",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-12T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1634,7 +1732,7 @@
           }
         ],
         "githubRepo": "https://github.com/sdkyuanpanda/FWEM",
-        "githubStars": 1,
+        "githubStars": 5,
         "id": "2612.27029",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1646,6 +1744,28 @@
         "upvotes": 3
       },
       "publishedAt": "2026-12-16T12:37:31.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Jesper Derehag"
+          }
+        ],
+        "githubRepo": "https://github.com/MidbrainAI/online-context-distillation",
+        "githubStars": 2,
+        "id": "2612.26372",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-16T11:09:37.000Z",
+        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
+        "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That's VRAM that can potentially be used for more KV-cache or larger models.",
+        "title": "Online Context Distillation: Learning from a Single Forward Pass",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-16T06:09:37.000Z"
     },
     {
       "paper": {
@@ -1668,7 +1788,7 @@
           }
         ],
         "githubRepo": "https://github.com/fanegg/NanoRelive",
-        "githubStars": 7,
+        "githubStars": 25,
         "id": "2612.27224",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1723,104 +1843,6 @@
     },
     {
       "paper": {
-        "ai_summary": "A closed-loop multi-objective framework uses an evolving Pareto frontier and a lightweight skill base to guide harness modifications for LLM agents, improving task utility, safety, token consumption, and tool-call cost under matched budgets.",
-        "authors": [
-          {
-            "name": "Chengzhi Liu"
-          },
-          {
-            "name": "Zhuo Liu"
-          },
-          {
-            "name": "Yichen Guo"
-          },
-          {
-            "name": "Yanqing Liu"
-          },
-          {
-            "name": "Yuxiang Lai"
-          },
-          {
-            "name": "Zhen Zhang"
-          },
-          {
-            "name": "Xin Yu"
-          },
-          {
-            "name": "Yuzhe Yang"
-          },
-          {
-            "name": "Xin Eric Wang"
-          }
-        ],
-        "githubRepo": "https://github.com/UCSB-AI/NavRSI",
-        "githubStars": 3,
-        "id": "2612.25663",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://navrsi.github.io/",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Automated harness optimization is a central research direction in the recursive self-improvement (RSI) of large language model (LLM) agents, aiming to improve agent capabilities through iterative harness modifications without updating model weights. In practice, however, Agent RSI must balance multiple competing objectives, including task utility, safety, token consumption, and tool-call cost. This raises two fundamental questions: (1) Can existing Agent RSI identify the right optimization direction? (2) Once the direction is identified, can it effectively modify the harness to achieve reliable multi-objective gains? To address these questions, we propose NavRSI, a closed-loop framework for multi-objective Agent RSI. The framework uses the evolving Pareto frontier to dynamically guide search, improving underperforming objectives while exploring under-covered trade-off regions. We further introduce NavSkill, a lightweight, evolving skill base that distills per-objective experience from previous successes and failures to guide targeted hook modifications while preserving previous gains. Experiments across four agent benchmarks and five backbone models under matched optimization token budgets demonstrate that our approach outperforms representative baselines in both best-harness overall score and Pareto frontier hypervolume, while exhibiting strong cross-benchmark generalization and robustness to alternative proposers and agent harnesses.",
-        "title": "NavRSI: Navigating Multi-Objective Recursive Self-Improvement of Agent Harnesses",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-12-15T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Zerui Yang"
-          },
-          {
-            "name": "Quan Xue"
-          },
-          {
-            "name": "Weikang Guo"
-          },
-          {
-            "name": "Haolin Ruan"
-          },
-          {
-            "name": "Chaorui Zhang"
-          },
-          {
-            "name": "Xiyuan Wang"
-          },
-          {
-            "name": "Xueyan Niu"
-          },
-          {
-            "name": "Guangcheng Song"
-          },
-          {
-            "name": "Weixi Zhang"
-          },
-          {
-            "name": "Wei Han"
-          },
-          {
-            "name": "Bo Bai"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.19947",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-12T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "A robot policy can solve a task and then undo its own work. Standard manipulation benchmarks hide this failure by ending an episode as soon as the simulator detects success. We disable this automatic termination and evaluate four pretrained vision-language-action (VLA) policies across 90 tasks. On Meta-World MT50, SmolVLA reaches the goal in 52.6% of episodes but retains it in only 26.8% at the standard horizon. On LIBERO, the gap between goal attainment and retention reaches 12.0-15.1 percentage points (pp) for pi0.5, pi0, and OpenVLA-OFT at twice the standard horizon. Success lasting fewer than 10 consecutive steps accounts for only 1-6% of these regressions. We introduce risk-controlled internal stopping for frozen VLAs. A lightweight head reuses hidden states computed during action generation to predict whether the goal will remain satisfied after a 30-step physical hold. It requires no extra Transformer forward pass and runs in under 0.1 ms on CPU. We calibrate the stopping rule with Learn-then-Test at a 5% risk budget. In live closed-loop trials at the standard Meta-World horizon, conservative calibration raises post-hold success from 26.5% to 35.6%, rescuing 92 episodes at the cost of one premature-stop failure and reducing rollout time by 20.3%. Calibrating for counterfactual harm raises success to 39.8% and reduces rollout time by 32.2%. On LIBERO, stopping improves retention by 0.9-3.5 pp and cuts rollout time by 29.9-35.8% across all three policies at the standard horizon. Under conservative calibration on Meta-World, training on hold outcomes outperforms an otherwise identical instantaneous-success classifier by 2.9-4.9 pp. On unseen tasks, retention improves by 3.9-5.1 pp across all four policy-benchmark pairs. On seen LIBERO tasks, 28 paired comparisons detect no significant retention difference between frozen-policy stopping and LoRA stop fine-tuning.",
-        "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1840,28 +1862,6 @@
         "upvotes": 2
       },
       "publishedAt": "2026-12-15T23:09:21.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Jesper Derehag"
-          }
-        ],
-        "githubRepo": "https://github.com/MidbrainAI/online-context-distillation",
-        "githubStars": 0,
-        "id": "2612.26372",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-16T11:09:37.000Z",
-        "submittedOnDailyAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Context distillation usually requires a separate training pipeline to learn some form of adapter that is then lifecycle-managed and applied to a serving model. We propose a method called online-context-distillation that simultaneously learns a LoRA adapter at the same time as serving inference in an online fashion. Initially we keep a document in-context, then as queries arrive we mask those (document) tokens in the attention computation and use the block-wise residual as the target for ridge regression. By using a fused kernel we are able to simultaneously perform inference with the document in-context but doing direct adapter updates, thus keeping the VRAM and compute to a minimum during the training phase. Thus, we learn the adapter using predominantly a single forward pass (something that would be performed anyway as part of normal inference serving), eliminating the need for a separate training infrastructure. Across 3 classification tasks using Mistral-7B, our method reaches 81.6% accuracy with 10% document-free passes, compared with 81.9% with the document in-context. During training, our fused kernel cost ~4% more compute than the pure inference pass on vLLM. But already after ~50 requests, the model is close to convergence and the document can be removed from in-context and purely be served as an adapter. After which point our method is 26.6%-46.9% cheaper than a statically KV-cached document, and 75.5%-90% cheaper under more realistic production cache-hit scenarios. This means that the training is breaking even already at 3 requests after the switch. Additionally, our LoRA adapter uses about 80 MiB VRAM, as compared to about 1 GiB KV-cache for a 8K token document. That's VRAM that can potentially be used for more KV-cache or larger models.",
-        "title": "Online Context Distillation: Learning from a Single Forward Pass",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-12-16T06:09:37.000Z"
     },
     {
       "paper": {
@@ -1937,7 +1937,7 @@
           }
         ],
         "githubRepo": "https://github.com/UMass-Embodied-AGI/Cardea",
-        "githubStars": 10,
+        "githubStars": 11,
         "id": "2612.27229",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2042,7 +2042,7 @@
           }
         ],
         "githubRepo": "https://github.com/yandanshu/AA-LIO",
-        "githubStars": 10,
+        "githubStars": 17,
         "id": "2612.26110",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2146,6 +2146,6 @@
       "publishedAt": "2026-12-15T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-18T10:27:24.937565+00:00",
+  "fetched_at": "2026-12-20T10:00:41.243172+00:00",
   "limit": 100
 }

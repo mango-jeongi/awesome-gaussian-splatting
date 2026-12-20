@@ -20,7 +20,7 @@
         "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
         "summary": "We introduce LingSante-3.1-flash, an open-weight mixture-of-experts model with 560B total parameters and 25B activated parameters per token, designed to strengthen medical reasoning and professional judgment while retaining general capabilities. We target healthcare workflows in which models must interpret evolving evidence, decide what to query, and act in the environment to deliver results. To support this setting, we use a multi-stage pipeline that progressively moves from knowledge acquisition to clinical decision execution: (1) pretraining on mixed medical and general corpora for a broad knowledge foundation, including a curated 2.4T-token medical corpus, (2) midtraining connects clinical evidence, diagnostic reasoning, and agent interaction through diagnostic paths, case reports, and tool-use trajectories, and (3) post-training turns medical reasoning, behavior alignment, and long-horizon interaction into verifiable tasks. LingSante-3.1-flash thus learns evidence-grounded judgment and state-dependent action rather than isolated capabilities. We then integrate capabilities from specialized reinforcement learning into a single model using multi-teacher on-policy distillation (MOPD), addressing both imbalances across tasks and conflicts in teacher supervision, and introduce exploratory MOPD (E-MOPD) to preserve valid student solutions that differ from teacher-preferred formulations. Across extensive evaluations, LingSante-3.1-flash shows strong performance on complex reasoning and agentic tasks in both medical and general domains. Model weights are available at https://huggingface.co/inclusionAI/LingSante-3.1-flash.",
         "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
-        "upvotes": 120
+        "upvotes": 113
       },
       "publishedAt": "2026-12-09T19:00:00.000Z"
     },
@@ -366,7 +366,7 @@
           }
         ],
         "githubRepo": "https://github.com/WayneJin0918/Echo-RoboWorld",
-        "githubStars": 20,
+        "githubStars": 23,
         "id": "2612.18985",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -663,7 +663,7 @@
           }
         ],
         "githubRepo": "https://github.com/QwenLM/Qwen-Image-2.1",
-        "githubStars": 2373,
+        "githubStars": 2378,
         "id": "2612.18943",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -767,7 +767,7 @@
           }
         ],
         "githubRepo": "https://github.com/hypervolve-ai/rsi-compass",
-        "githubStars": 33,
+        "githubStars": 35,
         "id": "2612.18769",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -877,7 +877,7 @@
           }
         ],
         "githubRepo": "https://github.com/robota-ai/robota",
-        "githubStars": 139,
+        "githubStars": 173,
         "id": "2612.13193",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1148,7 +1148,7 @@
           }
         ],
         "githubRepo": "https://github.com/timechess/LatentCommBench",
-        "githubStars": 6,
+        "githubStars": 7,
         "id": "2612.03355",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1160,6 +1160,40 @@
         "upvotes": 9
       },
       "publishedAt": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Hengtao Wu"
+          },
+          {
+            "name": "Zhanxun Liu"
+          },
+          {
+            "name": "Ningkai Wu"
+          },
+          {
+            "name": "Yifan Duan"
+          },
+          {
+            "name": "Xie Chen"
+          }
+        ],
+        "githubRepo": "https://github.com/HengtaoWu/xlive",
+        "githubStars": 51,
+        "id": "2612.14829",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://hengtaowu.github.io/xlive/",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
+        "summary": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet the frontend model still handles speaking and acting within a single generation stream, causing mutual interference. We present X-Live, a full-duplex voice agent system for real-time conversation and asynchronous background task execution. Its frontend model, X-Live Dual, uses an action-gated dual-branch architecture that generates natural dialogue and tool control concurrently across two parallel branches. Existing benchmarks, such as Full-Duplex-Bench v3, primarily focus on synchronous tool invocation and do not cover long-running asynchronous workflows. To bridge this gap, we introduce AsyncVoiceBench, a streaming speech benchmark for concurrent multi-task control and multi-turn dialogue. On Full-Duplex-Bench v3, X-Live leads open-source systems and matches or surpasses GPT-Realtime. On AsyncVoiceBench, it more than doubles the strongest external baseline's Pass@1 (0.470 vs. 0.230) and achieves substantial gains in response quality (0.471), naturalness (0.618), and follow-up answer rate (72.4%), demonstrating the effectiveness of dual-branch parallelism for speaking and acting. Code, models, dataset, and benchmark are available at https://hengtaowu.github.io/xlive.",
+        "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
+        "upvotes": 9
+      },
+      "publishedAt": "2026-12-08T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1338,40 +1372,6 @@
         "upvotes": 7
       },
       "publishedAt": "2026-12-09T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Hengtao Wu"
-          },
-          {
-            "name": "Zhanxun Liu"
-          },
-          {
-            "name": "Ningkai Wu"
-          },
-          {
-            "name": "Yifan Duan"
-          },
-          {
-            "name": "Xie Chen"
-          }
-        ],
-        "githubRepo": "https://github.com/HengtaoWu/xlive",
-        "githubStars": 49,
-        "id": "2612.14829",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://hengtaowu.github.io/xlive/",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
-        "summary": "Real-time voice agents are evolving from pure conversation to performing tasks for users during interaction, making it essential to sustain natural dialogue while long-running tasks execute. Recent frontend-backend dual-agent architectures separate real-time conversation from backend execution, yet the frontend model still handles speaking and acting within a single generation stream, causing mutual interference. We present X-Live, a full-duplex voice agent system for real-time conversation and asynchronous background task execution. Its frontend model, X-Live Dual, uses an action-gated dual-branch architecture that generates natural dialogue and tool control concurrently across two parallel branches. Existing benchmarks, such as Full-Duplex-Bench v3, primarily focus on synchronous tool invocation and do not cover long-running asynchronous workflows. To bridge this gap, we introduce AsyncVoiceBench, a streaming speech benchmark for concurrent multi-task control and multi-turn dialogue. On Full-Duplex-Bench v3, X-Live leads open-source systems and matches or surpasses GPT-Realtime. On AsyncVoiceBench, it more than doubles the strongest external baseline's Pass@1 (0.470 vs. 0.230) and achieves substantial gains in response quality (0.471), naturalness (0.618), and follow-up answer rate (72.4%), demonstrating the effectiveness of dual-branch parallelism for speaking and acting. Code, models, dataset, and benchmark are available at https://hengtaowu.github.io/xlive.",
-        "title": "X-Live: Concurrent Speaking and Acting in Real-Time Voice Agents",
-        "upvotes": 7
-      },
-      "publishedAt": "2026-12-08T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1681,7 +1681,7 @@
           }
         ],
         "githubRepo": "https://github.com/Soul-AILab/Loxi-Edit",
-        "githubStars": 257,
+        "githubStars": 321,
         "id": "2612.12697",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1801,7 +1801,7 @@
           }
         ],
         "githubRepo": "https://github.com/joon-stack/LTA",
-        "githubStars": 11,
+        "githubStars": 12,
         "id": "2612.15909",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1850,6 +1850,37 @@
         "upvotes": 3
       },
       "publishedAt": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Liav Eitan"
+          },
+          {
+            "name": "Amit Berger"
+          },
+          {
+            "name": "Lilach Saban"
+          },
+          {
+            "name": "Roy Hajaj"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.13924",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
+        "summary": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent configurations over three attempts each and report recall with precision beside it. Even the best agent misses 59% of the fixes, and 31 of the 89 are raised by no agent in any attempt. Reading the code is not what stops them: 22 of those 31 had at least 90% of their changed code displayed to an agent at least once.",
+        "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-07T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1986,37 +2017,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Liav Eitan"
-          },
-          {
-            "name": "Amit Berger"
-          },
-          {
-            "name": "Lilach Saban"
-          },
-          {
-            "name": "Roy Hajaj"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.13924",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-08T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-14T00:00:00.000Z",
-        "summary": "When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent configurations over three attempts each and report recall with precision beside it. Even the best agent misses 59% of the fixes, and 31 of the 89 are raised by no agent in any attempt. Reading the code is not what stops them: 22 of those 31 had at least 90% of their changed code displayed to an agent at least once.",
-        "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-12-07T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "TRACER detects diverse image forgeries by jointly modeling fine-grained and logical deviations from real-image distributions, achieving strong generalization to unseen synthetic images and videos.",
         "authors": [
           {
@@ -2030,7 +2030,7 @@
           }
         ],
         "githubRepo": "https://github.com/LangShiyun/TRACER",
-        "githubStars": 30,
+        "githubStars": 35,
         "id": "2612.18922",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2143,7 +2143,7 @@
           }
         ],
         "githubRepo": "https://github.com/primorLee/JEV-WAM",
-        "githubStars": 18,
+        "githubStars": 31,
         "id": "2612.09104",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2247,6 +2247,6 @@
       "publishedAt": "2026-11-26T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-18T10:27:24.937565+00:00",
+  "fetched_at": "2026-12-20T10:00:41.243172+00:00",
   "limit": 100
 }

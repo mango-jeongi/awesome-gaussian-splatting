@@ -7,94 +7,6 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Hao Ai"
-          },
-          {
-            "name": "Qi Cai"
-          },
-          {
-            "name": "Jingwen Chen"
-          },
-          {
-            "name": "Yang Chen"
-          },
-          {
-            "name": "Chengmin Gao"
-          },
-          {
-            "name": "Zijian Gong"
-          },
-          {
-            "name": "Dong Li"
-          },
-          {
-            "name": "Yehao Li"
-          },
-          {
-            "name": "Chang Liu"
-          },
-          {
-            "name": "Tao Mei"
-          },
-          {
-            "name": "Yingwei Pan"
-          },
-          {
-            "name": "Yi Peng"
-          },
-          {
-            "name": "Zhaofan Qiu"
-          },
-          {
-            "name": "Zhen Shen"
-          },
-          {
-            "name": "Leilei Shi"
-          },
-          {
-            "name": "Liwu Xu"
-          },
-          {
-            "name": "Jing Wang"
-          },
-          {
-            "name": "Shipeng Wang"
-          },
-          {
-            "name": "Yimeng Wang"
-          },
-          {
-            "name": "Ting Yao"
-          },
-          {
-            "name": "Kai Yu"
-          },
-          {
-            "name": "Yiheng Zhang"
-          },
-          {
-            "name": "Rui Zheng"
-          }
-        ],
-        "githubRepo": "https://github.com/HiDream-ai/API-World",
-        "githubStars": 254,
-        "id": "2612.22396",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
-        "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
-        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-        "upvotes": 240
-      },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
             "name": "Yixiong Chen"
           },
           {
@@ -315,7 +227,7 @@
           }
         ],
         "githubRepo": "https://github.com/OpenRSI-Foundation/openphysics-bench",
-        "githubStars": 11,
+        "githubStars": 12,
         "id": "2612.18501",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -324,7 +236,7 @@
         "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
         "summary": "Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks across seven subdomains of physics, including 41 open research problems. Each task establishes a research reference from the literature or verified results and uses a programmatic verifier to measure further progress. The benchmark is validated through domain-expert review, adversarial verifier testing, and trajectory audits. Using OpenPhysics-Bench, we evaluate 20 model-harness configurations across 1,200 autonomous research runs, with a six-hour budget per task. AI agents advance beyond established research references on 30 of the 41 open problems. Agents are more successful at advancing existing results through rigorous proofs and certified computations than through new constructions or optimization. Beyond benchmark performance, these experiments yield 35 new scientific results identified through independent verification and literature comparison. Among them, agents establish optimal distances for seven quantum error-correcting code-table entries, rigorously prove the existence of periodic three-body orbits, and construct a configuration of five equal positive charges with more equilibrium points than conjectured by Maxwell.",
         "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-        "upvotes": 153
+        "upvotes": 157
       },
       "publishedAt": "2026-12-10T19:00:00.000Z"
     },
@@ -352,9 +264,97 @@
         "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
         "summary": "The cost of advancing frontier intelligence depends as much on software as on hardware. We present NexTron, Physion Labs' GPU-agnostic training engine, which introduces a new paradigm for model training by breaking the traditional dependence of model scale and training efficiency on GPU memory capacity through a RAM-centric architecture: persistent model states reside in host RAM, while GPU high-bandwidth memory (HBM) holds only the working set of computation. This separation enables larger batches, less recomputation, and longer contexts, while the runtime overlaps data movement and state updates with GPU execution. Across 14 open dense and Mixture-of-Experts (MoE) models spanning 4B to 2.8T parameters on 8 to 224 NVIDIA H100 GPUs, NexTron achieves up to 54.9% Model FLOPs Utilization (MFU) in BF16, scales MoE pre-training to 224 GPUs at 97.5% of linear throughput, and enables full-parameter training of the 2.8T-parameter Kimi-K3.1-Pro at a million-token context length. On the same models, NexTron achieves 1.13--6.6times the per-GPU throughput of NVIDIA's fastest published Megatron Bridge runs, including one using FP8 matrix multiplications, and 3.35--21.4times that of Megatron Core and DeepSpeed ZeRO-3. On eight AMD Instinct MI325X GPUs, the same engine achieves 45.6% MFU, up to 4.44times the throughput of ROCm + Megatron, and 1.22--1.67times its own throughput on eight NVIDIA H200 GPUs. In online reinforcement learning, NexTron achieves 1.3--3.3times the GRPO iteration throughput of veRL and Miles on Qwen3.8-27B using the same 16 GPUs, with GRPO and vLLM rollouts demonstrated across eight models on up to 96 GPUs. Within the same hardware budget, NexTron enables the training of far larger models while extracting substantially more computational performance from existing GPUs.",
         "title": "NexTron: Next-Generation Training Engine for Frontier Models",
-        "upvotes": 107
+        "upvotes": 108
       },
       "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Hao Ai"
+          },
+          {
+            "name": "Qi Cai"
+          },
+          {
+            "name": "Jingwen Chen"
+          },
+          {
+            "name": "Yang Chen"
+          },
+          {
+            "name": "Chengmin Gao"
+          },
+          {
+            "name": "Zijian Gong"
+          },
+          {
+            "name": "Dong Li"
+          },
+          {
+            "name": "Yehao Li"
+          },
+          {
+            "name": "Chang Liu"
+          },
+          {
+            "name": "Tao Mei"
+          },
+          {
+            "name": "Yingwei Pan"
+          },
+          {
+            "name": "Yi Peng"
+          },
+          {
+            "name": "Zhaofan Qiu"
+          },
+          {
+            "name": "Zhen Shen"
+          },
+          {
+            "name": "Leilei Shi"
+          },
+          {
+            "name": "Liwu Xu"
+          },
+          {
+            "name": "Jing Wang"
+          },
+          {
+            "name": "Shipeng Wang"
+          },
+          {
+            "name": "Yimeng Wang"
+          },
+          {
+            "name": "Ting Yao"
+          },
+          {
+            "name": "Kai Yu"
+          },
+          {
+            "name": "Yiheng Zhang"
+          },
+          {
+            "name": "Rui Zheng"
+          }
+        ],
+        "githubRepo": "https://github.com/HiDream-ai/API-World",
+        "githubStars": 256,
+        "id": "2612.22396",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
+        "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths toward this objective. HiDream-O1-Video develops learned event coherence through multi-level causal binding at the levels of structure, distribution, and preference: event orchestration, native text--video--audio generation under synchronized audiovisual supervision, and diffusion reinforcement learning with multimodal rewards. It supports content-adaptive 5--20-second generation at 1080p and ranks first on the VBench leaderboard with a Total Score of 89.74. In Artificial Analysis's Image-to-Video arena, HiDream-O1-Video-1.1 ranks fourth without audio (1131 Elo) and ninth with audio (1129 Elo). HiDream-A1 extends the same objective to agentic, programmable, and interactive worlds. A coding agent constructs executable environments, and modify entity states, physical parameters, and behavior rules. Successive interventions update a persistent world state. Semantic rollouts guide video diffusion, while entity-grounded World Memory supports visual continuity. We specifically construct a new API World Bench to evaluate physical consistency, causal response, and counterfactual behavior in video generation across 38 task families and 1,064 episodes.",
+        "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+        "upvotes": 106
+      },
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "paper": {
@@ -386,7 +386,7 @@
           }
         ],
         "githubRepo": "https://github.com/ArcheOne-AI/ArcheOne-3D",
-        "githubStars": 102,
+        "githubStars": 171,
         "id": "2612.19038",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -450,7 +450,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/flex",
-        "githubStars": 16,
+        "githubStars": 17,
         "id": "2612.21487",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -514,7 +514,7 @@
         "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
         "summary": "World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement target. A depth error of just a few centimeters can lead to a missed grasp or a misplaced object. Geometry can provide complementary supervision, but studying it through estimated targets can conflate the effect of supervision with reconstruction errors. We build on high-quality geometric supervision to study its contribution to policy learning while limiting the influence of estimation errors. In simulation, we construct these targets from ground-truth depth. Our method, AuxGeoWAM, adds an auxiliary geometry diffusion transformer that denoises current and future XYZ point maps conditioned on the backbone's visual features. Fixed asymmetric attention allows geometry to read visual features but prevents the policy from reading geometry tokens throughout training. Geometric gradients thereby supervise the backbone without creating a forward dependency on the auxiliary branch. Removing the branch at inference preserves the original inputs and inference architecture, avoiding additional requirements for accurate geometric observations at deployment. AuxGeoWAM achieves 99.25% success on LIBERO and 93.17% on RoboTwin 2.0. On LIBERO-Plus, the LIBERO-trained policy outperforms Fast-WAM-Joint by 6.35 percentage points without adaptation. With Clean-only training on RoboTwin, the gains over the same baseline are 6.80 points on Random and 6.46 on Clean. Across four real-world pick-and-place tasks, AuxGeoWAM achieves 75.0% success, 22.5 percentage points above the strongest evaluated baseline. Ablations compare ground-truth XYZ and teacher features under head-only and three-view supervision.",
         "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-        "upvotes": 49
+        "upvotes": 48
       },
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
@@ -1074,7 +1074,7 @@
           }
         ],
         "githubRepo": "https://github.com/camel-ai/camel",
-        "githubStars": 18136,
+        "githubStars": 18143,
         "id": "2612.18082",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1105,7 +1105,7 @@
           }
         ],
         "githubRepo": "https://github.com/cvlab-kaist/TAM",
-        "githubStars": 6,
+        "githubStars": 7,
         "id": "2612.22942",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1160,7 +1160,7 @@
         "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
         "summary": "Sustained LLM self-evolution depends on continually generating training data suited to the model's current state rather than relying on static corpora or manually escalating surface complexity. We introduce SENS (Self-Evolution via Needs-Driven Synthesis), which uses a model's post-RL copy to expose capability gaps via token-level KL divergence, synthesizes targeted problems within a fixed pipeline, and iterates self-evolution via on-policy distillation (OPD) and reinforcement learning (RL). Starting from a base model forked into student and teacher copies, SENS performs one cold-start RL update on 1,024 external math problems and then operates entirely without external problem banks under a fixed finite-integer interpreter. Each round trains a synthesizer to amplify teacher-student conditional divergence, transfers preferences via OPD, re-selects RL problems by combining divergence with verifiable accuracy advantage, and runs GRPO from a student copy to form the next teacher. Over nine self-generated rounds on Qwen3-4B, SENS raises the six-benchmark math average by 24.28 percentage points above the cold-start teacher to 68.05% (AIME2024: 28.96% to 60.42%), transferring across mathematical structures to geometry and continuous math (45.33% of AIME net gain) and zero-shot to coding. Mechanistic analysis explains why this loop works: same-architecture teachers allow small-budget synthetic OPD to reliably absorb policy preferences, outcome-advantage re-selection isolates residual gaps even when average token distributions are close, and each RL round introduces new update directions rather than repeating prior extrapolation.",
         "title": "SENS: Self-Evolving LLM via OPD for Needs-Driven Synthesis",
-        "upvotes": 29
+        "upvotes": 30
       },
       "publishedAt": "2026-12-12T19:00:00.000Z"
     },
@@ -1246,7 +1246,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/ArtRL",
-        "githubStars": 61,
+        "githubStars": 65,
         "id": "2612.21970",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1289,6 +1289,37 @@
     },
     {
       "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Yifei Li"
+          },
+          {
+            "name": "Zhehao Yin"
+          },
+          {
+            "name": "Jie Yan"
+          },
+          {
+            "name": "Zhensu Sun"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.21946",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://swe-quant.github.io",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
+        "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.",
+        "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+        "upvotes": 22
+      },
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "LiveSpace is a training-free framework that incrementally builds online spatial memory from continuous video and uses query-aware plan-retrieve-answer with a frozen MLLM to answer spatial questions accurately and with low latency.",
         "authors": [
           {
@@ -1320,31 +1351,34 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Yifei Li"
+            "name": "Lovart Research"
           },
           {
-            "name": "Zhehao Yin"
+            "name": "Haofan Wang"
           },
           {
-            "name": "Jie Yan"
+            "name": "Song Wu"
           },
           {
-            "name": "Zhensu Sun"
+            "name": "Tianyu Lao"
+          },
+          {
+            "name": "Yichen Gong"
           }
         ],
         "githubRepo": null,
         "githubStars": null,
-        "id": "2612.21946",
+        "id": "2612.20174",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://swe-quant.github.io",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "projectPage": "https://mtvedit-bench.github.io/",
+        "publishedAt": "2026-12-12T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
-        "summary": "As autonomous coding agents achieve strong performance in general software engineering, they are increasingly adopted across quantitative research and trading systems. Unlike general software bugs that surface as explicit crashes, quantitative defects often fail silently: code executes and yields plausible outputs while violating mathematical, statistical, or economic assumptions, undermining research validity and capital safety. Yet existing repository-level benchmarks focus on general-purpose software infrastructure, leaving quantitative engineering reliability unmeasured. To fill this gap, we introduce SWE-Quant, a PR-grounded benchmark of 200 real-world 2026 tasks across 12 institutional quantitative repositories and 26,847 executable tests, evaluated offline under fail-closed grading with audited contracts. Across 19 models from 8 families, even the strongest frontier models resolve under 60% of tasks, with 72.0% of failures arising from silent quantitative or regression violations versus 9.7% general SE errors, confirming a persistent reliability gap in quantitative software engineering. The SWE-Quant dataset will be publicly released upon acceptance.",
-        "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
-        "upvotes": 21
+        "summary": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the clip is unsuitable for delivery. We use separate controls to probe how repeated variational autoencoder (VAE) reconstruction, unintended changes introduced by diffusion transformers, and lossy media transcoding contribute to this degradation. Even with direct latent handover, video and audio still drift when the model is instructed to leave the clip unchanged. Single-turn evaluations fail to capture this cumulative drift. We therefore introduce MTVEdit-Bench, which tracks editing success and audio-visual quality across 350 five- and ten-turn chains comprising 2,375 annotated edits, with still-image references on selected turns. To mitigate model-induced drift, we further propose MTVEdit, which trains video editing models on their own multi-turn rollouts. On-Policy Masked Distillation guides changes within the estimated edit region, while frequency-split supervision and an audio loss encourage preservation of the surrounding scene and soundtrack. We evaluate MTVEdit against MiniMax-H3 and H3-Pika on 20 five-second local visual editing chains from MTVEdit-Bench and all 200 chains from its companion set, MTVEdit-Bench-H3. Across both test sets and chain lengths, MTVEdit achieves the highest mean final scores for technical video quality, frame quality, and audio production quality. Compared with H3-Pika, it better preserves all three from the first edit to the last, with a trade-off in average editing success. The quality advantage persists even on chains where both models pass every turn.",
+        "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
+        "upvotes": 16
       },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1382,7 +1416,7 @@
           }
         ],
         "githubRepo": "https://github.com/PhysHow/PhysHow",
-        "githubStars": 14,
+        "githubStars": 15,
         "id": "2612.17324",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1394,40 +1428,6 @@
         "upvotes": 16
       },
       "publishedAt": "2026-12-09T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Lovart Research"
-          },
-          {
-            "name": "Haofan Wang"
-          },
-          {
-            "name": "Song Wu"
-          },
-          {
-            "name": "Tianyu Lao"
-          },
-          {
-            "name": "Yichen Gong"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.20174",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://mtvedit-bench.github.io/",
-        "publishedAt": "2026-12-12T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
-        "summary": "In multi-turn video editing, each edited clip becomes the input to the next edit. Even when individual edits succeed, brightness loss, visual artifacts, and audio distortion can accumulate until the clip is unsuitable for delivery. We use separate controls to probe how repeated variational autoencoder (VAE) reconstruction, unintended changes introduced by diffusion transformers, and lossy media transcoding contribute to this degradation. Even with direct latent handover, video and audio still drift when the model is instructed to leave the clip unchanged. Single-turn evaluations fail to capture this cumulative drift. We therefore introduce MTVEdit-Bench, which tracks editing success and audio-visual quality across 350 five- and ten-turn chains comprising 2,375 annotated edits, with still-image references on selected turns. To mitigate model-induced drift, we further propose MTVEdit, which trains video editing models on their own multi-turn rollouts. On-Policy Masked Distillation guides changes within the estimated edit region, while frequency-split supervision and an audio loss encourage preservation of the surrounding scene and soundtrack. We evaluate MTVEdit against MiniMax-H3 and H3-Pika on 20 five-second local visual editing chains from MTVEdit-Bench and all 200 chains from its companion set, MTVEdit-Bench-H3. Across both test sets and chain lengths, MTVEdit achieves the highest mean final scores for technical video quality, frame quality, and audio production quality. Compared with H3-Pika, it better preserves all three from the first edit to the last, with a trade-off in average editing success. The quality advantage persists even on chains where both models pass every turn.",
-        "title": "MTVEdit-Bench: Benchmarking Editability and Audio-Visual Quality in Multi-Turn Video Editing",
-        "upvotes": 14
-      },
-      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1816,7 +1816,7 @@
           }
         ],
         "githubRepo": "https://github.com/Valen-Team/Valen",
-        "githubStars": 955,
+        "githubStars": 951,
         "id": "2612.19976",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1826,6 +1826,28 @@
         "summary": "Valen-Decision-1.5 is an open family of five fast, non-deliberative (System One) multimodal decision models (0.8B--27B). Given text, images, or video, the models return probabilities for predicates, choices, and ordinal scores in one forward pass without decoding text. We adapt the block-bidirectional attention used in Base Labs' Mammoth-1 and Elephant-1 to process multiple questions over a shared state. In the same pass, an anchor-free head uses the visual grid to locate each referent without requiring candidate boxes.\n  Across ten public tracks, mean negative log-likelihood and Brier score fall monotonically with model size. The 27B model leads five 27B-class peers on eight of nine shared tracks, scoring 82.8 on Decision Index Vision and 74.6 on Text. Its mean Brier score is 32--41\\% lower across seven tracks.\n  On BANKING77, a fixed validation threshold lets the 4B model route 76.1\\% of held-out tickets with 1.85\\% error among accepted cases. On 13 images, the 27B model localizes 27 of 30 referents at an intersection-over-union threshold of 0.75, yet assigns high confidence to all three misses. A paired 0.8B ablation also shows that bidirectional attention can hurt accuracy when dozens of questions share one state. We release all five models and JevalKit under Apache~2.0.",
         "title": "Valen-Decision-1.5 Technical Report",
         "upvotes": 7
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style and local control, and continuation, with a distilled four-step variant.",
+        "authors": [
+          {
+            "name": "Chihiro Arata"
+          }
+        ],
+        "githubRepo": "https://github.com/Aratako/Irodori-TTS",
+        "githubStars": 1977,
+        "id": "2612.20156",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
+        "summary": "We present Irodori-TTS v5, an open Japanese text-to-speech model. It is a diffusion transformer trained with flow matching that generates the continuous latents of an audio variational autoencoder (VAE). A single model supports zero-shot voice cloning from up to 120 seconds of reference audio, voice design from a free-form description of the speaker, style control from a description of the delivery, local control through tags written inside the text, and continuation of an existing recording. It is trained on about 123,000 hours of speech whose captions and tags were written by a fine-tuned audio language model. On the Joyo Kanji Yomi Benchmark: Parakeet Edition, Irodori-TTS v5 reaches a reading accuracy of 95.1% without reference audio, the highest among the open models we compare with. We also release a MeanFlow-distilled model that generates in four steps without classifier-free guidance and stays close to the 40-step model in reading accuracy and speaker similarity. Code and weights are available at https://github.com/Aratako/Irodori-TTS and https://huggingface.co/Aratako/Irodori-TTS-v5-Small.",
+        "title": "Irodori-TTS v5 Technical Report",
+        "upvotes": 6
       },
       "publishedAt": "2026-12-11T19:00:00.000Z"
     },
@@ -1859,28 +1881,6 @@
         "upvotes": 5
       },
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Irodori-TTS v5 is an open Japanese text-to-speech diffusion transformer trained with flow matching on audio VAE latents that supports zero-shot voice cloning, voice design, style and local control, and continuation, with a distilled four-step variant.",
-        "authors": [
-          {
-            "name": "Chihiro Arata"
-          }
-        ],
-        "githubRepo": "https://github.com/Aratako/Irodori-TTS",
-        "githubStars": 1947,
-        "id": "2612.20156",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-12T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-15T00:00:00.000Z",
-        "summary": "We present Irodori-TTS v5, an open Japanese text-to-speech model. It is a diffusion transformer trained with flow matching that generates the continuous latents of an audio variational autoencoder (VAE). A single model supports zero-shot voice cloning from up to 120 seconds of reference audio, voice design from a free-form description of the speaker, style control from a description of the delivery, local control through tags written inside the text, and continuation of an existing recording. It is trained on about 123,000 hours of speech whose captions and tags were written by a fine-tuned audio language model. On the Joyo Kanji Yomi Benchmark: Parakeet Edition, Irodori-TTS v5 reaches a reading accuracy of 95.1% without reference audio, the highest among the open models we compare with. We also release a MeanFlow-distilled model that generates in four steps without classifier-free guidance and stays close to the 40-step model in reading accuracy and speaker similarity. Code and weights are available at https://github.com/Aratako/Irodori-TTS and https://huggingface.co/Aratako/Irodori-TTS-v5-Small.",
-        "title": "Irodori-TTS v5 Technical Report",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2412,7 +2412,7 @@
           }
         ],
         "githubRepo": "https://github.com/neu-3dvi/DIRECT",
-        "githubStars": 8,
+        "githubStars": 9,
         "id": "2612.22772",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2529,6 +2529,6 @@
       "publishedAt": "2026-11-26T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-18T10:27:24.937565+00:00",
+  "fetched_at": "2026-12-20T10:00:41.243172+00:00",
   "limit": 100
 }

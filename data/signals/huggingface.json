@@ -7716,6 +7716,102 @@
       "status": "not_found",
       "values": {}
     },
+    "2405.18033": {
+      "fetched_at": null,
+      "last_attempt_at": "2026-12-20T10:01:04.311196Z",
+      "next_retry_at": "2026-12-27T10:01:04.311196Z",
+      "provider": "huggingface",
+      "provider_id": null,
+      "response_schema_version": "1",
+      "status": "not_found",
+      "values": {}
+    },
+    "2405.18132": {
+      "fetched_at": "2026-12-20T10:01:04.311196Z",
+      "last_attempt_at": "2026-12-20T10:01:04.311196Z",
+      "next_retry_at": null,
+      "provider": "huggingface",
+      "provider_id": "2405.18132",
+      "response_schema_version": "hf-paper-v2",
+      "status": "ok",
+      "values": {
+        "linked_spaces": [],
+        "linked_spaces_complete": true,
+        "linked_spaces_total": 0,
+        "project_page_evidence": null,
+        "provider_ai_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2405.18132",
+          "text": "The proposed DG4D framework generates high-quality, consistent 4D assets using attention injection, Gaussian Splatting, and diffusion prior, outperforming previous score distillation-based methods."
+        },
+        "provider_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2405.18132",
+          "text": "In recent years, the increasing demand for dynamic 3D assets in design and\ngaming applications has given rise to powerful generative pipelines capable of\nsynthesizing high-quality 4D objects. Previous methods generally rely on score\ndistillation sampling (SDS) algorithm to infer the unseen views and motion of\n4D objects, thus leading to unsatisfactory results with defects like\nover-saturation and Janus problem. Therefore, inspired by recent progress of\nvideo diffusion models, we propose to optimize a 4D representation by\nexplicitly generating multi-view videos from one input image. However, it is\nfar from trivial to handle practical challenges faced by such a pipeline,\nincluding dramatic temporal inconsistency, inter-frame geometry and texture\ndiversity, and semantic defects brought by video generation results. To address\nthese issues, we propose DG4D, a novel multi-stage framework that generates\nhigh-quality and consistent 4D assets without score distillation. Specifically,\ncollaborative techniques and solutions are developed, including an attention\ninjection strategy to synthesize temporal-consistent multi-view videos, a\nrobust and efficient dynamic reconstruction method based on Gaussian Splatting,\nand a refinement stage with diffusion prior for semantic restoration. The\nqualitative results and user preference study demonstrate that our framework\noutperforms the baselines in generation quality by a considerable margin. Code\nwill be released at https://github.com/jasongzy/EG4D."
+        },
+        "repository_evidence": {
+          "ownership": "unverified",
+          "url": "https://github.com/jasongzy/eg4d"
+        },
+        "source_url": "https://huggingface.co/papers/2405.18132",
+        "stars": 39,
+        "submitted_on_daily_at": null,
+        "upvotes": 0
+      }
+    },
+    "2405.18133": {
+      "fetched_at": null,
+      "last_attempt_at": "2026-12-20T10:01:04.311196Z",
+      "next_retry_at": "2026-12-27T10:01:04.311196Z",
+      "provider": "huggingface",
+      "provider_id": null,
+      "response_schema_version": "1",
+      "status": "not_found",
+      "values": {}
+    },
+    "2405.18163": {
+      "fetched_at": null,
+      "last_attempt_at": "2026-12-20T10:01:04.311196Z",
+      "next_retry_at": "2026-12-27T10:01:04.311196Z",
+      "provider": "huggingface",
+      "provider_id": null,
+      "response_schema_version": "1",
+      "status": "not_found",
+      "values": {}
+    },
+    "2405.18416": {
+      "fetched_at": "2026-12-20T10:01:04.311196Z",
+      "last_attempt_at": "2026-12-20T10:01:04.311196Z",
+      "next_retry_at": null,
+      "provider": "huggingface",
+      "provider_id": "2405.18416",
+      "response_schema_version": "hf-paper-v2",
+      "status": "ok",
+      "values": {
+        "linked_spaces": [],
+        "linked_spaces_complete": true,
+        "linked_spaces_total": 0,
+        "project_page_evidence": "https://streetunveiler.github.io/",
+        "provider_ai_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2405.18416",
+          "text": "StreetUnveiler reconstructs an empty street from crowded observations using 3D Gaussian Splatting, novel time-reversal inpainting, and decomposition into observed and unobserved regions."
+        },
+        "provider_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2405.18416",
+          "text": "Unveiling an empty street from crowded observations captured by in-car\ncameras is crucial for autonomous driving. However, removing all temporarily\nstatic objects, such as stopped vehicles and standing pedestrians, presents a\nsignificant challenge. Unlike object-centric 3D inpainting, which relies on\nthorough observation in a small scene, street scene cases involve long\ntrajectories that differ from previous 3D inpainting tasks. The camera-centric\nmoving environment of captured videos further complicates the task due to the\nlimited degree and time duration of object observation. To address these\nobstacles, we introduce StreetUnveiler to reconstruct an empty street.\nStreetUnveiler learns a 3D representation of the empty street from crowded\nobservations. Our representation is based on the hard-label semantic 2D\nGaussian Splatting (2DGS) for its scalability and ability to identify Gaussians\nto be removed. We inpaint rendered image after removing unwanted Gaussians to\nprovide pseudo-labels and subsequently re-optimize the 2DGS. Given its temporal\ncontinuous movement, we divide the empty street scene into observed,\npartial-observed, and unobserved regions, which we propose to locate through a\nrendered alpha map. This decomposition helps us to minimize the regions that\nneed to be inpainted. To enhance the temporal consistency of the inpainting, we\nintroduce a novel time-reversal framework to inpaint frames in reverse order\nand use later frames as references for earlier frames to fully utilize the\nlong-trajectory observations. Our experiments conducted on the street scene\ndataset successfully reconstructed a 3D representation of the empty street. The\nmesh representation of the empty street can be extracted for further\napplications. The project page and more visualizations can be found at:\nhttps://streetunveiler.github.io"
+        },
+        "repository_evidence": {
+          "ownership": "unverified",
+          "url": "https://github.com/DavidXu-JJ/StreetUnveiler"
+        },
+        "source_url": "https://huggingface.co/papers/2405.18416",
+        "stars": 127,
+        "submitted_on_daily_at": null,
+        "upvotes": 0
+      }
+    },
     "2611.07902": {
       "fetched_at": null,
       "last_attempt_at": "2026-11-09T16:21:42.441841Z",
