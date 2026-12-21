@@ -1,8 +1,275 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-18T07:47:23Z",
-  "total_count": 4412,
+  "last_updated": "2026-12-21T08:27:15Z",
+  "total_count": 4417,
   "papers": [
+    {
+      "id": "2612.30187",
+      "arxiv_id": "2612.30187",
+      "doi": null,
+      "source": "arxiv",
+      "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "authors": [
+        "Zhang Chen",
+        "Mengting Yu",
+        "Shuai Wan",
+        "Fuzheng Yang",
+        "Junhui Hou"
+      ],
+      "first_author": "Chen et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": "ICLR 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30187",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30187v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.30187",
+            "value": "ICLR 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30187",
+      "pdf_url": "https://arxiv.org/pdf/2612.30187.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "While 3D Gaussian Splatting (3DGS) enables high-quality real-time novel view synthesis, its reliance on millions of Gaussian primitives leads to substantial storage and computational overhead. Existing post-pruning methods typically estimate primitive importance from rendering contribution, heuristic attributes, or generic parameter sensitivity, which do not directly measure the rendering distortion caused by removing a Gaussian, potentially leading to inaccurate importance estimation. In this paper, we propose VanishGS, a post-pruning framework that estimates Gaussian importance by the rendering distortion induced by its disappearance. To capture this effect, we model Gaussian disappearance through two paths, opacity dissolution and geometric collapse, characterizing its rendering impact from both appearance and geometric perspectives. We estimate the directional distortion along these pruning perturbations using the Gauss--Newton matrix and efficiently approximate the required diagonal entries through randomized projections. By measuring the cost of removing each Gaussian, VanishGS provides an importance criterion that is better aligned with the pruning objective. Extensive experiments across multiple benchmarks and pruning ratios demonstrate that VanishGS consistently preserves higher rendering quality. Moreover, VanishGS can be integrated into existing post compression pipelines, further demonstrating its generality as a plug-and-play pruning strategy.",
+      "tldr": "Proposes VanishGS, a post-pruning framework that estimates Gaussian importance by the rendering distortion induced by its disappearance.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted at ICLR 2027",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.30578",
+      "arxiv_id": "2612.30578",
+      "doi": null,
+      "source": "arxiv",
+      "title": "UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images",
+      "authors": [
+        "Sunjae Jeong",
+        "Heejin Yun",
+        "Haesung Park",
+        "Songwon Lim",
+        "Jaeseung Kim"
+      ],
+      "first_author": "Jeong et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30578",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30578v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30578",
+      "pdf_url": "https://arxiv.org/pdf/2612.30578.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "3D Gaussian Splatting (3DGS) is typically trained on images of about one megapixel. Aerial images can have hundreds of times as many pixels. Recent methods save GPU memory by rendering images in blocks or limiting the number of Gaussians. At ultra-high resolution, scene details can outnumber the Gaussians that fit in memory. To our knowledge, this is the first analysis of 3DGS on images exceeding 300 megapixels. We find that scoring positions independently during densification can concentrate new Gaussians on a few details while leaving others blurred. UHR-GS ranks candidates by their marginal gain, the additional error reduction each provides given those already selected. We estimate these gains in two rounds from the mean residual computed in one pass over the training views. At equal Gaussian counts, UHR-GS outperforms the individual scoring rules we tested. On one RTX 3090, UHR-GS reduces mean LPIPS by 25% to 35% relative to BoundedGS on three aerial datasets with 61 to 340 megapixels per image. It also improves F1 scores for thin, bright ground features such as road markings.",
+      "tldr": "At equal Gaussian counts, UHR-GS outperforms the individual scoring rules we tested.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "Autonomous Driving & Urban Scenes"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "8 pages, 6 figures, 4 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.30342",
+      "arxiv_id": "2612.30342",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Higher Order Gaussian Splatting",
+      "authors": [
+        "Finn M. Sherry",
+        "Bart M. N. Smets"
+      ],
+      "first_author": "Sherry et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30342",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30342v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30342",
+      "pdf_url": "https://arxiv.org/pdf/2612.30342.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Gaussian splatting is a technique initially developed to reconstruct 3D scenes from 2D views and to allow real-time rendering of these scenes. Since its introduction in 2023, many extensions have been proposed. Recently, splatting has been used to generate sparse representations of dense data by directly fitting on that data, removing the multi-view reconstruction aspect. These representations can be used in manifold ways, including for compression and real-time rendering. Another interesting application of splatting is as representations that are more geometrically interpretable than a dense grid. The transformer architecture is a natural choice for processing splats, where splats can be treated as tokens. Since the cost of the attention mechanism scales quadratically in the number of tokens, it makes sense to increase the complexity of individual splats so that the same reconstruction quality can be achieved with fewer splats. Taking inspiration from Gaussian-Hermite moments and the Hermite transform, we introduce higher order Gaussian splatting (HOGS). Gaussian splats are multiplied by stacks of Hermite polynomials, which can represent primitive shapes such as blobs, edges, and lines. We test HOGS on a 2D and a 3D super-resolution task; the addition of the higher order polynomials improves the reconstruction quality at equal splat count.",
+      "tldr": "Taking inspiration from Gaussian-Hermite moments and the Hermite transform, we introduce higher order Gaussian splatting (HOGS).",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.30011",
+      "arxiv_id": "2612.30011",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "authors": [
+        "Guoxi Huang",
+        "Ge Gao",
+        "Zipeng Qi",
+        "Haoran Wang",
+        "Zeke Xie",
+        "Nantheera Anantrasirichai"
+      ],
+      "first_author": "Huang et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": "ICLR 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30011",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30011v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.30011",
+            "value": "ICLR 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30011",
+      "pdf_url": "https://arxiv.org/pdf/2612.30011.pdf",
+      "code_url": "https://github.com/BinCVER/Flash4DGS",
+      "project_url": null,
+      "abstract": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preserving the current rendering. Cross-observation gradient agreement yields bounded coefficient updates, accepted only if they jointly lower the rendering loss on two disjoint sets of sampled observations not used to construct them. We evaluate on Neural 3D Video, MeetRoom, Technicolor light-field, and VRU Basketball. On Neural 3D Video, after the same 7k iterations on the same backbone, our method improves PSNR over Uniform 4DSH by 0.86 dB with 6.4% of non-DC coefficient rows active and 4.8x smaller models, while rendering at 1841 FPS. Code and pretrained weights are available at https://github.com/BinCVER/Flash4DGS.",
+      "tldr": "Introduces Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "4DGS",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted to ICLR 2027. 10 pages main text, 30 pages total. Code and weights: https://github.com/BinCVER/Flash4DGS",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2612.29054",
       "arxiv_id": "2612.29054",
@@ -172,6 +439,65 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.29510",
+      "arxiv_id": "2612.29510",
+      "doi": null,
+      "source": "arxiv",
+      "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+      "authors": [
+        "Jongyoon Kim",
+        "Jungdam Won"
+      ],
+      "first_author": "Kim et al.",
+      "published_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.29510",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.29510v1",
+            "value": "2026-12-17",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.29510",
+      "pdf_url": "https://arxiv.org/pdf/2612.29510.pdf",
+      "code_url": null,
+      "project_url": "https://jonggul2.github.io/instantgs/",
+      "abstract": "3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution. We introduce evidence-guided density control, which selectively creates and prunes Gaussians using statistics accumulated during training, reducing the number of Gaussians rendered and updated without additional rendering. Complementary systems optimizations reduce synchronization, memory traffic, and redundant computation throughout the training pipeline, while efficient multi-view rasterization enables larger batches and fewer optimization iterations. On a single RTX 5090 GPU, our method achieves average training times of 0.31-0.60 seconds across three standard benchmarks, providing a 960-2900$\\times$ speedup over the original 3DGS and 49-66$\\times$ over LiteGS at comparable rendering quality. InstantGS also accelerates online reconstruction of static scenes and enables real-time streaming 4D reconstruction of dynamic scenes.",
+      "tldr": "Presents InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "14 pages, 7 figures, 13 tables. Project page: https://jonggul2.github.io/instantgs/",
       "citation_count": 0,
       "influential_citation_count": 0,
       "openalex_id": null,
@@ -4068,6 +4394,7 @@
         "2411.06390",
         "2505.23716",
         "2506.06846",
+        "2509.26455",
         "cvf:Galerne_SGSST_Scaling_Gaussian_Splatting_Style_Transfer_CVPR_2025_paper",
         "paper:2023-65d4217c16",
         "paper:2023-70a2202d04"
@@ -10921,7 +11248,7 @@
       ],
       "first_author": "Wang",
       "published_date": "2026-12-02",
-      "updated_date": "2026-12-02",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 12,
       "venue": "WACV 2027",
@@ -10936,6 +11263,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.03163v1",
+            "value": "2026-12-02",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.03163v2",
             "value": "2026-12-02",
             "observed_at": null,
             "reviewed_by": null,
@@ -16106,11 +16441,73 @@
       "comment": "17 pages, 5 figures, including supplementary material",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239780704",
+      "referenced_works": [
+        "https://openalex.org/W2021851106",
+        "https://openalex.org/W3003991701",
+        "https://openalex.org/W3138169940",
+        "https://openalex.org/W3192352794",
+        "https://openalex.org/W3215769467",
+        "https://openalex.org/W4312969460",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4386269370",
+        "https://openalex.org/W4388145520",
+        "https://openalex.org/W4389982407",
+        "https://openalex.org/W4393248012",
+        "https://openalex.org/W4396814969",
+        "https://openalex.org/W4399655922",
+        "https://openalex.org/W4400581064",
+        "https://openalex.org/W4402698355",
+        "https://openalex.org/W4402716305",
+        "https://openalex.org/W4402727865",
+        "https://openalex.org/W4402754045",
+        "https://openalex.org/W4403069195",
+        "https://openalex.org/W4403770427",
+        "https://openalex.org/W4404132771",
+        "https://openalex.org/W4404520250",
+        "https://openalex.org/W4404520519",
+        "https://openalex.org/W4404990360",
+        "https://openalex.org/W4405784946",
+        "https://openalex.org/W4407874086",
+        "https://openalex.org/W4408520063",
+        "https://openalex.org/W4412673605",
+        "https://openalex.org/W4413557179",
+        "https://openalex.org/W4414197737",
+        "https://openalex.org/W4414360075",
+        "https://openalex.org/W4417004283",
+        "https://openalex.org/W6929333233",
+        "https://openalex.org/W7147312875",
+        "https://openalex.org/W7166805459",
+        "https://openalex.org/W7213596333"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2312.00206",
+        "2312.02126",
+        "2312.06741",
+        "2312.10070",
+        "2403.02751",
+        "2403.06912",
+        "2403.17888",
+        "2404.00923",
+        "2405.04378",
+        "2405.16544",
+        "2406.06521",
+        "2406.07499",
+        "2408.12677",
+        "2410.00486",
+        "2411.17982",
+        "2508.02493",
+        "2508.14014",
+        "2512.02293",
+        "2606.30809",
+        "2609.20348",
+        "paper:2023-1931f23ec5",
+        "paper:2023-70a2202d04",
+        "paper:2023-da7e44bf57",
+        "paper:2025-0b0c8e7168"
+      ]
     },
     {
       "id": "2611.33374",
@@ -16227,11 +16624,42 @@
       "comment": "9 pages, 5 figures",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239734992",
+      "referenced_works": [
+        "https://openalex.org/W1534763723",
+        "https://openalex.org/W1781841252",
+        "https://openalex.org/W2020163092",
+        "https://openalex.org/W2046434485",
+        "https://openalex.org/W2085261163",
+        "https://openalex.org/W2108333036",
+        "https://openalex.org/W2128203070",
+        "https://openalex.org/W2151103935",
+        "https://openalex.org/W2156598602",
+        "https://openalex.org/W2207376081",
+        "https://openalex.org/W2209124607",
+        "https://openalex.org/W2471962767",
+        "https://openalex.org/W2533739470",
+        "https://openalex.org/W4313165271",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4386075614",
+        "https://openalex.org/W4386075787",
+        "https://openalex.org/W4387725608",
+        "https://openalex.org/W4392873822",
+        "https://openalex.org/W4393399911",
+        "https://openalex.org/W4399574574",
+        "https://openalex.org/W4402727915",
+        "https://openalex.org/W4404198699"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2308.09713",
+        "2310.08528",
+        "2310.10642",
+        "2403.09413",
+        "2403.20309",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2611.33467",
@@ -16377,11 +16805,94 @@
       "comment": null,
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239746554",
+      "referenced_works": [
+        "https://openalex.org/W1568325880",
+        "https://openalex.org/W2242818861",
+        "https://openalex.org/W2552465432",
+        "https://openalex.org/W2738551266",
+        "https://openalex.org/W2785562966",
+        "https://openalex.org/W2892278106",
+        "https://openalex.org/W2901982540",
+        "https://openalex.org/W2948593503",
+        "https://openalex.org/W3033487655",
+        "https://openalex.org/W3133683156",
+        "https://openalex.org/W3215769467",
+        "https://openalex.org/W4385275714",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4388979610",
+        "https://openalex.org/W4394974290",
+        "https://openalex.org/W4400822286",
+        "https://openalex.org/W4402716359",
+        "https://openalex.org/W4402716405",
+        "https://openalex.org/W4402775760",
+        "https://openalex.org/W4402943799",
+        "https://openalex.org/W4403579806",
+        "https://openalex.org/W4403620462",
+        "https://openalex.org/W4403726457",
+        "https://openalex.org/W4403780676",
+        "https://openalex.org/W4404024976",
+        "https://openalex.org/W4404545288",
+        "https://openalex.org/W4404624588",
+        "https://openalex.org/W4404725206",
+        "https://openalex.org/W4409586866",
+        "https://openalex.org/W4412795940",
+        "https://openalex.org/W4413146238",
+        "https://openalex.org/W4415540947",
+        "https://openalex.org/W4415796646",
+        "https://openalex.org/W4415797698",
+        "https://openalex.org/W4415800390",
+        "https://openalex.org/W4416955690",
+        "https://openalex.org/W4417098952",
+        "https://openalex.org/W4417276940",
+        "https://openalex.org/W6929515823",
+        "https://openalex.org/W7131415052",
+        "https://openalex.org/W7138077444",
+        "https://openalex.org/W7143421602",
+        "https://openalex.org/W7147074188",
+        "https://openalex.org/W7154713670",
+        "https://openalex.org/W7162454215",
+        "https://openalex.org/W7168416233",
+        "https://openalex.org/W7169121527",
+        "https://openalex.org/W7171520334",
+        "https://openalex.org/W7204596629",
+        "https://openalex.org/W7214369877",
+        "https://openalex.org/W7236546626"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2311.13681",
+        "2311.17245",
+        "2311.18159",
+        "2312.00109",
+        "2312.04564",
+        "2312.13299",
+        "2403.14530",
+        "2404.09458",
+        "2404.09591",
+        "2405.20721",
+        "2406.01597",
+        "2406.17074",
+        "2407.09510",
+        "2409.09756",
+        "2410.13530",
+        "2501.12255",
+        "2507.06671",
+        "2508.01464",
+        "2512.00877",
+        "2603.26661",
+        "2603.28431",
+        "2604.15239",
+        "2605.16355",
+        "2605.25563",
+        "2607.12656",
+        "2607.24403",
+        "2608.26948",
+        "2609.30245",
+        "paper:2023-70a2202d04",
+        "paper:2024-d6266f344d"
+      ]
     },
     {
       "id": "2611.32718",
@@ -16628,11 +17139,98 @@
       "comment": null,
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239875964",
+      "referenced_works": [
+        "https://openalex.org/W1997057955",
+        "https://openalex.org/W2059966434",
+        "https://openalex.org/W2101905247",
+        "https://openalex.org/W2133665775",
+        "https://openalex.org/W2164301055",
+        "https://openalex.org/W2738551266",
+        "https://openalex.org/W2901982540",
+        "https://openalex.org/W2947629474",
+        "https://openalex.org/W2962785568",
+        "https://openalex.org/W2963374099",
+        "https://openalex.org/W3093151041",
+        "https://openalex.org/W3109585842",
+        "https://openalex.org/W3215769467",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4390832749",
+        "https://openalex.org/W4391506026",
+        "https://openalex.org/W4395106423",
+        "https://openalex.org/W4397028793",
+        "https://openalex.org/W4402715988",
+        "https://openalex.org/W4402716359",
+        "https://openalex.org/W4402726969",
+        "https://openalex.org/W4403620462",
+        "https://openalex.org/W4403666357",
+        "https://openalex.org/W4403843633",
+        "https://openalex.org/W4404307580",
+        "https://openalex.org/W4404524696",
+        "https://openalex.org/W4404545288",
+        "https://openalex.org/W4404965819",
+        "https://openalex.org/W4405767836",
+        "https://openalex.org/W4409334625",
+        "https://openalex.org/W4410719325",
+        "https://openalex.org/W4413145243",
+        "https://openalex.org/W4413146981",
+        "https://openalex.org/W4413147636",
+        "https://openalex.org/W4413156504",
+        "https://openalex.org/W4413559338",
+        "https://openalex.org/W4414197306",
+        "https://openalex.org/W4414198956",
+        "https://openalex.org/W4414198972",
+        "https://openalex.org/W4414514348",
+        "https://openalex.org/W4414929308",
+        "https://openalex.org/W4415800390",
+        "https://openalex.org/W4416025465",
+        "https://openalex.org/W4417057074",
+        "https://openalex.org/W4417125753",
+        "https://openalex.org/W7125714666",
+        "https://openalex.org/W7128622802",
+        "https://openalex.org/W7134974275",
+        "https://openalex.org/W7159861064",
+        "https://openalex.org/W7168705435",
+        "https://openalex.org/W7169882451",
+        "https://openalex.org/W7221944300"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2311.13681",
+        "2311.16493",
+        "2311.17245",
+        "2312.04564",
+        "2401.02436",
+        "2401.05345",
+        "2402.00525",
+        "2403.14166",
+        "2406.12080",
+        "2406.15643",
+        "2406.18533",
+        "2407.07090",
+        "2409.08669",
+        "2410.08129",
+        "2410.18931",
+        "2412.17378",
+        "2503.01199",
+        "2503.16681",
+        "2503.24366",
+        "2505.24796",
+        "2509.00911",
+        "2509.15645",
+        "2601.16736",
+        "2602.09999",
+        "2604.28016",
+        "2607.17842",
+        "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
+        "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper",
+        "cvf:Wu_3DGUT_Enabling_Distorted_Cameras_and_Secondary_Rays_in_Gaussian_Splatting_CVPR_2025_paper",
+        "paper:2023-70a2202d04",
+        "paper:2024-353dac41f1",
+        "paper:2024-d6266f344d",
+        "paper:2025-f7ee4a1fc8"
+      ]
     },
     {
       "id": "2611.32335",
@@ -16705,13 +17303,59 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239873484",
+      "referenced_works": [
+        "https://openalex.org/W1987648924",
+        "https://openalex.org/W1998058414",
+        "https://openalex.org/W2474281075",
+        "https://openalex.org/W3004334518",
+        "https://openalex.org/W3109585842",
+        "https://openalex.org/W3138169940",
+        "https://openalex.org/W3181051035",
+        "https://openalex.org/W3206845495",
+        "https://openalex.org/W4210423514",
+        "https://openalex.org/W4285102447",
+        "https://openalex.org/W4285269741",
+        "https://openalex.org/W4285512293",
+        "https://openalex.org/W4294068640",
+        "https://openalex.org/W4311463255",
+        "https://openalex.org/W4312265650",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4387123493",
+        "https://openalex.org/W4396853098",
+        "https://openalex.org/W4400489155",
+        "https://openalex.org/W4402698355",
+        "https://openalex.org/W4402698358",
+        "https://openalex.org/W4402716305",
+        "https://openalex.org/W4402727865",
+        "https://openalex.org/W4403667082",
+        "https://openalex.org/W4404261662",
+        "https://openalex.org/W4404520519",
+        "https://openalex.org/W4413917056",
+        "https://openalex.org/W4414374886",
+        "https://openalex.org/W4416101232",
+        "https://openalex.org/W4416748714",
+        "https://openalex.org/W4417531506",
+        "https://openalex.org/W7103750881",
+        "https://openalex.org/W7147287556",
+        "https://openalex.org/W7213419531",
+        "https://openalex.org/W7241935635"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2311.11700",
+        "2312.02126",
+        "2312.06741",
+        "2404.06926",
+        "2410.17084",
+        "2411.10546",
+        "2507.04004",
+        "2609.17387",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2611.33380",
@@ -17030,6 +17674,7 @@
       "openalex_id": "https://openalex.org/W7235205179",
       "referenced_works": [
         "https://openalex.org/W1861492603",
+        "https://openalex.org/W2156598602",
         "https://openalex.org/W2338968644",
         "https://openalex.org/W2735974062",
         "https://openalex.org/W2741885505",
@@ -17043,6 +17688,7 @@
         "https://openalex.org/W3176368002",
         "https://openalex.org/W3196466825",
         "https://openalex.org/W3203597819",
+        "https://openalex.org/W3203821123",
         "https://openalex.org/W3204859697",
         "https://openalex.org/W3216476011",
         "https://openalex.org/W4256017923",
@@ -17058,8 +17704,11 @@
         "https://openalex.org/W4402754019",
         "https://openalex.org/W4402775760",
         "https://openalex.org/W4402952328",
+        "https://openalex.org/W4403620462",
         "https://openalex.org/W4403761012",
         "https://openalex.org/W4403888264",
+        "https://openalex.org/W4403888693",
+        "https://openalex.org/W4404341648",
         "https://openalex.org/W4408955770",
         "https://openalex.org/W4413144257",
         "https://openalex.org/W4413145795",
@@ -17071,7 +17720,9 @@
         "https://openalex.org/W4416255493",
         "https://openalex.org/W4417000825",
         "https://openalex.org/W4417308180",
+        "https://openalex.org/W7083819342",
         "https://openalex.org/W7105740705",
+        "https://openalex.org/W7116191924",
         "https://openalex.org/W7125783323",
         "https://openalex.org/W7125960268",
         "https://openalex.org/W7155546324",
@@ -17086,19 +17737,23 @@
         "2402.17427",
         "2403.10427",
         "2403.14627",
+        "2403.15704",
         "2405.12218",
         "2406.10373",
         "2406.20055",
         "2407.08447",
+        "2410.22128",
         "2503.01774",
         "2503.13176",
         "2503.19452",
         "2505.23716",
         "2506.09378",
         "2509.19297",
+        "2512.15508",
         "2604.21182",
         "paper:2023-65d4217c16",
-        "paper:2023-70a2202d04"
+        "paper:2023-70a2202d04",
+        "paper:2024-d6266f344d"
       ]
     },
     {
@@ -17155,11 +17810,50 @@
       "comment": "9 pages, 8 figures, 1 table",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239861693",
+      "referenced_works": [
+        "https://openalex.org/W1527801309",
+        "https://openalex.org/W1966158133",
+        "https://openalex.org/W2102239737",
+        "https://openalex.org/W2147250535",
+        "https://openalex.org/W3008037918",
+        "https://openalex.org/W3193427204",
+        "https://openalex.org/W4200150166",
+        "https://openalex.org/W4286611060",
+        "https://openalex.org/W4323972007",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4399574574",
+        "https://openalex.org/W4401307635",
+        "https://openalex.org/W4402713101",
+        "https://openalex.org/W4402716344",
+        "https://openalex.org/W4402727915",
+        "https://openalex.org/W4402753509",
+        "https://openalex.org/W4402842075",
+        "https://openalex.org/W4403069195",
+        "https://openalex.org/W4404719674",
+        "https://openalex.org/W4413144784",
+        "https://openalex.org/W4413145423",
+        "https://openalex.org/W4413146153",
+        "https://openalex.org/W4413146419",
+        "https://openalex.org/W6929389371",
+        "https://openalex.org/W7092437576",
+        "https://openalex.org/W7125167851",
+        "https://openalex.org/W7133239114",
+        "https://openalex.org/W7168832153",
+        "https://openalex.org/W7168950731"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2308.09713",
+        "2309.13101",
+        "2310.08528",
+        "2312.03431",
+        "2312.13308",
+        "2605.09299",
+        "paper:2023-1931f23ec5",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2611.30351",
@@ -17216,11 +17910,66 @@
       "comment": null,
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239413250",
+      "referenced_works": [
+        "https://openalex.org/W1741509062",
+        "https://openalex.org/W1982402525",
+        "https://openalex.org/W1982909966",
+        "https://openalex.org/W2120448006",
+        "https://openalex.org/W2128364410",
+        "https://openalex.org/W2160189937",
+        "https://openalex.org/W2168059723",
+        "https://openalex.org/W2897097528",
+        "https://openalex.org/W2964121744",
+        "https://openalex.org/W3108452788",
+        "https://openalex.org/W3113005628",
+        "https://openalex.org/W3113347918",
+        "https://openalex.org/W3142612449",
+        "https://openalex.org/W4200313684",
+        "https://openalex.org/W4230018738",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4385535679",
+        "https://openalex.org/W4386076318",
+        "https://openalex.org/W4394980032",
+        "https://openalex.org/W4400957152",
+        "https://openalex.org/W4402704577",
+        "https://openalex.org/W4402716145",
+        "https://openalex.org/W4403574049",
+        "https://openalex.org/W4403884132",
+        "https://openalex.org/W4404654733",
+        "https://openalex.org/W4404966130",
+        "https://openalex.org/W4413145012",
+        "https://openalex.org/W4413145335",
+        "https://openalex.org/W4413146545",
+        "https://openalex.org/W4413146954",
+        "https://openalex.org/W4413147145",
+        "https://openalex.org/W4413147778",
+        "https://openalex.org/W4415795559",
+        "https://openalex.org/W4417496756",
+        "https://openalex.org/W6945165108",
+        "https://openalex.org/W7117105583",
+        "https://openalex.org/W7154608646",
+        "https://openalex.org/W7160048684",
+        "https://openalex.org/W7220937199",
+        "https://openalex.org/W7241732573"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2311.16043",
+        "2311.16473",
+        "2311.17977",
+        "2408.08524",
+        "2409.19702",
+        "2410.02619",
+        "2410.11419",
+        "2507.15629",
+        "2512.18314",
+        "2604.13333",
+        "cvf:Gu_IRGS_Inter-Reflective_Gaussian_Splatting_with_2D_Gaussian_Ray_Tracing_CVPR_2025_paper",
+        "cvf:Sun_SVG-IR_Spatially-Varying_Gaussian_Splatting_for_Inverse_Rendering_CVPR_2025_paper",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2611.30102",
@@ -17381,11 +18130,46 @@
       "comment": "Accepted for poster presentation at the 2027 Data Compression Conference (DCC 2027)",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239835311",
+      "referenced_works": [
+        "https://openalex.org/W2415653907",
+        "https://openalex.org/W2905544027",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4402716359",
+        "https://openalex.org/W4402726969",
+        "https://openalex.org/W4402943799",
+        "https://openalex.org/W4403780676",
+        "https://openalex.org/W4405253359",
+        "https://openalex.org/W4406189743",
+        "https://openalex.org/W4415797698",
+        "https://openalex.org/W4415800390",
+        "https://openalex.org/W4416543441",
+        "https://openalex.org/W7131218146",
+        "https://openalex.org/W7138378794",
+        "https://openalex.org/W7161110177",
+        "https://openalex.org/W7161145083",
+        "https://openalex.org/W7161146618",
+        "https://openalex.org/W7161149487",
+        "https://openalex.org/W7161175820",
+        "https://openalex.org/W7236546626"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2311.13681",
+        "2311.17245",
+        "2401.02436",
+        "2403.14530",
+        "2404.09458",
+        "2405.20721",
+        "2412.05700",
+        "2501.03399",
+        "2504.13022",
+        "2510.22812",
+        "2512.11186",
+        "2512.17528",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2611.30602",
@@ -17451,12 +18235,13 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "IJCAI 2025",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414360087",
       "referenced_works": [
         "https://openalex.org/W2194775991",
         "https://openalex.org/W2565639579",
+        "https://openalex.org/W2908510526",
         "https://openalex.org/W2962749812",
         "https://openalex.org/W2963351448",
         "https://openalex.org/W2964979676",
@@ -17465,6 +18250,7 @@
         "https://openalex.org/W3011965665",
         "https://openalex.org/W3030520226",
         "https://openalex.org/W3092462694",
+        "https://openalex.org/W3122893743",
         "https://openalex.org/W3136761610",
         "https://openalex.org/W3138516171",
         "https://openalex.org/W3172752666",
@@ -17477,6 +18263,7 @@
         "https://openalex.org/W4306295220",
         "https://openalex.org/W4312804579",
         "https://openalex.org/W4385318467",
+        "https://openalex.org/W4385413365",
         "https://openalex.org/W4386065355",
         "https://openalex.org/W4386072246",
         "https://openalex.org/W4391304743",
@@ -17562,11 +18349,97 @@
       "comment": "15 pages. Project page: https://linwk20.github.io/spectral-fusion-gs/",
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239784414",
+      "referenced_works": [
+        "https://openalex.org/W1510355813",
+        "https://openalex.org/W2133665775",
+        "https://openalex.org/W2962785568",
+        "https://openalex.org/W2964288609",
+        "https://openalex.org/W3109585842",
+        "https://openalex.org/W3139743318",
+        "https://openalex.org/W3215769467",
+        "https://openalex.org/W3216476011",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4386065515",
+        "https://openalex.org/W4390872170",
+        "https://openalex.org/W4393399911",
+        "https://openalex.org/W4401725674",
+        "https://openalex.org/W4402667896",
+        "https://openalex.org/W4402704624",
+        "https://openalex.org/W4402712371",
+        "https://openalex.org/W4402715971",
+        "https://openalex.org/W4402716301",
+        "https://openalex.org/W4402754045",
+        "https://openalex.org/W4402951620",
+        "https://openalex.org/W4402952317",
+        "https://openalex.org/W4403761012",
+        "https://openalex.org/W4404261781",
+        "https://openalex.org/W4404971322",
+        "https://openalex.org/W4405786150",
+        "https://openalex.org/W4407197278",
+        "https://openalex.org/W4407389625",
+        "https://openalex.org/W4408902039",
+        "https://openalex.org/W4410617756",
+        "https://openalex.org/W4410617762",
+        "https://openalex.org/W4411486057",
+        "https://openalex.org/W4413144795",
+        "https://openalex.org/W4413145019",
+        "https://openalex.org/W4413145423",
+        "https://openalex.org/W4413145795",
+        "https://openalex.org/W4413147292",
+        "https://openalex.org/W4413147744",
+        "https://openalex.org/W4413156454",
+        "https://openalex.org/W4413157235",
+        "https://openalex.org/W4413157519",
+        "https://openalex.org/W4414687957",
+        "https://openalex.org/W4415797167",
+        "https://openalex.org/W4415800701",
+        "https://openalex.org/W4416830359",
+        "https://openalex.org/W4417000825",
+        "https://openalex.org/W4417124963",
+        "https://openalex.org/W7131318351",
+        "https://openalex.org/W7140101150",
+        "https://openalex.org/W7166697869",
+        "https://openalex.org/W7170176860",
+        "https://openalex.org/W7203764446",
+        "https://openalex.org/W7214793211",
+        "https://openalex.org/W7215057964",
+        "https://openalex.org/W7215093359",
+        "https://openalex.org/W7221911505",
+        "https://openalex.org/W7234859578"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2401.01339",
+        "2403.01444",
+        "2403.06908",
+        "2403.06912",
+        "2403.14627",
+        "2403.20309",
+        "2404.19702",
+        "2405.12110",
+        "2407.20194",
+        "2408.16760",
+        "2410.16266",
+        "2410.17242",
+        "2410.17932",
+        "2410.18822",
+        "2503.01774",
+        "2504.09491",
+        "2505.10144",
+        "2505.23716",
+        "2507.15690",
+        "2606.30545",
+        "2609.32038",
+        "cvf:Hess_SplatAD_Real-Time_Lidar_and_Camera_Rendering_with_3D_Gaussian_Splatting_CVPR_2025_paper",
+        "cvf:Hu_4DGC_Rate-Aware_4D_Gaussian_Compression_for_Efficient_Streamable_Free-Viewpoint_Video_CVPR_2025_paper",
+        "cvf:Park_DropGaussian_Structural_Regularization_for_Sparse-view_Gaussian_Splatting_CVPR_2025_paper",
+        "cvf:Xu_DepthSplat_Connecting_Gaussian_Splatting_and_Depth_CVPR_2025_paper",
+        "cvf:Yan_Instant_Gaussian_Stream_Fast_and_Generalizable_Streaming_of_Dynamic_Scene_CVPR_2025_paper",
+        "paper:2023-65d4217c16",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2611.30283",
@@ -17628,11 +18501,57 @@
       "comment": null,
       "citation_count": 0,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
+      "openalex_id": "https://openalex.org/W7239412339",
+      "referenced_works": [
+        "https://openalex.org/W2925148167",
+        "https://openalex.org/W2958109694",
+        "https://openalex.org/W2959364614",
+        "https://openalex.org/W3034258046",
+        "https://openalex.org/W3034264193",
+        "https://openalex.org/W3034455297",
+        "https://openalex.org/W3048770793",
+        "https://openalex.org/W3090358134",
+        "https://openalex.org/W3109585842",
+        "https://openalex.org/W3122196421",
+        "https://openalex.org/W3136737068",
+        "https://openalex.org/W3156877806",
+        "https://openalex.org/W3167095230",
+        "https://openalex.org/W3185095134",
+        "https://openalex.org/W3200450146",
+        "https://openalex.org/W4225786036",
+        "https://openalex.org/W4306887028",
+        "https://openalex.org/W4312894406",
+        "https://openalex.org/W4313177625",
+        "https://openalex.org/W4367625571",
+        "https://openalex.org/W4383066393",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4386057730",
+        "https://openalex.org/W4386076483",
+        "https://openalex.org/W4390873864",
+        "https://openalex.org/W4393248012",
+        "https://openalex.org/W4399128192",
+        "https://openalex.org/W4402727641",
+        "https://openalex.org/W4405784953",
+        "https://openalex.org/W4413147292",
+        "https://openalex.org/W4414711829",
+        "https://openalex.org/W4417439666",
+        "https://openalex.org/W6910514370",
+        "https://openalex.org/W7133245083",
+        "https://openalex.org/W7138447065",
+        "https://openalex.org/W7160034297",
+        "https://openalex.org/W7160168978",
+        "https://openalex.org/W7160208932"
+      ],
       "db_citation_count": 0,
       "db_citations": [],
-      "db_references": []
+      "db_references": [
+        "2403.17888",
+        "2507.01367",
+        "2507.09993",
+        "2509.19793",
+        "cvf:Hess_SplatAD_Real-Time_Lidar_and_Camera_Rendering_with_3D_Gaussian_Splatting_CVPR_2025_paper",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2611.29388",
@@ -40054,6 +40973,7 @@
         "2311.17977",
         "2404.05220",
         "2508.05813",
+        "2509.26455",
         "paper:2023-70a2202d04"
       ]
     },
@@ -51397,10 +52317,10 @@
       ],
       "first_author": "Wang et al.",
       "published_date": "2026-10-03",
-      "updated_date": "2026-10-03",
+      "updated_date": "2026-12-18",
       "year": 2026,
       "month": 10,
-      "venue": null,
+      "venue": "ICLR 2027",
       "published_date_precision": "day",
       "date_placement": "observed",
       "publication_date": null,
@@ -51416,6 +52336,24 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2610.04351v2",
+            "value": "2026-10-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2610.04351",
+            "value": "ICLR 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -51423,7 +52361,7 @@
       "pdf_url": "https://arxiv.org/pdf/2610.04351.pdf",
       "code_url": null,
       "project_url": null,
-      "abstract": "Feed-forward 3D Gaussian Splatting (3DGS) increasingly aggregates multi-view evidence with heavy learned 3D networks. We propose LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is predicted, what the 3D stage must add (scale, rotation, opacity) depends on the point cloud around each anchor, and a fixed local average of that neighbourhood is enough to supply it, no heavy network required. LoCoSplat realises exactly this average: it splats a 16-d linear projection of the point features into a fine and a coarse grid and reads both back at each anchor with a 0.14M-parameter pointwise MLP; with no learned 3D network and no dynamic sparse computation, its whole encoder runs as one fp16 CUDA graph. On RealEstate10K, LoCoSplat outperforms every prior feed-forward method on PSNR, SSIM, and LPIPS at 6, 12, and 24 views, with a margin that widens as views densify (+3.3 PSNR over VolSplat, the prior voxel-aligned state of the art, at 24 views) and grows further under zero-shot transfer to ACID and fine-tuning on ScanNet. It reconstructs a 6-view scene in 33 ms on one NVIDIA RTX PRO 6000 GPU, the fastest of seven feed-forward methods and $4.2\\times$ faster than the previous state of the art, trains $2.7\\times$ faster ($5.9\\times$ at 24 views), and uses $6.7\\times$ less inference memory.",
+      "abstract": "Feed-forward 3D Gaussian Splatting (3DGS) increasingly aggregates multi-view evidence with heavy learned 3D networks. We propose LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is predicted, what the 3D stage must add (scale, rotation, opacity) depends on the point cloud around each anchor, and a fixed local average of that neighbourhood is enough to supply it, no heavy network required. LoCoSplat realises exactly this average: it splats a 16-d linear projection of the point features into a fine and a coarse grid and reads both back at each anchor with a 0.14M-parameter pointwise MLP; with no learned 3D network and no dynamic sparse computation, its whole encoder runs as one fp16 CUDA graph. On RealEstate10K, LoCoSplat outperforms every prior feed-forward method on SSIM and LPIPS at 6, 12, and 24 views and on PSNR at 6 and 12 views. It leads VolSplat, the prior voxel-aligned state of the art, at every view count (+0.6 PSNR at 6 and 12 views; +3.3 at 24, or +0.17 once VolSplat is retrained with our plane-sweep setting), with a margin that grows under zero-shot transfer to ACID and fine-tuning on ScanNet. It reconstructs a 6-view scene in 33 ms on one NVIDIA RTX PRO 6000 GPU, the fastest of nine feed-forward methods and 4.2x faster than the previous state of the art (3.7x at an equal plane-sweep setting), trains 2.7x faster (5.9x at 24 views), and uses 6.7x less inference memory. Project page: https://sinanw.com/locosplat/",
       "tldr": "Proposes LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is predicted, what the 3D stage must add (scale, rotation, opacity) depends on the...",
       "primary_category": "Foundations & Acceleration",
       "categories": [
@@ -59686,8 +60624,10 @@
         "https://openalex.org/W4417124963",
         "https://openalex.org/W7170176860"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.31428"
+      ],
       "db_references": [
         "2311.16493",
         "2311.17245",
@@ -60007,8 +60947,10 @@
         "https://openalex.org/W7162816084",
         "https://openalex.org/W7168416233"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.32202"
+      ],
       "db_references": [
         "2311.13681",
         "2311.17245",
@@ -65695,8 +66637,10 @@
         "https://openalex.org/W4413558613",
         "https://openalex.org/W4415796646"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.32025"
+      ],
       "db_references": [
         "2311.11700",
         "2312.02126",
@@ -66207,7 +67151,7 @@
       ],
       "first_author": "He et al.",
       "published_date": "2026-09-16",
-      "updated_date": "2026-09-16",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 9,
       "venue": null,
@@ -66222,6 +67166,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2609.19463v1",
+            "value": "2026-09-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2609.19463v2",
             "value": "2026-09-16",
             "observed_at": null,
             "reviewed_by": null,
@@ -67084,9 +68036,10 @@
         "https://openalex.org/W7103750881",
         "https://openalex.org/W7125649038"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
-        "2611.22235"
+        "2611.22235",
+        "2611.32335"
       ],
       "db_references": [
         "2311.11700",
@@ -77891,8 +78844,10 @@
         "https://openalex.org/W7128396936",
         "https://openalex.org/W7128622802"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.32202"
+      ],
       "db_references": [
         "2201.05989",
         "2311.13681",
@@ -90755,7 +91710,7 @@
       ],
       "first_author": "Zheng et al.",
       "published_date": "2026-08-03",
-      "updated_date": "2026-08-06",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 8,
       "venue": null,
@@ -90774,22 +91729,32 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2608.02304v4",
+            "value": "2026-08-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2608.02304",
       "pdf_url": "https://arxiv.org/pdf/2608.02304.pdf",
-      "code_url": "https://github.com/spikelab-jhu/trace-active-reconstruction",
+      "code_url": "https://github.com/spikelab-jhu/Ergodic-Active-Gaussian-Reconstruction",
       "project_url": null,
-      "abstract": "Existing active reconstruction systems with Gaussian-splatting maps select observations greedily, optimizing a single next-best-view (NBV) at each step and connecting the chosen views by short-horizon path planning. This greedy decoupling disregards the global structure of scene information, producing inefficient trajectories that waste sensing capacity in transit between selected views. In this work, we study active reconstruction as an ergodic coverage problem: the time-averaged spatial statistics of the sensor trajectory should match a target information distribution induced by the current map. Our approach derives this target distribution online from uncertainty and visibility, and calculates ergodic trajectories via a kernel-ergodic horizon planner with gradient flow and footprint depletion, closing the loop between mapping and trajectory optimization. We thoroughly evaluate TRACE on the Replica dataset against the Next-Best-View (NBV) baselines, improving PSNR by 1.5 dB. Code: https://github.com/spikelab-jhu/trace-active-reconstruction.",
-      "tldr": "Existing active reconstruction systems with Gaussian-splatting maps select observations greedily, optimizing a single next-best-view (NBV) at each step and connecting the chosen views by short-horizon path...",
-      "primary_category": "Active Perception, SLAM & Robotics",
+      "abstract": "Active scene reconstruction seeks accurate and complete scene models within a limited mission budget. Many methods select an informative next-best-view before planning the motion to reach it. Their view-selection objective does not jointly evaluate the destination and observations acquired during motion, although both contribute to reconstruction within the same budget. We address this separation with PULSE, which formulates active Gaussian-splatting reconstruction as ergodic trajectory optimization. We convert surface reconstruction deficiency into a distribution over observing camera poses, preserving each surface's demand share through per-surface normalization. A kernel-ergodic objective matches the trajectory's time-averaged pose distribution to this target under motion constraints, coordinating exploration and refinement while discouraging redundant observations. Experiments on Replica, Matterport3D, and Macarons++ against six baselines show gains in rendering quality and completion under comparable mission budgets. On Replica, our 300 s result exceeds the strongest baseline at 1200 s by 1.2 dB in mean PSNR. On Macarons++, our online reconstruction comes within 0.1 dB of MAGICIAN's full-budget PSNR in less mission time, with higher completion but lower geometric precision. Code repository: https://github.com/spikelab-jhu/Ergodic-Active-Gaussian-Reconstruction",
+      "tldr": "We address this separation with PULSE, which formulates active Gaussian-splatting reconstruction as ergodic trajectory optimization.",
+      "primary_category": "Dynamic & 4DGS",
       "categories": [
+        "Dynamic & 4DGS",
         "Active Perception, SLAM & Robotics"
       ],
       "tags": [
         "Active Perception",
-        "Foundations"
+        "Foundations",
+        "Mesh & Surface"
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": "11 pages, 7 figures, fixed a template bug in the Latex",
@@ -95647,9 +96612,10 @@
         "https://openalex.org/W7162454215",
         "https://openalex.org/W7236546626"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
-        "2609.33330"
+        "2609.33330",
+        "2611.32202"
       ],
       "db_references": [
         "2103.13415",
@@ -98940,10 +99906,11 @@
         "https://openalex.org/W7139946179",
         "https://openalex.org/W7160153157"
       ],
-      "db_citation_count": 2,
+      "db_citation_count": 3,
       "db_citations": [
         "2611.12319",
-        "2611.22095"
+        "2611.22095",
+        "2611.31918"
       ],
       "db_references": [
         "2312.00109",
@@ -101923,9 +102890,10 @@
         "https://openalex.org/W7138378794",
         "https://openalex.org/W7236546626"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
-        "2609.30245"
+        "2609.30245",
+        "2611.32202"
       ],
       "db_references": [
         "2311.13681",
@@ -111200,8 +112168,9 @@
         "https://openalex.org/W7133191977",
         "https://openalex.org/W7160110898"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
+        "2611.31428",
         "2612.15805"
       ],
       "db_references": [
@@ -112422,9 +113391,10 @@
         "https://openalex.org/W7139091869",
         "https://openalex.org/W7196979886"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
-        "2609.26315"
+        "2609.26315",
+        "2611.32025"
       ],
       "db_references": [
         "2311.16493",
@@ -117173,7 +118143,7 @@
       ],
       "first_author": "Ji et al.",
       "published_date": "2026-06-23",
-      "updated_date": "2026-06-23",
+      "updated_date": "2026-12-18",
       "year": 2026,
       "month": 6,
       "venue": null,
@@ -117188,6 +118158,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2606.24874v1",
+            "value": "2026-06-23",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2606.24874v2",
             "value": "2026-06-23",
             "observed_at": null,
             "reviewed_by": null,
@@ -129489,7 +130467,7 @@
       ],
       "first_author": "Liang et al.",
       "published_date": "2026-05-31",
-      "updated_date": "2026-05-31",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 5,
       "venue": null,
@@ -129508,19 +130486,27 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2606.01493v2",
+            "value": "2026-05-31",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2606.01493",
       "pdf_url": "https://arxiv.org/pdf/2606.01493.pdf",
-      "code_url": null,
-      "project_url": null,
-      "abstract": "Reconstructing a photorealistic 3D face avatar from a single unconstrained photograph is challenging: feed-forward 3D Gaussian Splatting (3DGS) models degrade on out-of-distribution inputs, while pretrained diffusion models produce high-fidelity images but lack multi-view consistency. We observe that these paradigms are fundamentally complementary: explicit 3D representations guarantee geometric consistency, whereas 2D diffusion priors ensure photorealism. Building on this, we propose SplatShot, a training-free framework that couples these representations directly within the denoising process. Given a base 3DGS face model and a single reference image, we jointly denoise all target views using a per-step 3D feedback loop. At each timestep, we predict clean images from the noisy latents, refit the 3DGS to these multi-view predictions, and back-propagate the photometric discrepancy between the 3DGS re-renderings and 2D predictions into the noise estimate. This steers the sampling trajectory toward strictly 3D-coherent, identity-faithful outputs. Experiments on diverse in-the-wild images demonstrate that SplatShot produces 3D avatars with superior identity preservation, photorealism, and multi-view consistency.",
-      "tldr": "Building on this, we propose SplatShot, a training-free framework that couples these representations directly within the denoising process.",
-      "primary_category": "Human Avatars & VR",
+      "code_url": "https://github.com/hliang2/SplatShot",
+      "project_url": "https://hliang2.github.io/SplatShot/",
+      "abstract": "Editing a person in a captured 3D scene from a single reference image must transfer the reference person's appearance while preserving the original pose, the surrounding scene, and cross-view consistency. Text-guided 3D Gaussian Splatting (3DGS) editors struggle to reproduce a specific identity, and image-guided 2D editors produce inconsistent results across views. We present SplatShot, a training-free framework that couples 2D editing and 3D fitting throughout diffusion denoising. At each denoising step, we fit the person's Gaussians to predicted clean views, then use photometric feedback from their re-renderings to guide subsequent denoising. A forward-noise-aware blending strategy combines predicted noise with the noise added at initialization to provide cleaner supervision for early-step 3DGS fitting. The same pipeline handles head and whole-person replacements. On real captured scenes, SplatShot improves reference-identity similarity from 0.078 for the strongest baseline to 0.658, while substantially reducing similarity to the original identity. On studio head captures with 100 reference identities, it achieves the highest cross-view identity consistency, lowest landmark error and best image-quality scores among the evaluated methods. Code is available at https://github.com/hliang2/SplatShot",
+      "tldr": "Presents SplatShot, a training-free framework that couples 2D editing and 3D fitting throughout diffusion denoising.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
       "categories": [
-        "Human Avatars & VR",
-        "Generative Priors & 3D Reconstruction"
+        "Generative Priors & 3D Reconstruction",
+        "Human Avatars & VR"
       ],
       "tags": [
         "Diffusion",
@@ -135098,10 +136084,11 @@
         "https://openalex.org/W7087862763",
         "https://openalex.org/W7236546626"
       ],
-      "db_citation_count": 2,
+      "db_citation_count": 3,
       "db_citations": [
         "2607.24403",
-        "2609.33330"
+        "2609.33330",
+        "2611.32202"
       ],
       "db_references": [
         "2311.13681",
@@ -146217,9 +147204,10 @@
         "https://openalex.org/W7133198970",
         "https://openalex.org/W7133239114"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
-        "2609.20818"
+        "2609.20818",
+        "2611.31435"
       ],
       "db_references": [
         "2103.13415",
@@ -147964,11 +148952,12 @@
         "https://openalex.org/W7160077691",
         "https://openalex.org/W7212296501"
       ],
-      "db_citation_count": 3,
+      "db_citation_count": 4,
       "db_citations": [
         "2608.17988",
         "2609.27778",
-        "2609.37816"
+        "2609.37816",
+        "2611.32202"
       ],
       "db_references": [
         "2309.16653",
@@ -152210,11 +153199,12 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W4416025465"
       ],
-      "db_citation_count": 3,
+      "db_citation_count": 4,
       "db_citations": [
         "2610.39936",
         "2611.02044",
-        "2611.13808"
+        "2611.13808",
+        "2611.31918"
       ],
       "db_references": [
         "2103.13415",
@@ -158133,7 +159123,7 @@
         "https://openalex.org/W7133209886",
         "https://openalex.org/W7160214230"
       ],
-      "db_citation_count": 25,
+      "db_citation_count": 26,
       "db_citations": [
         "2601.15275",
         "2605.07287",
@@ -158158,6 +159148,7 @@
         "2610.36760",
         "2610.40614",
         "2611.08264",
+        "2611.32202",
         "2612.05662",
         "2612.17335"
       ],
@@ -159791,12 +160782,13 @@
         "https://openalex.org/W4413145335",
         "https://openalex.org/W4415795559"
       ],
-      "db_citation_count": 4,
+      "db_citation_count": 5,
       "db_citations": [
         "2606.29329",
         "2608.29269",
         "2610.04007",
-        "2610.06035"
+        "2610.06035",
+        "2611.30351"
       ],
       "db_references": [
         "2311.16473",
@@ -174492,8 +175484,10 @@
         "https://openalex.org/W4416582468",
         "https://openalex.org/W6929515823"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.32202"
+      ],
       "db_references": [
         "2201.05989",
         "2311.13681",
@@ -176124,9 +177118,10 @@
         "https://openalex.org/W7138420520",
         "https://openalex.org/W7164862275"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
-        "2610.23050"
+        "2610.23050",
+        "2611.32202"
       ],
       "db_references": [
         "2003.08934",
@@ -195620,6 +196615,7 @@
         "2406.10111",
         "2410.02571",
         "2410.24207",
+        "2509.26455",
         "cvf:Wan_S2Gaussian_Sparse-View_Super-Resolution_3D_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Xu_DepthSplat_Connecting_Gaussian_Splatting_and_Depth_CVPR_2025_paper",
         "paper:2023-1931f23ec5",
@@ -204145,7 +205141,7 @@
         "https://openalex.org/W7130402520",
         "https://openalex.org/W7196979886"
       ],
-      "db_citation_count": 23,
+      "db_citation_count": 24,
       "db_citations": [
         "2603.06216",
         "2603.18707",
@@ -204169,7 +205165,8 @@
         "2610.39936",
         "2611.08288",
         "2611.22240",
-        "2611.27525"
+        "2611.27525",
+        "2611.31918"
       ],
       "db_references": [
         "2201.05989",
@@ -208182,6 +209179,7 @@
         "2410.24207",
         "2505.22854",
         "2505.23716",
+        "2509.26455",
         "cvf:Galerne_SGSST_Scaling_Gaussian_Splatting_Style_Transfer_CVPR_2025_paper",
         "paper:2023-65d4217c16",
         "paper:2023-70a2202d04",
@@ -214370,8 +215368,10 @@
         "https://openalex.org/W7133224204",
         "https://openalex.org/W7155087421"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.31918"
+      ],
       "db_references": [
         "2309.16585",
         "2311.13681",
@@ -227310,10 +228310,11 @@
         "https://openalex.org/W7160232559",
         "https://openalex.org/W7237370443"
       ],
-      "db_citation_count": 2,
+      "db_citation_count": 3,
       "db_citations": [
         "2606.22481",
-        "2606.28635"
+        "2606.28635",
+        "2611.30351"
       ],
       "db_references": [
         "2311.16043",
@@ -227412,8 +228413,10 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W7126095642"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.31482"
+      ],
       "db_references": [
         "2311.13681",
         "2311.17245",
@@ -228886,7 +229889,7 @@
         "https://openalex.org/W7129429305",
         "https://openalex.org/W7160123576"
       ],
-      "db_citation_count": 11,
+      "db_citation_count": 12,
       "db_citations": [
         "2605.07287",
         "2605.15760",
@@ -228898,7 +229901,8 @@
         "2610.13177",
         "2610.25011",
         "2610.35361",
-        "2610.36760"
+        "2610.36760",
+        "2611.31023"
       ],
       "db_references": [
         "2201.05989",
@@ -231249,14 +232253,15 @@
         "https://openalex.org/W7131214042",
         "https://openalex.org/W7236546626"
       ],
-      "db_citation_count": 6,
+      "db_citation_count": 7,
       "db_citations": [
         "2605.17002",
         "2607.26525",
         "2609.25633",
         "2610.19538",
         "2610.26920",
-        "2611.05359"
+        "2611.05359",
+        "2611.31482"
       ],
       "db_references": [
         "2311.17245",
@@ -238941,13 +239946,14 @@
         "https://openalex.org/W7083026699",
         "https://openalex.org/W7110045845"
       ],
-      "db_citation_count": 6,
+      "db_citation_count": 7,
       "db_citations": [
         "2602.04251",
         "2605.10760",
         "2606.21258",
         "2607.07452",
         "2607.21416",
+        "2611.32025",
         "paper:2026-b4669f85ad"
       ],
       "db_references": [
@@ -241014,13 +242020,14 @@
         "https://openalex.org/W7165187017",
         "https://openalex.org/W7236546626"
       ],
-      "db_citation_count": 5,
+      "db_citation_count": 6,
       "db_citations": [
         "2601.07518",
         "2604.27422",
         "2609.33969",
         "2610.02322",
-        "2610.26920"
+        "2610.26920",
+        "2611.32202"
       ],
       "db_references": [
         "2311.13681",
@@ -253233,6 +254240,7 @@
       "db_references": [
         "2505.23716",
         "2506.16262",
+        "2509.26455",
         "paper:2023-70a2202d04",
         "paper:2024-b9d0817758"
       ]
@@ -256577,7 +257585,7 @@
         "https://openalex.org/W4413156504",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 47,
+      "db_citation_count": 48,
       "db_citations": [
         "2409.11307",
         "2503.01199",
@@ -256625,6 +257633,7 @@
         "2611.19429",
         "2611.27525",
         "2611.30102",
+        "2611.31918",
         "2612.05541"
       ],
       "db_references": [
@@ -259617,10 +260626,11 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W7126095642"
       ],
-      "db_citation_count": 2,
+      "db_citation_count": 3,
       "db_citations": [
         "2603.05932",
-        "2609.25633"
+        "2609.25633",
+        "2611.31482"
       ],
       "db_references": [
         "2311.17245",
@@ -269733,12 +270743,12 @@
         "https://openalex.org/W4412795940",
         "https://openalex.org/W4413145675",
         "https://openalex.org/W4413559338",
-        "https://openalex.org/W4414578377",
         "https://openalex.org/W4415795580",
         "https://openalex.org/W4415800390",
         "https://openalex.org/W4417000825",
         "https://openalex.org/W4417226705",
-        "https://openalex.org/W7126095642"
+        "https://openalex.org/W7126095642",
+        "https://openalex.org/W7138077444"
       ],
       "db_citation_count": 0,
       "db_citations": [],
@@ -269759,7 +270769,6 @@
         "2410.08017",
         "2411.19235",
         "2501.12255",
-        "2503.08511",
         "2504.00437",
         "2505.23716",
         "paper:2023-65d4217c16",
@@ -269874,7 +270883,7 @@
     {
       "id": "2510.02691",
       "arxiv_id": "2510.02691",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.02438",
       "source": "arxiv",
       "title": "FSFSplatter: Build Surface and Novel Views with Sparse-Views within 2min",
       "authors": [
@@ -270056,7 +271065,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 7,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416369373",
       "referenced_works": [
@@ -270098,7 +271107,6 @@
         "https://openalex.org/W4402727359",
         "https://openalex.org/W4402727915",
         "https://openalex.org/W4402728154",
-        "https://openalex.org/W4403575373",
         "https://openalex.org/W4404600403",
         "https://openalex.org/W4405032800",
         "https://openalex.org/W4406060219",
@@ -270121,7 +271129,8 @@
         "https://openalex.org/W4417308307",
         "https://openalex.org/W7112969329",
         "https://openalex.org/W7133245003",
-        "https://openalex.org/W7137990153"
+        "https://openalex.org/W7137990153",
+        "https://openalex.org/W7160156004"
       ],
       "db_citation_count": 1,
       "db_citations": [
@@ -270303,7 +271312,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "ICCV 2025. Project page: https://hentci.github.io/stealthattack/",
-      "citation_count": 13,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414928262",
       "referenced_works": [
@@ -270492,7 +271501,7 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": null,
-      "citation_count": 0,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414820603",
       "referenced_works": [
@@ -270601,7 +271610,7 @@
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": null,
-      "citation_count": 2,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4417045280",
       "referenced_works": [
@@ -271020,7 +272029,7 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": "Accepted to NeurIPS 2025",
-      "citation_count": 9,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414817977",
       "referenced_works": [
@@ -271184,7 +272193,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "WACV 2027. Project Page: https://sunnyhong0326.github.io/lobe-gs/",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414818934",
       "referenced_works": [
@@ -271535,7 +272544,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by NeurIPS 25",
-      "citation_count": 16,
+      "citation_count": 19,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414811206",
       "referenced_works": [
@@ -271677,13 +272686,89 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by ICLR 2026",
-      "citation_count": 0,
+      "citation_count": 9,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
-      "db_citation_count": 0,
-      "db_citations": [],
-      "db_references": []
+      "openalex_id": "https://openalex.org/W7084038296",
+      "referenced_works": [
+        "https://openalex.org/W2344328033",
+        "https://openalex.org/W2475287302",
+        "https://openalex.org/W2561074213",
+        "https://openalex.org/W2583638424",
+        "https://openalex.org/W2603777577",
+        "https://openalex.org/W2612034718",
+        "https://openalex.org/W2738551266",
+        "https://openalex.org/W2769112042",
+        "https://openalex.org/W2887825894",
+        "https://openalex.org/W2903299432",
+        "https://openalex.org/W2945704673",
+        "https://openalex.org/W2962750014",
+        "https://openalex.org/W2962785568",
+        "https://openalex.org/W3021900716",
+        "https://openalex.org/W3025695130",
+        "https://openalex.org/W3109585842",
+        "https://openalex.org/W3135367836",
+        "https://openalex.org/W3164804380",
+        "https://openalex.org/W3177457352",
+        "https://openalex.org/W3186823246",
+        "https://openalex.org/W3196466825",
+        "https://openalex.org/W3201184102",
+        "https://openalex.org/W3202991550",
+        "https://openalex.org/W3215522568",
+        "https://openalex.org/W4226209174",
+        "https://openalex.org/W4226365987",
+        "https://openalex.org/W4286611176",
+        "https://openalex.org/W4296900456",
+        "https://openalex.org/W4312318483",
+        "https://openalex.org/W4312538174",
+        "https://openalex.org/W4313029666",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4386075604",
+        "https://openalex.org/W4399381390",
+        "https://openalex.org/W4402667886",
+        "https://openalex.org/W4402698372",
+        "https://openalex.org/W4402775760",
+        "https://openalex.org/W4402781202",
+        "https://openalex.org/W4402816534",
+        "https://openalex.org/W4403942234",
+        "https://openalex.org/W4404186701",
+        "https://openalex.org/W4404520200",
+        "https://openalex.org/W4408977556",
+        "https://openalex.org/W4409367097",
+        "https://openalex.org/W4410069781",
+        "https://openalex.org/W4410204460",
+        "https://openalex.org/W4413144881",
+        "https://openalex.org/W4413146238",
+        "https://openalex.org/W4413155739",
+        "https://openalex.org/W4413156496",
+        "https://openalex.org/W4413156557",
+        "https://openalex.org/W4413556455",
+        "https://openalex.org/W4413786056",
+        "https://openalex.org/W4415036740",
+        "https://openalex.org/W4415799023",
+        "https://openalex.org/W4417000825",
+        "https://openalex.org/W7133219978"
+      ],
+      "db_citation_count": 6,
+      "db_citations": [
+        "2508.09977",
+        "2511.09818",
+        "2602.04043",
+        "2602.24020",
+        "2610.25681",
+        "2612.16687"
+      ],
+      "db_references": [
+        "2403.07807",
+        "2403.10147",
+        "2403.17898",
+        "2404.05220",
+        "2408.04249",
+        "2408.15695",
+        "2505.23716",
+        "2506.06846",
+        "cvf:Galerne_SGSST_Scaling_Gaussian_Splatting_Style_Transfer_CVPR_2025_paper",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2509.26219",
@@ -271740,7 +272825,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "19 pages; Code is available on https://github.com/j-cyoung/GSDatasetDistillation",
-      "citation_count": 11,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415338477",
       "referenced_works": [
@@ -271765,7 +272850,6 @@
         "https://openalex.org/W4387595874",
         "https://openalex.org/W4393153182",
         "https://openalex.org/W4398192021",
-        "https://openalex.org/W4399270647",
         "https://openalex.org/W4399454799",
         "https://openalex.org/W4402715996",
         "https://openalex.org/W4402727287",
@@ -271792,7 +272876,8 @@
         "https://openalex.org/W7133243488",
         "https://openalex.org/W7133244164",
         "https://openalex.org/W7160187557",
-        "https://openalex.org/W7197040798"
+        "https://openalex.org/W7197040798",
+        "https://openalex.org/W7220849966"
       ],
       "db_citation_count": 8,
       "db_citations": [
@@ -271810,7 +272895,6 @@
         "2312.07920",
         "2312.14937",
         "2403.08551",
-        "2405.20323",
         "2407.18046",
         "2412.12734",
         "2501.06838",
@@ -272013,7 +273097,6 @@
         "https://openalex.org/W4221151978",
         "https://openalex.org/W4224035735",
         "https://openalex.org/W4226127683",
-        "https://openalex.org/W4281485151",
         "https://openalex.org/W4287029626",
         "https://openalex.org/W4289785045",
         "https://openalex.org/W4289785095",
@@ -272054,6 +273137,7 @@
         "https://openalex.org/W4402716086",
         "https://openalex.org/W4402716221",
         "https://openalex.org/W4402753842",
+        "https://openalex.org/W7133185348",
         "https://openalex.org/W7133190699",
         "https://openalex.org/W7133213953",
         "https://openalex.org/W7133219140",
@@ -272125,7 +273209,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project Page: https://dekuliutesla.github.io/vggt-x.github.io/",
-      "citation_count": 21,
+      "citation_count": 25,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415337888",
       "referenced_works": [
@@ -272284,7 +273368,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "9 pages, 6 figures, 2 tables",
-      "citation_count": 21,
+      "citation_count": 20,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415337859",
       "referenced_works": [
@@ -272518,14 +273602,14 @@
         "https://openalex.org/W4404132771",
         "https://openalex.org/W4404524486",
         "https://openalex.org/W4404526392",
-        "https://openalex.org/W4405090338",
         "https://openalex.org/W4405128524",
         "https://openalex.org/W4409264028",
         "https://openalex.org/W4413513851",
         "https://openalex.org/W4413945064",
         "https://openalex.org/W4415798784",
         "https://openalex.org/W7133183852",
-        "https://openalex.org/W7133227697"
+        "https://openalex.org/W7133227697",
+        "https://openalex.org/W7222957881"
       ],
       "db_citation_count": 1,
       "db_citations": [
@@ -272546,7 +273630,6 @@
         "2407.08447",
         "2410.08941",
         "2411.19271",
-        "2412.03428",
         "paper:2023-70a2202d04",
         "paper:2024-b9d0817758",
         "paper:2024-d6266f344d"
@@ -272616,7 +273699,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "SIGGRAPH Asia 2025 camera-ready version; project page https://toobaimt.github.io/lvt/",
-      "citation_count": 10,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415337544",
       "referenced_works": [
@@ -272762,7 +273845,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "14 pages, 21 figures",
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414975385",
       "referenced_works": [
@@ -272888,7 +273971,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 5,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414820715",
       "referenced_works": [
@@ -273104,7 +274187,7 @@
         "https://openalex.org/W6910583889",
         "https://openalex.org/W6910606720",
         "https://openalex.org/W6929369832",
-        "https://openalex.org/W6929741573",
+        "https://openalex.org/W7118654949",
         "https://openalex.org/W7160107682"
       ],
       "db_citation_count": 1,
@@ -273123,6 +274206,7 @@
         "2407.04237",
         "2503.01774",
         "2503.13272",
+        "2503.18052",
         "2507.06671",
         "cvf:Liu_MaskGaussian_Adaptive_3D_Gaussian_Representation_from_Probabilistic_Masks_CVPR_2025_paper",
         "paper:2023-70a2202d04"
@@ -273360,7 +274444,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "NeurIPS 2025. Code: \\href{https://github.com/adreamwu/OriGS}{OriGS}",
-      "citation_count": 10,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415332491",
       "referenced_works": [
@@ -273421,7 +274505,6 @@
         "https://openalex.org/W4402727115",
         "https://openalex.org/W4402727915",
         "https://openalex.org/W4402728154",
-        "https://openalex.org/W4403575373",
         "https://openalex.org/W4403964486",
         "https://openalex.org/W4404600403",
         "https://openalex.org/W4405140572",
@@ -273442,6 +274525,7 @@
         "https://openalex.org/W6979352860",
         "https://openalex.org/W7133213682",
         "https://openalex.org/W7133245763",
+        "https://openalex.org/W7160156004",
         "https://openalex.org/W7160768208",
         "https://openalex.org/W7236553540"
       ],
@@ -273528,7 +274612,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page available at: https://atakan-topaloglu.github.io/oraclegs/",
-      "citation_count": 10,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414968479",
       "referenced_works": [
@@ -273710,7 +274794,6 @@
         "https://openalex.org/W4392678330",
         "https://openalex.org/W4399574574",
         "https://openalex.org/W4399657825",
-        "https://openalex.org/W4400600611",
         "https://openalex.org/W4402704624",
         "https://openalex.org/W4402713101",
         "https://openalex.org/W4402715996",
@@ -273753,7 +274836,6 @@
         "2404.06270",
         "2405.17421",
         "2406.08488",
-        "2407.07220",
         "2408.07540",
         "2411.10033",
         "2501.03875",
@@ -274061,7 +275143,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 5,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416830734",
       "referenced_works": [
@@ -274232,7 +275314,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "This is the author's version of a paper accepted to Eurographics 2026, to appear in Computer Graphics Form. The final version will be available via Wiley",
-      "citation_count": 2,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7134837891",
       "referenced_works": [
@@ -274336,7 +275418,7 @@
     {
       "id": "2509.22615",
       "arxiv_id": "2509.22615",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01394",
       "source": "arxiv",
       "title": "GaussianVision: Vision-Language Alignment from Compressed Image Representations using 2D Gaussian Splatting",
       "authors": [
@@ -274389,7 +275471,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416830904",
       "referenced_works": [
@@ -274407,6 +275489,7 @@
         "https://openalex.org/W4320461342",
         "https://openalex.org/W4382142077",
         "https://openalex.org/W4385318467",
+        "https://openalex.org/W4385645323",
         "https://openalex.org/W4386076276",
         "https://openalex.org/W4389523832",
         "https://openalex.org/W4393212018",
@@ -274582,7 +275665,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "It has been accepted by ICLR 2026",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416830559",
       "referenced_works": [
@@ -274859,7 +275942,7 @@
       ],
       "primary_arxiv_category": "physics.optics",
       "comment": null,
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414789213",
       "referenced_works": [
@@ -274981,7 +276064,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted for the ICCV 2025 e2e3D Workshop. To be published in the Proceedings of the IEEE/CVF International Conference on Computer Vision Workshops (ICCVW)",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7131128247",
       "referenced_works": [
@@ -275084,7 +276167,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by ICCV 2025",
-      "citation_count": 11,
+      "citation_count": 14,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7160117349",
       "referenced_works": [
@@ -275118,7 +276201,6 @@
         "https://openalex.org/W4386076608",
         "https://openalex.org/W4389362531",
         "https://openalex.org/W4390871701",
-        "https://openalex.org/W4393213793",
         "https://openalex.org/W4393248012",
         "https://openalex.org/W4396820778",
         "https://openalex.org/W4400581059",
@@ -275135,6 +276217,7 @@
         "https://openalex.org/W4404654733",
         "https://openalex.org/W4413146095",
         "https://openalex.org/W4415796337",
+        "https://openalex.org/W4415800639",
         "https://openalex.org/W6944890120",
         "https://openalex.org/W7065996793",
         "https://openalex.org/W7133183852"
@@ -275151,7 +276234,6 @@
         "2311.12775",
         "2311.16043",
         "2312.00846",
-        "2403.16964",
         "2403.17888",
         "2404.00409",
         "2404.10772",
@@ -275304,7 +276386,7 @@
     {
       "id": "2509.19793",
       "arxiv_id": "2509.19793",
-      "doi": null,
+      "doi": "10.1109/lsp.2026.3689453",
       "source": "arxiv",
       "title": "BiTAA: A Bi-Task Adversarial Attack for Object Detection and Depth Estimation via 3D Gaussian Splatting",
       "authors": [
@@ -275363,13 +276445,58 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Intend to submit to RA-L",
-      "citation_count": 0,
+      "citation_count": 4,
       "influential_citation_count": 0,
-      "openalex_id": null,
-      "referenced_works": [],
-      "db_citation_count": 0,
-      "db_citations": [],
-      "db_references": []
+      "openalex_id": "https://openalex.org/W7160208932",
+      "referenced_works": [
+        "https://openalex.org/W2171740948",
+        "https://openalex.org/W2193145675",
+        "https://openalex.org/W2520707372",
+        "https://openalex.org/W2535873859",
+        "https://openalex.org/W2798302089",
+        "https://openalex.org/W2806446538",
+        "https://openalex.org/W2905744087",
+        "https://openalex.org/W2938470389",
+        "https://openalex.org/W2951884431",
+        "https://openalex.org/W2955639361",
+        "https://openalex.org/W2958109694",
+        "https://openalex.org/W2962748759",
+        "https://openalex.org/W2963150697",
+        "https://openalex.org/W2963557656",
+        "https://openalex.org/W2963911235",
+        "https://openalex.org/W3012799691",
+        "https://openalex.org/W3017485054",
+        "https://openalex.org/W3035207048",
+        "https://openalex.org/W3090358134",
+        "https://openalex.org/W3107485598",
+        "https://openalex.org/W3175984392",
+        "https://openalex.org/W3185095134",
+        "https://openalex.org/W3197154997",
+        "https://openalex.org/W3200450146",
+        "https://openalex.org/W3208456187",
+        "https://openalex.org/W4285803579",
+        "https://openalex.org/W4294517337",
+        "https://openalex.org/W4380551414",
+        "https://openalex.org/W4385318467",
+        "https://openalex.org/W4387994756",
+        "https://openalex.org/W4390738506",
+        "https://openalex.org/W4390873864",
+        "https://openalex.org/W4400772240",
+        "https://openalex.org/W4401325991",
+        "https://openalex.org/W4402727359",
+        "https://openalex.org/W4402727632",
+        "https://openalex.org/W4402772363",
+        "https://openalex.org/W4405073107",
+        "https://openalex.org/W639708223"
+      ],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.30283"
+      ],
+      "db_references": [
+        "2412.02803",
+        "paper:2023-70a2202d04"
+      ]
     },
     {
       "id": "2509.19898",
@@ -275476,7 +276603,7 @@
         "https://openalex.org/W4410232037",
         "https://openalex.org/W4410856225",
         "https://openalex.org/W4415604715",
-        "https://openalex.org/W7083434268",
+        "https://openalex.org/W4416047837",
         "https://openalex.org/W7120080513"
       ],
       "db_citation_count": 2,
@@ -275732,7 +276859,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "ECCV 2026, Project Page: https://lhmd.top/volsplat, Code: https://github.com/ziplab/VolSplat",
-      "citation_count": 65,
+      "citation_count": 83,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416255493",
       "referenced_works": [
@@ -275928,7 +277055,7 @@
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": null,
-      "citation_count": 16,
+      "citation_count": 19,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416258142",
       "referenced_works": [
@@ -276047,7 +277174,7 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": "ICCV 2025 accepted paper",
-      "citation_count": 9,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414787371",
       "referenced_works": [
@@ -276168,7 +277295,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416259459",
       "referenced_works": [
@@ -276316,7 +277443,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project Page: https://research.nvidia.com/labs/toronto-ai/lyra/",
-      "citation_count": 57,
+      "citation_count": 77,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4416255501",
       "referenced_works": [
@@ -276342,7 +277469,6 @@
         "https://openalex.org/W4313165271",
         "https://openalex.org/W4318350983",
         "https://openalex.org/W4321471917",
-        "https://openalex.org/W4379919676",
         "https://openalex.org/W4385318467",
         "https://openalex.org/W4385527421",
         "https://openalex.org/W4386065887",
@@ -276379,7 +277505,6 @@
         "https://openalex.org/W4393967366",
         "https://openalex.org/W4395483753",
         "https://openalex.org/W4398796378",
-        "https://openalex.org/W4399061786",
         "https://openalex.org/W4399151919",
         "https://openalex.org/W4399252704",
         "https://openalex.org/W4399270496",
@@ -276431,7 +277556,6 @@
         "https://openalex.org/W4403998355",
         "https://openalex.org/W4404260636",
         "https://openalex.org/W4404355690",
-        "https://openalex.org/W4404404871",
         "https://openalex.org/W4404524696",
         "https://openalex.org/W4404601281",
         "https://openalex.org/W4404893159",
@@ -276439,7 +277563,6 @@
         "https://openalex.org/W4405090797",
         "https://openalex.org/W4405094781",
         "https://openalex.org/W4405281193",
-        "https://openalex.org/W4406093125",
         "https://openalex.org/W4406191642",
         "https://openalex.org/W4407632639",
         "https://openalex.org/W4408324436",
@@ -276497,7 +277620,6 @@
         "https://openalex.org/W4416150643",
         "https://openalex.org/W4416975812",
         "https://openalex.org/W4417000825",
-        "https://openalex.org/W4417045270",
         "https://openalex.org/W4417095981",
         "https://openalex.org/W4417125396",
         "https://openalex.org/W4417276594",
@@ -276505,8 +277627,6 @@
         "https://openalex.org/W4417300228",
         "https://openalex.org/W6891748304",
         "https://openalex.org/W6910578992",
-        "https://openalex.org/W6948368057",
-        "https://openalex.org/W6960196458",
         "https://openalex.org/W6999986475",
         "https://openalex.org/W7024969007",
         "https://openalex.org/W7075993779",
@@ -276514,17 +277634,24 @@
         "https://openalex.org/W7124852060",
         "https://openalex.org/W7125792627",
         "https://openalex.org/W7133190699",
+        "https://openalex.org/W7133196966",
         "https://openalex.org/W7133204056",
         "https://openalex.org/W7133210938",
         "https://openalex.org/W7133225427",
         "https://openalex.org/W7134583938",
         "https://openalex.org/W7137905944",
+        "https://openalex.org/W7138312972",
         "https://openalex.org/W7139992641",
+        "https://openalex.org/W7160027808",
         "https://openalex.org/W7160086368",
         "https://openalex.org/W7160107682",
         "https://openalex.org/W7160123637",
         "https://openalex.org/W7160176517",
+        "https://openalex.org/W7160205513",
+        "https://openalex.org/W7160339116",
         "https://openalex.org/W7196951334",
+        "https://openalex.org/W7220902445",
+        "https://openalex.org/W7220956032",
         "https://openalex.org/W7233654558"
       ],
       "db_citation_count": 15,
@@ -276767,7 +277894,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415251346",
       "referenced_works": [
@@ -276858,7 +277985,7 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": null,
-      "citation_count": 11,
+      "citation_count": 14,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4417000560",
       "referenced_works": [
@@ -277096,7 +278223,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by TMM 2026",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7168246193",
       "referenced_works": [
@@ -277242,7 +278369,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted at MICCAI 2025",
-      "citation_count": 7,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414359568",
       "referenced_works": [
@@ -277340,7 +278467,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project website: https://imaging.cs.cmu.edu/smokeseer",
-      "citation_count": 14,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415254211",
       "referenced_works": [
@@ -277364,7 +278491,6 @@
         "https://openalex.org/W4286611060",
         "https://openalex.org/W4296339248",
         "https://openalex.org/W4312617404",
-        "https://openalex.org/W4324128075",
         "https://openalex.org/W4385318467",
         "https://openalex.org/W4390873531",
         "https://openalex.org/W4391272787",
@@ -277376,11 +278502,12 @@
         "https://openalex.org/W4402713101",
         "https://openalex.org/W4402816534",
         "https://openalex.org/W4403621819",
+        "https://openalex.org/W4404612908",
         "https://openalex.org/W4413155632",
         "https://openalex.org/W4413559025",
         "https://openalex.org/W4415798746",
         "https://openalex.org/W4415798979",
-        "https://openalex.org/W7068515667"
+        "https://openalex.org/W6984702751"
       ],
       "db_citation_count": 5,
       "db_citations": [
@@ -277452,7 +278579,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414749915",
       "referenced_works": [
@@ -277502,7 +278629,6 @@
         "https://openalex.org/W4402727915",
         "https://openalex.org/W4402816534",
         "https://openalex.org/W4402980676",
-        "https://openalex.org/W4403575373",
         "https://openalex.org/W4403757572",
         "https://openalex.org/W4403928958",
         "https://openalex.org/W4403990489",
@@ -277542,6 +278668,7 @@
         "https://openalex.org/W7124433690",
         "https://openalex.org/W7128598505",
         "https://openalex.org/W7160122596",
+        "https://openalex.org/W7160156004",
         "https://openalex.org/W7160182465",
         "https://openalex.org/W7160244329"
       ],
@@ -277789,10 +278916,11 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted at NeurIPS 2025 (Spotlight). Project page: https://fictionarry.github.io/GeoSVR-project/",
-      "citation_count": 27,
+      "citation_count": 32,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414752505",
       "referenced_works": [
+        "https://openalex.org/W1522301498",
         "https://openalex.org/W2074378519",
         "https://openalex.org/W2085905957",
         "https://openalex.org/W2095705004",
@@ -277972,7 +279100,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415255248",
       "referenced_works": [
@@ -278223,7 +279351,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "16 pages, 18 figures, paper accepted at ICCV, 2025",
-      "citation_count": 26,
+      "citation_count": 27,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414749109",
       "referenced_works": [
@@ -278233,7 +279361,6 @@
         "https://openalex.org/W2953127211",
         "https://openalex.org/W2964339842",
         "https://openalex.org/W3001975179",
-        "https://openalex.org/W3011537551",
         "https://openalex.org/W3049043369",
         "https://openalex.org/W3102804550",
         "https://openalex.org/W3109585842",
@@ -278299,7 +279426,6 @@
         "2611.23736"
       ],
       "db_references": [
-        "2003.08934",
         "2103.13415",
         "2201.05989",
         "2311.12775",
@@ -278370,7 +279496,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 10,
+      "citation_count": 13,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415254067",
       "referenced_works": [
@@ -278540,7 +279666,7 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": null,
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4415252749",
       "referenced_works": [
@@ -278699,7 +279825,6 @@
         "https://openalex.org/W4386066256",
         "https://openalex.org/W4386072021",
         "https://openalex.org/W4390872116",
-        "https://openalex.org/W4395686506",
         "https://openalex.org/W4399574574",
         "https://openalex.org/W4402713101",
         "https://openalex.org/W4402726971",
@@ -278717,7 +279842,6 @@
         "2310.08528",
         "2403.15530",
         "2404.15264",
-        "2404.16012",
         "paper:2023-70a2202d04"
       ]
     },
@@ -278780,7 +279904,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted at NeurIPS 2025",
-      "citation_count": 8,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414746091",
       "referenced_works": [
@@ -278794,9 +279918,9 @@
         "https://openalex.org/W2951856026",
         "https://openalex.org/W2962785568",
         "https://openalex.org/W2996686178",
-        "https://openalex.org/W3011537551",
         "https://openalex.org/W3047146825",
         "https://openalex.org/W3109420014",
+        "https://openalex.org/W3109585842",
         "https://openalex.org/W3136327392",
         "https://openalex.org/W3136656704",
         "https://openalex.org/W3215589927",
@@ -278845,7 +279969,6 @@
         "2610.13757"
       ],
       "db_references": [
-        "2003.08934",
         "2103.13415",
         "2201.05989",
         "2311.13681",
@@ -279023,7 +280146,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 3,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414010084",
       "referenced_works": [
@@ -279160,14 +280283,14 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by ICRA 2026",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414744313",
       "referenced_works": [
         "https://openalex.org/W2194775991",
         "https://openalex.org/W2565639579",
+        "https://openalex.org/W2795587607",
         "https://openalex.org/W2925148167",
-        "https://openalex.org/W2949558113",
         "https://openalex.org/W3012826510",
         "https://openalex.org/W3174692508",
         "https://openalex.org/W3186325801",
@@ -279458,8 +280581,8 @@
         "https://openalex.org/W4413158431",
         "https://openalex.org/W4415796308",
         "https://openalex.org/W6929616494",
-        "https://openalex.org/W6929741573",
         "https://openalex.org/W7113899277",
+        "https://openalex.org/W7118654949",
         "https://openalex.org/W7133213856",
         "https://openalex.org/W7160150509",
         "https://openalex.org/W7160555316"
@@ -279480,6 +280603,7 @@
         "2407.11793",
         "2409.08270",
         "2411.03637",
+        "2503.18052",
         "2503.23297",
         "paper:2023-70a2202d04"
       ]
@@ -279538,7 +280662,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by IEEE Robotics and Automation Letters",
-      "citation_count": 6,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414742899",
       "referenced_works": [
@@ -279651,7 +280775,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4414746972",
       "referenced_works": [
@@ -279779,7 +280903,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 13,
+      "citation_count": 19,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7134974275",
       "referenced_works": [
@@ -279842,7 +280966,7 @@
         "https://openalex.org/W7133224204",
         "https://openalex.org/W7160033404"
       ],
-      "db_citation_count": 12,
+      "db_citation_count": 13,
       "db_citations": [
         "2507.01110",
         "2605.17855",
@@ -279855,7 +280979,8 @@
         "2610.34233",
         "2611.02365",
         "2611.22059",
-        "2611.27525"
+        "2611.27525",
+        "2611.31918"
       ],
       "db_references": [
         "2201.05989",
@@ -280241,7 +281366,7 @@
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": null,
-      "citation_count": 7,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4417082099",
       "referenced_works": [
@@ -280298,7 +281423,7 @@
     {
       "id": "2509.14739",
       "arxiv_id": "2509.14739",
-      "doi": null,
+      "doi": "10.1016/j.neucom.2026.136027",
       "source": "arxiv",
       "title": "FMGS-Avatar: Mesh-Guided 2D Gaussian Splatting with Foundation Model Priors for 3D Monocular Avatar Reconstruction",
       "authors": [
@@ -280354,17 +281479,23 @@
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4417082030",
       "referenced_works": [
+        "https://openalex.org/W1967554269",
         "https://openalex.org/W2122633688",
         "https://openalex.org/W2215643317",
         "https://openalex.org/W2793768642",
         "https://openalex.org/W2928521819",
         "https://openalex.org/W2939665722",
+        "https://openalex.org/W2952739363",
+        "https://openalex.org/W2955639361",
         "https://openalex.org/W2995321487",
+        "https://openalex.org/W2997359900",
         "https://openalex.org/W3135367836",
+        "https://openalex.org/W3136635488",
         "https://openalex.org/W3158253900",
         "https://openalex.org/W3176327543",
         "https://openalex.org/W3202804820",
         "https://openalex.org/W3204221554",
+        "https://openalex.org/W3209347846",
         "https://openalex.org/W3210043805",
         "https://openalex.org/W4200150166",
         "https://openalex.org/W4221151978",
@@ -280378,28 +281509,46 @@
         "https://openalex.org/W4386071693",
         "https://openalex.org/W4386075716",
         "https://openalex.org/W4386076247",
+        "https://openalex.org/W4386076485",
         "https://openalex.org/W4387725608",
+        "https://openalex.org/W4390874306",
         "https://openalex.org/W4390939985",
         "https://openalex.org/W4393248012",
         "https://openalex.org/W4400413497",
+        "https://openalex.org/W4400581059",
+        "https://openalex.org/W4402704609",
         "https://openalex.org/W4402713112",
         "https://openalex.org/W4402716022",
         "https://openalex.org/W4402716032",
         "https://openalex.org/W4402727211",
+        "https://openalex.org/W4402727529",
         "https://openalex.org/W4402727627",
         "https://openalex.org/W4402727655",
         "https://openalex.org/W4402727915",
         "https://openalex.org/W4402733569",
         "https://openalex.org/W4402753800",
+        "https://openalex.org/W4402753888",
         "https://openalex.org/W4402775731",
         "https://openalex.org/W4402951553",
+        "https://openalex.org/W4403620462",
         "https://openalex.org/W4403780624",
+        "https://openalex.org/W4403791636",
+        "https://openalex.org/W4403940956",
         "https://openalex.org/W4404439890",
+        "https://openalex.org/W4404722747",
+        "https://openalex.org/W4407693123",
         "https://openalex.org/W4409136887",
+        "https://openalex.org/W4409264028",
+        "https://openalex.org/W4411271521",
         "https://openalex.org/W4411589674",
+        "https://openalex.org/W4413143425",
         "https://openalex.org/W4413147576",
+        "https://openalex.org/W4414197625",
+        "https://openalex.org/W4415210684",
         "https://openalex.org/W4415247823",
-        "https://openalex.org/W4417315155"
+        "https://openalex.org/W4415539410",
+        "https://openalex.org/W4417315155",
+        "https://openalex.org/W7160066733"
       ],
       "db_citation_count": 0,
       "db_citations": [],
@@ -280407,6 +281556,7 @@
         "2201.05989",
         "2310.08528",
         "2310.10642",
+        "2311.12775",
         "2311.16099",
         "2311.16482",
         "2311.17113",
@@ -280414,13 +281564,20 @@
         "2312.02973",
         "2312.03203",
         "2312.09228",
+        "2312.16084",
+        "2403.17822",
         "2403.17888",
         "2404.07991",
+        "2404.17774",
+        "2407.11174",
         "2407.21686",
         "2412.02684",
+        "2412.04955",
+        "2503.02452",
         "2505.03351",
         "paper:2023-70a2202d04",
-        "paper:2024-9d3962a919"
+        "paper:2024-9d3962a919",
+        "paper:2024-d6266f344d"
       ]
     },
     {
@@ -286299,13 +287456,14 @@
         "https://openalex.org/W4413156504",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 5,
+      "db_citation_count": 6,
       "db_citations": [
         "2606.00352",
         "2609.06157",
         "2610.34233",
         "2611.01534",
-        "2611.04804"
+        "2611.04804",
+        "2611.31918"
       ],
       "db_references": [
         "2201.05989",
@@ -291353,8 +292511,10 @@
         "https://openalex.org/W4413925289",
         "https://openalex.org/W4414197737"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2611.32025"
+      ],
       "db_references": [
         "2312.06741",
         "2402.10128",
@@ -294928,6 +296088,7 @@
         "2507.15454",
         "2508.08252",
         "2509.15871",
+        "2509.26455",
         "2510.10993",
         "2510.16410",
         "2511.16642",
@@ -301227,14 +302388,15 @@
         "https://openalex.org/W4415800701",
         "https://openalex.org/W7138433383"
       ],
-      "db_citation_count": 6,
+      "db_citation_count": 7,
       "db_citations": [
         "2512.05113",
         "2603.06216",
         "2607.05598",
         "2607.22890",
         "2609.23027",
-        "2610.27108"
+        "2610.27108",
+        "2611.32025"
       ],
       "db_references": [
         "2201.05989",
@@ -303142,14 +304304,15 @@
         "https://openalex.org/W7133257795",
         "https://openalex.org/W7160086368"
       ],
-      "db_citation_count": 6,
+      "db_citation_count": 7,
       "db_citations": [
         "2512.17817",
         "2603.26661",
         "2608.17988",
         "2610.18446",
         "2610.23050",
-        "2611.05593"
+        "2611.05593",
+        "2611.32202"
       ],
       "db_references": [
         "2309.16653",
@@ -310070,7 +311233,7 @@
         "https://openalex.org/W7096428481",
         "https://openalex.org/W7160051695"
       ],
-      "db_citation_count": 10,
+      "db_citation_count": 11,
       "db_citations": [
         "2509.07435",
         "2512.08334",
@@ -310081,7 +311244,8 @@
         "2606.05124",
         "2606.11314",
         "2606.14389",
-        "2610.06035"
+        "2610.06035",
+        "2611.30351"
       ],
       "db_references": [
         "2311.16043",
@@ -310194,7 +311358,7 @@
         "https://openalex.org/W7131085033",
         "https://openalex.org/W7160244329"
       ],
-      "db_citation_count": 9,
+      "db_citation_count": 10,
       "db_citations": [
         "2411.15468",
         "2503.11979",
@@ -310204,7 +311368,8 @@
         "2603.08809",
         "2605.12072",
         "2610.09116",
-        "2610.30468"
+        "2610.30468",
+        "2611.31428"
       ],
       "db_references": [
         "2305.15171",
@@ -313359,9 +314524,10 @@
         "https://openalex.org/W639708223",
         "https://openalex.org/W7160034297"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 2,
       "db_citations": [
-        "2607.22890"
+        "2607.22890",
+        "2611.30283"
       ],
       "db_references": [
         "2309.16653",
@@ -314852,7 +316018,7 @@
         "https://openalex.org/W7126095642",
         "https://openalex.org/W7133219140"
       ],
-      "db_citation_count": 17,
+      "db_citation_count": 18,
       "db_citations": [
         "2509.24758",
         "2512.07197",
@@ -314870,7 +316036,8 @@
         "2609.30245",
         "2609.38635",
         "2610.07795",
-        "2610.17605"
+        "2610.17605",
+        "2611.32202"
       ],
       "db_references": [
         "2201.05989",
@@ -316719,7 +317886,7 @@
         "https://openalex.org/W7130402520",
         "https://openalex.org/W7133229078"
       ],
-      "db_citation_count": 7,
+      "db_citation_count": 8,
       "db_citations": [
         "2511.18525",
         "2602.04251",
@@ -316727,6 +317894,7 @@
         "2604.28115",
         "2607.04127",
         "2611.13528",
+        "2611.32335",
         "paper:2025-e199a9b455"
       ],
       "db_references": [
@@ -317860,10 +319028,11 @@
         "https://openalex.org/W639708223",
         "https://openalex.org/W7237397733"
       ],
-      "db_citation_count": 2,
+      "db_citation_count": 3,
       "db_citations": [
         "2507.09993",
-        "2603.26067"
+        "2603.26067",
+        "2611.30283"
       ],
       "db_references": [
         "2311.12775",
@@ -330617,9 +331786,10 @@
         "https://openalex.org/W4404520200",
         "https://openalex.org/W7125189902"
       ],
-      "db_citation_count": 4,
+      "db_citation_count": 5,
       "db_citations": [
         "2508.09977",
+        "2509.26455",
         "2601.19717",
         "2606.26754",
         "2612.16687"
@@ -332853,7 +334023,7 @@
         "https://openalex.org/W7130402520",
         "https://openalex.org/W7131065386"
       ],
-      "db_citation_count": 35,
+      "db_citation_count": 36,
       "db_citations": [
         "2503.13086",
         "2505.23716",
@@ -332889,6 +334059,7 @@
         "2610.36853",
         "2611.02658",
         "2611.08288",
+        "2611.32025",
         "paper:2026-708beca5a8"
       ],
       "db_references": [
@@ -337253,7 +338424,7 @@
         "https://openalex.org/W4417057074",
         "https://openalex.org/W6910555125"
       ],
-      "db_citation_count": 18,
+      "db_citation_count": 19,
       "db_citations": [
         "2503.01199",
         "2506.07069",
@@ -337272,7 +338443,8 @@
         "2610.22778",
         "2611.15153",
         "2611.22059",
-        "2611.22240"
+        "2611.22240",
+        "2611.31918"
       ],
       "db_references": [
         "2311.13681",
@@ -338848,7 +340020,7 @@
         "https://openalex.org/W7120080513",
         "https://openalex.org/W7160123576"
       ],
-      "db_citation_count": 193,
+      "db_citation_count": 195,
       "db_citations": [
         "2503.19452",
         "2505.18342",
@@ -338862,6 +340034,7 @@
         "2509.19296",
         "2509.19297",
         "2509.25191",
+        "2509.26455",
         "2510.02884",
         "2510.13454",
         "2510.15072",
@@ -339035,6 +340208,7 @@
         "2611.27003",
         "2611.28792",
         "2611.31023",
+        "2611.31428",
         "2612.05662",
         "2612.15805",
         "2612.16687",
@@ -347312,7 +348486,7 @@
         "https://openalex.org/W4415796646",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 24,
+      "db_citation_count": 25,
       "db_citations": [
         "2409.12771",
         "2503.01199",
@@ -347337,6 +348511,7 @@
         "2611.01534",
         "2611.10199",
         "2611.28111",
+        "2611.31428",
         "paper:2026-512a9503be"
       ],
       "db_references": [
@@ -359491,13 +360666,14 @@
         "https://openalex.org/W4415797117",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 5,
+      "db_citation_count": 6,
       "db_citations": [
         "2509.02232",
         "2512.01329",
         "2601.14821",
         "2606.05650",
-        "2609.33969"
+        "2609.33969",
+        "2611.31482"
       ],
       "db_references": [
         "2308.09713",
@@ -361842,7 +363018,7 @@
         "https://openalex.org/W582134693",
         "https://openalex.org/W7043319719"
       ],
-      "db_citation_count": 27,
+      "db_citation_count": 28,
       "db_citations": [
         "2508.02408",
         "2508.12720",
@@ -361869,6 +363045,7 @@
         "2609.07734",
         "2611.17752",
         "2611.28802",
+        "2611.31428",
         "2612.05541",
         "2612.15805"
       ],
@@ -363349,7 +364526,7 @@
         "https://openalex.org/W7133190425",
         "https://openalex.org/W7230941080"
       ],
-      "db_citation_count": 21,
+      "db_citation_count": 22,
       "db_citations": [
         "2511.12895",
         "2511.23292",
@@ -363371,7 +364548,8 @@
         "2607.22780",
         "2610.01876",
         "2610.06035",
-        "2611.25523"
+        "2611.25523",
+        "2611.30351"
       ],
       "db_references": [
         "2311.16043",
@@ -369116,7 +370294,7 @@
         "https://openalex.org/W4413557179",
         "https://openalex.org/W4415795938"
       ],
-      "db_citation_count": 69,
+      "db_citation_count": 70,
       "db_citations": [
         "2502.06510",
         "2506.07670",
@@ -369185,6 +370363,7 @@
         "2611.07709",
         "2611.17752",
         "2611.28802",
+        "2611.31428",
         "2612.15805",
         "paper:2025-f7ee4a1fc8"
       ],
@@ -369885,7 +371064,7 @@
         "https://openalex.org/W7133190425",
         "https://openalex.org/W7151442833"
       ],
-      "db_citation_count": 30,
+      "db_citation_count": 31,
       "db_citations": [
         "2505.19175",
         "2505.24796",
@@ -369916,7 +371095,8 @@
         "2611.01534",
         "2611.15153",
         "2611.22805",
-        "2611.27525"
+        "2611.27525",
+        "2611.31918"
       ],
       "db_references": [
         "2312.16084",
@@ -376924,7 +378104,7 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W7133229511"
       ],
-      "db_citation_count": 31,
+      "db_citation_count": 32,
       "db_citations": [
         "2411.14847",
         "2502.19457",
@@ -376956,6 +378136,7 @@
         "2611.05359",
         "2611.22095",
         "2611.23416",
+        "2611.31428",
         "paper:2026-48934263b9"
       ],
       "db_references": [
@@ -377238,9 +378419,11 @@
         "https://openalex.org/W7133236665",
         "https://openalex.org/W7139091869"
       ],
-      "db_citation_count": 1,
+      "db_citation_count": 3,
       "db_citations": [
-        "2504.13153"
+        "2504.13153",
+        "2509.15871",
+        "2509.24758"
       ],
       "db_references": [
         "2311.16493",
@@ -378973,7 +380156,7 @@
         "https://openalex.org/W7133229511",
         "https://openalex.org/W7133245003"
       ],
-      "db_citation_count": 28,
+      "db_citation_count": 29,
       "db_citations": [
         "2411.14847",
         "2505.16533",
@@ -379002,7 +380185,8 @@
         "2610.17513",
         "2611.10199",
         "2611.22095",
-        "2611.23416"
+        "2611.23416",
+        "2611.31428"
       ],
       "db_references": [
         "2103.13415",
@@ -380149,7 +381333,7 @@
         "https://openalex.org/W4416749381",
         "https://openalex.org/W7220849966"
       ],
-      "db_citation_count": 9,
+      "db_citation_count": 10,
       "db_citations": [
         "2506.07069",
         "2511.16831",
@@ -380159,6 +381343,7 @@
         "2608.02099",
         "2609.06157",
         "2610.13498",
+        "2611.31918",
         "paper:2025-e199a9b455"
       ],
       "db_references": [
@@ -387110,9 +388295,8 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W6929515823"
       ],
-      "db_citation_count": 9,
+      "db_citation_count": 8,
       "db_citations": [
-        "2510.02884",
         "2512.01329",
         "2601.14821",
         "2602.19753",
@@ -393964,8 +395148,10 @@
         "https://openalex.org/W4403777181",
         "https://openalex.org/W4403780657"
       ],
-      "db_citation_count": 0,
-      "db_citations": [],
+      "db_citation_count": 1,
+      "db_citations": [
+        "2509.14739"
+      ],
       "db_references": [
         "2312.02134",
         "2312.02973",
@@ -394337,7 +395523,7 @@
         "https://openalex.org/W4417125753",
         "https://openalex.org/W4417508733"
       ],
-      "db_citation_count": 12,
+      "db_citation_count": 13,
       "db_citations": [
         "2509.15645",
         "2603.19682",
@@ -394350,7 +395536,8 @@
         "2609.31248",
         "2610.34233",
         "2611.16840",
-        "2611.27525"
+        "2611.27525",
+        "2611.31918"
       ],
       "db_references": [
         "2311.17245",
@@ -394671,7 +395858,7 @@
         "https://openalex.org/W7134583938",
         "https://openalex.org/W7237370443"
       ],
-      "db_citation_count": 107,
+      "db_citation_count": 108,
       "db_citations": [
         "2408.15235",
         "2412.19518",
@@ -394779,7 +395966,8 @@
         "2610.38951",
         "2610.40614",
         "2611.07909",
-        "2611.31023"
+        "2611.31023",
+        "2611.31428"
       ],
       "db_references": [
         "2305.15171",
@@ -410889,7 +412077,7 @@
         "https://openalex.org/W7133194516",
         "https://openalex.org/W7133219140"
       ],
-      "db_citation_count": 75,
+      "db_citation_count": 76,
       "db_citations": [
         "2410.08017",
         "2412.05808",
@@ -410965,6 +412153,7 @@
         "2611.02767",
         "2611.05359",
         "2611.20546",
+        "2611.32202",
         "2612.16948"
       ],
       "db_references": [
@@ -416447,7 +417636,7 @@
         "https://openalex.org/W7133194516",
         "https://openalex.org/W7229227856"
       ],
-      "db_citation_count": 31,
+      "db_citation_count": 32,
       "db_citations": [
         "2407.09510",
         "2505.13215",
@@ -416477,6 +417666,7 @@
         "2610.21121",
         "2610.26920",
         "2610.34263",
+        "2611.31482",
         "2612.16948",
         "2612.23390",
         "2612.23454"
@@ -424593,7 +425783,7 @@
         "https://openalex.org/W4413156504",
         "https://openalex.org/W4415798101"
       ],
-      "db_citation_count": 18,
+      "db_citation_count": 19,
       "db_citations": [
         "2503.24366",
         "2505.24796",
@@ -424612,6 +425802,7 @@
         "2610.02851",
         "2611.22059",
         "2611.26128",
+        "2611.31918",
         "paper:2025-f7ee4a1fc8"
       ],
       "db_references": [
@@ -425786,7 +426977,7 @@
         "https://openalex.org/W7133236972",
         "https://openalex.org/W7230941080"
       ],
-      "db_citation_count": 48,
+      "db_citation_count": 49,
       "db_citations": [
         "2408.16982",
         "2412.01543",
@@ -425835,7 +427026,8 @@
         "2609.23509",
         "2610.04007",
         "2610.19847",
-        "2610.37036"
+        "2610.37036",
+        "2611.30351"
       ],
       "db_references": [
         "2103.13415",
@@ -429181,7 +430373,7 @@
         "https://openalex.org/W4409334625",
         "https://openalex.org/W4415796646"
       ],
-      "db_citation_count": 71,
+      "db_citation_count": 72,
       "db_citations": [
         "2504.12799",
         "2504.12811",
@@ -429253,6 +430445,7 @@
         "2611.11586",
         "2611.12319",
         "2611.12716",
+        "2611.31918",
         "paper:2025-e199a9b455"
       ],
       "db_references": [
@@ -436280,7 +437473,7 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W7236546626"
       ],
-      "db_citation_count": 7,
+      "db_citation_count": 8,
       "db_citations": [
         "2512.07197",
         "2512.09270",
@@ -436288,6 +437481,7 @@
         "2607.12362",
         "2609.29963",
         "2609.33969",
+        "2611.31482",
         "cvf:Kwak_MoDec-GS_Global-to-Local_Motion_Decomposition_and_Temporal_Interval_Adjustment_for_Compact_CVPR_2025_paper"
       ],
       "db_references": [
@@ -437149,10 +438343,11 @@
         "https://openalex.org/W6948469241",
         "https://openalex.org/W7220849966"
       ],
-      "db_citation_count": 7,
+      "db_citation_count": 8,
       "db_citations": [
         "2412.13983",
         "2505.20610",
+        "2509.14739",
         "2511.19172",
         "2601.01386",
         "2605.25220",
@@ -439048,12 +440243,13 @@
         "https://openalex.org/W4404186701",
         "https://openalex.org/W4404520200"
       ],
-      "db_citation_count": 13,
+      "db_citation_count": 14,
       "db_citations": [
         "2505.22854",
         "2508.05813",
         "2508.08136",
         "2508.09977",
+        "2509.26455",
         "2601.19717",
         "2602.04043",
         "2604.08760",
@@ -439936,9 +441132,8 @@
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133227697"
       ],
-      "db_citation_count": 7,
+      "db_citation_count": 6,
       "db_citations": [
-        "2509.24308",
         "2510.23930",
         "2512.08478",
         "2606.05124",
@@ -440967,11 +442162,12 @@
         "https://openalex.org/W4401553778",
         "https://openalex.org/W4401634204"
       ],
-      "db_citation_count": 8,
+      "db_citation_count": 9,
       "db_citations": [
         "2504.20829",
         "2506.00280",
         "2508.11854",
+        "2509.19793",
         "2510.02314",
         "2602.19323",
         "2603.12796",
@@ -444512,7 +445708,7 @@
         "https://openalex.org/W4415796787",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 129,
+      "db_citation_count": 130,
       "db_citations": [
         "2405.17793",
         "2410.13613",
@@ -444641,6 +445837,7 @@
         "2611.26128",
         "2611.27525",
         "2611.28111",
+        "2611.31918",
         "paper:2025-f7ee4a1fc8",
         "paper:2026-3995de4f15"
       ],
@@ -448928,7 +450125,7 @@
         "https://openalex.org/W7124433690",
         "https://openalex.org/W7133229078"
       ],
-      "db_citation_count": 25,
+      "db_citation_count": 26,
       "db_citations": [
         "2502.13803",
         "2503.08071",
@@ -448954,6 +450151,7 @@
         "2610.36312",
         "2610.36853",
         "2611.06020",
+        "2611.32025",
         "paper:2025-0b0c8e7168"
       ],
       "db_references": [
@@ -450646,7 +451844,7 @@
         "https://openalex.org/W7125508211",
         "https://openalex.org/W7133209815"
       ],
-      "db_citation_count": 46,
+      "db_citation_count": 48,
       "db_citations": [
         "2412.15447",
         "2502.05752",
@@ -450693,7 +451891,9 @@
         "2608.17682",
         "2609.06948",
         "2609.29836",
-        "2611.12932"
+        "2611.12932",
+        "2611.30283",
+        "2611.31428"
       ],
       "db_references": [
         "2103.13415",
@@ -457745,7 +458945,7 @@
         "https://openalex.org/W4411055238",
         "https://openalex.org/W4413147031"
       ],
-      "db_citation_count": 12,
+      "db_citation_count": 13,
       "db_citations": [
         "2501.06927",
         "2501.08672",
@@ -457758,6 +458958,7 @@
         "2610.22108",
         "2610.36853",
         "2611.16840",
+        "2611.32335",
         "2612.17335"
       ],
       "db_references": [
@@ -464836,7 +466037,7 @@
         "https://openalex.org/W7133227303",
         "https://openalex.org/W7133227460"
       ],
-      "db_citation_count": 51,
+      "db_citation_count": 52,
       "db_citations": [
         "2403.20309",
         "2412.00851",
@@ -464886,6 +466087,7 @@
         "2610.17513",
         "2610.23039",
         "2610.30468",
+        "2611.31023",
         "2612.17335",
         "cvf:Kang_SelfSplat_Pose-Free_and_3D_Prior-Free_Generalizable_3D_Gaussian_Splatting_CVPR_2025_paper",
         "paper:2026-5c7cf95f0f"
@@ -467164,7 +468366,7 @@
         "https://openalex.org/W4404624588",
         "https://openalex.org/W4404725206"
       ],
-      "db_citation_count": 31,
+      "db_citation_count": 32,
       "db_citations": [
         "2412.01823",
         "2503.01199",
@@ -467196,6 +468398,7 @@
         "2611.05593",
         "2611.15153",
         "2611.27525",
+        "2611.31918",
         "cvf:Talegaonkar_Volumetrically_Consistent_3D_Gaussian_Rasterization_CVPR_2025_paper"
       ],
       "db_references": [
@@ -467647,7 +468850,7 @@
         "https://openalex.org/W7133191977",
         "https://openalex.org/W7133192762"
       ],
-      "db_citation_count": 32,
+      "db_citation_count": 33,
       "db_citations": [
         "2410.14189",
         "2410.19657",
@@ -467679,6 +468882,7 @@
         "2609.38525",
         "2610.09116",
         "2610.25887",
+        "2611.31428",
         "2612.15805",
         "paper:2026-4e8bafd83b"
       ],
@@ -468048,7 +469252,7 @@
         "https://openalex.org/W7052828376",
         "https://openalex.org/W7226755942"
       ],
-      "db_citation_count": 28,
+      "db_citation_count": 29,
       "db_citations": [
         "2410.08129",
         "2506.02380",
@@ -468077,6 +469281,7 @@
         "2611.10199",
         "2611.20546",
         "2611.28111",
+        "2611.31428",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper"
       ],
       "db_references": [
@@ -468971,7 +470176,7 @@
         "https://openalex.org/W6999986475",
         "https://openalex.org/W7134583938"
       ],
-      "db_citation_count": 35,
+      "db_citation_count": 36,
       "db_citations": [
         "2403.20309",
         "2411.04924",
@@ -469006,6 +470211,7 @@
         "2610.18446",
         "2610.20341",
         "2611.28792",
+        "2611.31428",
         "cvf:Chen_Feat2GS_Probing_Visual_Foundation_Models_with_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Yan_Instant_Gaussian_Stream_Fast_and_Generalizable_Streaming_of_Dynamic_Scene_CVPR_2025_paper"
       ],
@@ -469620,7 +470826,7 @@
         "https://openalex.org/W4411726008",
         "https://openalex.org/W7133218093"
       ],
-      "db_citation_count": 82,
+      "db_citation_count": 83,
       "db_citations": [
         "2404.18669",
         "2408.16767",
@@ -469703,6 +470909,7 @@
         "2609.31509",
         "2609.32175",
         "2610.19502",
+        "2611.31428",
         "paper:2025-dae8732476"
       ],
       "db_references": [
@@ -470367,7 +471574,7 @@
         "https://openalex.org/W4405785276",
         "https://openalex.org/W4413917056"
       ],
-      "db_citation_count": 10,
+      "db_citation_count": 11,
       "db_citations": [
         "2412.13639",
         "2502.05752",
@@ -470378,7 +471585,8 @@
         "2602.04251",
         "2604.12942",
         "2606.20424",
-        "2607.04127"
+        "2607.04127",
+        "2611.32335"
       ],
       "db_references": [
         "2201.05989",
@@ -471065,7 +472273,7 @@
         "https://openalex.org/W7133242349",
         "https://openalex.org/W7134583938"
       ],
-      "db_citation_count": 15,
+      "db_citation_count": 16,
       "db_citations": [
         "2407.17418",
         "2412.00623",
@@ -471081,6 +472289,7 @@
         "2607.27634",
         "2609.27778",
         "2610.23050",
+        "2611.32202",
         "cvf:Lin_HybridGS_Decoupling_Transients_and_Statics_with_2D_and_3D_Gaussian_CVPR_2025_paper"
       ],
       "db_references": [
@@ -471715,7 +472924,7 @@
         "https://openalex.org/W4415797723",
         "https://openalex.org/W7120080513"
       ],
-      "db_citation_count": 230,
+      "db_citation_count": 231,
       "db_citations": [
         "2403.20309",
         "2406.00434",
@@ -471939,6 +473148,7 @@
         "2611.26045",
         "2611.27003",
         "2611.28792",
+        "2611.31428",
         "2612.05662",
         "2612.16999",
         "2612.17335",
@@ -473387,7 +474597,7 @@
         "https://openalex.org/W4411203532",
         "https://openalex.org/W4415797436"
       ],
-      "db_citation_count": 37,
+      "db_citation_count": 38,
       "db_citations": [
         "2405.20791",
         "2407.17418",
@@ -473425,7 +474635,8 @@
         "2606.30861",
         "2610.04007",
         "2610.06035",
-        "2611.25523"
+        "2611.25523",
+        "2611.30351"
       ],
       "db_references": [
         "2311.16043",
@@ -476275,7 +477486,7 @@
         "https://openalex.org/W4415796646",
         "https://openalex.org/W6944930974"
       ],
-      "db_citation_count": 38,
+      "db_citation_count": 39,
       "db_citations": [
         "2409.12771",
         "2410.17932",
@@ -476311,6 +477522,7 @@
         "2611.01534",
         "2611.08288",
         "2611.27525",
+        "2611.31918",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Talegaonkar_Volumetrically_Consistent_3D_Gaussian_Rasterization_CVPR_2025_paper",
@@ -479598,7 +480810,7 @@
         "https://openalex.org/W7133236972",
         "https://openalex.org/W7160048684"
       ],
-      "db_citation_count": 29,
+      "db_citation_count": 30,
       "db_citations": [
         "2503.17897",
         "2504.01358",
@@ -479628,7 +480840,8 @@
         "2610.11572",
         "2610.19847",
         "2610.37036",
-        "2611.05593"
+        "2611.05593",
+        "2611.30351"
       ],
       "db_references": [
         "2103.13415",
@@ -481269,7 +482482,7 @@
         "https://openalex.org/W4415796646",
         "https://openalex.org/W7130402520"
       ],
-      "db_citation_count": 12,
+      "db_citation_count": 13,
       "db_citations": [
         "2412.09868",
         "2509.06433",
@@ -481280,6 +482493,7 @@
         "2609.20348",
         "2610.36312",
         "2610.36853",
+        "2611.32025",
         "2612.10725",
         "paper:2025-0b0c8e7168",
         "paper:2026-708beca5a8"
@@ -481804,7 +483018,7 @@
         "https://openalex.org/W4411203532",
         "https://openalex.org/W7230941080"
       ],
-      "db_citation_count": 20,
+      "db_citation_count": 21,
       "db_citations": [
         "2405.20791",
         "2503.17897",
@@ -481825,7 +483039,8 @@
         "2610.04007",
         "2610.19847",
         "2611.25338",
-        "2611.25523"
+        "2611.25523",
+        "2611.30351"
       ],
       "db_references": [
         "2311.12775",
@@ -489035,7 +490250,7 @@
         "https://openalex.org/W7024969007",
         "https://openalex.org/W7133194516"
       ],
-      "db_citation_count": 56,
+      "db_citation_count": 57,
       "db_citations": [
         "2407.09510",
         "2410.08017",
@@ -489092,6 +490307,7 @@
         "2610.34344",
         "2611.28111",
         "2611.30102",
+        "2611.32202",
         "cvf:Zhang_GaussianSpa_An_Optimizing-Sparsifying_Simplification_Framework_for_Compact_and_High-Quality_3D_CVPR_2025_paper"
       ],
       "db_references": [
@@ -489534,7 +490750,7 @@
         "https://openalex.org/W4404545288",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 51,
+      "db_citation_count": 52,
       "db_citations": [
         "2312.15676",
         "2412.13547",
@@ -489585,6 +490801,7 @@
         "2611.15153",
         "2611.22059",
         "2611.26128",
+        "2611.31918",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "paper:2025-f7ee4a1fc8"
       ],
@@ -491468,7 +492685,7 @@
         "https://openalex.org/W7009541382",
         "https://openalex.org/W7133213953"
       ],
-      "db_citation_count": 256,
+      "db_citation_count": 260,
       "db_citations": [
         "2403.17822",
         "2404.09591",
@@ -491546,6 +492763,7 @@
         "2508.18389",
         "2508.20526",
         "2509.05515",
+        "2509.14739",
         "2509.15645",
         "2509.17762",
         "2509.19296",
@@ -491716,6 +492934,9 @@
         "2611.23444",
         "2611.26128",
         "2611.27525",
+        "2611.31023",
+        "2611.31918",
+        "2611.32202",
         "2612.05662",
         "cvf:Chen_Feat2GS_Probing_Visual_Foundation_Models_with_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
@@ -495077,7 +496298,7 @@
         "https://openalex.org/W7133192157",
         "https://openalex.org/W7133204112"
       ],
-      "db_citation_count": 83,
+      "db_citation_count": 84,
       "db_citations": [
         "2311.18561",
         "2405.14475",
@@ -495158,6 +496379,7 @@
         "2610.25345",
         "2611.12319",
         "2611.12932",
+        "2611.31428",
         "2612.05465",
         "cvf:Hess_SplatAD_Real-Time_Lidar_and_Camera_Rendering_with_3D_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Wu_3DGUT_Enabling_Distorted_Cameras_and_Secondary_Rays_in_Gaussian_Splatting_CVPR_2025_paper",
@@ -495474,13 +496696,14 @@
         "https://openalex.org/W4409704170",
         "https://openalex.org/W4413786056"
       ],
-      "db_citation_count": 16,
+      "db_citation_count": 17,
       "db_citations": [
         "2501.03875",
         "2501.04782",
         "2505.22854",
         "2508.05813",
         "2508.08136",
+        "2509.26455",
         "2511.13684",
         "2601.19717",
         "2602.00618",
@@ -497837,7 +499060,7 @@
         "https://openalex.org/W4402698358",
         "https://openalex.org/W4402727865"
       ],
-      "db_citation_count": 23,
+      "db_citation_count": 24,
       "db_citations": [
         "2410.12262",
         "2410.21955",
@@ -497861,7 +499084,8 @@
         "2605.31376",
         "2607.21416",
         "2609.20348",
-        "2610.25261"
+        "2610.25261",
+        "2611.32025"
       ],
       "db_references": [
         "2311.11700",
@@ -500079,7 +501303,7 @@
         "https://openalex.org/W4409264028",
         "https://openalex.org/W7096428481"
       ],
-      "db_citation_count": 19,
+      "db_citation_count": 20,
       "db_citations": [
         "2410.02619",
         "2504.13159",
@@ -500099,7 +501323,8 @@
         "2606.31637",
         "2610.01876",
         "2610.11572",
-        "2610.37036"
+        "2610.37036",
+        "2611.30351"
       ],
       "db_references": [
         "2311.16043",
@@ -500620,7 +501845,7 @@
         "https://openalex.org/W4415798101",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 111,
+      "db_citation_count": 112,
       "db_citations": [
         "2403.20309",
         "2409.04751",
@@ -500728,6 +501953,7 @@
         "2611.20546",
         "2611.22059",
         "2611.27525",
+        "2611.31918",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper",
         "cvf:Hu_4DGC_Rate-Aware_4D_Gaussian_Compression_for_Efficient_Streamable_Free-Viewpoint_Video_CVPR_2025_paper",
@@ -502395,13 +503621,14 @@
         "https://openalex.org/W4404002612",
         "https://openalex.org/W4404520200"
       ],
-      "db_citation_count": 12,
+      "db_citation_count": 13,
       "db_citations": [
         "2410.12262",
         "2412.18783",
         "2505.22854",
         "2508.08136",
         "2508.09977",
+        "2509.26455",
         "2511.13684",
         "2601.19717",
         "2602.00618",
@@ -504365,7 +505592,7 @@
         "https://openalex.org/W4394685366",
         "https://openalex.org/W4408520063"
       ],
-      "db_citation_count": 11,
+      "db_citation_count": 12,
       "db_citations": [
         "2410.04646",
         "2410.21955",
@@ -504377,7 +505604,8 @@
         "2512.03422",
         "2603.29192",
         "2604.11138",
-        "2607.09260"
+        "2607.09260",
+        "2611.31428"
       ],
       "db_references": [
         "2103.13415",
@@ -508421,12 +509649,13 @@
         "https://openalex.org/W4402778683",
         "https://openalex.org/W4413557153"
       ],
-      "db_citation_count": 7,
+      "db_citation_count": 8,
       "db_citations": [
         "2411.15018",
         "2506.06645",
         "2508.09858",
         "2509.11411",
+        "2509.14739",
         "2512.09335",
         "2603.04290",
         "2605.02784"
@@ -509730,9 +510959,8 @@
         "https://openalex.org/W4411203532",
         "https://openalex.org/W4414322177"
       ],
-      "db_citation_count": 3,
+      "db_citation_count": 2,
       "db_citations": [
-        "2509.22222",
         "2511.13684",
         "2602.00618"
       ],
@@ -509907,7 +511135,7 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W6926378124"
       ],
-      "db_citation_count": 141,
+      "db_citation_count": 142,
       "db_citations": [
         "2406.09733",
         "2406.18544",
@@ -510042,6 +511270,7 @@
         "2611.12716",
         "2611.22235",
         "2611.25338",
+        "2611.31918",
         "2612.08116",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
@@ -514143,7 +515372,7 @@
         "https://openalex.org/W7133201114",
         "https://openalex.org/W7133238359"
       ],
-      "db_citation_count": 58,
+      "db_citation_count": 59,
       "db_citations": [
         "2409.12892",
         "2410.02103",
@@ -514197,6 +515426,7 @@
         "2611.22059",
         "2611.26128",
         "2611.27525",
+        "2611.31918",
         "2612.10725",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper",
@@ -515009,7 +516239,7 @@
         "https://openalex.org/W4404624588",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 164,
+      "db_citation_count": 165,
       "db_citations": [
         "2404.09591",
         "2405.11021",
@@ -515164,6 +516394,7 @@
         "2611.12932",
         "2611.25934",
         "2611.27525",
+        "2611.32202",
         "2612.16948",
         "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper",
         "cvf:Liu_FlexGS_Train_Once_Deploy_Everywhere_with_Many-in-One_Flexible_3D_Gaussian_CVPR_2025_paper",
@@ -515773,7 +517004,7 @@
         "https://openalex.org/W4415796646",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 233,
+      "db_citation_count": 234,
       "db_citations": [
         "2404.06926",
         "2406.17345",
@@ -515992,6 +517223,7 @@
         "2611.26128",
         "2611.27525",
         "2611.28111",
+        "2611.31918",
         "2612.05541",
         "2612.10725",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
@@ -517118,7 +518350,7 @@
         "https://openalex.org/W4402754225",
         "https://openalex.org/W6945120206"
       ],
-      "db_citation_count": 214,
+      "db_citation_count": 215,
       "db_citations": [
         "2403.17898",
         "2404.06926",
@@ -517322,6 +518554,7 @@
         "2611.27407",
         "2611.27525",
         "2611.27719",
+        "2611.31918",
         "cvf:Ji_SfM-Free_3D_Gaussian_Splatting_via_Hierarchical_Training_CVPR_2025_paper",
         "cvf:Jiang_Horizon-GS_Unified_3D_Gaussian_Splatting_for_Large-Scale_Aerial-to-Ground_Scenes_CVPR_2025_paper",
         "cvf:Li_EVPGS_Enhanced_View_Prior_Guidance_for_Splatting-based_Extrapolated_View_Synthesis_CVPR_2025_paper",
@@ -517462,7 +518695,7 @@
         "https://openalex.org/W6945054997",
         "https://openalex.org/W7019941563"
       ],
-      "db_citation_count": 80,
+      "db_citation_count": 81,
       "db_citations": [
         "2312.13299",
         "2406.09733",
@@ -517541,6 +518774,7 @@
         "2610.30468",
         "2610.39399",
         "2611.15153",
+        "2611.32202",
         "2612.16948",
         "cvf:Liu_FlexGS_Train_Once_Deploy_Everywhere_with_Many-in-One_Flexible_3D_Gaussian_CVPR_2025_paper",
         "paper:2026-b6530448cc"
@@ -520378,7 +521612,7 @@
         "https://openalex.org/W4409264028",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 33,
+      "db_citation_count": 34,
       "db_citations": [
         "2406.03394",
         "2406.09850",
@@ -520412,6 +521646,7 @@
         "2605.20872",
         "2608.18413",
         "2609.03447",
+        "2611.32025",
         "cvf:Wu_Sparse2DGS_Geometry-Prioritized_Gaussian_Splatting_for_Surface_Reconstruction_from_Sparse_Views_CVPR_2025_paper"
       ],
       "db_references": [
@@ -520716,7 +521951,7 @@
         "https://openalex.org/W7128598505",
         "https://openalex.org/W7133227697"
       ],
-      "db_citation_count": 254,
+      "db_citation_count": 255,
       "db_citations": [
         "2402.13255",
         "2406.01467",
@@ -520964,6 +522199,7 @@
         "2611.20283",
         "2611.23450",
         "2611.29236",
+        "2611.32025",
         "2612.05541",
         "2612.15805",
         "cvf:Dai_RainyGS_Efficient_Rain_Synthesis_with_Physically-Based_Gaussian_Splatting_CVPR_2025_paper",
@@ -526112,7 +527348,7 @@
         "https://openalex.org/W4410204460",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 99,
+      "db_citation_count": 101,
       "db_citations": [
         "2407.09510",
         "2410.08017",
@@ -526208,6 +527444,8 @@
         "2610.34263",
         "2610.39399",
         "2611.10652",
+        "2611.31482",
+        "2611.32202",
         "2612.16948",
         "cvf:Hu_4DGC_Rate-Aware_4D_Gaussian_Compression_for_Efficient_Streamable_Free-Viewpoint_Video_CVPR_2025_paper",
         "cvf:Kwak_MoDec-GS_Global-to-Local_Motion_Decomposition_and_Temporal_Interval_Adjustment_for_Compact_CVPR_2025_paper",
@@ -527468,11 +528706,10 @@
         "https://openalex.org/W4402727915",
         "https://openalex.org/W4402754225"
       ],
-      "db_citation_count": 25,
+      "db_citation_count": 24,
       "db_citations": [
         "2405.18416",
         "2412.03566",
-        "2509.26219",
         "2510.13381",
         "2510.19255",
         "2510.25173",
@@ -531629,7 +532866,7 @@
         "https://openalex.org/W612478963",
         "https://openalex.org/W7133205840"
       ],
-      "db_citation_count": 55,
+      "db_citation_count": 56,
       "db_citations": [
         "2408.01126",
         "2408.10154",
@@ -531682,6 +532919,7 @@
         "2610.36312",
         "2610.36853",
         "2611.04195",
+        "2611.32025",
         "cvf:Zheng_WildGS-SLAM_Monocular_Gaussian_Splatting_SLAM_in_Dynamic_Environments_CVPR_2025_paper",
         "paper:2024-353dac41f1",
         "paper:2026-b4669f85ad",
@@ -535596,7 +536834,7 @@
         "https://openalex.org/W4403069195",
         "https://openalex.org/W4403998628"
       ],
-      "db_citation_count": 100,
+      "db_citation_count": 101,
       "db_citations": [
         "2404.15264",
         "2407.17418",
@@ -535694,6 +536932,7 @@
         "2610.04203",
         "2611.17752",
         "2611.28802",
+        "2611.31428",
         "2612.15805",
         "cvf:Jang_CoMapGS_Covisibility_Map-based_Gaussian_Splatting_for_Sparse_Novel_View_Synthesis_CVPR_2025_paper",
         "cvf:Park_DropGaussian_Structural_Regularization_for_Sparse-view_Gaussian_Splatting_CVPR_2025_paper",
@@ -538238,7 +539477,7 @@
         "https://openalex.org/W7160555316",
         "https://openalex.org/W7238592510"
       ],
-      "db_citation_count": 34,
+      "db_citation_count": 35,
       "db_citations": [
         "2403.02751",
         "2406.02370",
@@ -538271,6 +539510,7 @@
         "2606.30638",
         "2607.08948",
         "2609.19330",
+        "2611.32025",
         "paper:2024-3c3bba497d",
         "paper:2026-9ec974b79a",
         "paper:2026-b6530448cc"
@@ -539565,7 +540805,7 @@
         "https://openalex.org/W4402951629",
         "https://openalex.org/W6999986475"
       ],
-      "db_citation_count": 209,
+      "db_citation_count": 210,
       "db_citations": [
         "2402.10259",
         "2403.14627",
@@ -539763,6 +541003,7 @@
         "2611.06273",
         "2611.25338",
         "2611.27003",
+        "2611.31428",
         "2612.05662",
         "2612.16999",
         "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
@@ -541270,7 +542511,7 @@
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133227697"
       ],
-      "db_citation_count": 149,
+      "db_citation_count": 150,
       "db_citations": [
         "2401.17857",
         "2402.13255",
@@ -541345,6 +542586,7 @@
         "2508.18788",
         "2509.11275",
         "2509.12742",
+        "2509.14739",
         "2509.17430",
         "2509.18090",
         "2509.18497",
@@ -542100,9 +543342,8 @@
         "https://openalex.org/W4409561150",
         "https://openalex.org/W4411049949"
       ],
-      "db_citation_count": 5,
+      "db_citation_count": 4,
       "db_citations": [
-        "2509.16922",
         "2510.08587",
         "2601.01847",
         "2602.09736",
@@ -545973,7 +547214,7 @@
         "https://openalex.org/W4404624588",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 86,
+      "db_citation_count": 88,
       "db_citations": [
         "2407.09510",
         "2408.10041",
@@ -546055,6 +547296,8 @@
         "2610.34263",
         "2610.38278",
         "2611.05359",
+        "2611.31482",
+        "2611.32202",
         "2612.16948",
         "2612.23454",
         "cvf:Hanson_PUP_3D-GS_Principled_Uncertainty_Pruning_for_3D_Gaussian_Splatting_CVPR_2025_paper",
@@ -546166,7 +547409,7 @@
         "https://openalex.org/W4402816534",
         "https://openalex.org/W4403620462"
       ],
-      "db_citation_count": 277,
+      "db_citation_count": 278,
       "db_citations": [
         "2404.12547",
         "2406.15643",
@@ -546434,6 +547677,7 @@
         "2611.28111",
         "2611.28802",
         "2611.30102",
+        "2611.32202",
         "2612.05541",
         "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
         "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper",
@@ -547746,7 +548990,7 @@
         "https://openalex.org/W7130402520",
         "https://openalex.org/W7133229078"
       ],
-      "db_citation_count": 25,
+      "db_citation_count": 26,
       "db_citations": [
         "2410.06613",
         "2410.12262",
@@ -547771,6 +549015,7 @@
         "2608.02099",
         "2609.30393",
         "2611.10699",
+        "2611.32335",
         "paper:2025-e199a9b455",
         "paper:2026-b6530448cc"
       ],
@@ -548843,7 +550088,7 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W7133219140"
       ],
-      "db_citation_count": 79,
+      "db_citation_count": 80,
       "db_citations": [
         "2407.09510",
         "2409.03456",
@@ -548917,6 +550162,7 @@
         "2610.39399",
         "2611.10652",
         "2611.13784",
+        "2611.32202",
         "2612.16948",
         "cvf:Kwak_MoDec-GS_Global-to-Local_Motion_Decomposition_and_Temporal_Interval_Adjustment_for_Compact_CVPR_2025_paper",
         "cvf:Liu_FlexGS_Train_Once_Deploy_Everywhere_with_Many-in-One_Flexible_3D_Gaussian_CVPR_2025_paper",
@@ -549388,7 +550634,7 @@
         "https://openalex.org/W4409427125",
         "https://openalex.org/W4409704170"
       ],
-      "db_citation_count": 32,
+      "db_citation_count": 33,
       "db_citations": [
         "2407.09473",
         "2408.15695",
@@ -549402,6 +550648,7 @@
         "2508.05813",
         "2508.08136",
         "2508.19243",
+        "2509.26455",
         "2601.10075",
         "2601.19717",
         "2602.00618",
@@ -551190,7 +552437,7 @@
         "https://openalex.org/W4403069195",
         "https://openalex.org/W6960196458"
       ],
-      "db_citation_count": 32,
+      "db_citation_count": 33,
       "db_citations": [
         "2402.13255",
         "2403.11134",
@@ -551222,6 +552469,7 @@
         "2608.26868",
         "2609.21347",
         "2609.30393",
+        "2611.32025",
         "paper:2025-4724a56e5d",
         "paper:2025-e199a9b455"
       ],
@@ -552557,7 +553805,7 @@
         "https://openalex.org/W7120080513",
         "https://openalex.org/W7124433690"
       ],
-      "db_citation_count": 176,
+      "db_citation_count": 178,
       "db_citations": [
         "2312.02255",
         "2402.10259",
@@ -552725,6 +553973,8 @@
         "2611.10013",
         "2611.13528",
         "2611.19429",
+        "2611.31428",
+        "2611.32231",
         "2612.05541",
         "cvf:Chen_Feat2GS_Probing_Visual_Foundation_Models_with_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Thirgood_HyperGS_Hyperspectral_3D_Gaussian_Splatting_CVPR_2025_paper",
@@ -554217,7 +555467,7 @@
         "https://openalex.org/W4413557153",
         "https://openalex.org/W7133206679"
       ],
-      "db_citation_count": 224,
+      "db_citation_count": 225,
       "db_citations": [
         "2402.07181",
         "2403.11134",
@@ -554320,6 +555570,7 @@
         "2509.15645",
         "2509.18090",
         "2509.19297",
+        "2509.26455",
         "2510.01767",
         "2510.01978",
         "2510.02884",
@@ -554601,7 +555852,7 @@
         "https://openalex.org/W7133201616",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 114,
+      "db_citation_count": 115,
       "db_citations": [
         "2403.11134",
         "2404.09748",
@@ -554663,6 +555914,7 @@
         "2508.07355",
         "2508.09830",
         "2509.05075",
+        "2509.14739",
         "2509.16423",
         "2509.17430",
         "2509.18090",
@@ -554858,7 +556110,7 @@
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133227697"
       ],
-      "db_citation_count": 877,
+      "db_citation_count": 879,
       "db_citations": [
         "2312.15856",
         "2401.17857",
@@ -555701,6 +556953,8 @@
         "2611.27407",
         "2611.28111",
         "2611.29236",
+        "2611.30283",
+        "2611.32025",
         "2612.01372",
         "2612.07166",
         "2612.08116",
@@ -555866,7 +557120,7 @@
         "https://openalex.org/W4404526364",
         "https://openalex.org/W4413155596"
       ],
-      "db_citation_count": 35,
+      "db_citation_count": 34,
       "db_citations": [
         "2403.11134",
         "2404.00409",
@@ -555876,7 +557130,6 @@
         "2406.01467",
         "2406.07499",
         "2412.03428",
-        "2509.19726",
         "2510.13381",
         "2510.16837",
         "2510.18101",
@@ -556482,7 +557735,7 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W7133210938"
       ],
-      "db_citation_count": 93,
+      "db_citation_count": 94,
       "db_citations": [
         "2406.02407",
         "2406.10373",
@@ -556571,6 +557824,7 @@
         "2610.39936",
         "2611.13808",
         "2611.16259",
+        "2611.31023",
         "cvf:Chen_Feat2GS_Probing_Visual_Foundation_Models_with_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Lin_HybridGS_Decoupling_Transients_and_Statics_with_2D_and_3D_Gaussian_CVPR_2025_paper",
         "cvf:Wang_DeSplat_Decomposed_Gaussian_Splatting_for_Distractor-Free_Rendering_CVPR_2025_paper",
@@ -557489,7 +558743,7 @@
         "https://openalex.org/W4415796936",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 448,
+      "db_citation_count": 449,
       "db_citations": [
         "2312.15856",
         "2403.20309",
@@ -557918,6 +559172,7 @@
         "2611.28792",
         "2611.29236",
         "2611.31023",
+        "2611.31428",
         "2612.05541",
         "2612.05662",
         "2612.15805",
@@ -558050,7 +559305,7 @@
         "https://openalex.org/W4413559338",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 246,
+      "db_citation_count": 247,
       "db_citations": [
         "2403.11134",
         "2405.17793",
@@ -558283,6 +559538,7 @@
         "2611.24404",
         "2611.28111",
         "2611.30102",
+        "2611.31918",
         "2612.05541",
         "2612.16948",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
@@ -558502,7 +559758,7 @@
         "https://openalex.org/W7133194516",
         "https://openalex.org/W7133219140"
       ],
-      "db_citation_count": 214,
+      "db_citation_count": 216,
       "db_citations": [
         "2403.11134",
         "2405.20721",
@@ -558704,6 +559960,8 @@
         "2611.10652",
         "2611.13784",
         "2611.20546",
+        "2611.31482",
+        "2611.32202",
         "2612.16948",
         "2612.23390",
         "2612.23454",
@@ -559425,7 +560683,7 @@
         "https://openalex.org/W4414322177",
         "https://openalex.org/W4415800390"
       ],
-      "db_citation_count": 121,
+      "db_citation_count": 122,
       "db_citations": [
         "2312.04564",
         "2403.14166",
@@ -559541,6 +560799,7 @@
         "2610.28615",
         "2610.30468",
         "2611.22059",
+        "2611.31918",
         "2612.16948",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Hanson_PUP_3D-GS_Principled_Uncertainty_Pruning_for_3D_Gaussian_Splatting_CVPR_2025_paper",
@@ -564902,7 +566161,7 @@
         "https://openalex.org/W4413513759",
         "https://openalex.org/W7133219978"
       ],
-      "db_citation_count": 28,
+      "db_citation_count": 29,
       "db_citations": [
         "2403.20309",
         "2405.17958",
@@ -564922,6 +566181,7 @@
         "2505.13440",
         "2505.22978",
         "2507.14501",
+        "2509.26455",
         "2510.15072",
         "2512.08478",
         "2512.18692",
@@ -565439,7 +566699,7 @@
         "https://openalex.org/W4402816534",
         "https://openalex.org/W7133191977"
       ],
-      "db_citation_count": 42,
+      "db_citation_count": 43,
       "db_citations": [
         "2403.11134",
         "2406.02518",
@@ -565478,6 +566738,7 @@
         "2609.12395",
         "2609.35612",
         "2610.09116",
+        "2611.32231",
         "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
         "cvf:Thirgood_HyperGS_Hyperspectral_3D_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Zhou_LITA-GS_Illumination-Agnostic_Novel_View_Synthesis_via_Reference-Free_3D_Gaussian_Splatting_CVPR_2025_paper",
@@ -566920,7 +568181,7 @@
         "https://openalex.org/W4402753826",
         "https://openalex.org/W7133213953"
       ],
-      "db_citation_count": 56,
+      "db_citation_count": 57,
       "db_citations": [
         "2403.11134",
         "2404.05220",
@@ -566953,6 +568214,7 @@
         "2508.09977",
         "2508.15372",
         "2508.19243",
+        "2509.26455",
         "2511.13684",
         "2601.10075",
         "2601.19717",
@@ -567320,7 +568582,7 @@
         "https://openalex.org/W4390873556",
         "https://openalex.org/W7133183852"
       ],
-      "db_citation_count": 101,
+      "db_citation_count": 102,
       "db_citations": [
         "2402.07181",
         "2405.15196",
@@ -567419,6 +568681,7 @@
         "2610.16292",
         "2610.30468",
         "2611.02044",
+        "2611.31428",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Li_3D-HGS_3D_Half-Gaussian_Splatting_CVPR_2025_paper",
         "paper:2025-69e3dabf00",
@@ -567617,7 +568880,7 @@
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133228132"
       ],
-      "db_citation_count": 220,
+      "db_citation_count": 222,
       "db_citations": [
         "2312.00206",
         "2312.02255",
@@ -567821,6 +569084,8 @@
         "2611.13280",
         "2611.17752",
         "2611.28802",
+        "2611.31428",
+        "2611.32025",
         "2612.05541",
         "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
@@ -568943,7 +570208,7 @@
         "https://openalex.org/W4409580967",
         "https://openalex.org/W7161939507"
       ],
-      "db_citation_count": 68,
+      "db_citation_count": 69,
       "db_citations": [
         "2403.11134",
         "2404.06926",
@@ -569010,6 +570275,7 @@
         "2610.11752",
         "2610.19541",
         "2610.25261",
+        "2611.32025",
         "paper:2025-2e7317090a",
         "paper:2026-3995de4f15",
         "paper:2026-9ec974b79a"
@@ -569223,7 +570489,7 @@
         "https://openalex.org/W4402727915",
         "https://openalex.org/W7099347171"
       ],
-      "db_citation_count": 142,
+      "db_citation_count": 143,
       "db_citations": [
         "2312.00112",
         "2312.11458",
@@ -569357,6 +570623,7 @@
         "2610.24812",
         "2611.22095",
         "2611.23416",
+        "2611.31428",
         "2612.16838",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Hu_4DGC_Rate-Aware_4D_Gaussian_Compression_for_Efficient_Streamable_Free-Viewpoint_Video_CVPR_2025_paper",
@@ -574147,7 +575414,7 @@
         "https://openalex.org/W6963898437",
         "https://openalex.org/W7133219140"
       ],
-      "db_citation_count": 134,
+      "db_citation_count": 135,
       "db_citations": [
         "2402.00752",
         "2403.11134",
@@ -574275,6 +575542,7 @@
         "2611.15153",
         "2611.27525",
         "2611.28111",
+        "2611.31918",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper",
@@ -579132,7 +580400,7 @@
         "https://openalex.org/W7125508211",
         "https://openalex.org/W7133243519"
       ],
-      "db_citation_count": 223,
+      "db_citation_count": 224,
       "db_citations": [
         "2311.18561",
         "2401.14032",
@@ -579344,6 +580612,7 @@
         "2611.12932",
         "2611.24723",
         "2611.27003",
+        "2611.31428",
         "2612.05465",
         "2612.17181",
         "cvf:Gu_IRGS_Inter-Reflective_Gaussian_Splatting_with_2D_Gaussian_Ray_Tracing_CVPR_2025_paper",
@@ -580166,7 +581435,7 @@
         "https://openalex.org/W7133213856",
         "https://openalex.org/W7133213953"
       ],
-      "db_citation_count": 365,
+      "db_citation_count": 366,
       "db_citations": [
         "2312.00732",
         "2312.00860",
@@ -580336,6 +581605,7 @@
         "2509.04859",
         "2509.05515",
         "2509.12938",
+        "2509.14739",
         "2509.15871",
         "2509.17762",
         "2510.02469",
@@ -581776,7 +583046,7 @@
         "https://openalex.org/W4403562099",
         "https://openalex.org/W4404770149"
       ],
-      "db_citation_count": 55,
+      "db_citation_count": 56,
       "db_citations": [
         "2311.17113",
         "2312.00112",
@@ -581829,6 +583099,7 @@
         "2609.32711",
         "2609.39960",
         "2611.22095",
+        "2611.31435",
         "cvf:Ji_SfM-Free_3D_Gaussian_Splatting_via_Hierarchical_Training_CVPR_2025_paper",
         "cvf:Kwak_MoDec-GS_Global-to-Local_Motion_Decomposition_and_Temporal_Interval_Adjustment_for_Compact_CVPR_2025_paper",
         "paper:2026-4e8bafd83b",
@@ -582433,7 +583704,7 @@
         "https://openalex.org/W7133219978",
         "https://openalex.org/W7133225427"
       ],
-      "db_citation_count": 490,
+      "db_citation_count": 491,
       "db_citations": [
         "2312.15856",
         "2401.17857",
@@ -582901,6 +584172,7 @@
         "2611.27003",
         "2611.28792",
         "2611.31023",
+        "2611.31428",
         "2612.05662",
         "2612.15805",
         "2612.16687",
@@ -583034,7 +584306,7 @@
         "https://openalex.org/W4415800390",
         "https://openalex.org/W65738273"
       ],
-      "db_citation_count": 153,
+      "db_citation_count": 154,
       "db_citations": [
         "2311.18159",
         "2402.14650",
@@ -583178,6 +584450,7 @@
         "2610.26920",
         "2610.34263",
         "2611.05359",
+        "2611.32202",
         "2612.23454",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Hanson_PUP_3D-GS_Principled_Uncertainty_Pruning_for_3D_Gaussian_Splatting_CVPR_2025_paper",
@@ -585559,7 +586832,7 @@
         "https://openalex.org/W4399574574",
         "https://openalex.org/W4402727915"
       ],
-      "db_citation_count": 422,
+      "db_citation_count": 424,
       "db_citations": [
         "2401.14032",
         "2402.00752",
@@ -585963,6 +587236,8 @@
         "2611.23736",
         "2611.23935",
         "2611.30602",
+        "2611.32025",
+        "2611.32335",
         "2612.06255",
         "2612.10725",
         "2612.17335",
@@ -587133,7 +588408,7 @@
         "https://openalex.org/W7133198810",
         "https://openalex.org/W7133236122"
       ],
-      "db_citation_count": 210,
+      "db_citation_count": 212,
       "db_citations": [
         "2311.18159",
         "2312.13299",
@@ -587333,6 +588608,8 @@
         "2611.22095",
         "2611.27525",
         "2611.30102",
+        "2611.31918",
+        "2611.32202",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Hanson_PUP_3D-GS_Principled_Uncertainty_Pruning_for_3D_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper",
@@ -588053,7 +589330,7 @@
         "https://openalex.org/W4402698358",
         "https://openalex.org/W4402716305"
       ],
-      "db_citation_count": 159,
+      "db_citation_count": 160,
       "db_citations": [
         "2402.03246",
         "2402.07181",
@@ -588205,6 +589482,7 @@
         "2611.12038",
         "2611.21253",
         "2611.23935",
+        "2611.32025",
         "2612.06255",
         "2612.10725",
         "2612.17335",
@@ -588348,7 +589626,7 @@
         "https://openalex.org/W4402713101",
         "https://openalex.org/W4402727915"
       ],
-      "db_citation_count": 173,
+      "db_citation_count": 174,
       "db_citations": [
         "2312.00112",
         "2312.11458",
@@ -588513,6 +589791,7 @@
         "2610.35002",
         "2611.04195",
         "2611.22095",
+        "2611.31435",
         "cvf:Gao_Mani-GS_Gaussian_Splatting_Manipulation_with_Triangular_Mesh_CVPR_2025_paper",
         "cvf:Guo_ArticulatedGS_Self-supervised_Digital_Twin_Modeling_of_Articulated_Objects_using_3D_CVPR_2025_paper",
         "cvf:Kwak_MoDec-GS_Global-to-Local_Motion_Decomposition_and_Temporal_Interval_Adjustment_for_Compact_CVPR_2025_paper",
@@ -590113,7 +591392,7 @@
         "https://openalex.org/W612478963",
         "https://openalex.org/W7232958218"
       ],
-      "db_citation_count": 395,
+      "db_citation_count": 397,
       "db_citations": [
         "2311.13398",
         "2401.01970",
@@ -590493,6 +591772,8 @@
         "2611.23736",
         "2611.23935",
         "2611.24723",
+        "2611.32025",
+        "2611.32335",
         "2612.06255",
         "2612.10725",
         "2612.17335",
@@ -594347,7 +595628,7 @@
         "https://openalex.org/W7133210938",
         "https://openalex.org/W7133213953"
       ],
-      "db_citation_count": 239,
+      "db_citation_count": 241,
       "db_citations": [
         "2312.00206",
         "2312.02255",
@@ -594572,6 +595853,8 @@
         "2611.17752",
         "2611.21253",
         "2611.28802",
+        "2611.31435",
+        "2611.32025",
         "2612.05541",
         "2612.15805",
         "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
@@ -594722,7 +596005,7 @@
         "https://openalex.org/W4413557153",
         "https://openalex.org/W6903280115"
       ],
-      "db_citation_count": 37,
+      "db_citation_count": 38,
       "db_citations": [
         "2403.14166",
         "2406.09377",
@@ -594759,6 +596042,7 @@
         "2611.11586",
         "2611.22240",
         "2611.27525",
+        "2611.31918",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper"
       ],
@@ -594895,7 +596179,7 @@
         "https://openalex.org/W7133185504",
         "https://openalex.org/W7237370443"
       ],
-      "db_citation_count": 93,
+      "db_citation_count": 94,
       "db_citations": [
         "2402.07181",
         "2403.06912",
@@ -594984,6 +596268,7 @@
         "2611.00870",
         "2611.13280",
         "2611.17752",
+        "2611.32025",
         "2612.05541",
         "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
         "cvf:Park_DropGaussian_Structural_Regularization_for_Sparse-view_Gaussian_Splatting_CVPR_2025_paper",
@@ -595152,7 +596437,7 @@
         "https://openalex.org/W4390872696",
         "https://openalex.org/W4390874605"
       ],
-      "db_citation_count": 647,
+      "db_citation_count": 648,
       "db_citations": [
         "2311.17245",
         "2312.13299",
@@ -595769,6 +597054,7 @@
         "2611.28111",
         "2611.28802",
         "2611.29388",
+        "2611.32202",
         "2612.05662",
         "2612.16948",
         "2612.23390",
@@ -596920,7 +598206,7 @@
         "https://openalex.org/W7133219140",
         "https://openalex.org/W7133229511"
       ],
-      "db_citation_count": 200,
+      "db_citation_count": 201,
       "db_citations": [
         "2311.17245",
         "2312.15676",
@@ -597110,6 +598396,7 @@
         "2611.04498",
         "2611.05359",
         "2611.19773",
+        "2611.32202",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Hanson_PUP_3D-GS_Principled_Uncertainty_Pruning_for_3D_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Hu_4DGC_Rate-Aware_4D_Gaussian_Compression_for_Efficient_Streamable_Free-Viewpoint_Video_CVPR_2025_paper",
@@ -597671,7 +598958,7 @@
         "https://openalex.org/W7133190425",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 227,
+      "db_citation_count": 228,
       "db_citations": [
         "2312.05133",
         "2312.13729",
@@ -597888,6 +599175,7 @@
         "2611.13280",
         "2611.17752",
         "2611.25523",
+        "2611.30351",
         "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
         "cvf:Chen_TaoAvatar_Real-Time_Lifelike_Full-Body_Talking_Avatars_for_Augmented_Reality_via_CVPR_2025_paper",
         "cvf:Dai_RainyGS_Efficient_Rain_Synthesis_with_Physically-Based_Gaussian_Splatting_CVPR_2025_paper",
@@ -598763,7 +600051,7 @@
         "https://openalex.org/W7133213953",
         "https://openalex.org/W7133220945"
       ],
-      "db_citation_count": 448,
+      "db_citation_count": 451,
       "db_citations": [
         "2311.18159",
         "2312.13299",
@@ -599191,6 +600479,9 @@
         "2611.25934",
         "2611.28111",
         "2611.30102",
+        "2611.31482",
+        "2611.31918",
+        "2611.32202",
         "2612.16948",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
@@ -599953,7 +601244,7 @@
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133235045"
       ],
-      "db_citation_count": 197,
+      "db_citation_count": 198,
       "db_citations": [
         "2311.16096",
         "2312.05133",
@@ -600141,6 +601432,7 @@
         "2611.07709",
         "2611.13280",
         "2611.25523",
+        "2611.30351",
         "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
         "cvf:Dai_RainyGS_Efficient_Rain_Synthesis_with_Physically-Based_Gaussian_Splatting_CVPR_2025_paper",
         "cvf:Gao_Mani-GS_Gaussian_Splatting_Manipulation_with_Triangular_Mesh_CVPR_2025_paper",
@@ -600308,7 +601600,7 @@
         "https://openalex.org/W4390874245",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 655,
+      "db_citation_count": 656,
       "db_citations": [
         "2312.02218",
         "2312.13729",
@@ -600929,6 +602221,7 @@
         "2611.28111",
         "2611.28636",
         "2611.29388",
+        "2611.31918",
         "2612.01372",
         "2612.16324",
         "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
@@ -602067,7 +603360,7 @@
         "https://openalex.org/W7096428481",
         "https://openalex.org/W7133190425"
       ],
-      "db_citation_count": 174,
+      "db_citation_count": 175,
       "db_citations": [
         "2305.20082",
         "2312.05133",
@@ -602235,6 +603528,7 @@
         "2611.13280",
         "2611.24723",
         "2611.25523",
+        "2611.30351",
         "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
         "cvf:Chen_TaoAvatar_Real-Time_Lifelike_Full-Body_Talking_Avatars_for_Augmented_Reality_via_CVPR_2025_paper",
         "cvf:Gao_Mani-GS_Gaussian_Splatting_Manipulation_with_Triangular_Mesh_CVPR_2025_paper",
@@ -603400,7 +604694,7 @@
         "https://openalex.org/W7133221183",
         "https://openalex.org/W7133245003"
       ],
-      "db_citation_count": 395,
+      "db_citation_count": 398,
       "db_citations": [
         "2311.17245",
         "2311.18159",
@@ -603776,6 +605070,9 @@
         "2611.27525",
         "2611.28111",
         "2611.30102",
+        "2611.31482",
+        "2611.31918",
+        "2611.32202",
         "2612.16948",
         "cvf:Feng_FlashGS_Efficient_3D_Gaussian_Splatting_for_Large-scale_and_High-resolution_Rendering_CVPR_2025_paper",
         "cvf:Hanson_PUP_3D-GS_Principled_Uncertainty_Pruning_for_3D_Gaussian_Splatting_CVPR_2025_paper",
@@ -604040,7 +605337,7 @@
         "https://openalex.org/W4399563564",
         "https://openalex.org/W6926378124"
       ],
-      "db_citation_count": 566,
+      "db_citation_count": 567,
       "db_citations": [
         "2305.20082",
         "2311.12198",
@@ -604334,6 +605631,7 @@
         "2509.11275",
         "2509.12742",
         "2509.13938",
+        "2509.14739",
         "2509.16423",
         "2509.17430",
         "2509.18090",
@@ -605440,7 +606738,7 @@
         "https://openalex.org/W4402727236",
         "https://openalex.org/W4402727915"
       ],
-      "db_citation_count": 286,
+      "db_citation_count": 287,
       "db_citations": [
         "2312.10070",
         "2402.03246",
@@ -605713,6 +607011,7 @@
         "2611.23736",
         "2611.23935",
         "2611.30602",
+        "2611.32335",
         "2612.06255",
         "2612.10725",
         "2612.17335",
@@ -606391,7 +607690,7 @@
         "https://openalex.org/W7100830678",
         "https://openalex.org/W7133219140"
       ],
-      "db_citation_count": 274,
+      "db_citation_count": 276,
       "db_citations": [
         "2311.17245",
         "2311.18159",
@@ -606647,6 +607946,8 @@
         "2611.17752",
         "2611.20546",
         "2611.22059",
+        "2611.31482",
+        "2611.31918",
         "2612.16948",
         "2612.23390",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
@@ -607053,7 +608354,7 @@
         "https://openalex.org/W4402774473",
         "https://openalex.org/W7133242616"
       ],
-      "db_citation_count": 61,
+      "db_citation_count": 62,
       "db_citations": [
         "2403.11396",
         "2409.06407",
@@ -607111,6 +608412,7 @@
         "2610.29374",
         "2610.30468",
         "2611.21253",
+        "2611.32025",
         "2612.15805",
         "2612.16209",
         "cvf:Wilson_POp-GS_Next_Best_View_in_3D-Gaussian_Splatting_with_P-Optimality_CVPR_2025_paper",
@@ -607313,7 +608615,7 @@
         "https://openalex.org/W4402727915",
         "https://openalex.org/W7237396817"
       ],
-      "db_citation_count": 363,
+      "db_citation_count": 364,
       "db_citations": [
         "2310.08528",
         "2310.19441",
@@ -607657,6 +608959,7 @@
         "2611.22095",
         "2611.22805",
         "2611.23416",
+        "2611.32231",
         "2612.05243",
         "2612.16838",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
@@ -608320,7 +609623,7 @@
         "https://openalex.org/W7133213682",
         "https://openalex.org/W7133245763"
       ],
-      "db_citation_count": 891,
+      "db_citation_count": 893,
       "db_citations": [
         "2305.20082",
         "2310.10642",
@@ -609175,6 +610478,8 @@
         "2611.28636",
         "2611.29236",
         "2611.30602",
+        "2611.31435",
+        "2611.32231",
         "2612.05465",
         "2612.16838",
         "2612.23390",
@@ -610299,7 +611604,7 @@
         "https://openalex.org/W4399574574",
         "https://openalex.org/W7133245003"
       ],
-      "db_citation_count": 608,
+      "db_citation_count": 609,
       "db_citations": [
         "2309.07668",
         "2310.08528",
@@ -610882,6 +612187,7 @@
         "2611.28636",
         "2611.29236",
         "2611.30602",
+        "2611.31435",
         "2612.16838",
         "2612.23390",
         "cvf:Gao_Mani-GS_Gaussian_Splatting_Manipulation_with_Triangular_Mesh_CVPR_2025_paper",
@@ -611583,7 +612889,7 @@
         "https://openalex.org/W7133182943",
         "https://openalex.org/W7133213682"
       ],
-      "db_citation_count": 542,
+      "db_citation_count": 544,
       "db_citations": [
         "2305.20082",
         "2309.13101",
@@ -612102,6 +613408,8 @@
         "2611.23416",
         "2611.28636",
         "2611.29236",
+        "2611.31435",
+        "2611.32231",
         "2612.16838",
         "2612.23390",
         "cvf:Bulo_Hardware-Rasterized_Ray-Based_Gaussian_Splatting_CVPR_2025_paper",
@@ -612294,7 +613602,7 @@
         "https://openalex.org/W4312706422",
         "https://openalex.org/W4386071610"
       ],
-      "db_citation_count": 3776,
+      "db_citation_count": 3788,
       "db_citations": [
         "2305.15171",
         "2305.20082",
@@ -614095,6 +615403,7 @@
         "2509.19296",
         "2509.19297",
         "2509.19726",
+        "2509.19793",
         "2509.19898",
         "2509.19937",
         "2509.20207",
@@ -614117,6 +615426,7 @@
         "2509.25191",
         "2509.26055",
         "2509.26219",
+        "2509.26455",
         "2510.01119",
         "2510.01619",
         "2510.01767",
@@ -615904,8 +617214,18 @@
         "2611.29236",
         "2611.29388",
         "2611.30102",
+        "2611.30283",
+        "2611.30351",
         "2611.30602",
         "2611.31023",
+        "2611.31428",
+        "2611.31435",
+        "2611.31482",
+        "2611.31918",
+        "2611.32025",
+        "2611.32202",
+        "2611.32231",
+        "2611.32335",
         "2611.37898",
         "2612.01372",
         "2612.05465",
@@ -619469,7 +620789,7 @@
         "https://openalex.org/W4237648096",
         "https://openalex.org/W4394671432"
       ],
-      "db_citation_count": 49,
+      "db_citation_count": 47,
       "db_citations": [
         "2309.16585",
         "2311.16099",
@@ -619482,8 +620802,6 @@
         "2406.09850",
         "2408.03516",
         "2411.18675",
-        "2509.17083",
-        "2509.17430",
         "2510.04802",
         "2511.12930",
         "2511.19542",
@@ -624080,6 +625398,11 @@
     "arxiv:2612.28181": "2612.28181",
     "arxiv:2612.29009": "2612.29009",
     "arxiv:2612.29054": "2612.29054",
+    "arxiv:2612.29510": "2612.29510",
+    "arxiv:2612.30011": "2612.30011",
+    "arxiv:2612.30187": "2612.30187",
+    "arxiv:2612.30342": "2612.30342",
+    "arxiv:2612.30578": "2612.30578",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -628984,6 +630307,11 @@
     "doi:10.48550/arxiv.2612.28181": "2612.28181",
     "doi:10.48550/arxiv.2612.29009": "2612.29009",
     "doi:10.48550/arxiv.2612.29054": "2612.29054",
+    "doi:10.48550/arxiv.2612.29510": "2612.29510",
+    "doi:10.48550/arxiv.2612.30011": "2612.30011",
+    "doi:10.48550/arxiv.2612.30187": "2612.30187",
+    "doi:10.48550/arxiv.2612.30342": "2612.30342",
+    "doi:10.48550/arxiv.2612.30578": "2612.30578",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",

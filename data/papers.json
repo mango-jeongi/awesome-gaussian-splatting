@@ -1,8 +1,275 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-18T07:47:23Z",
-  "total_count": 4412,
+  "last_updated": "2026-12-21T08:27:15Z",
+  "total_count": 4417,
   "papers": [
+    {
+      "id": "2612.30187",
+      "arxiv_id": "2612.30187",
+      "doi": null,
+      "source": "arxiv",
+      "title": "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting",
+      "authors": [
+        "Zhang Chen",
+        "Mengting Yu",
+        "Shuai Wan",
+        "Fuzheng Yang",
+        "Junhui Hou"
+      ],
+      "first_author": "Chen et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": "ICLR 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30187",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30187v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.30187",
+            "value": "ICLR 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30187",
+      "pdf_url": "https://arxiv.org/pdf/2612.30187.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "While 3D Gaussian Splatting (3DGS) enables high-quality real-time novel view synthesis, its reliance on millions of Gaussian primitives leads to substantial storage and computational overhead. Existing post-pruning methods typically estimate primitive importance from rendering contribution, heuristic attributes, or generic parameter sensitivity, which do not directly measure the rendering distortion caused by removing a Gaussian, potentially leading to inaccurate importance estimation. In this paper, we propose VanishGS, a post-pruning framework that estimates Gaussian importance by the rendering distortion induced by its disappearance. To capture this effect, we model Gaussian disappearance through two paths, opacity dissolution and geometric collapse, characterizing its rendering impact from both appearance and geometric perspectives. We estimate the directional distortion along these pruning perturbations using the Gauss--Newton matrix and efficiently approximate the required diagonal entries through randomized projections. By measuring the cost of removing each Gaussian, VanishGS provides an importance criterion that is better aligned with the pruning objective. Extensive experiments across multiple benchmarks and pruning ratios demonstrate that VanishGS consistently preserves higher rendering quality. Moreover, VanishGS can be integrated into existing post compression pipelines, further demonstrating its generality as a plug-and-play pruning strategy.",
+      "tldr": "Proposes VanishGS, a post-pruning framework that estimates Gaussian importance by the rendering distortion induced by its disappearance.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted at ICLR 2027",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.30578",
+      "arxiv_id": "2612.30578",
+      "doi": null,
+      "source": "arxiv",
+      "title": "UHR-GS: Which Gaussians to Add in 3D Gaussian Splatting from Ultra-High Resolution Aerial Images",
+      "authors": [
+        "Sunjae Jeong",
+        "Heejin Yun",
+        "Haesung Park",
+        "Songwon Lim",
+        "Jaeseung Kim"
+      ],
+      "first_author": "Jeong et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30578",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30578v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30578",
+      "pdf_url": "https://arxiv.org/pdf/2612.30578.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "3D Gaussian Splatting (3DGS) is typically trained on images of about one megapixel. Aerial images can have hundreds of times as many pixels. Recent methods save GPU memory by rendering images in blocks or limiting the number of Gaussians. At ultra-high resolution, scene details can outnumber the Gaussians that fit in memory. To our knowledge, this is the first analysis of 3DGS on images exceeding 300 megapixels. We find that scoring positions independently during densification can concentrate new Gaussians on a few details while leaving others blurred. UHR-GS ranks candidates by their marginal gain, the additional error reduction each provides given those already selected. We estimate these gains in two rounds from the mean residual computed in one pass over the training views. At equal Gaussian counts, UHR-GS outperforms the individual scoring rules we tested. On one RTX 3090, UHR-GS reduces mean LPIPS by 25% to 35% relative to BoundedGS on three aerial datasets with 61 to 340 megapixels per image. It also improves F1 scores for thin, bright ground features such as road markings.",
+      "tldr": "At equal Gaussian counts, UHR-GS outperforms the individual scoring rules we tested.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "Autonomous Driving & Urban Scenes"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "8 pages, 6 figures, 4 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.30342",
+      "arxiv_id": "2612.30342",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Higher Order Gaussian Splatting",
+      "authors": [
+        "Finn M. Sherry",
+        "Bart M. N. Smets"
+      ],
+      "first_author": "Sherry et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30342",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30342v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30342",
+      "pdf_url": "https://arxiv.org/pdf/2612.30342.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Gaussian splatting is a technique initially developed to reconstruct 3D scenes from 2D views and to allow real-time rendering of these scenes. Since its introduction in 2023, many extensions have been proposed. Recently, splatting has been used to generate sparse representations of dense data by directly fitting on that data, removing the multi-view reconstruction aspect. These representations can be used in manifold ways, including for compression and real-time rendering. Another interesting application of splatting is as representations that are more geometrically interpretable than a dense grid. The transformer architecture is a natural choice for processing splats, where splats can be treated as tokens. Since the cost of the attention mechanism scales quadratically in the number of tokens, it makes sense to increase the complexity of individual splats so that the same reconstruction quality can be achieved with fewer splats. Taking inspiration from Gaussian-Hermite moments and the Hermite transform, we introduce higher order Gaussian splatting (HOGS). Gaussian splats are multiplied by stacks of Hermite polynomials, which can represent primitive shapes such as blobs, edges, and lines. We test HOGS on a 2D and a 3D super-resolution task; the addition of the higher order polynomials improves the reconstruction quality at equal splat count.",
+      "tldr": "Taking inspiration from Gaussian-Hermite moments and the Hermite transform, we introduce higher order Gaussian splatting (HOGS).",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.30011",
+      "arxiv_id": "2612.30011",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Flash4DGS: Fast and Compact 4D Gaussian Splatting for Dynamic Scene Rendering",
+      "authors": [
+        "Guoxi Huang",
+        "Ge Gao",
+        "Zipeng Qi",
+        "Haoran Wang",
+        "Zeke Xie",
+        "Nantheera Anantrasirichai"
+      ],
+      "first_author": "Huang et al.",
+      "published_date": "2026-12-18",
+      "updated_date": "2026-12-18",
+      "year": 2026,
+      "month": 12,
+      "venue": "ICLR 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.30011",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.30011v1",
+            "value": "2026-12-18",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.30011",
+            "value": "ICLR 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.30011",
+      "pdf_url": "https://arxiv.org/pdf/2612.30011.pdf",
+      "code_url": "https://github.com/BinCVER/Flash4DGS",
+      "project_url": null,
+      "abstract": "Capturing view- and time-dependent appearance with explicit Gaussian models can be costly when every primitive receives a full angular-temporal basis. Gaussians contribute unequally to rendered images, and their needs for directional and temporal variation differ. Uniform allocation therefore devotes storage and computation to capacity that may do little for reconstruction. Useful extensions are hard to identify before fitting them, because motion and residual magnitude are indirect cues, and updates to different Gaussians can interact. We introduce Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering. Starting from base color, we probe candidate four-dimensional spherical-harmonic (4DSH) bands with zero coefficients, preserving the current rendering. Cross-observation gradient agreement yields bounded coefficient updates, accepted only if they jointly lower the rendering loss on two disjoint sets of sampled observations not used to construct them. We evaluate on Neural 3D Video, MeetRoom, Technicolor light-field, and VRU Basketball. On Neural 3D Video, after the same 7k iterations on the same backbone, our method improves PSNR over Uniform 4DSH by 0.86 dB with 6.4% of non-DC coefficient rows active and 4.8x smaller models, while rendering at 1841 FPS. Code and pretrained weights are available at https://github.com/BinCVER/Flash4DGS.",
+      "tldr": "Introduces Flash4DGS, which activates appearance capacity only after verifying that a concrete joint update improves rendering.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "4DGS",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted to ICLR 2027. 10 pages main text, 30 pages total. Code and weights: https://github.com/BinCVER/Flash4DGS",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2612.29054",
       "arxiv_id": "2612.29054",
@@ -172,6 +439,65 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.29510",
+      "arxiv_id": "2612.29510",
+      "doi": null,
+      "source": "arxiv",
+      "title": "InstantGS: Redesigning 3D Gaussian Splatting for Subsecond Training",
+      "authors": [
+        "Jongyoon Kim",
+        "Jungdam Won"
+      ],
+      "first_author": "Kim et al.",
+      "published_date": "2026-12-17",
+      "updated_date": "2026-12-17",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.29510",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.29510v1",
+            "value": "2026-12-17",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.29510",
+      "pdf_url": "https://arxiv.org/pdf/2612.29510.pdf",
+      "code_url": null,
+      "project_url": "https://jonggul2.github.io/instantgs/",
+      "abstract": "3D Gaussian Splatting (3DGS) renders photorealistic scenes in real time, yet per-scene training remains a bottleneck for interactive reconstruction. We present InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution. We introduce evidence-guided density control, which selectively creates and prunes Gaussians using statistics accumulated during training, reducing the number of Gaussians rendered and updated without additional rendering. Complementary systems optimizations reduce synchronization, memory traffic, and redundant computation throughout the training pipeline, while efficient multi-view rasterization enables larger batches and fewer optimization iterations. On a single RTX 5090 GPU, our method achieves average training times of 0.31-0.60 seconds across three standard benchmarks, providing a 960-2900$\\times$ speedup over the original 3DGS and 49-66$\\times$ over LiteGS at comparable rendering quality. InstantGS also accelerates online reconstruction of static scenes and enables real-time streaming 4D reconstruction of dynamic scenes.",
+      "tldr": "Presents InstantGS, a system that enables subsecond training without pretrained reconstruction models through a coordinated redesign of 3DGS optimization and GPU execution.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "14 pages, 7 figures, 13 tables. Project page: https://jonggul2.github.io/instantgs/",
       "citation_count": 0,
       "influential_citation_count": 0,
       "openalex_id": null,
@@ -8940,7 +9266,7 @@
       ],
       "first_author": "Wang",
       "published_date": "2026-12-02",
-      "updated_date": "2026-12-02",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 12,
       "venue": "WACV 2027",
@@ -8955,6 +9281,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.03163v1",
+            "value": "2026-12-02",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.03163v2",
             "value": "2026-12-02",
             "observed_at": null,
             "reviewed_by": null,
@@ -32704,10 +33038,10 @@
       ],
       "first_author": "Wang et al.",
       "published_date": "2026-10-03",
-      "updated_date": "2026-10-03",
+      "updated_date": "2026-12-18",
       "year": 2026,
       "month": 10,
-      "venue": null,
+      "venue": "ICLR 2027",
       "published_date_precision": "day",
       "date_placement": "observed",
       "publication_date": null,
@@ -32723,6 +33057,24 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2610.04351v2",
+            "value": "2026-10-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2610.04351",
+            "value": "ICLR 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -32730,7 +33082,7 @@
       "pdf_url": "https://arxiv.org/pdf/2610.04351.pdf",
       "code_url": null,
       "project_url": null,
-      "abstract": "Feed-forward 3D Gaussian Splatting (3DGS) increasingly aggregates multi-view evidence with heavy learned 3D networks. We propose LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is predicted, what the 3D stage must add (scale, rotation, opacity) depends on the point cloud around each anchor, and a fixed local average of that neighbourhood is enough to supply it, no heavy network required. LoCoSplat realises exactly this average: it splats a 16-d linear projection of the point features into a fine and a coarse grid and reads both back at each anchor with a 0.14M-parameter pointwise MLP; with no learned 3D network and no dynamic sparse computation, its whole encoder runs as one fp16 CUDA graph. On RealEstate10K, LoCoSplat outperforms every prior feed-forward method on PSNR, SSIM, and LPIPS at 6, 12, and 24 views, with a margin that widens as views densify (+3.3 PSNR over VolSplat, the prior voxel-aligned state of the art, at 24 views) and grows further under zero-shot transfer to ACID and fine-tuning on ScanNet. It reconstructs a 6-view scene in 33 ms on one NVIDIA RTX PRO 6000 GPU, the fastest of seven feed-forward methods and $4.2\\times$ faster than the previous state of the art, trains $2.7\\times$ faster ($5.9\\times$ at 24 views), and uses $6.7\\times$ less inference memory.",
+      "abstract": "Feed-forward 3D Gaussian Splatting (3DGS) increasingly aggregates multi-view evidence with heavy learned 3D networks. We propose LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is predicted, what the 3D stage must add (scale, rotation, opacity) depends on the point cloud around each anchor, and a fixed local average of that neighbourhood is enough to supply it, no heavy network required. LoCoSplat realises exactly this average: it splats a 16-d linear projection of the point features into a fine and a coarse grid and reads both back at each anchor with a 0.14M-parameter pointwise MLP; with no learned 3D network and no dynamic sparse computation, its whole encoder runs as one fp16 CUDA graph. On RealEstate10K, LoCoSplat outperforms every prior feed-forward method on SSIM and LPIPS at 6, 12, and 24 views and on PSNR at 6 and 12 views. It leads VolSplat, the prior voxel-aligned state of the art, at every view count (+0.6 PSNR at 6 and 12 views; +3.3 at 24, or +0.17 once VolSplat is retrained with our plane-sweep setting), with a margin that grows under zero-shot transfer to ACID and fine-tuning on ScanNet. It reconstructs a 6-view scene in 33 ms on one NVIDIA RTX PRO 6000 GPU, the fastest of nine feed-forward methods and 4.2x faster than the previous state of the art (3.7x at an equal plane-sweep setting), trains 2.7x faster (5.9x at 24 views), and uses 6.7x less inference memory. Project page: https://sinanw.com/locosplat/",
       "tldr": "Proposes LoCoSplat (Local-Context Splatting), motivated by the observation that a Gaussian is a local primitive: once depth is predicted, what the 3D stage must add (scale, rotation, opacity) depends on the...",
       "primary_category": "Foundations & Acceleration",
       "categories": [
@@ -40502,7 +40854,7 @@
       ],
       "first_author": "He et al.",
       "published_date": "2026-09-16",
-      "updated_date": "2026-09-16",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 9,
       "venue": null,
@@ -40517,6 +40869,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2609.19463v1",
+            "value": "2026-09-16",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2609.19463v2",
             "value": "2026-09-16",
             "observed_at": null,
             "reviewed_by": null,
@@ -53400,7 +53760,7 @@
       ],
       "first_author": "Zheng et al.",
       "published_date": "2026-08-03",
-      "updated_date": "2026-08-06",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 8,
       "venue": null,
@@ -53419,22 +53779,32 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2608.02304v4",
+            "value": "2026-08-03",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2608.02304",
       "pdf_url": "https://arxiv.org/pdf/2608.02304.pdf",
-      "code_url": "https://github.com/spikelab-jhu/trace-active-reconstruction",
+      "code_url": "https://github.com/spikelab-jhu/Ergodic-Active-Gaussian-Reconstruction",
       "project_url": null,
-      "abstract": "Existing active reconstruction systems with Gaussian-splatting maps select observations greedily, optimizing a single next-best-view (NBV) at each step and connecting the chosen views by short-horizon path planning. This greedy decoupling disregards the global structure of scene information, producing inefficient trajectories that waste sensing capacity in transit between selected views. In this work, we study active reconstruction as an ergodic coverage problem: the time-averaged spatial statistics of the sensor trajectory should match a target information distribution induced by the current map. Our approach derives this target distribution online from uncertainty and visibility, and calculates ergodic trajectories via a kernel-ergodic horizon planner with gradient flow and footprint depletion, closing the loop between mapping and trajectory optimization. We thoroughly evaluate TRACE on the Replica dataset against the Next-Best-View (NBV) baselines, improving PSNR by 1.5 dB. Code: https://github.com/spikelab-jhu/trace-active-reconstruction.",
-      "tldr": "Existing active reconstruction systems with Gaussian-splatting maps select observations greedily, optimizing a single next-best-view (NBV) at each step and connecting the chosen views by short-horizon path...",
-      "primary_category": "Active Perception, SLAM & Robotics",
+      "abstract": "Active scene reconstruction seeks accurate and complete scene models within a limited mission budget. Many methods select an informative next-best-view before planning the motion to reach it. Their view-selection objective does not jointly evaluate the destination and observations acquired during motion, although both contribute to reconstruction within the same budget. We address this separation with PULSE, which formulates active Gaussian-splatting reconstruction as ergodic trajectory optimization. We convert surface reconstruction deficiency into a distribution over observing camera poses, preserving each surface's demand share through per-surface normalization. A kernel-ergodic objective matches the trajectory's time-averaged pose distribution to this target under motion constraints, coordinating exploration and refinement while discouraging redundant observations. Experiments on Replica, Matterport3D, and Macarons++ against six baselines show gains in rendering quality and completion under comparable mission budgets. On Replica, our 300 s result exceeds the strongest baseline at 1200 s by 1.2 dB in mean PSNR. On Macarons++, our online reconstruction comes within 0.1 dB of MAGICIAN's full-budget PSNR in less mission time, with higher completion but lower geometric precision. Code repository: https://github.com/spikelab-jhu/Ergodic-Active-Gaussian-Reconstruction",
+      "tldr": "We address this separation with PULSE, which formulates active Gaussian-splatting reconstruction as ergodic trajectory optimization.",
+      "primary_category": "Dynamic & 4DGS",
       "categories": [
+        "Dynamic & 4DGS",
         "Active Perception, SLAM & Robotics"
       ],
       "tags": [
         "Active Perception",
-        "Foundations"
+        "Foundations",
+        "Mesh & Surface"
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": "11 pages, 7 figures, fixed a template bug in the Latex",
@@ -67364,7 +67734,7 @@
       ],
       "first_author": "Ji et al.",
       "published_date": "2026-06-23",
-      "updated_date": "2026-06-23",
+      "updated_date": "2026-12-18",
       "year": 2026,
       "month": 6,
       "venue": null,
@@ -67379,6 +67749,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2606.24874v1",
+            "value": "2026-06-23",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2606.24874v2",
             "value": "2026-06-23",
             "observed_at": null,
             "reviewed_by": null,
@@ -73598,7 +73976,7 @@
       ],
       "first_author": "Liang et al.",
       "published_date": "2026-05-31",
-      "updated_date": "2026-05-31",
+      "updated_date": "2026-12-17",
       "year": 2026,
       "month": 5,
       "venue": null,
@@ -73617,19 +73995,27 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2606.01493v2",
+            "value": "2026-05-31",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2606.01493",
       "pdf_url": "https://arxiv.org/pdf/2606.01493.pdf",
-      "code_url": null,
-      "project_url": null,
-      "abstract": "Reconstructing a photorealistic 3D face avatar from a single unconstrained photograph is challenging: feed-forward 3D Gaussian Splatting (3DGS) models degrade on out-of-distribution inputs, while pretrained diffusion models produce high-fidelity images but lack multi-view consistency. We observe that these paradigms are fundamentally complementary: explicit 3D representations guarantee geometric consistency, whereas 2D diffusion priors ensure photorealism. Building on this, we propose SplatShot, a training-free framework that couples these representations directly within the denoising process. Given a base 3DGS face model and a single reference image, we jointly denoise all target views using a per-step 3D feedback loop. At each timestep, we predict clean images from the noisy latents, refit the 3DGS to these multi-view predictions, and back-propagate the photometric discrepancy between the 3DGS re-renderings and 2D predictions into the noise estimate. This steers the sampling trajectory toward strictly 3D-coherent, identity-faithful outputs. Experiments on diverse in-the-wild images demonstrate that SplatShot produces 3D avatars with superior identity preservation, photorealism, and multi-view consistency.",
-      "tldr": "Building on this, we propose SplatShot, a training-free framework that couples these representations directly within the denoising process.",
-      "primary_category": "Human Avatars & VR",
+      "code_url": "https://github.com/hliang2/SplatShot",
+      "project_url": "https://hliang2.github.io/SplatShot/",
+      "abstract": "Editing a person in a captured 3D scene from a single reference image must transfer the reference person's appearance while preserving the original pose, the surrounding scene, and cross-view consistency. Text-guided 3D Gaussian Splatting (3DGS) editors struggle to reproduce a specific identity, and image-guided 2D editors produce inconsistent results across views. We present SplatShot, a training-free framework that couples 2D editing and 3D fitting throughout diffusion denoising. At each denoising step, we fit the person's Gaussians to predicted clean views, then use photometric feedback from their re-renderings to guide subsequent denoising. A forward-noise-aware blending strategy combines predicted noise with the noise added at initialization to provide cleaner supervision for early-step 3DGS fitting. The same pipeline handles head and whole-person replacements. On real captured scenes, SplatShot improves reference-identity similarity from 0.078 for the strongest baseline to 0.658, while substantially reducing similarity to the original identity. On studio head captures with 100 reference identities, it achieves the highest cross-view identity consistency, lowest landmark error and best image-quality scores among the evaluated methods. Code is available at https://github.com/hliang2/SplatShot",
+      "tldr": "Presents SplatShot, a training-free framework that couples 2D editing and 3D fitting throughout diffusion denoising.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
       "categories": [
-        "Human Avatars & VR",
-        "Generative Priors & 3D Reconstruction"
+        "Generative Priors & 3D Reconstruction",
+        "Human Avatars & VR"
       ],
       "tags": [
         "Diffusion",
@@ -307769,6 +308155,11 @@
     "arxiv:2612.28181": "2612.28181",
     "arxiv:2612.29009": "2612.29009",
     "arxiv:2612.29054": "2612.29054",
+    "arxiv:2612.29510": "2612.29510",
+    "arxiv:2612.30011": "2612.30011",
+    "arxiv:2612.30187": "2612.30187",
+    "arxiv:2612.30342": "2612.30342",
+    "arxiv:2612.30578": "2612.30578",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -312673,6 +313064,11 @@
     "doi:10.48550/arxiv.2612.28181": "2612.28181",
     "doi:10.48550/arxiv.2612.29009": "2612.29009",
     "doi:10.48550/arxiv.2612.29054": "2612.29054",
+    "doi:10.48550/arxiv.2612.29510": "2612.29510",
+    "doi:10.48550/arxiv.2612.30011": "2612.30011",
+    "doi:10.48550/arxiv.2612.30187": "2612.30187",
+    "doi:10.48550/arxiv.2612.30342": "2612.30342",
+    "doi:10.48550/arxiv.2612.30578": "2612.30578",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",
