@@ -1,0 +1,754 @@
+{
+  "contract_version": 2,
+  "day": "2026-12-22",
+  "entries": [
+    {
+      "paper": {
+        "ai_summary": "Self-managing language model agent teams that collectively organize roles and shared context outperform independent, orchestrator-led, and fixed decentralized teams and can build an SMT solver that beats competition winners.",
+        "authors": [
+          {
+            "name": "Xinglang Zhang"
+          },
+          {
+            "name": "Hang Li"
+          },
+          {
+            "name": "Donglin Bai"
+          },
+          {
+            "name": "Yiqiu Guo"
+          },
+          {
+            "name": "Xueting Han"
+          },
+          {
+            "name": "Jing Bai"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.34628",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
+        "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
+        "upvotes": 53
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
+        "authors": [
+          {
+            "name": "Yiyang Chen"
+          },
+          {
+            "name": "Longfei Chen"
+          },
+          {
+            "name": "Junjie Li"
+          },
+          {
+            "name": "Zihan Wang"
+          },
+          {
+            "name": "Keyun Luo"
+          },
+          {
+            "name": "Jiaming Wang"
+          },
+          {
+            "name": "Long Wang"
+          },
+          {
+            "name": "XiaoFeng Wang"
+          },
+          {
+            "name": "Chao Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/cyberplayground-bench/cyberplayground",
+        "githubStars": 25,
+        "id": "2612.18102",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://cyberplayground-bench.github.io/",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "upvotes": 52
+      },
+      "publishedAt": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Hao Chen"
+          },
+          {
+            "name": "Guodong Lv"
+          },
+          {
+            "name": "Kewei Zhang"
+          },
+          {
+            "name": "Wenbo Huang"
+          },
+          {
+            "name": "Yintianrun Zhang"
+          },
+          {
+            "name": "Daquan Zhou"
+          }
+        ],
+        "githubRepo": "https://github.com/DAGroup-PKU/SwiftWAM",
+        "githubStars": 2,
+        "id": "2612.29342",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://dagroup-pku.github.io/SwiftWAM/",
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinders high-frequency closed-loop control on consumer GPUs. To find the most efficient form of a WAM, we present SwiftWAM (and its low-latency asynchronous variant SwiftWAM-Async), a minimal latent flow-matching WAM trained from scratch on frozen compact visual features. At each step, SwiftWAM advances dense near-term and sparse far-horizon slots with a single rolling denoising step and passes only the near-term plan to a language-blind inverse dynamics model (IDM), while natively supporting feature canonicalization and full-episode memory. On RoboTwin 2.0 C2R, SwiftWAM outperforms matched from-scratch baselines across clean, 2D-augmented, and same-trajectory 3D re-rendered protocols, reaching 78.7% average and surpassing several multi-billion pretrained models (including π_{0.5} fine-tuned on the same 3D re-rendered data). Across the LIBERO family, a 0.85B SwiftWAM outperforms all standard-trained pretrained models on natural-language paraphrasing without paraphrase augmentation (80.7%), matches or surpasses the 12.4B Fast-WAM across visual perturbation, relayout, and paraphrase suites, and reaches 97.1% on LIBERO-Para with SwiftWAM-Async. With full-episode history, a 55M-WM SwiftWAM reaches 66.4% on MIKASA-Robo-VLA hidden-cue tasks, outperforming the memory-augmented MME-VLA baseline (21.0%). Deployed on a single RTX 4090, a 0.63B SwiftWAM-Async runs closed-loop at 15-30 Hz, smoothly completing long-horizon manipulation tasks.",
+        "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+        "upvotes": 30
+      },
+      "publishedAt": "2026-12-16T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A real-to-sim-to-real framework uses a vision-language agent and an autoregressive video diffusion renderer to generate photorealistic simulated experience, improving real-robot policy execution by reducing action segments and active execution time.",
+        "authors": [
+          {
+            "name": "Yongwei Chen"
+          },
+          {
+            "name": "Zexin He"
+          },
+          {
+            "name": "Zhi Hou"
+          },
+          {
+            "name": "Xingang Pan"
+          }
+        ],
+        "githubRepo": "https://github.com/cyw-3d/CoSiT",
+        "githubStars": 4,
+        "id": "2612.34071",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://cyw-3d.github.io/projects/CoSiT/",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.",
+        "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+        "upvotes": 28
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
+        "authors": [
+          {
+            "name": "The Ichnia Project Team"
+          }
+        ],
+        "githubRepo": "https://github.com/AQ-MedAI/Ichnia",
+        "githubStars": 10,
+        "id": "2612.34550",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+        "title": "Ichnia: From General to Medical Deep Research",
+        "upvotes": 25
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Daxiang Dong"
+          },
+          {
+            "name": "Haoran Wang"
+          },
+          {
+            "name": "Chunhua Luo"
+          },
+          {
+            "name": "Haifeng Zhang"
+          },
+          {
+            "name": "Yuxuan Li"
+          },
+          {
+            "name": "Hengshan Liu"
+          },
+          {
+            "name": "Xiao Su"
+          },
+          {
+            "name": "Wenyu Zhang"
+          },
+          {
+            "name": "Lun Tian"
+          },
+          {
+            "name": "Mingyang Dai"
+          },
+          {
+            "name": "Longwei Li"
+          },
+          {
+            "name": "Cheng Ju"
+          },
+          {
+            "name": "Wei Tang"
+          },
+          {
+            "name": "Guqi Peng"
+          },
+          {
+            "name": "Guangxiang Zhu"
+          },
+          {
+            "name": "Jianmin Wu"
+          }
+        ],
+        "githubRepo": "https://github.com/baidubce/Miaoda-Bench",
+        "githubStars": 0,
+        "id": "2612.32326",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/baidubce/Miaoda-Bench",
+        "publishedAt": "2026-12-19T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Coding agents increasingly build complete applications from natural-language prompts, yet existing benchmarks evaluate function synthesis, repository issue fixing, or single-page web generation under holistic preference, leaving end-to-end delivery of runnable, well-designed applications unmeasured. We present MiaodaBench, distilled under strict desensitization and deduplication from production traffic of Miaoda, a commercial no-code application-generation platform, across five categories: web apps, tools, games, mini programs, and mobile apps. MiaodaBench provides (i) 184 tasks from anonymized user requests, each pairing the raw query with a structured Product Requirements Document (PRD), an operational rubric, and a difficulty tier (D1-D4); (ii) a containerized construction harness reimplementing Code Arena with sealed, restorable artifacts; and (iii) an interactive dual-axis reward agent scoring usability via live browser operation and aesthetics via a versioned nine-dimension (47-item) rubric distilled from production design reviews. MiaodaBench jointly evaluates functional usability and visual aesthetics under reproducible criteria without collapsing them into a single composite score. Across nine frontier models, four metrics crown three different leaders: Qwen3.8-Max on excellent rate (60.9%), Kimi K3 on usable rate (91.3%), and Qwen3.8-Flash on aesthetic mean and pass rate (84.90, 39.7%). Task difficulty rather than category decides rankings: both axes drop sharply at the D3 -> D4 cliff, where cross-model usability spread widens from 8.5 to 45.5 points, while 55.6% of aesthetic discrimination stems from one positive dimension measuring deliberate visual highlights over defect avoidance. We release the task suite, harness, reward agent, and evaluation artifacts.",
+        "title": "MiaodaBench: Benchmarking End-to-End Application Construction",
+        "upvotes": 13
+      },
+      "publishedAt": "2026-12-18T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Yuheng Liu"
+          },
+          {
+            "name": "Yuelin Xin"
+          },
+          {
+            "name": "Baihan Yang"
+          },
+          {
+            "name": "Chen Wang"
+          },
+          {
+            "name": "Xin Lin"
+          },
+          {
+            "name": "Tiexin Li"
+          },
+          {
+            "name": "Xinke Li"
+          }
+        ],
+        "githubRepo": "https://github.com/lllab-org/llscenes",
+        "githubStars": 2,
+        "id": "2612.34577",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://lllab.org/project/llscenes",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We review every scene manually before release. Each Blender project preserves the camera trajectory alongside the geometry, materials, and lighting. Users can edit individual objects, add joints and physical properties, and render the resulting changes from the original viewpoints.",
+        "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+        "upvotes": 12
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Lai Wei"
+          },
+          {
+            "name": "Xiangyu Zou"
+          },
+          {
+            "name": "Linghe Kong"
+          },
+          {
+            "name": "Weiran Huang"
+          }
+        ],
+        "githubRepo": "https://github.com/waltonfuture/Riemann-8K",
+        "githubStars": 2,
+        "id": "2612.32252",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/waltonfuture/Riemann-8K/",
+        "publishedAt": "2026-12-19T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
+        "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+        "upvotes": 11
+      },
+      "publishedAt": "2026-12-18T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "OEABench is a fine-grained evidence attribution benchmark that evaluates omni models’ joint use of multimodal evidence and their susceptibility to cross-modal distractions through controlled audiovisual questions and interventions.",
+        "authors": [
+          {
+            "name": "Wenxu Jia"
+          },
+          {
+            "name": "Zihan Zhang"
+          },
+          {
+            "name": "Yongbo He"
+          },
+          {
+            "name": "Yihang Zhang"
+          },
+          {
+            "name": "Linjun Li"
+          },
+          {
+            "name": "Wenshi Chen"
+          },
+          {
+            "name": "Tao Jin"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.19105",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://wenxujia-dev.github.io/OEABench/",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Omni models possess diverse perceptual capabilities, yet whether they can jointly use the evidence required by a question and distinguish it from cross-modal distractions remains insufficiently understood. To assess this ability, we introduce OEABench, a fine-grained evidence attribution benchmark comprising 5,154 questions across ten directed tasks involving visual content, speech semantics, non-speech sounds, and paralinguistic attributes. Guided by Minimal Sufficient Evidence Sets, we use controlled audiovisual composition to construct questions requiring associations between cue and answer evidence from different modalities, enabling targeted assessment of joint understanding across evidence combinations. Option provenance annotations distinguish segment-association errors, intra-modal hallucinations, and cross-modal hallucinations, extending error analysis beyond answer correctness to the content models confuse. We evaluate 17 open-weight and proprietary omni models and conduct evidence deletion and counterfactual text interventions to examine responses to missing evidence and misleading information. OEABench provides a systematic framework for assessing joint understanding and evidence attribution, revealing specific capability gaps obscured by aggregate audiovisual performance.",
+        "title": "Mind the Gap: Unraveling Cross-Modal Interference and Evidence Attribution in Omni Models",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Qiliang Liang"
+          },
+          {
+            "name": "Jianyong Xia"
+          },
+          {
+            "name": "Kewen Zhu"
+          },
+          {
+            "name": "Zhihao Li"
+          },
+          {
+            "name": "Zhong Liang"
+          },
+          {
+            "name": "Zongchao Chen"
+          },
+          {
+            "name": "Ran Le"
+          },
+          {
+            "name": "Yang Song"
+          },
+          {
+            "name": "Tao Zhang"
+          },
+          {
+            "name": "Yunfang Wu"
+          },
+          {
+            "name": "Yang Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/COOLPKU/SpaghettiCodeBench",
+        "githubStars": 1,
+        "id": "2612.25624",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-13T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage benchmark that decouples from-zero repository construction from independent maintenance. Across 30 task families, builders construct repositories over cumulative requirements, and independent maintainers then solve future maintenance tasks under a fixed 20-turn budget on each repository and a clean reference. We evaluate maintainability primarily through maintenance success (Future Pass@20) and token cost relative to the reference (Token Tax). Across 10 builder models, Future Pass@20 ranges from 50.3\\% to 74.7\\%, below the 93.3\\% reference rate, and successful edits require 1.09times to 1.95times as many tokens as the reference. Diagnostic analysis shows that contract violations account for most failures, and higher structural burden in the built codebases correlates with higher token cost. In summary, this work provides a reproducible testbed for evaluating and developing coding agents that support sustainable software evolution beyond immediate task completion. The code and data are available at https://github.com/COOLPKU/SpaghettiCodeBench",
+        "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-12-12T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Hanke Chen"
+          },
+          {
+            "name": "Bo Zhu"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.20310",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://waifu2d.com/",
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the limit, and Rendering & Simulation executes them in real time. The resulting characters follow the motion of the video and respond to interactions beyond it, including face capture. Unlike prior decomposition methods and an agent without our harness, Waifu2D keeps fine line art, completes hidden surfaces and moves naturally under interaction.",
+        "title": "Waifu2D: We Animate Illustrations For You",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "An agent-driven platform converts multimodal task descriptions into executable simulated tasks, enabling a 40-task benchmark that evaluates multimodal large language models as robot-use agents on reasoning, precision, dynamic manipulation, and heterogeneous multi-robot cooperation.",
+        "authors": [
+          {
+            "name": "Shuai Yang"
+          },
+          {
+            "name": "Tianyu Wang"
+          },
+          {
+            "name": "Jiuxiang Gu"
+          },
+          {
+            "name": "Shaoteng Liu"
+          },
+          {
+            "name": "Hanwen Jiang"
+          },
+          {
+            "name": "Haodong Li"
+          },
+          {
+            "name": "Xiangyan Liu"
+          },
+          {
+            "name": "Tong Wu"
+          },
+          {
+            "name": "Chongjian Ge"
+          }
+        ],
+        "githubRepo": "https://github.com/YS-IMTech/EmbodiedStudio",
+        "githubStars": 4,
+        "id": "2612.33569",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ys-imtech.github.io/projects/EmbodiedStudio/",
+        "publishedAt": "2026-12-20T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Frontier multimodal large language models (MLLMs) are increasingly used as robot-use agents (RUAs), and their rapid progress quickly saturates fixed evaluation suites. Keeping evaluation ahead of these policies requires a steady supply of new tasks, but existing simulation benchmarks are confined to what their asset and component libraries support. We present Embodied Studio, an agent-driven platform that turns task descriptions, written as text, images, and scoring rules, into executable simulated tasks. For each task, the agent implements the required scene, physics, and scoring code, refines it with feedback from independent critics, and can later edit it into harder variants. Using Embodied Studio, we construct RoboCha-40, a benchmark of 40 tasks at three difficulty levels that tests reasoning and precision as well as dynamic manipulation and heterogeneous multi-robot cooperation, two capabilities seldom found in prior benchmarks. We evaluate 10 configurations from five MLLM families on a public leaderboard, where the strongest succeeds in only 55.0% of episodes overall and 30.0% on cooperation tasks. Together, Embodied Studio and RoboCha-40 provide a benchmark that can grow alongside the policies it evaluates.",
+        "title": "Embodied Studio: Benchmarking Robot-Use Agents with Agent-Driven Task Generation",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "StateFlow predicts plausible out-of-sight state evolution in videos using spatio-temporal memory and a two-stage training curriculum, outperforming baselines on benchmarks.",
+        "authors": [
+          {
+            "name": "Sihui Ji"
+          },
+          {
+            "name": "Tianyu Wang"
+          },
+          {
+            "name": "Shaoteng Liu"
+          },
+          {
+            "name": "Chongjian GE"
+          },
+          {
+            "name": "Zonglin Di"
+          },
+          {
+            "name": "Zhe Lin"
+          },
+          {
+            "name": "Hengshuang Zhao"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.31529",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://sihuiji.github.io/StateFlow.github.io/",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Current world models can predict future videos conditioned on control signals and historical observations, but mostly focus on static scenes and fail to model how the world evolves out of sight. We study Out-of-Sight State Evolution, predicting how previously observed states have progressed when they return to view, requiring plausible state evolution and consistent static attributes. To address this, we propose StateFlow. First, Space-Time Aware Memory organizes historical frames in a spatio-temporal space indexed by camera pose and time. When generating each chunk, we select frames to maximize spatio-temporal coverage, providing spatial context and temporal evidence for consistent, plausible state prediction. Second, we introduce a two-stage training curriculum: video-splicing pretraining inserts unrelated clips into videos to simulate camera look-away during event progression, improving generalization across diverse types of state evolution; fine-tuning on a customized dataset then enables smooth world changes along camera-revisit trajectories. Experiments on our benchmark and public benchmarks show that our method outperforms existing baselines.",
+        "title": "StateFlow: Modeling Out-of-Sight State Evolution of Video World Model",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-17T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Rubric-guided harness evolution uses behavioral rubrics as an implementation-agnostic interface and hierarchical experience memory to improve LLM agents across environments without updating model parameters.",
+        "authors": [
+          {
+            "name": "Ruishan Fang"
+          },
+          {
+            "name": "Xin Ye"
+          },
+          {
+            "name": "Huaisheng Zhu"
+          },
+          {
+            "name": "Bowen Ding"
+          },
+          {
+            "name": "Jingang Wang"
+          },
+          {
+            "name": "Zhengyu Chen"
+          },
+          {
+            "name": "Tao Lin"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.33053",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-20T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Large language model (LLM) agents increasingly rely on external agent harnesses that manage context, tools, and execution strategies beyond the underlying model. Automated harness evolution offers a practical path toward recursive self-improvement (RSI) for self-evolving agents, continually enhancing agent capabilities without updating model parameters. Although existing approaches leverage execution evidence and structured feedback to iteratively modify agent systems, they typically lack an intermediate behavioral specification that separates what the agent should do from how the harness realizes it. Such a specification should capture desired behaviors, applicable contexts, and boundary constraints while remaining independent of specific harness implementations. We propose rubric-guided harness evolution (RHE), which introduces behavioral rubrics as an implementation-agnostic interface between execution evidence and harness modifications. By decoupling behavioral objectives from concrete harness realizations across prompts, memory, tools, and middleware, a single rubric can guide diverse implementations of the same behavioral requirement. A hierarchical experience memory further preserves the provenance among execution evidence, behavioral rubrics, and historical realizations, enabling continual reuse across evolution iterations. We evaluate RHE on SWE-bench Verified and AppWorld across three backbone models, where it consistently outperforms existing harness-evolution and experience-based self-improvement methods. Cross-environment transfer experiments further show that behavioral rubrics discovered on SWE-bench Verified transfer effectively to AppWorld, demonstrating that behavioral rubrics enable generalizable harness evolution for self-evolving agents beyond trajectory-specific optimization.",
+        "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A unified policy-optimization view of diffusion reinforcement learning reveals mechanisms and trade-offs across reverse-process, forward-process, and mixed paradigms, enabling more efficient algorithms and practical recipes for scalable visual generation.",
+        "authors": [
+          {
+            "name": "Zhenglin Wan"
+          },
+          {
+            "name": "Jiayu Chen"
+          },
+          {
+            "name": "Weijia Mao"
+          },
+          {
+            "name": "Pengfei Zhou"
+          },
+          {
+            "name": "Wangbo Zhao"
+          },
+          {
+            "name": "Fangyuan Kong"
+          },
+          {
+            "name": "Pengfei Wan"
+          },
+          {
+            "name": "Kun Gai"
+          },
+          {
+            "name": "Yang You"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.26994",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://vanzll.github.io/blog/diffusion-rl/",
+        "publishedAt": "2026-12-16T17:18:49.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Reinforcement learning (RL) is emerging as a powerful way to push visual generation beyond the capabilities acquired through pretraining. Yet scaling diffusion RL remains challenging: training can be prohibitively inefficient, highly sensitive to hyperparameters, or unexpectedly unstable. Despite rapid algorithmic progress, a fundamental understanding of what makes diffusion RL efficient, stable, and scalable remains largely underexplored. In this work, we firstly provide an overview of existing paradigms, and then take a unified view of diffusion RL through the lens of policy optimization in continuous time and space. Starting from a series of counterintuitive experimental observations, we develop a common mental model that reveals the underlying mechanisms, fundamental limitations, and design trade-offs of three major diffusion RL paradigms: reverse-process, forward-process, and mixed forward-reverse RL. Guided by these insights, we formalize Flow-GRPO-Fast and introduce DiffusionART-Flash, demonstrating how training on substantially fewer timesteps can improve efficiency without sacrificing generation quality. We further distill our findings into practical recipes for algorithm design, hyperparameter tuning, and large-scale post-training, including the training recipe for MiniMax-H3. We hope this work will lay the groundwork for a more principled approach to designing and scaling diffusion RL algorithms, advancing both research and industrial applications in visual generation and beyond.",
+        "title": "Supercharging Visual Generation: Observations, Insights, and Recipes for Scaling Diffusion Reinforcement Learning",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-16T12:18:49.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "An intent-level object detection approach with semantic queries and Crosshair Attention improves GUI grounding and end-to-end GUI task success compared with coordinate-prediction baselines, with a new benchmark for atypical visual conditions.",
+        "authors": [
+          {
+            "name": "Sunqi Fan"
+          },
+          {
+            "name": "Lingshan Chen"
+          },
+          {
+            "name": "Shilong Liu"
+          },
+          {
+            "name": "Xin Lai"
+          },
+          {
+            "name": "Chengquan Zhang"
+          },
+          {
+            "name": "Zhiguang Liu"
+          },
+          {
+            "name": "Meng-Hao Guo"
+          },
+          {
+            "name": "Shi-Min Hu"
+          }
+        ],
+        "githubRepo": "https://github.com/fansunqi/IntentLoc",
+        "githubStars": 1,
+        "id": "2612.32063",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://intentloc.vercel.app/",
+        "publishedAt": "2026-12-19T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Currently, Vision-Language Model (VLM)-based GUI agents formulate grounding as coordinate prediction, forcing the model to learn a mapping from spatial locations to discrete coordinate tokens without explicit spatial supervision. To address this limitation, we revisit GUI grounding from a spatial detection perspective and find that existing object detectors propose GUI-element-like regions but rarely rank the intended one first, i.e., they lack high-level intent understanding. We therefore propose IntentLoc, an intent-level object detection model that uses high-level semantic queries to equip a detector with intent understanding ability and introduces Crosshair Attention to progressively locate small GUI targets. Under the same backbone and training data, IntentLoc-GUI outperforms pure coordinate prediction baselines by 10.6 points, averaged with equal weight over four GUI grounding benchmarks and two model sizes. We further introduce Atypical-GUI-Bench, a manually curated benchmark for evaluating the robustness and generalization of GUI grounding models under atypical in-the-wild visual observations. Additionally, when integrated into an agentic framework with a VLM planner, our approach improves success on end-to-end GUI tasks. Code, all data (training data and benchmark), and models are available at https://intentloc.vercel.app/.",
+        "title": "Reframing GUI Grounding as Intent-Level Object Detection",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-18T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A pretrained latent video diffusion model is converted into a pixel-space model by replacing its autoencoder and patch embedding with Pixel Perceiver, which compresses video patches into content and motion tokens while preserving visual quality and improving prompt alignment.",
+        "authors": [
+          {
+            "name": "Quan Dao"
+          },
+          {
+            "name": "Mamshad Nayeem Rizve"
+          },
+          {
+            "name": "Prem Seetharaman"
+          },
+          {
+            "name": "Naji Khosravan"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.32684",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://quandao10.github.io/pixel-perceiver/",
+        "publishedAt": "2026-12-20T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Video diffusion models generate in the latent space from a separately trained autoencoder. Therefore, their outputs can never be sharper than what autoencoder reconstructs. Although generating raw pixels removes this ceiling, pixel-space models learn semantics slowly and training pixel video from scratch is extremely expensive. We instead turn a pretrained latent video model into a pixel-space model, keeping its semantic and temporal knowledge while dropping the autoencoder. Our Pixel Perceiver replaces the autoencoder and patch embedding of any latent video diffusion transformer, compressing video patches across time into one order-invariant content token for persistent appearance and a few time-anchored motion tokens for temporal changes at each spatial position. It preserves the backbone's native token layout with a token count independent of video length. Fine-tuned from MiniMax-H3, our model achieves a competitive VBench score of 84.78, outperforming the encoder-free PixelUMM while matching the visual quality of its latent counterpart and improving prompt alignment. Project page: https://quandao10.github.io/pixel-perceiver/{quandao10.github.io/pixel-perceiver}",
+        "title": "Pixel Perceiver: Turning Latent Video Diffusion Transformers into Pixel-Space Generators",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Junqi Yang"
+          },
+          {
+            "name": "Dongping Chen"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.19876",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Remote robot APIs can bring general-purpose foundation models to robots with modest onboard compute, but their responses are long and variable, with a median response time of 845 ms in one measured configuration. This timing mismatch is especially consequential in contact-rich dexterous manipulation, where fingertip support and friction can shift within tens of milliseconds, potentially causing an object to slip before the next action chunk arrives. We hypothesize that learning physical execution separately from action generation can improve control, reduce reliance on frequent upstream inference, and preserve the benefits of stronger guidance. To bridge this execution gap between black-box action generation (System 1) and low-level motor control (System 0), we introduce Sys0.5, a 319k-parameter, model-external sensorimotor executor that treats action chunks as motion guidance and adapts their execution through live proprioceptive feedback. In simulated 16-DoF LEAP Hand reorientation with a state-based PPO surrogate, Sys0.5 improves primary success by 17.6 percentage points over two baselines at 250 ms latency under a matched fixed-stride schedule issuing 45% fewer upstream requests than arrival-triggered querying. With the executor frozen, success at 1000 ms increases from 2.6% to 36.3% across four progressively stronger upstream policy checkpoints. Further experiments reveal zero-shot transfer to unseen object conditions and actuator changes, while broader multi-object training can increase survival yet reduce task success. Together, these findings motivate a path toward independently scalable yet cooperative task and sensorimotor intelligence, where physical interaction remains continuous and benefits from increasingly capable upstream models.",
+        "title": "Sys0.5: Decoupling Action Generation from Physical Execution for Dexterous Manipulation",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A training-free decoding algorithm, SAND, steers non-thinking drafts with a thinking nudge and selectively invokes reasoning when drafts disagree, closing most of the accuracy gap between hybrid reasoning modes while reducing token generation, with QuickSAND offering faster hardware-aware execution.",
+        "authors": [
+          {
+            "name": "John T. Halloran"
+          }
+        ],
+        "githubRepo": "https://github.com/johnhalloran321/sand-steer",
+        "githubStars": 1,
+        "id": "2612.35187",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/sand-steer",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by just 2 points, compared to 8 points for reasoning. Thus, rather than replace reasoning, we introduce Steerable Activation Nudge Decoding (SAND), a training-free algorithm which decodes two non-thinking drafts, one steered by a thinking nudge, and invokes reasoning only when the drafts disagree. Across three hybrid reasoning models and two benchmarks (GSM8K and MATH-500), we show that SAND closes 87-104% of the accuracy gap between the two modes, while generating up to 41% fewer tokens than reasoning. As these token savings shrink for models with larger thinking gaps, we further introduce QuickSAND, a hardware-aware implementation of SAND for Apple silicon, which runs 1.4 to 2.9 times faster than reasoning across all three models and both benchmarks. Code is available at https://github.com/johnhalloran321/sand-steer.",
+        "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Bo Zou"
+          },
+          {
+            "name": "Shuwen Yang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.32296",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "A growing share of AI-generated video is produced not by sampling pixels from a visual generative model, but by having a large language model (LLM) write code that a weight-free deterministic engine (e.g., Manim, Remotion, Blender) renders locally. We show that for this code-rendered paradigm, AI involvement leaves no generator trace in the distributed pixels, so governance anchored on the finished artifact (post-hoc detection, pixel watermarking, service-side implicit labels) is aimed at the wrong place rather than merely underpowered. Because deterministic rendering is many-to-one, programs that render to the same output have zero total variation distance, bounding any pixel-only classifier at chance; we give a reproducible pair of structurally distinct programs (character similarity 0.094) that render to bit-identical frames and MP4 files. In a controlled three-way comparison of human After Effects work, single-pass LLM-coded rendering, and commercial diffusion video across two motion-graphics scenes, static-background shimmer is exactly zero for both human and code-rendered clips while isolating diffusion (AUROC 1.00). Across four public detectors, including our re-implementation of the training-free D3 statistic, seven of eight detector-scene comparisons score the code-rendered clip as equally or less AI-like than the human-made one, and the remaining difference is negligible beside the gap to diffusion. Auditing the IPTC digitalSourceType vocabulary used by C2PA, we show why honest declarers of code-rendered video have no valid category, and propose evidence locus (artifact-resident versus process-resident) as a classification dimension orthogonal to trained-model involvement, with explicit limits on what process records can prove.",
+        "title": "The Evidence Is Not in the Pixels: Code-Rendered AI Video and the Limits of Artifact-Based Detection and Labeling",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-11-25T19:00:00.000Z"
+    }
+  ],
+  "fetched_at": "2026-12-22T08:30:45.445859+00:00",
+  "limit": 100
+}
