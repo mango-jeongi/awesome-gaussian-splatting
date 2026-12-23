@@ -47,7 +47,7 @@
           }
         ],
         "githubRepo": "https://github.com/DeepCybo-PhysAI/360-JEPA",
-        "githubStars": 1184,
+        "githubStars": 1272,
         "id": "2612.22573",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -56,7 +56,7 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity while undergoing nonlinear deformation on the 2D equirectangular grid. Exploiting this exact ray correspondence, 360^circ-JEPA adapts unmodified visual encoders to unlabeled panoramas via a remarkably simple objective---predicting momentum-teacher representations along aligned physical rays, instantiated as either continuous embeddings or learned prototype distributions. One pass over 85k panoramas takes just 1.5 GPU-hours, leaves deployment inference cost unchanged, and more than doubles polar semantic retention while boosting depth accuracy by over 10 points on DINOv3-L. Disentangling target form from coordinate transport reveals that predicting already visible rays across rotated frames drives most of the gain by directly suppressing projection-induced feature drift. Without task priors or architectural customization, the same recipe improves rotated segmentation across 15 of 16 diverse pretrained backbones---and even upgrades task-distilled panoramic encoders---while scaling monotonically across six DINOv3 capacities from 21M to 6.7B parameters to reach 54.98 upright and 54.49 rotated mIoU, virtually closing the orientation gap. Finally, we introduce 360RepBench, evaluating frozen representations across 14 perception, geometric, and restoration tracks powered by our 30,000-pair PanoEnhance-10K dataset.",
         "title": "360°-JEPA: Latent Prediction Is All You Need",
-        "upvotes": 282
+        "upvotes": 286
       },
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
@@ -105,7 +105,7 @@
           }
         ],
         "githubRepo": "https://github.com/TencentARC/JiT-World",
-        "githubStars": 126,
+        "githubStars": 130,
         "id": "2612.22951",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -279,7 +279,7 @@
           }
         ],
         "githubRepo": "https://github.com/InternLM/Sage-Evolve",
-        "githubStars": 45,
+        "githubStars": 47,
         "id": "2612.24800",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -288,7 +288,7 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "Sustaining self-evolving post-training hinges less on training execution than on whether evaluation continuously surfaces genuine capability gaps, as static, exposed benchmarks saturate quickly and invite overfitting or rubric gaming. We present  1.0, an open-source framework built on a dual-loop architecture that pairs model optimization with dynamic capability observation. While observation continuously steers training priorities, its evaluation component, Sage Atlas, evolves independently of training feedback to prevent leakage and gaming. Specifically, Sage Atlas shifts evaluation from fixed tests to dynamic item banks, from single benchmarks to capability matrices, and from white-box exposure to black-box isolation, backed by causal consistency checks, fixed anchors, and versioned archival. On the execution side,  turns diagnostics into iterative updates via experiment-tree memory, strict data gates, and cross-round skill distillation. Applied to a 35B-parameter MoE model (3B active), Sage-Evolve-35B-A3B outperforms multi-generation baselines, with gains transferring strongly to public benchmarks---reaching 97.8 on RULER 128K, 95.8 on MRCR v2 256K, and 84.2 on IFBench.",
         "title": "Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
-        "upvotes": 37
+        "upvotes": 38
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
     },
@@ -432,7 +432,7 @@
           }
         ],
         "githubRepo": "https://github.com/bl9cksheep/touch-in-the-loop-code",
-        "githubStars": 85,
+        "githubStars": 70,
         "id": "2612.13532",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -444,6 +444,58 @@
         "upvotes": 20
       },
       "publishedAt": "2026-12-07T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Daniel Wang"
+          },
+          {
+            "name": "Lan Wang"
+          },
+          {
+            "name": "Yu-Jhe Li"
+          },
+          {
+            "name": "Ayush Jain"
+          },
+          {
+            "name": "Phillip Lee"
+          },
+          {
+            "name": "Ruxiao Duan"
+          },
+          {
+            "name": "Patrick Rim"
+          },
+          {
+            "name": "Jui-Hsin Lai"
+          },
+          {
+            "name": "Leonidas Guibas"
+          },
+          {
+            "name": "Alex Wong"
+          },
+          {
+            "name": "Ming-Hsuan Yang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.14252",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+        "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
+        "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
+        "upvotes": 17
+      },
+      "publishedAt": "2026-12-10T19:00:00.000Z"
     },
     {
       "paper": {
@@ -550,58 +602,6 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Daniel Wang"
-          },
-          {
-            "name": "Lan Wang"
-          },
-          {
-            "name": "Yu-Jhe Li"
-          },
-          {
-            "name": "Ayush Jain"
-          },
-          {
-            "name": "Phillip Lee"
-          },
-          {
-            "name": "Ruxiao Duan"
-          },
-          {
-            "name": "Patrick Rim"
-          },
-          {
-            "name": "Jui-Hsin Lai"
-          },
-          {
-            "name": "Leonidas Guibas"
-          },
-          {
-            "name": "Alex Wong"
-          },
-          {
-            "name": "Ming-Hsuan Yang"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.14252",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-        "summary": "We introduce BEEP (Belief over Entities for Embodied Spatial Perception), a spatial model that predicts the state of a scene as a belief over its entities directly from RGB views. Given a query that specifies sets of objects, rooms or cameras, BEEP estimates metric 3D attribute distributions of every matching entity, such as the position, size and orientation of an object, including entities that the views show only in part or not at all. A frozen vision-language model (VLM) agent uses this belief as its single interface for spatial reasoning and active exploration, and the distribution spreads quantify estimation uncertainty, telling it where to look and when to stop. Trained on 3D annotations alone, BEEP leads twelve of thirteen benchmarks of passive spatial question answering, 3D grounding from unposed RGB, and active embodied question answering and goal navigation, including our new BEEP-Bench, and improves on the best prior method by 8.1 points on ReVSI, 5.5 on Multi3DRefer and 24.9 on BEEP-Bench.",
-        "title": "Follow the BEEP: Belief over Entities for Embodied Spatial Perception",
-        "upvotes": 16
-      },
-      "publishedAt": "2026-12-10T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
             "name": "Pingxin Ku"
           },
           {
@@ -673,6 +673,58 @@
     },
     {
       "paper": {
+        "ai_summary": "Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.",
+        "authors": [
+          {
+            "name": "Fanfan Liu"
+          },
+          {
+            "name": "Youyang Yin"
+          },
+          {
+            "name": "Mingxin Huang"
+          },
+          {
+            "name": "Jinyue Chen"
+          },
+          {
+            "name": "Xin Zhao"
+          },
+          {
+            "name": "Kangheng Lin"
+          },
+          {
+            "name": "Yichen Zhang"
+          },
+          {
+            "name": "Zefeng Zhang"
+          },
+          {
+            "name": "Shuaiyi Nie"
+          },
+          {
+            "name": "Zhenyu Zhang"
+          },
+          {
+            "name": "YY"
+          }
+        ],
+        "githubRepo": "https://github.com/baidu/Unlimited-SVG",
+        "githubStars": 5989,
+        "id": "2612.24780",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://unlimited-svg.github.io",
+        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+        "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
+        "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+        "upvotes": 11
+      },
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -741,7 +793,7 @@
           }
         ],
         "githubRepo": "https://github.com/kcz358/TileStream",
-        "githubStars": 9,
+        "githubStars": 11,
         "id": "2612.24502",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -815,7 +867,7 @@
           }
         ],
         "githubRepo": "https://github.com/jiangLLM/Poisson-Init",
-        "githubStars": 54,
+        "githubStars": 82,
         "id": "2612.12933",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -830,55 +882,43 @@
     },
     {
       "paper": {
-        "ai_summary": "Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that converts complex visual scenes into structured SVG representations through fine-grained visual perception, explicit visual logic, and a quality-guided recursive improvement framework.",
+        "ai_summary": "AS1Bench is an agent-lifecycle benchmark of 15,696 text items across 8 domains and 80 tasks for evaluating System-One decision models, revealing substantial headroom and bottlenecks in long-trajectory verification, failure localization, and reflection triggering.",
         "authors": [
           {
-            "name": "Fanfan Liu"
+            "name": "Zifei Shan"
           },
           {
-            "name": "Youyang Yin"
+            "name": "Yao Zhou"
           },
           {
-            "name": "Mingxin Huang"
+            "name": "Haolin Yan"
           },
           {
-            "name": "Jinyue Chen"
+            "name": "Dahai Peng"
           },
           {
-            "name": "Xin Zhao"
+            "name": "Lifan Zhao"
           },
           {
-            "name": "Kangheng Lin"
+            "name": "Jizhan Fang"
           },
           {
-            "name": "Yichen Zhang"
-          },
-          {
-            "name": "Zefeng Zhang"
-          },
-          {
-            "name": "Shuaiyi Nie"
-          },
-          {
-            "name": "Zhenyu Zhang"
-          },
-          {
-            "name": "YY"
+            "name": "Qian Chen"
           }
         ],
-        "githubRepo": "https://github.com/baidu/Unlimited-SVG",
-        "githubStars": 5902,
-        "id": "2612.24780",
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.22634",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://unlimited-svg.github.io",
-        "publishedAt": "2026-12-15T00:00:00.000Z",
+        "projectPage": "https://huggingface.co/datasets/tencent/AS1Bench",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-        "summary": "We introduce Unlimited SVG, a 3B Mixture-of-Experts (MoE) model with 0.5B active parameters that projects complex visual worlds into structured SVG representations. To achieve this, our approach delivers two core capabilities: fine-grained visual perception and explicit visual logic. Through fine-grained visual perception, Unlimited SVG accurately localizes visual elements even in crowded scenes, capturing shapes, colors, text, and fine lines across the canvas. Building on this perception, explicit visual logic organizes visual elements into interpretable graphical primitives and compositional layers, making their attributes and spatial relationships explicit. To develop these capabilities, we employ a quality-guided recursive improvement framework that combines rendering-based verification, positive-negative feedback learning, and reinforcement learning. We further introduce Unlimited SVG Bench, covering 500 images across 15 visual categories with 22,796 fine-grained evaluation questions. Unlimited SVG achieves an overall score of 68.6, outperforming Claude Opus 5.5 (46.6) and Qwen4 Max (45.8) and ranking behind only GPT-6.2 Astra (77.7) and Gemini 4 Carbon (76.4). The project page is available at~https://unlimited-svg.github.io.",
-        "title": "Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
-        "upvotes": 10
+        "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. The benchmark contains 15,696 text items across 8 domains and 80 tasks, with each item typed as categorical selection, binary judgment, or ordinal scoring. The tasks are adapted from established benchmarks, generated from programmatic rules, or extracted from agent trajectories and open-environment rollouts. For dataset quality control, we use two frontier language models to verify items through unanimous agreement, enforcing three-way agreement with reference labels where available. We evaluate 18 open-weight and proprietary decision models, with aggregate accuracy ranging from 44.3% to 76.2% with substantial headroom across both open and proprietary systems. Seventeen of the 18 decision models score lower on agent-native items than on adapted items, with the gap concentrated in long-trajectory completion verification. Multi-step failure localization and execution reflection triggering also remain key bottlenecks. At four matched parameter scales from 2B to 27B, the strongest dedicated decision model exceeds the corresponding direct-output Qwen3.5 judge by 6.0-8.3 percentage points. We release the benchmark, predictions, and scoring code to support evaluation of System-One models for agents.",
+        "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
+        "upvotes": 9
       },
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "paper": {
@@ -971,46 +1011,6 @@
     },
     {
       "paper": {
-        "ai_summary": "AS1Bench is an agent-lifecycle benchmark of 15,696 text items across 8 domains and 80 tasks for evaluating System-One decision models, revealing substantial headroom and bottlenecks in long-trajectory verification, failure localization, and reflection triggering.",
-        "authors": [
-          {
-            "name": "Zifei Shan"
-          },
-          {
-            "name": "Yao Zhou"
-          },
-          {
-            "name": "Haolin Yan"
-          },
-          {
-            "name": "Dahai Peng"
-          },
-          {
-            "name": "Lifan Zhao"
-          },
-          {
-            "name": "Jizhan Fang"
-          },
-          {
-            "name": "Qian Chen"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.22634",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/datasets/tencent/AS1Bench",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-        "summary": "Agentic systems make numerous local decisions throughout execution, such as skill selection, memory relevance, rubric grading, response verification, and safety checks. The rise of System-One decision models opens new opportunities for agents in both efficiency and effectiveness, but an agent-native benchmark spanning this entire lifecycle is missing. We present AS1Bench, a benchmark organized around the agent lifecycle with a common interface. The benchmark contains 15,696 text items across 8 domains and 80 tasks, with each item typed as categorical selection, binary judgment, or ordinal scoring. The tasks are adapted from established benchmarks, generated from programmatic rules, or extracted from agent trajectories and open-environment rollouts. For dataset quality control, we use two frontier language models to verify items through unanimous agreement, enforcing three-way agreement with reference labels where available. We evaluate 18 open-weight and proprietary decision models, with aggregate accuracy ranging from 44.3% to 76.2% with substantial headroom across both open and proprietary systems. Seventeen of the 18 decision models score lower on agent-native items than on adapted items, with the gap concentrated in long-trajectory completion verification. Multi-step failure localization and execution reflection triggering also remain key bottlenecks. At four matched parameter scales from 2B to 27B, the strongest dedicated decision model exceeds the corresponding direct-output Qwen3.5 judge by 6.0-8.3 percentage points. We release the benchmark, predictions, and scoring code to support evaluation of System-One models for agents.",
-        "title": "AS1Bench: Evaluating System-One Decisions Across the Agent Lifecycle",
-        "upvotes": 8
-      },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A training-free back-channel that reveals which facts each agent lacks prevents LLM multi-agent systems from over-weighting shared information, greatly improving decision accuracy and scalability.",
         "authors": [
           {
@@ -1036,7 +1036,7 @@
           }
         ],
         "githubRepo": "https://github.com/EonHao/AgentEcho",
-        "githubStars": 6,
+        "githubStars": 8,
         "id": "2612.24280",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1122,7 +1122,7 @@
           }
         ],
         "githubRepo": "https://github.com/Algoryx/agxcave",
-        "githubStars": 8,
+        "githubStars": 10,
         "id": "2612.15111",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1196,7 +1196,7 @@
           }
         ],
         "githubRepo": "https://github.com/weightspacelabs/theta",
-        "githubStars": 829,
+        "githubStars": 836,
         "id": "2612.25075",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1205,9 +1205,73 @@
         "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
         "summary": "Today's neural networks learn from text, images, or code. We introduce Theta, a foundation model that learns from neural networks themselves by encoding and decoding their weights directly. Theta is a family of transformer autoencoders (200M, 1B, and 3B parameters), each pretrained without labels on 170B weight tokens from 50,000 open-weight models, which we curate from a pool of more than 3.2 million models on Hugging Face. It compresses the weights of an arbitrary network 2x into a smooth, differentiable latent space and decodes latents back into functional weights. Although Theta is only pretrained with a reconstruction objective, it shows several capabilities out of the box: (i) Embedding, (ii) Reconstruction and refinement, and (iii) Latent optimization. Larger Theta models are better on most tasks, and at equal compute a larger model helps more than more training tokens.",
         "title": "Theta: A Foundation Model of Neural Networks",
-        "upvotes": 5
+        "upvotes": 6
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsiveness to visual evidence under matched compute budgets.",
+        "authors": [
+          {
+            "name": "Xu Lin"
+          },
+          {
+            "name": "Zhifeng Shen"
+          },
+          {
+            "name": "Weifu Fu"
+          },
+          {
+            "name": "Jinlong Peng"
+          },
+          {
+            "name": "Zixu Wang"
+          },
+          {
+            "name": "Zehai Niu"
+          },
+          {
+            "name": "Yanfei Zhang"
+          },
+          {
+            "name": "Ming Ma"
+          },
+          {
+            "name": "Ruilin Yao"
+          },
+          {
+            "name": "Haoran Xu"
+          },
+          {
+            "name": "Zixiang Wang"
+          },
+          {
+            "name": "Chonghan Liu"
+          },
+          {
+            "name": "Yunhang Shen"
+          },
+          {
+            "name": "Xiawu Zheng"
+          },
+          {
+            "name": "Yong Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/isLinXu/awesome-visual-reasoning",
+        "githubStars": 11,
+        "id": "2612.20089",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
+        "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of research across multimodal training, latent reasoning, agentic vision, video understanding, and inference efficiency. We analyze how training signals can favor shortcuts, when latent states lose visual information, what bounded memory can preserve for future queries, and when another reasoning step can reduce accuracy. Our survey draws on 48 selected foundational works, 991 preprints indexed from May to November 2026, and 127 open-source repositories. Across 20 benchmarks, we distinguish tests of text-only performance from comparisons that change the visual evidence while keeping the question fixed. We propose measuring whether predictions respond correctly to changes in visual evidence and comparing methods under matched compute budgets. We close with six testable research questions for 2026-2028 and beyond, including when adaptive allocation of compute outperforms a tuned fixed policy. The corpus and analysis tools are available at https://github.com/isLinXu/awesome-visual-reasoning.",
+        "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1285,70 +1349,6 @@
     },
     {
       "paper": {
-        "ai_summary": "Visual reasoning is framed as compute-constrained active perceptual inference, where models decide what to observe, retain, and when to answer, and evaluation should test responsiveness to visual evidence under matched compute budgets.",
-        "authors": [
-          {
-            "name": "Xu Lin"
-          },
-          {
-            "name": "Zhifeng Shen"
-          },
-          {
-            "name": "Weifu Fu"
-          },
-          {
-            "name": "Jinlong Peng"
-          },
-          {
-            "name": "Zixu Wang"
-          },
-          {
-            "name": "Zehai Niu"
-          },
-          {
-            "name": "Yanfei Zhang"
-          },
-          {
-            "name": "Ming Ma"
-          },
-          {
-            "name": "Ruilin Yao"
-          },
-          {
-            "name": "Haoran Xu"
-          },
-          {
-            "name": "Zixiang Wang"
-          },
-          {
-            "name": "Chonghan Liu"
-          },
-          {
-            "name": "Yunhang Shen"
-          },
-          {
-            "name": "Xiawu Zheng"
-          },
-          {
-            "name": "Yong Liu"
-          }
-        ],
-        "githubRepo": "https://github.com/isLinXu/awesome-visual-reasoning",
-        "githubStars": 11,
-        "id": "2612.20089",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-12T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-16T00:00:00.000Z",
-        "summary": "When a model misreads a plot, should it inspect the legend at higher resolution or spend more time reasoning about the curves? The answer depends on which evidence the model has retained and how it uses that evidence. We survey visual reasoning as compute-constrained active perceptual inference, a sequence of decisions about what to observe, what to retain, and when to answer. This perspective connects five areas of research across multimodal training, latent reasoning, agentic vision, video understanding, and inference efficiency. We analyze how training signals can favor shortcuts, when latent states lose visual information, what bounded memory can preserve for future queries, and when another reasoning step can reduce accuracy. Our survey draws on 48 selected foundational works, 991 preprints indexed from May to November 2026, and 127 open-source repositories. Across 20 benchmarks, we distinguish tests of text-only performance from comparisons that change the visual evidence while keeping the question fixed. We propose measuring whether predictions respond correctly to changes in visual evidence and comparing methods under matched compute budgets. We close with six testable research questions for 2026-2028 and beyond, including when adaptive allocation of compute outperforms a tuned fixed policy. The corpus and analysis tools are available at https://github.com/isLinXu/awesome-visual-reasoning.",
-        "title": "Visual Reasoning in Foundation Models: A Unified Decision-Theoretic Framework, Empirical Analysis, and Research Roadmap",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "I-WAM explicitly supervises interaction tokens from a single human video to train a world action model that predicts robot dynamics and closed-loop actions, enabling in-context robot imitation without test-time weight updates.",
         "authors": [
           {
@@ -1377,7 +1377,7 @@
           }
         ],
         "githubRepo": "https://github.com/primorLee/I-WAM",
-        "githubStars": 0,
+        "githubStars": 1,
         "id": "2612.21000",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1768,7 +1768,7 @@
           }
         ],
         "githubRepo": "https://github.com/3dlg-hcvc/fulldexart",
-        "githubStars": 13,
+        "githubStars": 14,
         "id": "2612.19799",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1782,6 +1782,6 @@
       "publishedAt": "2026-12-11T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-21T11:41:06.386089+00:00",
+  "fetched_at": "2026-12-23T08:23:00.237668+00:00",
   "limit": 100
 }

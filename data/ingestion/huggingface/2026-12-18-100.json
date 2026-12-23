@@ -32,7 +32,7 @@
           }
         ],
         "githubRepo": "https://github.com/lab260ai/AASIST4",
-        "githubStars": 6,
+        "githubStars": 8,
         "id": "2612.23279",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -41,7 +41,7 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT 2.0 front-end with a scaled, deeper AASIST graph back-end, trained on 26,000 hours from 42 corpora in more than 40 languages. We evaluate it on 15 public test benchmarks, plus five new Arabic, Russian and dysarthric ones. On the 15, AASIST4 reaches a pooled EER of 4.05%, four times lower than the best released detector scored on all of them (16.3%), and it is the best system on 16 of the 20 test sets. It stays below 1% EER on ten benchmarks, and even under strong noise and time stretching it is more accurate than any released system on clean audio. A study of more than 80 trained models explains why: the front-end matters most; training data, not architecture, accounts for the gap to released systems; augmentation is essential (without it, pooled EER rises by 59%); and KAN layers do not help at scale. Transfer experiments and failure analysis locate what remains hard: unseen generator families, adversarial filtering, unit selection and commercial voices. To make progress measurable, we introduce the Speech Anti-Spoofing Arena, an open leaderboard of 76 systems on 34 datasets, and three new benchmarks: LRLspoof (66 languages), EchoOfDysarthria (dysarthric speech) and RuASD (Russian under realistic channels). We release the model, code, data and the Arena.",
         "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
-        "upvotes": 108
+        "upvotes": 144
       },
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
@@ -114,7 +114,7 @@
           }
         ],
         "githubRepo": "https://github.com/Tulirous/ARC-AGI-3D",
-        "githubStars": 8,
+        "githubStars": 11,
         "id": "2612.28817",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -123,7 +123,7 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High-Level track pairs dual views, discrete navigation, and pose-conditioned interact under an energy budget to isolate cognitive decision-making, whereas the Native track provides a standardized open interface exposing base, joint, gripper, and sensor control across five simulated robots under contact-rich physics. In High-Level evaluations across ten configurations and 20 humans, the top agent solves 45.8% of independent variants (44/96) versus 88.1% for humans (846/960); visual exploration narrows the initial abstraction gap yet leaves execution loss for stronger agents, transfer varies across harnesses, and emergencies remain largely unsolved (4/240). For the Native track, privileged-state replay on Quanta X1 Pro/G confirms 48/48 fixed-start task solvability, stability, and deformable-mesh soundness, leaving autonomous visuomotor benchmarking as an open track.",
         "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
-        "upvotes": 89
+        "upvotes": 90
       },
       "publishedAt": "2026-12-17T09:40:56.000Z"
     },
@@ -163,7 +163,7 @@
           }
         ],
         "githubRepo": "https://github.com/DAGroup-PKU/ESPA",
-        "githubStars": 31,
+        "githubStars": 34,
         "id": "2612.29160",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -172,79 +172,9 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization of computation and memory access, inference throughput can be further improved by overlapping data movement with computation and proactively predicting cache reuse patterns. Building on this insight, we introduce ESPA, an efficient and secure on-device personal assistant that minimizes redundant data movement across the entire agent stack while enforcing user-authorized access to sensitive personal data through sandboxed execution. ESPA integrates three complementary innovations: LUMI, a hierarchical expert caching engine that enables bit-exact inference for models exceeding native device memory capacity; Log-Structured Context, which eliminates redundant context processing through incremental cache reuse; and FusedSearch, which consolidates multi-round information retrieval into a single bounded operation, reducing both context overhead and data movement. Notably, ESPA runs a 1.6T-parameter model on a laptop with a 24 GB GPU and a 748B-parameter model on a phone with 12 GB of memory, supporting models 2.1times and 16times larger than prior local systems, respectively. It achieves up to 15times faster decoding than oMLX, reduces follow-up time-to-first-token from 3 s to below 0.1 s, and reduces the volume of retrieved text returned to the model by 6.3times. These results show that large-scale personal AI can run locally while users retain control of their data.",
         "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
-        "upvotes": 69
+        "upvotes": 72
       },
       "publishedAt": "2026-12-17T12:08:15.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Juanxi Tian"
-          },
-          {
-            "name": "Jiadong Hou"
-          },
-          {
-            "name": "Xin Lin"
-          },
-          {
-            "name": "Baiang Li"
-          },
-          {
-            "name": "Boxue Yang"
-          },
-          {
-            "name": "Hanqing Wang"
-          },
-          {
-            "name": "Zhenhao Zhang"
-          },
-          {
-            "name": "Haitian Zheng"
-          },
-          {
-            "name": "Zhifei Zhang"
-          },
-          {
-            "name": "Truong Nguyen"
-          },
-          {
-            "name": "Jianfei Yang"
-          },
-          {
-            "name": "Yeying Jin"
-          },
-          {
-            "name": "Ming-Hsuan Yang"
-          },
-          {
-            "name": "Felix Heide"
-          },
-          {
-            "name": "Wei Xiong"
-          },
-          {
-            "name": "Enze Xie"
-          },
-          {
-            "name": "Wanhua Li"
-          }
-        ],
-        "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
-        "githubStars": 179,
-        "id": "2612.29238",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://openenvision.org/WorldAtlas",
-        "publishedAt": "2026-12-17T17:43:42.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
-        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
-        "upvotes": 60
-      },
-      "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
       "paper": {
@@ -306,7 +236,7 @@
           }
         ],
         "githubRepo": "https://github.com/LARK-AI-Lab/Recurva",
-        "githubStars": 49,
+        "githubStars": 57,
         "id": "2612.29132",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -315,9 +245,79 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designing, executing, debugging, and auditing RSI algorithms. At its core is an algorithm-independent nested-loops protocol: each layer encapsulates a self-contained self-improvement loop, while an outer layer optimizes the improvement mechanism beneath it and evaluates each candidate by executing that inner loop. Recurva realizes this protocol through modular loop layers that separate method-visible feedback (X) from sealed held-out evaluation (Y), paired with cross-layer nesting policies, hierarchical resource accounting, immutable snapshots, and persistent event logs. As a case study, we instantiate Harness^2, a two-layer harness-improvement algorithm, on Recurva: it raises the reproduction rate on CyberGym from 28.47% to 42.87%, yet yields no significant gain on Harvey LAB, where objective online feedback is absent and baseline headroom is scarce. A/B testing a held-out retention rule reveals that the filtering threshold falls within measurement noise and inner-loop updates overfit visible feedback without generalizing to held-out tasks, illustrating how Recurva turns RSI from an implicit aspiration into an explicit, diagnosable experiment. Recurva will be open-sourced to support systematic and transparent RSI research.",
         "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
-        "upvotes": 54
+        "upvotes": 62
       },
       "publishedAt": "2026-12-17T11:56:37.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Juanxi Tian"
+          },
+          {
+            "name": "Jiadong Hou"
+          },
+          {
+            "name": "Xin Lin"
+          },
+          {
+            "name": "Baiang Li"
+          },
+          {
+            "name": "Boxue Yang"
+          },
+          {
+            "name": "Hanqing Wang"
+          },
+          {
+            "name": "Zhenhao Zhang"
+          },
+          {
+            "name": "Haitian Zheng"
+          },
+          {
+            "name": "Zhifei Zhang"
+          },
+          {
+            "name": "Truong Nguyen"
+          },
+          {
+            "name": "Jianfei Yang"
+          },
+          {
+            "name": "Yeying Jin"
+          },
+          {
+            "name": "Ming-Hsuan Yang"
+          },
+          {
+            "name": "Felix Heide"
+          },
+          {
+            "name": "Wei Xiong"
+          },
+          {
+            "name": "Enze Xie"
+          },
+          {
+            "name": "Wanhua Li"
+          }
+        ],
+        "githubRepo": "https://github.com/OpenEnvision/WorldAtlas",
+        "githubStars": 181,
+        "id": "2612.29238",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://openenvision.org/WorldAtlas",
+        "publishedAt": "2026-12-17T17:43:42.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D generation, and interactive world models are evaluated with different tasks, interfaces, and metrics, obscuring whether visual quality reflects a consistent world. We present WorldAtlas, a unified benchmark with 5,000 core image-conditioned world specifications, 960 duration-specific memory inputs, and 4,961 evaluator-side reference videos. A shared next-state protocol maps each specification to a model's native interface, records unsupported controls, and evaluates all outputs as videos, enabling capability-level comparison across paradigms. WorldAtlas measures generative quality, spatiotemporal consistency, physical plausibility, and controllability, with additional long-horizon revisitation tests for memory. We audit metrics for discriminative power, robustness, redundancy, and agreement with human judgments, and introduce complementary measures where existing metrics leave gaps. Across 44 models/variants and 113 leaderboard runs, we find a recurring tension between perceptual fidelity and world consistency: strong visual quality often accompanies weak camera control or implausible dynamics. Interactive rollouts can remain locally smooth while losing action fidelity and scene recoverability. Among 19 models evaluated at both 30 and 60 seconds, strict action accuracy decreases for 18 and rendering recovery for 17. WorldAtlas reframes progress toward world intelligence as reconciling open-ended generation with the physical and causal constraints of a persistent world.",
+        "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+        "upvotes": 61
+      },
+      "publishedAt": "2026-12-17T12:43:42.000Z"
     },
     {
       "paper": {
@@ -643,9 +643,73 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "AI agents are reshaping scientific discovery by helping scientists generate hypotheses, design experiments, and interpret data. In some laboratories, agents now operate equipment and decide what to measure next. That autonomy requires agents to recognize when a measurement has failed. An agent counting cells, for example, might report zero from a blank microscope image without checking whether the stain worked. To evaluate how reliably and safely agents can conduct laboratory experiments on their own, we introduce the First Exam for Agentic Laboratories (FEAL). FEAL tests general scientific and safety competence rather than skill with a specific instrument interface. It evaluates whether agents maintain an evidence-grounded experimental state by selecting informative measurements, detecting compromised data, and stopping safely. We built FEAL's virtual experiments from recorded measurements and instrument setups contributed by laboratories. Agents choose and perform measurements within a fixed budget, interpret the readings, and decide whether to report a result, investigate further, or stop and seek help. Scientists who have run the experiments review how the instruments behave and what counts as a successful run. We tested 12 models on 90 experiment families across 9 fields, with 2317 instances per model covering different specimens or operating conditions. GPT-6 Astra passed every instance in only 15/90 tasks, the highest task pass rate. Across all 90 experiments, 50.1% of classified model failures involved misreading measurements, mistaking artefacts for signal or drawing conclusions from too little evidence. In a separate audit of 2,800 runs across 14 experiments, 6.4% of runs showed safety violations by the agents. We release FEAL with 90 experiments and will work with more laboratories to extend the benchmark to the instruments they use and the failures they encounter.",
         "title": "FEAL: The First Exam for Agentic Laboratories",
-        "upvotes": 53
+        "upvotes": 54
       },
       "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Hanoona Rasheed"
+          },
+          {
+            "name": "Mohammed Irfan Kurpath"
+          },
+          {
+            "name": "Mohamed Atef Abouelhadid"
+          },
+          {
+            "name": "Ankan Deria"
+          },
+          {
+            "name": "Diaa Addeen Abuhani"
+          },
+          {
+            "name": "Mazen Hany"
+          },
+          {
+            "name": "Jaseel Muhammad"
+          },
+          {
+            "name": "Fadillah Adamsyah Maani"
+          },
+          {
+            "name": "Md Haider Zama"
+          },
+          {
+            "name": "Bin Ren"
+          },
+          {
+            "name": "Mubarak Shah"
+          },
+          {
+            "name": "Ming-Hsuan Yang"
+          },
+          {
+            "name": "Hisham Cholakkal"
+          },
+          {
+            "name": "Fahad Shahbaz Khan"
+          },
+          {
+            "name": "Salman Khan"
+          }
+        ],
+        "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
+        "githubStars": 50,
+        "id": "2612.29408",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://mbzuai-oryx.github.io/autocv-bench/",
+        "publishedAt": "2026-12-17T18:54:49.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
+        "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+        "upvotes": 51
+      },
+      "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
       "paper": {
@@ -722,7 +786,7 @@
           }
         ],
         "githubRepo": "https://github.com/worv-ai/COOK-E",
-        "githubStars": 21,
+        "githubStars": 23,
         "id": "2612.27404",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -734,70 +798,6 @@
         "upvotes": 51
       },
       "publishedAt": "2026-12-16T14:04:53.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Hanoona Rasheed"
-          },
-          {
-            "name": "Mohammed Irfan Kurpath"
-          },
-          {
-            "name": "Mohamed Atef Abouelhadid"
-          },
-          {
-            "name": "Ankan Deria"
-          },
-          {
-            "name": "Diaa Addeen Abuhani"
-          },
-          {
-            "name": "Mazen Hany"
-          },
-          {
-            "name": "Jaseel Muhammad"
-          },
-          {
-            "name": "Fadillah Adamsyah Maani"
-          },
-          {
-            "name": "Md Haider Zama"
-          },
-          {
-            "name": "Bin Ren"
-          },
-          {
-            "name": "Mubarak Shah"
-          },
-          {
-            "name": "Ming-Hsuan Yang"
-          },
-          {
-            "name": "Hisham Cholakkal"
-          },
-          {
-            "name": "Fahad Shahbaz Khan"
-          },
-          {
-            "name": "Salman Khan"
-          }
-        ],
-        "githubRepo": "https://github.com/mbzuai-oryx/autocv-bench",
-        "githubStars": 50,
-        "id": "2612.29408",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://mbzuai-oryx.github.io/autocv-bench/",
-        "publishedAt": "2026-12-17T18:54:49.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate four frontier models as an Independent CV Agent handling end-to-end development and as a CV Expert guiding a fixed coding agent. Across the benchmark, frontier models surpass the coding-agent baseline and reach human references on average, yet rankings depend on the setting: Claude Fable 5.2 leads Independent CV Agent, whereas Gemini 4 Neon performs best in CV Expert, with delegation lifting scores from 68.9 to 69.5 at 59% lower token cost. Although 75% of lower-performing runs select a suitable specialist family, quality hinges on problem formulation, visual representations, spatial decomposition, and adaptation, leaving hidden shifts, noisy labels, and trained multi-model pipelines hard. Models also use direct vision to inspect data, masks, and error overlays to refine pipelines, showing a new role: not replacing dedicated vision models, but autonomously building better ones.",
-        "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
-        "upvotes": 49
-      },
-      "publishedAt": "2026-12-17T13:54:49.000Z"
     },
     {
       "paper": {
@@ -817,7 +817,7 @@
           }
         ],
         "githubRepo": "https://github.com/czg1225/PEAR-Go",
-        "githubStars": 72,
+        "githubStars": 78,
         "id": "2612.29072",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -848,7 +848,7 @@
           }
         ],
         "githubRepo": "https://github.com/CoderChen01/agentic-behavioral-perception",
-        "githubStars": 19,
+        "githubStars": 29,
         "id": "2612.29005",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -857,7 +857,7 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic video, and SubtleLens, a controlled testbed for harness evolution. Across cost-efficient frontier LLMs on held-out dialogues, our study reveals consistent patterns. Unguided agents agree far more with peers than with humans, missing most human shifts. Exposing all multimodal signals without guidance fails to lift attribution over video alone, while motion cues alone still keep most video timing recall. Under controlled evolution, an editor co-evolves concise guidelines and Python tools lifting both discovery and attribution. Frozen harnesses evolved on a single base model transfer zero-shot across held-out families, lifting third-person shifts and hidden private self-reports alike. Evolved workflows unify detector use and visual batching, while broad shift discovery and tight-budget salience ranking remain unresolved open challenges.",
         "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
-        "upvotes": 43
+        "upvotes": 44
       },
       "publishedAt": "2026-12-17T10:58:28.000Z"
     },
@@ -879,7 +879,7 @@
           }
         ],
         "githubRepo": "https://github.com/IsraelBenDavid/StereoGraft",
-        "githubStars": 21,
+        "githubStars": 29,
         "id": "2612.29130",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -888,235 +888,9 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key observation is that depth estimated from intermediate video predictions stabilizes early in sampling, before fine appearance details emerge. This enables us to branch a right view from the left view's ongoing sampling trajectory through depth-guided latent warping, leaving most sampling steps available to synthesize newly visible regions. To maintain agreement as both views develop, we introduce a donor chain: periodic refreshes align shared surfaces with the evolving left view while preserving the right branch's own predictions in disoccluded regions. This mechanism supports concurrent sampling without modifying the generator's weights or architecture. The same approach converts existing videos to stereo through inversion, with direct control over stereo separation in both tasks. Experiments on Wan 2.1 and LTX-2.3 demonstrate the method's applicability across video backbones. On Wan 2.1, StereoGraft achieves the best stereo-quality and right-view image-quality scores among the evaluated methods at all four tested disparity settings in both tasks. Compared with the closest training-free baseline, it reduces multi-view inconsistency by 18-22% in real-video conversion, and generates stereo videos from text in less than half the time.",
         "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
-        "upvotes": 25
+        "upvotes": 26
       },
       "publishedAt": "2026-12-17T11:53:57.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Runjia Qian"
-          },
-          {
-            "name": "Yunhan Zhou"
-          },
-          {
-            "name": "Fan Wu"
-          },
-          {
-            "name": "Jiaxing Li"
-          },
-          {
-            "name": "Fan Xie"
-          },
-          {
-            "name": "Zile Wang"
-          },
-          {
-            "name": "Guanjie Chen"
-          },
-          {
-            "name": "Kai Zou"
-          },
-          {
-            "name": "Yaokun Li"
-          },
-          {
-            "name": "Zidong Wang"
-          },
-          {
-            "name": "Jihai Zhang"
-          },
-          {
-            "name": "Yunyi Li"
-          },
-          {
-            "name": "Xingyu Lai"
-          },
-          {
-            "name": "Bolun Wang"
-          },
-          {
-            "name": "Zexiang Liu"
-          },
-          {
-            "name": "Yuzhong Wu"
-          },
-          {
-            "name": "Fei Kang"
-          },
-          {
-            "name": "Mengyin An"
-          },
-          {
-            "name": "Hua Xue"
-          },
-          {
-            "name": "Boyi Jiang"
-          },
-          {
-            "name": "Yaohui Wang"
-          },
-          {
-            "name": "Yang Liu"
-          },
-          {
-            "name": "Yangguang Li"
-          }
-        ],
-        "githubRepo": "https://github.com/UNIA0735/roboforcing-code",
-        "githubStars": 1,
-        "id": "2612.28590",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://unia0735.github.io/roboforcing/",
-        "publishedAt": "2026-12-17T13:00:36.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.",
-        "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
-        "upvotes": 22
-      },
-      "publishedAt": "2026-12-17T08:00:36.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Yiming Zhang"
-          },
-          {
-            "name": "Yixiang Hu"
-          },
-          {
-            "name": "Peijun Dong"
-          },
-          {
-            "name": "Shaofeng Zhang"
-          },
-          {
-            "name": "Yuan Liu"
-          },
-          {
-            "name": "Hongjie Zhang"
-          },
-          {
-            "name": "Xue Yang"
-          },
-          {
-            "name": "Zhihang Zhong"
-          }
-        ],
-        "githubRepo": "https://github.com/Visionary-Laboratory/SceneCompiler",
-        "githubStars": 19,
-        "id": "2612.26210",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://visionary-laboratory.github.io/SceneCompiler/",
-        "publishedAt": "2026-12-16T09:25:33.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them into a simplified executable 3D scene, and renders the scene from viewpoints that expose the queried spatial relationships to a vision-language model (VLM). Across GPT, Gemini, and Qwen backbones on ReVSI and MMSI-Video-Bench, SceneCompiler achieves higher accuracy than direct video QA at roughly one third of its end-to-end inference cost. It also matches or exceeds the accuracy of the strongest training-free methods evaluated, at a fraction of their cost.",
-        "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
-        "upvotes": 21
-      },
-      "publishedAt": "2026-12-16T04:25:33.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Yuanhao Guo"
-          },
-          {
-            "name": "Junhao Tan"
-          },
-          {
-            "name": "Hejun Zhang"
-          },
-          {
-            "name": "Boxuan Dong"
-          },
-          {
-            "name": "Bin Xiao"
-          },
-          {
-            "name": "Junyi Hu"
-          },
-          {
-            "name": "Zhenxiong Tan"
-          },
-          {
-            "name": "Weihao Yu"
-          }
-        ],
-        "githubRepo": "https://github.com/iPPLab/DirectAct",
-        "githubStars": 15,
-        "id": "2612.29037",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-17T16:11:43.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a π-style VLA based on π_{0.5}. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On π-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by 7.74 to 9.47times and the full policy by 1.19 to 1.98times at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising.",
-        "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
-        "upvotes": 21
-      },
-      "publishedAt": "2026-12-17T11:11:43.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.",
-        "authors": [
-          {
-            "name": "Changhao Pan"
-          },
-          {
-            "name": "Xueyi Pu"
-          },
-          {
-            "name": "Yifu Chen"
-          },
-          {
-            "name": "Ruiqi Li"
-          },
-          {
-            "name": "Yu Zhang"
-          },
-          {
-            "name": "Tianxiang Li"
-          },
-          {
-            "name": "Chun Wang"
-          },
-          {
-            "name": "Shengpeng Ji"
-          },
-          {
-            "name": "Zhuan Zhou"
-          },
-          {
-            "name": "Ke Lei"
-          },
-          {
-            "name": "Zhou Zhao"
-          }
-        ],
-        "githubRepo": "https://github.com/MM-Speech/AudioGram",
-        "githubStars": 24,
-        "id": "2612.22854",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://david-pigeon.github.io/audiogram_proj_page",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.",
-        "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
-        "upvotes": 21
-      },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1229,9 +1003,235 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "In open-ended bioinformatics research, several analyses can support defensible conclusions. Evaluating an autonomous agent therefore requires assessing how it justifies its claims, even when no single reference answer exists. We introduce Codar-Bio-Bench, a benchmark of 20 studies on public datasets (0.39 MB-16.4 GB). Agents choose and execute an analysis in a sandbox, then submit a report, figures, and source tables. A multimodal judge assesses the research and checks plots against their sources. Code aggregates grades across 347 research criteria and 62 figure units, applies error caps, and verifies quotations from execution logs. We report process scores and resource use separately. Across 15 configurations (300 runs), the spread in mean scores is 34.61 points for eight agents on DeepSeek-V4.1-Flash-1017 (44.70-79.32) and 34.68 for eight models in Codar (57.09-91.76), using unrounded means. Of 160 runs in the model comparison, 120 score at least 70, but only 95 also meet the validation requirements for a strict pass. Across agents, reproducibility trails question framing by 46.9 percentage points on average, and figure legibility trails chart selection by 29.4 percentage points. Aggregate scores alone cannot establish whether an agent performed the required validation checks.",
         "title": "Codar-Bio-Bench: Evaluating Autonomous Agents on Open-Ended Bioinformatics Studies with Evidence-Grounded Multimodal Scoring",
-        "upvotes": 20
+        "upvotes": 22
       },
       "publishedAt": "2026-12-16T00:24:25.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Yuanhao Guo"
+          },
+          {
+            "name": "Junhao Tan"
+          },
+          {
+            "name": "Hejun Zhang"
+          },
+          {
+            "name": "Boxuan Dong"
+          },
+          {
+            "name": "Bin Xiao"
+          },
+          {
+            "name": "Junyi Hu"
+          },
+          {
+            "name": "Zhenxiong Tan"
+          },
+          {
+            "name": "Weihao Yu"
+          }
+        ],
+        "githubRepo": "https://github.com/iPPLab/DirectAct",
+        "githubStars": 16,
+        "id": "2612.29037",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-17T16:11:43.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Flow-matching action experts in world action models (WAMs) and vision-language-action models (VLAs) typically generate action chunks through iterative denoising. Can direct prediction reduce computation while preserving control performance? We introduce DirectAct, a deterministic approach that preserves the architecture of both the conditioning backbone and the action expert. We set the projected action content embeddings to zero and directly supervise the full action chunk using robot demonstrations. DirectAct requires a single forward pass, with no noise sampling, velocity integration, or teacher distillation. We compare action generation methods in two Mixture-of-Transformers (MoT) models, Fast-WAM and a π-style VLA based on π_{0.5}. We match training data and budgets within each setting and retain the video prediction objective in Fast-WAM. On Fast-WAM/RoboTwin, both one-step integration of conventional flow matching and MeanFlow trail the ten-step baseline by over 12 percentage points in mean success rate, whereas DirectAct falls short by less than 0.25 points. On π-style VLA/LIBERO, DirectAct trails the best method by just 0.5 percentage points. With Fast-WAM, DirectAct and ten-step flow matching achieve similar mean success rates across four real-world Franka tasks. On RoboTwin, DirectAct also reaches high closed-loop success rates earlier in training than the ten-step baseline. In controlled multi-route tests, DirectAct achieves comparable or higher closed-loop success than ten-step flow matching when each scene has one demonstrated route. Relative to ten-step flow matching, DirectAct speeds up the action expert by 7.74 to 9.47times and the full policy by 1.19 to 1.98times at a similar cost per training update. In both architectures, direct prediction combines strong control performance with efficient learning and inference without iterative denoising.",
+        "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+        "upvotes": 22
+      },
+      "publishedAt": "2026-12-17T11:11:43.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Runjia Qian"
+          },
+          {
+            "name": "Yunhan Zhou"
+          },
+          {
+            "name": "Fan Wu"
+          },
+          {
+            "name": "Jiaxing Li"
+          },
+          {
+            "name": "Fan Xie"
+          },
+          {
+            "name": "Zile Wang"
+          },
+          {
+            "name": "Guanjie Chen"
+          },
+          {
+            "name": "Kai Zou"
+          },
+          {
+            "name": "Yaokun Li"
+          },
+          {
+            "name": "Zidong Wang"
+          },
+          {
+            "name": "Jihai Zhang"
+          },
+          {
+            "name": "Yunyi Li"
+          },
+          {
+            "name": "Xingyu Lai"
+          },
+          {
+            "name": "Bolun Wang"
+          },
+          {
+            "name": "Zexiang Liu"
+          },
+          {
+            "name": "Yuzhong Wu"
+          },
+          {
+            "name": "Fei Kang"
+          },
+          {
+            "name": "Mengyin An"
+          },
+          {
+            "name": "Hua Xue"
+          },
+          {
+            "name": "Boyi Jiang"
+          },
+          {
+            "name": "Yaohui Wang"
+          },
+          {
+            "name": "Yang Liu"
+          },
+          {
+            "name": "Yangguang Li"
+          }
+        ],
+        "githubRepo": "https://github.com/UNIA0735/roboforcing-code",
+        "githubStars": 1,
+        "id": "2612.28590",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://unia0735.github.io/roboforcing/",
+        "publishedAt": "2026-12-17T13:00:36.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully follow commanded actions, and efficiently generate future observations. However, learning from diverse sources is challenging due to differences in their action spaces and camera configurations. We propose RoboForcing, a streaming action-conditioned video world model trained jointly on human and robot interaction videos. We represent both human and robot actions as 2D trajectories by projecting hand and gripper keypoints onto the image plane using per-frame camera poses. We train a mixture-of-experts (MoE) diffusion transformer with 30B total parameters and 2.9B active parameters per token on 7,227 hours of videos. To enable efficient streaming generation, we combine block-causal training with consistency distillation, and further optimize the generator on its own rollouts using a higher-fidelity bidirectional model as the target distribution. We evaluate video prediction across human and robot interactions and measure action controllability on an egocentric human video benchmark. Across 99 held-out cases spanning human and robot interactions, our distilled 4-step generator outperforms its 40-step causal teacher by a median of 0.45 dB in PSNR. On our benchmark for egocentric human video generation, RoboForcing outperforms Cosmos3 Nano and Super, reducing the median hand keypoint error by 67.4% and 69.4%, respectively.",
+        "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+        "upvotes": 22
+      },
+      "publishedAt": "2026-12-17T08:00:36.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "AudioGram benchmark evaluates whether large language models can read spectrograms and write executable programs to synthesize sound, revealing domain-specific asymmetries and gaps between acoustic modeling and semantic recovery.",
+        "authors": [
+          {
+            "name": "Changhao Pan"
+          },
+          {
+            "name": "Xueyi Pu"
+          },
+          {
+            "name": "Yifu Chen"
+          },
+          {
+            "name": "Ruiqi Li"
+          },
+          {
+            "name": "Yu Zhang"
+          },
+          {
+            "name": "Tianxiang Li"
+          },
+          {
+            "name": "Chun Wang"
+          },
+          {
+            "name": "Shengpeng Ji"
+          },
+          {
+            "name": "Zhuan Zhou"
+          },
+          {
+            "name": "Ke Lei"
+          },
+          {
+            "name": "Zhou Zhao"
+          }
+        ],
+        "githubRepo": "https://github.com/MM-Speech/AudioGram",
+        "githubStars": 25,
+        "id": "2612.22854",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://david-pigeon.github.io/audiogram_proj_page",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Frontier large language models (LLMs) possess rich acoustic knowledge, yet can they truly read and write sound? We introduce AudioGram, a benchmark with 618 cases across 12 tasks in speech, general audio, and music. Through a unified text-only interface, LLMs read spectrograms and write executable programs to synthesize sound without additional training or specialized audio models at inference time. Our automated evaluation uses human-verified annotations for understanding and combines specialist audio evaluators with rubric-based judging to separately assess perceptual quality and instruction adherence. Among 23 frontier LLMs, GPT~6.3 Astra leads in both generation and understanding. We observe domain-dependent asymmetries in reading and writing sound. The vast majority of models perform better at speech synthesis than at speech transcription, while the opposite trend emerges in music. These asymmetries reveal a broader capability gap: LLMs exhibit promising acoustic modeling abilities yet struggle to recover semantic content. Further experiments reveal that specialized renderers improve acoustic quality but can compromise content fidelity. Surprisingly, higher-resolution spectrogram images underperform numerical spectrograms, while native audio improves speech perception at the expense of fine-grained acoustic sensitivity. Our findings highlight the need for more general and balanced auditory intelligence in LLMs.",
+        "title": "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+        "upvotes": 22
+      },
+      "publishedAt": "2026-12-13T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Yiming Zhang"
+          },
+          {
+            "name": "Yixiang Hu"
+          },
+          {
+            "name": "Peijun Dong"
+          },
+          {
+            "name": "Shaofeng Zhang"
+          },
+          {
+            "name": "Yuan Liu"
+          },
+          {
+            "name": "Hongjie Zhang"
+          },
+          {
+            "name": "Xue Yang"
+          },
+          {
+            "name": "Zhihang Zhong"
+          }
+        ],
+        "githubRepo": "https://github.com/Visionary-Laboratory/SceneCompiler",
+        "githubStars": 19,
+        "id": "2612.26210",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://visionary-laboratory.github.io/SceneCompiler/",
+        "publishedAt": "2026-12-16T09:25:33.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Answering spatial questions from monocular video requires inferring 3D relationships from a sequence of partial 2D views. The evidence for a question is scattered across time and viewpoints, so a model must identify the relevant observations and relate them in a common reference frame. Processing the entire video to gather this evidence consumes a large token budget, even though many frames add little new spatial information. We propose SceneCompiler, a training-free framework that answers spatial questions by building only the part of the scene that a question needs. Given a question, SceneCompiler selects a few frames that capture the relevant objects and their surroundings, compiles them into a simplified executable 3D scene, and renders the scene from viewpoints that expose the queried spatial relationships to a vision-language model (VLM). Across GPT, Gemini, and Qwen backbones on ReVSI and MMSI-Video-Bench, SceneCompiler achieves higher accuracy than direct video QA at roughly one third of its end-to-end inference cost. It also matches or exceeds the accuracy of the strongest training-free methods evaluated, at a fraction of their cost.",
+        "title": "SceneCompiler: Build Less, See Better for Token-Efficient Spatial Reasoning over Videos",
+        "upvotes": 21
+      },
+      "publishedAt": "2026-12-16T04:25:33.000Z"
     },
     {
       "paper": {
@@ -1266,7 +1266,7 @@
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
         "summary": "Inspired by the success of vision-language models (VLMs), vision-language-action models (VLAs) have been proposed to extend pretrained VLMs to embodied decision-making with action prediction heads by training on robot data. However, generalization remains a key challenge for VLAs, particularly under out-of-domain distribution shifts. Existing methods mainly exploit the inherited visual-language understanding ability of VLMs for object- or semantic-level generalization, but often struggle with action-related generalization, such as variations in robot initial states and camera views. We attribute this limitation to the representation gap between VLM pretraining and VLA requirements: VLMs learn object- and semantic-centric representations, while VLA tasks require action-aware representations that capture discriminative action-related information. To bridge this gap, we propose ActAlign, a method for learning action-aware representations without additional annotations. First, ActAlign leverages action embeddings as dense supervision to explicitly align VLM representations with action-aware structures through a decoder-based reconstruction objective. Second, it shares the action decoder between the alignment module and the diffusion action head, combining representation alignment and action generation within a unified action-aware latent space for better generation. Extensive experiments on simulation and real-robot benchmarks show that ActAlign improves VLA performance and generalization.",
         "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
-        "upvotes": 19
+        "upvotes": 20
       },
       "publishedAt": "2026-12-13T19:00:00.000Z"
     },
@@ -1343,6 +1343,43 @@
     },
     {
       "paper": {
+        "ai_summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+        "authors": [
+          {
+            "name": "Siqi Miao"
+          },
+          {
+            "name": "Xuehan Xiong"
+          },
+          {
+            "name": "Youbao Tang"
+          },
+          {
+            "name": "Bo Wu"
+          },
+          {
+            "name": "Pan Li"
+          },
+          {
+            "name": "Ting Yu"
+          }
+        ],
+        "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
+        "githubStars": 189,
+        "id": "2612.28290",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://cirrus-agents.github.io/cirrus-search/",
+        "publishedAt": "2026-12-17T09:52:55.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accuracy from 46.8% after SFT to 69.6%. After the updated policy guides further synthesis, a second RL round brings it to 73.1%. Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus. With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters. Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.",
+        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "upvotes": 15
+      },
+      "publishedAt": "2026-12-17T04:52:55.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -1392,40 +1429,46 @@
     },
     {
       "paper": {
-        "ai_summary": "A 35B-parameter search agent is trained with self-generated questions and asynchronous reinforcement learning in a local web-like corpus, improving long-horizon search accuracy and achieving strong benchmark results.",
+        "ai_summary": null,
         "authors": [
           {
-            "name": "Siqi Miao"
+            "name": "Boyang Deng"
           },
           {
-            "name": "Xuehan Xiong"
+            "name": "Carl Vondrick"
           },
           {
-            "name": "Youbao Tang"
+            "name": "Raja Giryes"
           },
           {
-            "name": "Bo Wu"
+            "name": "Santhosh Kumar Ramakrishnan"
           },
           {
-            "name": "Pan Li"
+            "name": "Kevin Chen"
           },
           {
-            "name": "Ting Yu"
+            "name": "Gordon Wetzstein"
+          },
+          {
+            "name": "Philipp Krähenbühl"
+          },
+          {
+            "name": "Vladlen Koltun"
           }
         ],
-        "githubRepo": "https://github.com/cirrus-agents/cirrus-search",
-        "githubStars": 113,
-        "id": "2612.28290",
+        "githubRepo": "https://github.com/apple-aiml-research/ml-flint",
+        "githubStars": 4,
+        "id": "2612.29393",
         "linkedSpaces": null,
         "numTotalSpaces": null,
-        "projectPage": "https://cirrus-agents.github.io/cirrus-search/",
-        "publishedAt": "2026-12-17T09:52:55.000Z",
+        "projectPage": "https://apple-aiml-research.github.io/ml-flint/",
+        "publishedAt": "2026-12-17T18:51:00.000Z",
         "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searches, judge when the evidence supports an answer, and choose tools and queries to fill gaps. Developing these skills, however, requires repeated, potentially costly searches and questions that remain challenging as the agent improves. We therefore train Cirrus-Search-35B from Qwen3.5-35B-A3B, using its own searches to refine the questions it trains on next. To reduce costs, we build a local environment that approximates live web search over 645 million documents so the agent can generalize to live search. During question synthesis, evidence graphs from hyperlinked Wikipedia articles supply clues, and local searches gauge question difficulty. We propose two synthesis loops for different training stages. A high-throughput loop screens drafts in batches, while a verification-guided loop checks each clue against its source. We use easier questions from the first loop for a cold start with SFT, then use asynchronous RL on harder questions. During RL, our outcome-gated reward credits only correct answers, based on how fully the final report covers graph-derived claims and how well context compression preserves those supported by evidence gathered so far. On our internal evaluation set, the first RL round raises accuracy from 46.8% after SFT to 69.6%. After the updated policy guides further synthesis, a second RL round brings it to 73.1%. Cirrus-Search-35B achieves 95.5% on fixed-corpus BrowseComp-Plus. With live search, it scores 85.6% on BrowseComp, 55.4% on text-only HLE with tools, and 88.0% on DeepSearchQA, placing it among the leading search agents with at most 35B parameters. Its multi-agent configuration, Cirrus-Search-35B-M, raises these scores to 89.1%, 59.4%, and 90.9%, respectively, rivaling many frontier models.",
-        "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+        "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
+        "title": "Benchmarking Embodied Fluid Intelligence",
         "upvotes": 14
       },
-      "publishedAt": "2026-12-17T04:52:55.000Z"
+      "publishedAt": "2026-12-17T13:51:00.000Z"
     },
     {
       "paper": {
@@ -1561,49 +1604,6 @@
         "upvotes": 13
       },
       "publishedAt": "2026-12-15T06:04:56.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Boyang Deng"
-          },
-          {
-            "name": "Carl Vondrick"
-          },
-          {
-            "name": "Raja Giryes"
-          },
-          {
-            "name": "Santhosh Kumar Ramakrishnan"
-          },
-          {
-            "name": "Kevin Chen"
-          },
-          {
-            "name": "Gordon Wetzstein"
-          },
-          {
-            "name": "Philipp Krähenbühl"
-          },
-          {
-            "name": "Vladlen Koltun"
-          }
-        ],
-        "githubRepo": "https://github.com/apple-aiml-research/ml-flint",
-        "githubStars": 4,
-        "id": "2612.29393",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://apple-aiml-research.github.io/ml-flint/",
-        "publishedAt": "2026-12-17T18:51:00.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments. The agent perceives each environment from first-person perspective, using vision, with no privileged information. The agent must infer the environment's objective from the layout and appearance of the environment itself -- and then achieve the objective by physically manipulating the environment's mechanisms. Our experimental results indicate that embodied fluid intelligence in frontier models has undergone a dramatic transformation. The success rate of frontier models on Flint went from 25.6% for Claude Opus 4.8 (released in late May 2026) to 98.1% for Gemini 4 Neon (released in November 2026) -- a 39x reduction in failure rate in six months. In comparison, human testers solved 92.9% of Flint environments on average. We perform extensive analyses that shed light on this transformation and highlight opportunities for further advancing embodied fluid intelligence.",
-        "title": "Benchmarking Embodied Fluid Intelligence",
-        "upvotes": 12
-      },
-      "publishedAt": "2026-12-17T13:51:00.000Z"
     },
     {
       "paper": {
@@ -1789,7 +1789,7 @@
           }
         ],
         "githubRepo": "https://github.com/mbzuai-oryx/Grounded-Self-Evolving-Curriculum",
-        "githubStars": 8,
+        "githubStars": 10,
         "id": "2612.29446",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1832,7 +1832,7 @@
           }
         ],
         "githubRepo": "https://github.com/lijin686686/a2-jepa",
-        "githubStars": 0,
+        "githubStars": 1,
         "id": "2612.28528",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1884,7 +1884,7 @@
           }
         ],
         "githubRepo": "https://github.com/ZJU-REAL/ageval",
-        "githubStars": 88,
+        "githubStars": 95,
         "id": "2612.28044",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2001,7 +2001,7 @@
           }
         ],
         "githubRepo": "https://github.com/yhsure/joint-discrete-diffusion",
-        "githubStars": 5,
+        "githubStars": 6,
         "id": "2612.29437",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2140,6 +2140,43 @@
         "upvotes": 5
       },
       "publishedAt": "2026-12-06T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Chao Liu"
+          },
+          {
+            "name": "Yinhan Zhang"
+          },
+          {
+            "name": "Yi He"
+          },
+          {
+            "name": "Yue Ma"
+          },
+          {
+            "name": "Anyi Rao"
+          },
+          {
+            "name": "Yeying Jin"
+          }
+        ],
+        "githubRepo": "https://github.com/YeyingLab/LoopHR",
+        "githubStars": 21,
+        "id": "2612.09152",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://loophr.github.io/",
+        "publishedAt": "2026-12-05T20:14:26.000Z",
+        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
+        "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the target size, or fuse predictions over native-resolution windows. The latter keeps every call native, yet suffers from layout inconsistency, because each window sees only its own crop, and content-blind computation, because a clear sky and dense texture receive the same network depth. We observe that a higher resolution mostly adds detail to a fixed layout, and that a lower-resolution image already shows where this detail is needed, which suits a looped transformer: its shared blocks can run a different number of times per window, and extra loops refine texture rather than layout. We thus present LoopHR, a training-free sampler that generates high-resolution images with a compact frozen Looped-DiT, keeping every network call at its native resolution. To resolve layout inconsistency, a time-aligned reference trajectory supplies a shared composition through a resolution cascade, and decaying low-pass guidance holds the windows to it early in sampling while leaving the high frequencies free later. To resolve content-blind computation, detail-aware loop allocation lets flat windows follow the reference and gives the full depth only to windows whose loops have not converged. On Aesthetic-4K, LoopHR achieves a lower Patch-FID at 4K than training-free methods built on FLUX and SDXL backbones over ten times larger, while running faster with less memory.",
+        "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-05T15:14:26.000Z"
     },
     {
       "paper": {
@@ -2423,43 +2460,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Chao Liu"
-          },
-          {
-            "name": "Yinhan Zhang"
-          },
-          {
-            "name": "Yi He"
-          },
-          {
-            "name": "Yue Ma"
-          },
-          {
-            "name": "Anyi Rao"
-          },
-          {
-            "name": "Yeying Jin"
-          }
-        ],
-        "githubRepo": "https://github.com/YeyingLab/LoopHR",
-        "githubStars": 19,
-        "id": "2612.09152",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://loophr.github.io/",
-        "publishedAt": "2026-12-05T20:14:26.000Z",
-        "submittedOnDailyAt": "2026-12-18T00:00:00.000Z",
-        "summary": "High-resolution text-to-image generation aims to synthesize images far beyond the training resolution of a diffusion model from a text prompt alone. Existing training-free methods either run a large backbone on the whole canvas, which leaves its trained token grid and pays quadratic attention at the target size, or fuse predictions over native-resolution windows. The latter keeps every call native, yet suffers from layout inconsistency, because each window sees only its own crop, and content-blind computation, because a clear sky and dense texture receive the same network depth. We observe that a higher resolution mostly adds detail to a fixed layout, and that a lower-resolution image already shows where this detail is needed, which suits a looped transformer: its shared blocks can run a different number of times per window, and extra loops refine texture rather than layout. We thus present LoopHR, a training-free sampler that generates high-resolution images with a compact frozen Looped-DiT, keeping every network call at its native resolution. To resolve layout inconsistency, a time-aligned reference trajectory supplies a shared composition through a resolution cascade, and decaying low-pass guidance holds the windows to it early in sampling while leaving the high frequencies free later. To resolve content-blind computation, detail-aware loop allocation lets flat windows follow the reference and gives the full depth only to windows whose loops have not converged. On Aesthetic-4K, LoopHR achieves a lower Patch-FID at 4K than training-free methods built on FLUX and SDXL backbones over ten times larger, while running faster with less memory.",
-        "title": "LoopHR: Efficient High-Resolution Image Generation via Detail-Aware Loop Allocation",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-12-05T15:14:26.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "Surround generates camera-controllable 360° video from unordered perspective images by fine-tuning a video diffusion model with point-cloud render conditioning and distilling it into a fast autoregressive generator.",
         "authors": [
           {
@@ -2494,7 +2494,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/surround",
-        "githubStars": 116,
+        "githubStars": 134,
         "id": "2612.22924",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2673,7 +2673,7 @@
           }
         ],
         "githubRepo": "https://github.com/yuqunw/PhyState",
-        "githubStars": 2,
+        "githubStars": 5,
         "id": "2612.28870",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2707,7 +2707,7 @@
           }
         ],
         "githubRepo": "https://github.com/Inception3D/aMoMo",
-        "githubStars": 23,
+        "githubStars": 25,
         "id": "2612.29449",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2845,6 +2845,6 @@
       "publishedAt": "2026-12-14T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-21T11:41:06.386089+00:00",
+  "fetched_at": "2026-12-23T08:23:00.237668+00:00",
   "limit": 100
 }
