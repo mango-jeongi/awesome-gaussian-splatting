@@ -1,0 +1,1267 @@
+{
+  "contract_version": 2,
+  "day": "2026-12-24",
+  "entries": [
+    {
+      "paper": {
+        "ai_summary": "MemoraX W1 memory-writing models use two-stage supervised and reinforcement learning with quality and length rewards to produce structured memories, while an Efficient Writer reduces serialized memory tokens and offline distillation enables mode switching.",
+        "authors": [
+          {
+            "name": "Heng You"
+          },
+          {
+            "name": "Jinyi Liu"
+          },
+          {
+            "name": "Haoran Li"
+          },
+          {
+            "name": "Yuanliang Zhu"
+          },
+          {
+            "name": "Hao Wei"
+          },
+          {
+            "name": "Xiaoyong Chen"
+          },
+          {
+            "name": "Qiyu Wu"
+          },
+          {
+            "name": "Dong Li"
+          },
+          {
+            "name": "Yan Zheng"
+          },
+          {
+            "name": "Jianye Hao"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.37536",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://www.memoraxai.com/",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
+        "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+        "upvotes": 73
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Venus Team"
+          },
+          {
+            "name": "Weizhi Chen"
+          },
+          {
+            "name": "Sunhao Dai"
+          },
+          {
+            "name": "Yong Deng"
+          },
+          {
+            "name": "Jigang Ding"
+          },
+          {
+            "name": "Changlong Gao"
+          },
+          {
+            "name": "Xuanang Gao"
+          },
+          {
+            "name": "Zhangxuan Gu"
+          },
+          {
+            "name": "Yuan Guo"
+          },
+          {
+            "name": "Weitong Huang"
+          },
+          {
+            "name": "Jianrong Jiang"
+          },
+          {
+            "name": "Runze Li"
+          },
+          {
+            "name": "Changle Qu"
+          },
+          {
+            "name": "Shuheng Shen"
+          },
+          {
+            "name": "Xinyan Shi"
+          },
+          {
+            "name": "Minghao Tang"
+          },
+          {
+            "name": "Qiao Tong"
+          },
+          {
+            "name": "Guoqing Wang"
+          },
+          {
+            "name": "Wei Wang"
+          },
+          {
+            "name": "Xiaofeng Wu"
+          },
+          {
+            "name": "Hexiong Yang"
+          },
+          {
+            "name": "Changshuo Zhang"
+          },
+          {
+            "name": "Yunzhu Zhang"
+          },
+          {
+            "name": "Beitong Zhou"
+          },
+          {
+            "name": "Jing Zhou"
+          },
+          {
+            "name": "Shiwen Cui"
+          },
+          {
+            "name": "Xinhao Deng"
+          },
+          {
+            "name": "Xiaohu Du"
+          },
+          {
+            "name": "Yanrui Du"
+          },
+          {
+            "name": "Yue Fang"
+          },
+          {
+            "name": "Zichun Guo"
+          },
+          {
+            "name": "Chunya Liu"
+          },
+          {
+            "name": "Yuxuan Liu"
+          },
+          {
+            "name": "Jianan Ma"
+          },
+          {
+            "name": "Hongliang Mao"
+          },
+          {
+            "name": "Yuqi Qing"
+          },
+          {
+            "name": "Shuo Shao"
+          },
+          {
+            "name": "Wujun Shi"
+          },
+          {
+            "name": "Yuhao Sun"
+          },
+          {
+            "name": "Qiwen Wang"
+          },
+          {
+            "name": "Ming Wen"
+          },
+          {
+            "name": "Jialin Wu"
+          },
+          {
+            "name": "Zhuoer Xu"
+          },
+          {
+            "name": "Zihan Yan"
+          },
+          {
+            "name": "Kun Yang"
+          },
+          {
+            "name": "Sibo Yi"
+          },
+          {
+            "name": "Shenglin Yin"
+          },
+          {
+            "name": "Yitong Zhang"
+          },
+          {
+            "name": "Zhe Zhao"
+          },
+          {
+            "name": "Jinzhen Lin"
+          },
+          {
+            "name": "Nanjun Yu"
+          },
+          {
+            "name": "Wenliang Zeng"
+          },
+          {
+            "name": "Lianrun Zhang"
+          },
+          {
+            "name": "Changhua Meng"
+          },
+          {
+            "name": "Weiqiang Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
+        "githubStars": 27,
+        "id": "2612.39625",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://www.inclusion-ai.org/Agent-Venus/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
+        "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+        "upvotes": 47
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Shuqi Lu"
+          },
+          {
+            "name": "Hongwang Xiao"
+          },
+          {
+            "name": "Hui Wang"
+          },
+          {
+            "name": "Haotian Liu"
+          },
+          {
+            "name": "Angxiao Yue"
+          },
+          {
+            "name": "Chaofan Li"
+          },
+          {
+            "name": "Si Cheng"
+          },
+          {
+            "name": "Rong Liu"
+          },
+          {
+            "name": "Minghui Jiang"
+          },
+          {
+            "name": "Hongteng Xu"
+          },
+          {
+            "name": "Qiwei Ye"
+          },
+          {
+            "name": "Zheng Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/ShuqiLu/LiveGeneBench",
+        "githubStars": 18,
+        "id": "2612.34691",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://shuqilu.github.io/LiveGeneBench",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics.\n  We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved inside a time-locked pre-2022 multi-omics sandbox paired with blinded GWAS summary statistics, bioinformatics toolchains, and controlled date-gated web search. Designed to test tool-grounded reasoning rather than prose recall through fine-grained variant rankings, trajectory-grounded mechanistic verification, and target-level temporal splits, it spans Open-Discovery (Hard)---genome-wide nomination of novel clinical disease genes---and Perturbation-V2F (Medium)---coding and noncoding variant-to-function prioritization with decoupled contrastive mechanism probes. Across 16 frontier flagship and compact open-weight agent systems, even the strongest agent (GPT-6.3-Astra) passes only 53.8% of tasks end-to-end (52.5% under positive-variant mechanistic grounding; 0.390 on genome-wide discovery vs. 0.642 on variant prioritization), despite an evidence-availability audit confirming pre-cutoff anchors on most tasks. Diagnostic audits show that sandbox tools substantially improve mechanistic fidelity and variant prioritization over closed-book reasoning and deterministic non-LLM baselines, yet proving mechanisms from raw data, noncoding assay reasoning, abstention under ambiguity, and compute efficiency remain decisive bottlenecks.",
+        "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+        "upvotes": 28
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "FeelFormer jointly predicts hand pose, surface interaction, contact, and tactile response from egocentric RGB video, improving accuracy and generalizing to novel objects.",
+        "authors": [
+          {
+            "name": "Yifan Yang"
+          },
+          {
+            "name": "Yanlin Jin"
+          },
+          {
+            "name": "Bowen Yang"
+          },
+          {
+            "name": "Yunliang Wang"
+          },
+          {
+            "name": "Zishuo Li"
+          },
+          {
+            "name": "Zhaowen Zhou"
+          },
+          {
+            "name": "Changtao Miao"
+          },
+          {
+            "name": "Zhao Zhang"
+          },
+          {
+            "name": "Qun Zhang"
+          },
+          {
+            "name": "Yingtian Xu"
+          },
+          {
+            "name": "Bo Zhang"
+          },
+          {
+            "name": "Zhe Li"
+          },
+          {
+            "name": "Kai Zhu"
+          }
+        ],
+        "githubRepo": "https://github.com/ant-research/Touch-AoE",
+        "githubStars": 6,
+        "id": "2612.37032",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ant-research.github.io/Touch-AoE/",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
+        "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+        "upvotes": 26
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Kangye Ji"
+          },
+          {
+            "name": "Yanze Zou"
+          },
+          {
+            "name": "Hanyun Cui"
+          },
+          {
+            "name": "Zhijian Fang"
+          },
+          {
+            "name": "Yuzhi Huang"
+          },
+          {
+            "name": "Jingyan Jiang"
+          },
+          {
+            "name": "Chenglei Wu"
+          },
+          {
+            "name": "Yuan Meng"
+          },
+          {
+            "name": "Zhi Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/ky-ji/OneFlow",
+        "githubStars": 6,
+        "id": "2612.37079",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ky-ji.github.io/oneflow/",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
+        "title": "Parallelizing Flows for One-Pass Action Generation",
+        "upvotes": 25
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
+        "authors": [
+          {
+            "name": "Guangyang Wu"
+          },
+          {
+            "name": "Zhibin Qin"
+          },
+          {
+            "name": "Wenting Luan"
+          },
+          {
+            "name": "Xiufeng Song"
+          },
+          {
+            "name": "Wenzhen Li"
+          },
+          {
+            "name": "Xinchao Wang"
+          },
+          {
+            "name": "Yongbin Zheng"
+          },
+          {
+            "name": "Xiaohong Liu"
+          }
+        ],
+        "githubRepo": "https://github.com/WURO-AI/WorldRUA",
+        "githubStars": 1,
+        "id": "2612.38306",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://wuro-ai.github.io/WorldRUA/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
+        "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+        "upvotes": 24
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency.",
+        "authors": [
+          {
+            "name": "Lixin Wu"
+          },
+          {
+            "name": "Yunfei Liu"
+          },
+          {
+            "name": "Qiao Cheng"
+          },
+          {
+            "name": "Yitao Duan"
+          }
+        ],
+        "githubRepo": "https://github.com/netease-youdao/Confucius4-T3PO",
+        "githubStars": 135,
+        "id": "2612.36232",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/netease-youdao/Confucius4-T3PO",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
+        "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+        "upvotes": 22
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Zhen Fang"
+          },
+          {
+            "name": "Xinyu Liu"
+          },
+          {
+            "name": "Zhiming Zhang"
+          },
+          {
+            "name": "Yiran Zhu"
+          },
+          {
+            "name": "Qisheng Su"
+          },
+          {
+            "name": "Haodong Li"
+          },
+          {
+            "name": "Yongxuan Lv"
+          },
+          {
+            "name": "Ziyan Liu"
+          },
+          {
+            "name": "Kou Shi"
+          },
+          {
+            "name": "Yixuan Ye"
+          },
+          {
+            "name": "Zehui Chen"
+          },
+          {
+            "name": "Lin Chen"
+          }
+        ],
+        "githubRepo": "https://github.com/CostaliyA/See2Work",
+        "githubStars": 2,
+        "id": "2612.39200",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://see2work.github.io/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. The tasks connect observations from images and videos to professional judgments and usable work products. Our construction pipeline begins with occupational demands, assembles realistic workspaces, and inspects their materials to build evidence maps. These maps ground task design, public queries, and grading rubrics, with human review of the evidence, assignments, and assessment criteria. Each task also provides a production skill tailored to its workflow. Evaluation focuses on final artifacts through validity checks, content assessment, and dual-agent verification of functionality, with independent adjudication by a stronger model when judgments disagree. Across nine model-harness configurations, rubric pass rates range from 46.3% to 68.9%, while only 2.5% to 11.7% of tasks satisfy every criterion. These results reveal a substantial gap between partial fulfillment and complete delivery of professional work.",
+        "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+        "upvotes": 17
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Weijie Wang"
+          },
+          {
+            "name": "Donny Y. Chen"
+          },
+          {
+            "name": "Zeyu Zhang"
+          },
+          {
+            "name": "Duochao Shi"
+          },
+          {
+            "name": "Akide Liu"
+          },
+          {
+            "name": "Biao Wu"
+          },
+          {
+            "name": "Jianfei Cai"
+          },
+          {
+            "name": "Bohan Zhuang"
+          }
+        ],
+        "githubRepo": "https://github.com/ziplab/ZPressor",
+        "githubStars": 186,
+        "id": "2612.38455",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://lhmd.top/zpressorpp/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution. Existing compression strategies either rely on fixed anchor budgets and clean camera poses or rebuild target-aware merge trees for each query camera, limiting adaptability to varying scene coverage and pose noise while preventing reusable global 3DGS construction. To address these limitations, we present ZPressor++, a pose-free and query-agnostic view compression framework applicable to both explicit 3DGS and latent NVS. Operating solely on encoded visual features, ZPressor++ constructs a multi-scale spherical RBF similarity matrix and determines the required anchor count from its exponential spectral entropy. Using the same kernel, it selects anchors via deterministic maximum coverage and links each anchor to a bounded overlapping neighborhood of visually similar support views. Cross-view features are then fused with log-affinity attention bias through compression-ratio-conditioned AdaLN-Zero blocks and a zero-initialized residual gate. Across six explicit 3DGS and latent NVS backbones on DL3DV-10K, RealEstate10K, and zero-shot ACID up to 120 input views, a single checkpoint per backbone eliminates memory exhaustion and adapts anchor capacity automatically without retuning. It also substantially accelerates dense latent NVS rendering while consistently improving reconstruction fidelity. Video results, code, and pretrained checkpoints are available at https://lhmd.top/zpressorpp/.",
+        "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+        "upvotes": 17
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A robot-use agent achieves fast, text-free control by having a decision model answer eight multiple-choice questions about the next arm keyframe in one forward pass, with training via supervised learning and robot-use reinforcement learning.",
+        "authors": [
+          {
+            "name": "Tianshan Zhang"
+          },
+          {
+            "name": "Arsh Chawla"
+          },
+          {
+            "name": "Akira Zhao"
+          },
+          {
+            "name": "Yue Yang"
+          },
+          {
+            "name": "Hao Tang"
+          },
+          {
+            "name": "Zeyu Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/AIGeeksGroup/JevBot",
+        "githubStars": 1,
+        "id": "2612.38446",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://aigeeksgroup.github.io/JevBot/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1% success at 0.331 s per round on one A800, and on a real robot it succeeds in 100 of 120 trials without any real-robot data.",
+        "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+        "upvotes": 12
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Haolin He"
+          },
+          {
+            "name": "Zheqi Dai"
+          },
+          {
+            "name": "Yuan Feng"
+          },
+          {
+            "name": "Kexin Huang"
+          },
+          {
+            "name": "Yudi Shi"
+          },
+          {
+            "name": "Qi Chen"
+          },
+          {
+            "name": "Dongchao Yang"
+          },
+          {
+            "name": "Ziyue Jiang"
+          },
+          {
+            "name": "Qize Yang"
+          },
+          {
+            "name": "Hangrui Hu"
+          },
+          {
+            "name": "Yunfei Chu"
+          },
+          {
+            "name": "Qiuqiang Kong"
+          }
+        ],
+        "githubRepo": "https://github.com/HarlandZZC/Imagining",
+        "githubStars": 2,
+        "id": "2612.38500",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
+        "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
+        "upvotes": 11
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Taekhyun Park"
+          },
+          {
+            "name": "Minseop Kim"
+          },
+          {
+            "name": "Sunghyun Sim"
+          },
+          {
+            "name": "Hyerim Bae"
+          }
+        ],
+        "githubRepo": "https://github.com/Thrillcrazyer/SunyaWM",
+        "githubStars": 1,
+        "id": "2612.38982",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://thrillcrazyer.github.io/SunyaWM",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg imposes an isotropic prior with no privileged coordinate axes, 4-mode Masked Rectified Flow infers missing states and actions jointly, and Mutual Phase-Coupled Attention lets intervening actions modulate attention between states. The same model plans by completing the trajectory between current and goal images and checks each plan by predicting its outcome. Without knowing the remaining horizon, SunyaWM reaches 90.8% mean success across seven settings in six environments, beating the strongest baseline (85.1%) using a far more compact, lower-rank latent space.",
+        "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+        "upvotes": 9
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "MemAP represents an LLM agent's control policy as executable programs whose state is updated by interaction feedback, allowing memory to compute action values, enforce admissibility, and guide exploration for improved web-agent success and transfer.",
+        "authors": [
+          {
+            "name": "Tianyi Tang"
+          },
+          {
+            "name": "Yuyang Li"
+          },
+          {
+            "name": "Jie-Jing Shao"
+          },
+          {
+            "name": "Haiyan Yin"
+          }
+        ],
+        "githubRepo": "https://github.com/MemoryAsProgram/MemAP-code",
+        "githubStars": 0,
+        "id": "2612.38570",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://haorentang.github.io/MemAP/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
+        "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+        "upvotes": 8
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "CDUP improves environment-free learning for language agents by segmenting trajectories into task stages, locating the bottleneck stage, and upsampling steps from that stage onward, increasing success on WebShop and ScienceWorld.",
+        "authors": [
+          {
+            "name": "Shuyao Xu"
+          },
+          {
+            "name": "Xinyu Zhu"
+          },
+          {
+            "name": "Wei-Lin Chen"
+          },
+          {
+            "name": "Zhepei Wei"
+          },
+          {
+            "name": "Rongcan Pei"
+          },
+          {
+            "name": "Kunjun Li"
+          },
+          {
+            "name": "Tongyan Hu"
+          },
+          {
+            "name": "Bryan Hooi"
+          },
+          {
+            "name": "Yu Meng"
+          }
+        ],
+        "githubRepo": "https://github.com/tim-siu/cdup",
+        "githubStars": 0,
+        "id": "2612.38896",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://timxsy.com/cdup/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an important problem. A natural approach is to relabel the trajectories: at every step, a teacher shows what should have been done, and the agent is trained to follow. In context distillation (CD) and on-policy context distillation (OPCD), the teacher is the same model conditioned on experience summarized from the trajectories. We find that this recipe works well on some benchmarks but delivers limited gains on others, and we trace the shortfall to the trajectories. The deployed agent that collected them is weak, so few episodes reach the later stages of a task, and the training data hold few steps from them. For example, on a shopping task, few episodes reach a product page, so the trained agent does not learn what to do there, such as choosing options and placing the order. We call the first stage that few episodes reach the bottleneck. We propose CDUP (Context Distillation with bottleneck UPsampling), a simple and effective recipe that has an LM agent segment the trajectories into task stages, locates the bottleneck from the share of episodes reaching each stage, and upsamples the steps from it onward at a fixed ratio. On WebShop, CDUP improves success over CD by 16.4 percentage points with Llama-3.2-3B and 3.1 with Qwen2.5-3B, and on ScienceWorld by 16.9 and 9.9. Bottleneck upsampling also raises WebShop success under OPCD and with an external expert teacher.",
+        "title": "Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling",
+        "upvotes": 7
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A two-loop agent workflow edits videos by reconstructing them as executable 3D scene code, enabling instruction-guided changes with geometric and physical consistency and no video-editing training.",
+        "authors": [
+          {
+            "name": "Zhengxuan Wei"
+          },
+          {
+            "name": "Hanzhuo Huang"
+          },
+          {
+            "name": "Xinghui Li"
+          },
+          {
+            "name": "Xu Guo"
+          },
+          {
+            "name": "Xunzhi Xiang"
+          },
+          {
+            "name": "Zixuan Duan"
+          },
+          {
+            "name": "Yucheng Wang"
+          },
+          {
+            "name": "Qi Fan"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.39604",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://nagara214.github.io/video-editing-as-coding/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of modern LLM coding agents, this interface unlocks long-horizon planning, geometric computation, and physics simulation with no video-editing training. We build a two-loop editing workflow driven by general coding agents. A reconstruction agent first lifts a source video into a reusable 3D scene program. In the inner loop, an editing agent rapidly tests and refines the 3D scene code and edits the first frame as needed, without costly video generation. In the outer loop, the agent evaluates the generated video against the editing instruction and uses visual feedback to guide further revisions in the inner loop. Ours ranks first among general-purpose video editors on all four public benchmarks, which test instruction following, compositional editing, reasoning, and physical consistency.",
+        "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Multimodal large language models can improve robotic manipulation by actively choosing when and where to gather additional visual observations, increasing success without extra policy training.",
+        "authors": [
+          {
+            "name": "Sohyun An"
+          },
+          {
+            "name": "Tong Xie"
+          },
+          {
+            "name": "Cho-Jui Hsieh"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.20083",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4\\% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80\\% of requested views adequately revealing the intended targets and 15\\% partially revealing them. Beyond target visibility, 88\\% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
+        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A single pose-and-geometry-pretrained latent scene memory, Memor, can be queried by task-specific decoders to perform 3D reconstruction, tracking, language grounding, navigation, and view synthesis, improving with scale.",
+        "authors": [
+          {
+            "name": "Nikhil Keetha"
+          },
+          {
+            "name": "Yuchen Zhang"
+          },
+          {
+            "name": "Johannes Schönberger"
+          },
+          {
+            "name": "Duncan Zauss"
+          },
+          {
+            "name": "Manuel Lopez-Antequera"
+          },
+          {
+            "name": "Mehar Khurana"
+          },
+          {
+            "name": "Darshil Jariwala"
+          },
+          {
+            "name": "Minsik Jeon"
+          },
+          {
+            "name": "Saksham Sharma"
+          },
+          {
+            "name": "Jay Karhade"
+          },
+          {
+            "name": "Omar Alama"
+          },
+          {
+            "name": "Lorenzo Bertoni"
+          },
+          {
+            "name": "Linfei Pan"
+          },
+          {
+            "name": "Kevin Sheridan"
+          },
+          {
+            "name": "Khiem Vuong"
+          },
+          {
+            "name": "Jensen Zhou"
+          },
+          {
+            "name": "Christian Richardt"
+          },
+          {
+            "name": "Peter Hedman"
+          },
+          {
+            "name": "Samuel Rota Bulò"
+          },
+          {
+            "name": "Shubham Tulsiani"
+          },
+          {
+            "name": "Sebastian Scherer"
+          },
+          {
+            "name": "Wenshan Wang"
+          },
+          {
+            "name": "Deva Ramanan"
+          },
+          {
+            "name": "Peter Kontschieder"
+          }
+        ],
+        "githubRepo": "https://github.com/facebookresearch/memor",
+        "githubStars": 75,
+        "id": "2612.38632",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://facebookresearch.github.io/memor/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from 3D points and camera rays to language and noisy tokens for generation. The same weights build the memory offline over all views or online as views arrive. Memor keeps improving with model and data scale: at 6B parameters it is the most accurate feed-forward reconstruction model offline and online and, without bundle adjustment, matches or outperforms SfM on up to 2,048 views. We freeze the backbone and train only the task decoders, using a small fraction of the pretraining GPU-hours. They rival or outperform specialized methods in 4D tracking, 3D language grounding, robot navigation, and static plus dynamic novel view synthesis. All four tasks improve as the backbone sees more images during pretraining. We will release the model, benchmarks, and training recipe.",
+        "title": "Memor: Scaling Flexible Memory Decoding for Spatial Intelligence",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Roll-JEPA is a joint-embedding predictive architecture that compresses robot manipulation representations by combining future prediction with action supervision, achieving competitive control with compact features and small policies.",
+        "authors": [
+          {
+            "name": "Fan Yang"
+          },
+          {
+            "name": "Yuting Su"
+          },
+          {
+            "name": "Yuncheng You"
+          },
+          {
+            "name": "Zesen Gan"
+          },
+          {
+            "name": "Fugui Fan"
+          },
+          {
+            "name": "Ningyuan Zhao"
+          },
+          {
+            "name": "Xiaobo Wang"
+          },
+          {
+            "name": "Peiguang Jing"
+          }
+        ],
+        "githubRepo": "https://github.com/teee000/Roll-JEPA",
+        "githubStars": 604,
+        "id": "2612.37438",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://teee000.github.io/Roll-JEPA/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world.\n  Homepage: https://teee000.github.io/Roll-JEPA/{https://teee000.github.io/Roll-JEPA/} \\quad Code: https://github.com/teee000/Roll-JEPA/{https://github.com/teee000/Roll-JEPA}",
+        "title": "Roll-JEPA: Compressing the World Without Losing Control",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Steve Ta"
+          },
+          {
+            "name": "Yifan Zhang"
+          },
+          {
+            "name": "Shuzhen Li"
+          },
+          {
+            "name": "Jianyi Zhang"
+          },
+          {
+            "name": "Hossein Valavi"
+          }
+        ],
+        "githubRepo": "https://github.com/nanogptpro/nanogptpro",
+        "githubStars": 8,
+        "id": "2612.38228",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/nanogptpro/nanogptpro",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming state by γ_l=1-η_lλ_l. DDL-2 jointly corrects the r most recent predictions with an update of rank at most r. GDL-2 combines both extensions. For the resulting update, we derive a descent condition and the spectrum of the homogeneous operator. At a fixed pretraining budget, GDL-2 achieves the lowest LAMBADA perplexity when its learned window weights initially favor the current key. Initializing those weights equally gives the highest mean accuracy on BABILong QA1-QA5 with distractors. Rank-1 GDL leads on MQAR and StateBench. The trained models rely on directions that carry little energy. Across four windowed checkpoints, the leading singular component captures 95.8-98.7% of correction energy on average. Keeping only that component raises next-token loss on every tested window, even after we restore the original norm. A layer's influence can also persist as its write fades. Gating reduces the fraction of a write retained six layers later, yet skipping the source layer changes later updates by similar amounts with and without the gate.",
+        "title": "Gated and Higher-Rank Delta Learning",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "SegScale treats medical image segmentation as next-token prediction by a vision-language model, generating boundary coordinates as text and benefiting from larger models, more data, and reinforcement learning.",
+        "authors": [
+          {
+            "name": "Sicheng Yang"
+          },
+          {
+            "name": "Hongqiu Wang"
+          },
+          {
+            "name": "Haipeng Zhou"
+          },
+          {
+            "name": "Fei Song"
+          },
+          {
+            "name": "Jiashu Xu"
+          },
+          {
+            "name": "Rui Tang"
+          },
+          {
+            "name": "Long Bai"
+          },
+          {
+            "name": "Guang Yang"
+          },
+          {
+            "name": "Nassir Navab"
+          },
+          {
+            "name": "Yike Guo"
+          },
+          {
+            "name": "Lei Zhu"
+          }
+        ],
+        "githubRepo": "https://github.com/script-Yang/SegScale",
+        "githubStars": 0,
+        "id": "2612.39464",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
+        "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "ALBUM reconstructs object instances from multi-view RGB images and point prompts by retrieving assets from a library and predicting their 7-DoF poses, enabling scene-level spatial understanding without per-scene optimization and allowing the asset library to be swapped at inference.",
+        "authors": [
+          {
+            "name": "Huachen Gao"
+          },
+          {
+            "name": "Xin Zhang"
+          },
+          {
+            "name": "Youjia Zhang"
+          },
+          {
+            "name": "Sibo Wu"
+          },
+          {
+            "name": "Wending Zhou"
+          },
+          {
+            "name": "Binbin Liu"
+          },
+          {
+            "name": "Anpei Chen"
+          }
+        ],
+        "githubRepo": "https://github.com/Inception3D/ALBUM",
+        "githubStars": 6,
+        "id": "2612.39740",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://gaohchen.github.io/ALBUM",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "We introduce ALBUM, a feed-forward model for instance-level geometric reconstruction from multi-view RGB images, point prompts, and an asset library. Each reconstructed object is represented by a library asset placed in a shared scene coordinate frame using predicted 7-DoF pose (translation, rotation, and scale). The network unifies asset retrieval and layout estimation in one model for instance-level spatial understanding. The model aggregates multi-view visual and geometric features into a shared instance representation for asset retrieval and layout estimation. It matches this representation with candidate references to select an asset, then uses the selected asset's canonical references to estimate its layout. Inference requires no per-scene optimization, and scene and asset features can be reused across queries. This reference-based design allows users to replace the asset library at inference time without fine-tuning the model. To train the model, we augment existing datasets with 6,961 curated textured assets and 100K constructed scene layouts. On ALBUM-Bench, our method improves exact-asset recognition over retrieval baselines and layout accuracy over generative and pose-estimation baselines. On Scan2CAD, given ground-truth point prompts and scene-specific CAD candidates, our model achieves 42.7\\% class-averaged and 48.4\\% instance-averaged alignment accuracy. Qualitative results on Replica, 3D-FRONT, and ScanNet++ further demonstrate generalization to unseen scenes and assets with user-provided libraries. Project page: https://gaohchen.github.io/ALBUM",
+        "title": "ALBUM: Asset Localization By Unified Matching",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Xudong Jiang"
+          },
+          {
+            "name": "Philipp Lindenberger"
+          },
+          {
+            "name": "Paul-Edouard Sarlin"
+          },
+          {
+            "name": "Silvano Galliani"
+          },
+          {
+            "name": "Christoph Vogel"
+          },
+          {
+            "name": "Sunghwan Hong"
+          },
+          {
+            "name": "Marc Pollefeys"
+          }
+        ],
+        "githubRepo": "https://github.com/cvg/dmap",
+        "githubStars": 71,
+        "id": "2612.35478",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://dmap.observer/",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Deep 3D models provide remarkable global robustness, but direct regression acts as an information bottleneck that discards sub-pixel geometric constraints. Conversely, classical optimization achieves sub-pixel precision but fails to scale to dense correspondences and relies on heuristic, discrete track building. We present DMap, a framework that bridges frozen foundation representations with efficient dense optimization. First, DMap extracts dense multi-view correspondences from the latent features of a frozen multi-view backbone, amortizing per-view representation computation so that per-pair decoding reduces to lightweight coarse feature matching and local convolutional refinement. Second, we resolve the efficiency bottleneck of dense bundle adjustment by exploiting a regular view graph over regular 2D pixel grids rather than irregular point tracks. By anchoring tracks to source rays, dense warps enter the optimization directly without keypoint quantization or track merging, and millions of depth variables are marginalized in parallel within milliseconds. DMap achieves state-of-the-art accuracy across unordered (ETH3D, Texture-Poor) and sequential (TUM RGB-D, ETH3D-SLAM) benchmarks, improving relative-pose AUC@1^circ to 88.6% on ETH3D. Code will be available at https://github.com/cvg/dmap.",
+        "title": "DMap: Efficient Dense Matching and Bundle Adjustment for Accurate 3D Reconstruction",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Chaoyi Huang"
+          },
+          {
+            "name": "Gangyi Luo"
+          }
+        ],
+        "githubRepo": "https://github.com/ChaoyiHuang/sandswap",
+        "githubStars": 26,
+        "id": "2612.29884",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://chaoyihuang.github.io/sandswap/",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a smaller microVM: it is a stateless, hardware-isolated execution slot that runs a custom-hardened Linux kernel but has no persistent disk and only a PID 1 Warden at rest. Sandswap keeps a resident clean tinyVM pool and hot-swaps each agent's SandFS (the agent's rootfs) through virtio-fs. Warm gateway P95 is 0.88-0.96 ms, cold P95 is 1.99-2.19 ms, and asynchronous swap-out is approximately 3.1 ms; one tinyVM reaches up to 183 reuses/s under ideal pacing and 50-100 agent reuses/s under realistic traffic. In the bare-metal Claude Code run, Sandswap-layer overhead is 8.2 ms across six sandbox calls, a mean of 1.37 ms per call and less than 0.1% of the agent loop. This report details the mechanism, the four-layer isolation stack, and the design choices that make the swap path ultra-low-latency.",
+        "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Stephanie Milani"
+          },
+          {
+            "name": "Zhicheng Zhang"
+          },
+          {
+            "name": "Nicholay Topin"
+          },
+          {
+            "name": "Lirong Xia"
+          },
+          {
+            "name": "Fei Fang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.32469",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-19T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated policies to query users to refine the preference model. Evolutionary algorithms enable the exploration of the full space of policies; however, it is intractable to maintain separate preference estimates -- like win rates or utility values -- for each individual policy in this infinite space. To handle this challenge, we propose to represent policies as feature vectors consisting of a finite set of meaningful attributes. For example, among a set of policies with similar performance, some may be more intuitive or more amenable to human intervention. To maximize the value of each user query, we employ a novel filtering technique to avoid presenting policies that are dominated in all dimensions, as repeated selections of clearly superior policies provides little information. We validate our method with experiments on synthetic preference data on two RL environments. We show that it produces RL policies that are not only better-aligned with user preferences but also more efficient in the number of user queries.",
+        "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-18T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Locally Linear WM preserves full latent state while factoring transitions into low-rank action-conditioned updates, improving visual planning success and reducing latency.",
+        "authors": [
+          {
+            "name": "Yupu Yao"
+          },
+          {
+            "name": "Lu Cheng"
+          }
+        ],
+        "githubRepo": "https://github.com/yupuyao/l2wm",
+        "githubStars": 1,
+        "id": "2612.39633",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://yupuyao.github.io/l2wm.github.io/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "World models (WMs) for visual planning must retain rich state information to distinguish physical configurations while predicting the effects of thousands of candidate actions efficiently. We show that these two requirements need not share the same dimensionality. Counterfactual simulator probes across four visual control benchmarks reveal that immediate action-induced latent responses are locally low-dimensional even when states are high-dimensional, and that the dominant response subspaces rotate across physical configurations. Motivated by this geometry, we introduce the Locally Linear WM (L^2WM), which preserves the full latent state through a residual connection while factoring each transition into a history-conditioned low-rank update subspace and an action-dependent coordinate mixer. This separation lets candidate actions be encoded in parallel without discarding recurrent state updates. Across four benchmarks, L^2WM reaches 93.3% average planning success across three seeds, improving on LeWM by 10.0 percentage points while cutting mean planning latency by a factor of 9.66. Holding the learned update subspace fixed along a rollout lowers planning success by 5.9 percentage points and degrades multi-step action ranking. The local geometry of action-induced change thus offers a practical principle for designing fast, accurate WMs.",
+        "title": "The Geometry of Action-Induced Change in World Models",
+        "upvotes": 1
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A motion-cued pseudo-video augmentation framework converts static polyp image-mask pairs into short mask-consistent episodes with controlled displacement and degradation, improving robustness of single-frame segmentation models without adding inference cost.",
+        "authors": [
+          {
+            "name": "Zhuoyu Wu"
+          },
+          {
+            "name": "Wenhui Ou"
+          },
+          {
+            "name": "Qinchen Wu"
+          },
+          {
+            "name": "Mingze Sun"
+          },
+          {
+            "name": "Pei-Sze Tan"
+          },
+          {
+            "name": "Wenqi Fang"
+          },
+          {
+            "name": "Raphaël C. -W. Phan"
+          }
+        ],
+        "githubRepo": "https://github.com/ReaganWu/MEPVA",
+        "githubStars": 1,
+        "id": "2612.39286",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://bmvc2026.bmva.org/proceedings/papers/paper_01413/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augmentation framework that turns one static image-mask pair into a short mask-consistent episode with controlled inter-frame displacement and motion-coupled degradation. Because the dominant displacement is known from the generator, the model can be trained with an explicit mask-propagation objective rather than relying on noisy estimated flow or real video annotation. The learned model remains an ordinary single-frame segmenter at test time, adding no parameters, temporal memory, optical-flow module, or multi-frame inference cost. Trained only on Kvasir-SEG and evaluated zero-shot on external polyp benchmarks, MEPVA improves degraded-set Dice from 0.652 with AugMix to 0.725 under three-seed SegFormer-B0 experiments, with consistent gains across multiple backbones. Under data scarcity, MEPVA remains effective with only 12.5% of the training images, supporting the view that pseudo-video episodes amortize scarce static annotations into richer motion-structured supervision. Ablations show that episode generation is the main source of robustness, while correct displacement cues provide targeted benefit on video-derived evaluation and expose a trade-off between context invariance and temporal consistency in augmentation design. Code is available at https://github.com/ReaganWu/MEPVA",
+        "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    }
+  ],
+  "fetched_at": "2026-12-24T08:20:45.600586+00:00",
+  "limit": 100
+}
