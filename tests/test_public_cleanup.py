@@ -43,6 +43,7 @@ def test_cleanup_preserves_current_previous_unknown_and_replays(tmp_path):
     assert len(plan["delete"]) > 1
     assert plan["unknown_files_preserved"] == ["user-note.json"]
     receipt = apply_cleanup(root, plan)
+    assert "recovery_feed_sha" not in plan and "recovery_feed_sha" not in receipt
     assert len(receipt["deleted"]) == len(plan["delete"])
     assert receipt["deleted_bytes"] == sum(x["bytes"] for x in plan["delete"])
     for name in ["manifest.json", "user-note.json", *plan["protected"]]:
@@ -256,4 +257,47 @@ def test_invalid_extended_scan_bound_refuses_without_deletion(tmp_path, scan_lim
     before = snapshot(root)
     with pytest.raises(ValueError, match="scan byte budget"):
         plan_cleanup(root, [prior], max_scan_bytes=scan_limit)
+    assert snapshot(root) == before
+
+
+def test_pinned_recovery_is_bound_to_plan_and_replay(tmp_path):
+    root, prior = generations(tmp_path)
+    limits = {
+        "max_delete_files": 3_000,
+        "max_delete_bytes": 1_300_000_000,
+        "max_scan_bytes": 1_500_000_000,
+    }
+    with pytest.raises(ValueError):
+        plan_cleanup(root, [prior], **limits)
+    sha = "a" * 40
+    plan = plan_cleanup(root, [prior], recovery_feed_sha=sha, **limits)
+    assert plan["recovery_feed_sha"] == sha
+    assert plan["delete"]
+    before = snapshot(root)
+    with pytest.raises(ValueError, match="identity"):
+        apply_cleanup(root, {**plan, "recovery_feed_sha": "b" * 40})
+    assert snapshot(root) == before
+    for status in ("applied", "no_op"):
+        receipt = apply_cleanup(root, plan)
+        assert receipt["status"] == status
+        assert receipt["recovery_feed_sha"] == sha
+        assert receipt["plan_id"] == plan["plan_id"]
+    for name in ["manifest.json", "user-note.json", *plan["protected"]]:
+        assert (root / name).read_bytes() == before[name]
+
+
+@pytest.mark.parametrize(
+    ("sha", "scan_bytes"),
+    [
+        ("a" * 39, 450_000_000),
+        ("A" * 40, 450_000_000),
+        ("g" * 40, 450_000_000),
+        ("a" * 40, 1_500_000_001),
+    ],
+)
+def test_invalid_recovery_limits_refuse_before_deletion(tmp_path, sha, scan_bytes):
+    root, prior = generations(tmp_path)
+    before = snapshot(root)
+    with pytest.raises(ValueError):
+        plan_cleanup(root, [prior], recovery_feed_sha=sha, max_scan_bytes=scan_bytes)
     assert snapshot(root) == before

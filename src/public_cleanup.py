@@ -14,6 +14,7 @@ from src.storage import _atomic_write, _encode
 
 # Cleanup may inspect an oversized historical cache without relaxing release limits.
 MAX_CLEANUP_BYTES = 500_000_000
+MAX_RECOVERY_BYTES = 1_500_000_000
 
 OWNED = re.compile(
     r"(?:index|search|aliases|archive|signals|trending|"
@@ -48,11 +49,18 @@ def _target(root, name):
     return path
 
 
-def _limits(files, size, max_scan_bytes=None):
+def _limits(files, size, max_scan_bytes=None, recovery_feed_sha=None):
+    ceiling = MAX_CLEANUP_BYTES
+    if recovery_feed_sha is not None:
+        if not isinstance(recovery_feed_sha, str) or not re.fullmatch(
+            r"[a-f0-9]{40}", recovery_feed_sha
+        ):
+            raise ValueError("Invalid recovery feed SHA")
+        ceiling = MAX_RECOVERY_BYTES
     scan_limit = MAX_BYTES if max_scan_bytes is None else max_scan_bytes
     if type(files) is not int or not 1 <= files <= MAX_FILES:
         raise ValueError("Invalid cleanup file budget")
-    if type(scan_limit) is not int or not 1 <= scan_limit <= MAX_CLEANUP_BYTES:
+    if type(scan_limit) is not int or not 1 <= scan_limit <= ceiling:
         raise ValueError("Invalid cleanup scan byte budget")
     if type(size) is not int or not 1 <= size <= scan_limit:
         raise ValueError("Invalid cleanup byte budget")
@@ -79,8 +87,10 @@ def _walk(root):
     return sorted(result)
 
 
-def _plan(root, retain, max_delete_files, max_delete_bytes, max_scan_bytes=None):
-    scan_limit = _limits(max_delete_files, max_delete_bytes, max_scan_bytes)
+def _plan(
+    root, retain, max_delete_files, max_delete_bytes, max_scan_bytes=None, recovery_feed_sha=None
+):
+    scan_limit = _limits(max_delete_files, max_delete_bytes, max_scan_bytes, recovery_feed_sha)
     if not 1 <= len(retain) <= 5:
         raise ValueError("Retain one to five explicitly selected previous manifests")
     inventory = _walk(root)
@@ -183,15 +193,25 @@ def _plan(root, retain, max_delete_files, max_delete_bytes, max_scan_bytes=None)
     }
     if max_scan_bytes is not None:
         plan["max_scan_bytes"] = max_scan_bytes
+    if recovery_feed_sha is not None:
+        plan["recovery_feed_sha"] = recovery_feed_sha
     return {**plan, "plan_id": sha(_encode(plan))}
 
 
 def plan_cleanup(
-    root, retain, *, max_delete_files=500, max_delete_bytes=100_000_000, max_scan_bytes=None
+    root,
+    retain,
+    *,
+    max_delete_files=500,
+    max_delete_bytes=100_000_000,
+    max_scan_bytes=None,
+    recovery_feed_sha=None,
 ):
     root = _root(root)
     with exclusive_file(root / "public.run.lock", resource="public artifact writer"):
-        return _plan(root, retain, max_delete_files, max_delete_bytes, max_scan_bytes)
+        return _plan(
+            root, retain, max_delete_files, max_delete_bytes, max_scan_bytes, recovery_feed_sha
+        )
 
 
 def apply_cleanup(root, approved):
@@ -203,7 +223,10 @@ def apply_cleanup(root, approved):
     ):
         raise ValueError("Cleanup plan root or identity mismatch")
     _limits(
-        approved["max_delete_files"], approved["max_delete_bytes"], approved.get("max_scan_bytes")
+        approved["max_delete_files"],
+        approved["max_delete_bytes"],
+        approved.get("max_scan_bytes"),
+        approved.get("recovery_feed_sha"),
     )
     if len(approved["delete"]) > approved["max_delete_files"]:
         raise ValueError("Invalid approved deletion inventory")
@@ -217,6 +240,7 @@ def apply_cleanup(root, approved):
             approved["max_delete_files"],
             approved["max_delete_bytes"],
             approved.get("max_scan_bytes"),
+            approved.get("recovery_feed_sha"),
         )
         for key in fresh.keys() - {"delete", "plan_id"}:
             if fresh[key] != approved[key]:
@@ -235,6 +259,11 @@ def apply_cleanup(root, approved):
             path.unlink()
             removed.append(item)
         return {
+            **(
+                {"recovery_feed_sha": approved["recovery_feed_sha"]}
+                if "recovery_feed_sha" in approved
+                else {}
+            ),
             "status": "applied" if removed else "no_op",
             "plan_id": approved["plan_id"],
             "root": root.as_posix(),
@@ -253,13 +282,16 @@ def main():
     preview = commands.add_parser("plan")
     preview.add_argument("--root", type=Path, required=True)
     preview.add_argument("--retain", type=Path, action="append", required=True)
+    preview.add_argument(
+        "--recovery-feed-sha", help="Reviewed full feed commit for oversized backlog recovery"
+    )
     preview.add_argument("--output", type=Path, required=True)
     preview.add_argument("--max-delete-files", type=int, default=500)
     preview.add_argument("--max-delete-bytes", type=int, default=100_000_000)
     preview.add_argument(
         "--max-scan-bytes",
         type=int,
-        help="Explicit historical-cache scan bound, at most 500 MB; release limits stay unchanged",
+        help="Explicit historical-cache scan bound, 500 MB normally or 1.5 GB for explicit feed recovery",
     )
     apply = commands.add_parser("apply")
     apply.add_argument("--root", type=Path, required=True)
@@ -279,6 +311,7 @@ def main():
             max_delete_files=args.max_delete_files,
             max_delete_bytes=args.max_delete_bytes,
             max_scan_bytes=args.max_scan_bytes,
+            recovery_feed_sha=args.recovery_feed_sha,
         )
     else:
         if args.plan.stat().st_size > 2_000_000:

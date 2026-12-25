@@ -670,3 +670,23 @@ existing SSH identity and a process-only HTTPS-to-SSH transport override.
 Pages uploads must set `include-hidden-files: true`: the validated immutable
 candidate includes `.nojekyll`, and dropping it breaks exact-file verification.
 Both weekly publication and retained-archive redeployment use this setting.
+
+### Recovering an oversized feed backlog
+
+Ordinary feed writers retain the current candidate, approved main and the two
+selected historical manifests. Automatic cleanup inspects at most 450 MB and
+removes at most 1,000 verified obsolete files totaling 250 MB. A site that
+still exceeds the 200 MB release limit must stay out of production.
+
+For a backlog larger than these routine limits, inspect the current feed commit,
+retained generations and cleanup inventory first. A maintainer can dispatch
+**Prepare Scheduled Catalog PR** on main with `recovery_feed_sha` set to that
+reviewed 40-character feed SHA. Leave it empty for normal runs. The recovery
+path requires that exact feed tip in the merged checkout. If feed has advanced,
+inspect the newer snapshot before trying again.
+
+This manual run can scan 1.5 GB and remove up to 3,000 unreferenced, verified
+artifacts totaling 1.3 GB. The plan and receipt record the reviewed feed SHA.
+The ordinary release size limit, manifest and hash checks, and packaging gate
+still apply. Inspect the cleanup receipt and required checks on the resulting
+feed PR. The maintainer controls its merge and any production activation.

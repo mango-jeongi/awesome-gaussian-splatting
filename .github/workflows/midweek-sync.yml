@@ -5,6 +5,11 @@ on:
     # Wednesday review candidate; the maintainer merges the PR.
     - cron: "0 14 * * 3"
   workflow_dispatch:
+    inputs:
+      recovery_feed_sha:
+        description: "Optional reviewed 40-character feed commit for oversized backlog recovery"
+        required: false
+        type: string
 
 permissions:
   contents: write
@@ -70,6 +75,7 @@ jobs:
       - name: Enforce the public release budget
         env:
           WORKFLOW_SHA: ${{ github.workflow_sha }}
+          RECOVERY_FEED_SHA: ${{ inputs.recovery_feed_sha }}
         run: |
           set -o pipefail
           git show "$WORKFLOW_SHA:.github/feed-public-budget.sh" | bash
