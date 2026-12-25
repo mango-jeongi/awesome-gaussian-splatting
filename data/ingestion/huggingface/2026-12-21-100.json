@@ -38,7 +38,7 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcement learning (RL), TWI consistently improves performance across a wide range of benchmarks. Despite its effectiveness, the mechanism behind these improvements is poorly understood. In this work, we demystify TWI by systematically ablating each of its components at test time, during SFT and during RL across three representative frameworks (Thyme SFT, DeepEyes and Chain-of-Focus), on thirteen benchmarks and on a set of images evaluated at controlled resolutions, and further examine the reduced-input RL recipe of HART. Our findings narrow the scope of this paradigm. (i) On general benchmarks a trained model is on average at least as accurate without TWI, and on high-resolution images it retains most of the gain from grounding alone, without depending on the content of focus. (ii) Given a minimum input resolution to locate grounding, the performance gain of TWI grows with the resolution gap between the input image and the maximum pixels the focus step can provide. (iii) Proper crop feedback after grounding during training is required to improve grounding ability and retain the comparative advantage of TWI on high-resolution benchmarks. (iv) Current models use grounding regardless of need, with most grounding done on questions that they already answer correctly. Finally, controlled changes to training, made one level at a time in Thyme SFT and in RL with a reduced input, show that training the model to use grounding only where the input lacks detail reduces grounding with little or no loss of accuracy. Together, these findings recast TWI as a learned resolution gap-filling strategy rather than a general reasoning scaffold.",
         "title": "Demystifying Thinking With Images",
-        "upvotes": 154
+        "upvotes": 127
       },
       "publishedAt": "2026-12-07T19:00:00.000Z"
     },
@@ -84,7 +84,7 @@
           }
         ],
         "githubRepo": "https://github.com/Wang-pengfei/WorldMirror-3",
-        "githubStars": 127,
+        "githubStars": 143,
         "id": "2612.31363",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -93,7 +93,7 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accumulation over long sequences. To address this challenge, we present Delta3R, a streaming reconstruction model built around Frame-wise Delta Attention (FDA). FDA jointly updates a fixed-size recurrent state using all tokens in an incoming frame, with content-adaptive write strengths. This frame-wise delta rule enables bidirectional intra-frame interaction while preserving cross-frame causality. Equipped with the bespoke chunkwise update implementation, it reduces module-level peak memory by approximately 40% compared with token-wise KDA. Anchored sliding-window attention complements recurrent memory with local correspondence, while intermediate camera supervision and residual relative pose refinement support geometric feature learning and trajectory estimation. On the extended SpatialBench Dense benchmark covering 119 scenes from 16 datasets, Direct Mode already surpasses competing streaming and optimization-based methods in AUC@30, depth accuracy, and point-cloud F-Score, improving these metrics by 2.6, 9.7, and 4.6 percentage points, respectively, over the strongest competing result for each metric. Additional reconstruction results are presented in the supplementary videos.",
         "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
-        "upvotes": 85
+        "upvotes": 86
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
     },
@@ -133,7 +133,7 @@
           }
         ],
         "githubRepo": "https://github.com/Recursive-Task-Evolution/recursive-task-evolution.github.io",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2612.10994",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -142,7 +142,7 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Environment scaling expands the set of executable tasks available for training terminal agents. We introduce Recursive Task Evolution (RTE), which uses a model's attempts on existing tasks to decide what to build next. A terminal agent's attempts can reveal operations it misses and intermediate states where it could use more practice. Recursive Task Evolution uses these signals to decide what new training tasks should require and where they should begin. Skill grafting adapts an existing task to require a skill the model struggles to apply, while state grafting builds a new task from an intermediate state the model reached. Tasks constructed in one round can seed the next. An Environment Builder implements each change, and a separate Verifier Author writes tests from the public instructions and the resulting environment. We perform two rounds of evolution and use in total 5.8k reviewed trajectories for supervised fine-tuning. On Terminal-Bench 2.1, Qwen3.5-27B's pass@1 rises from 42.70% to 62.64% and its pass@4 from 61.80% to 76.40%.",
         "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
-        "upvotes": 80
+        "upvotes": 62
       },
       "publishedAt": "2026-12-07T07:52:03.000Z"
     },
@@ -209,7 +209,7 @@
           }
         ],
         "githubRepo": "https://github.com/VideoGym/VideoGym",
-        "githubStars": 19,
+        "githubStars": 20,
         "id": "2612.19990",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -273,7 +273,7 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks paired across baseline and single-variable shifted Linux sandboxes under identical explicit-contract prompts, workspaces, and host-isolated verifiers, contrasting error-surfacing interactive-exposed shifts against sample-silent yet host-discoverable deployment-latent shifts. Across nine frontier models and 5,022 paired trajectories, 99.0% baseline competence collapses to 48.3% End-to-End Target Pass@1 and 33.6% strict three-run reliability with zero reverse transitions, as failing latent runs exit prematurely at baseline effort while 57.0% of probed failures still fail to translate observed host constraints into boundary-safe code. Crucially, while task-agnostic pre-flight system prompts lift latent accuracy by up to 29.5 percentage points across all nine models, our causal controls and external-scaffold evaluations show that harness-level prompting is a brittle workaround rather than a solution: it imposes +62% to +149% blanket token overhead, degrades strong models on exposed shifts by -11.7 points, breaks under scaffold-induced probe suppression in external harnesses, and still leaves a wide post-saturation capability gap at 72.8% full-suite mean with 47 of 93 tasks below 80% even at 100% probing. These results establish unprompted evaluation as the canonical yardstick and show that proactive environment exploration and boundary-safe synthesis must be internalized into agent policies--such as through OS-level domain randomization during post-training--rather than outsourced to static harness prompts.",
         "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
-        "upvotes": 47
+        "upvotes": 45
       },
       "publishedAt": "2026-12-16T19:00:00.000Z"
     },
@@ -396,7 +396,7 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Ablations explain this pattern: WSP gains come mostly from rescaling the embeddings of one or two tokens, typically the end-of-turn token or the tokens that form the answer tags, which control when the model stops and how it marks its final answer. Consistent with this, the gains from constrained decoding, which needs no training and modifies no weights, match those of WSP, and WSP edits transfer poorly across tasks.",
         "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-        "upvotes": 24
+        "upvotes": 23
       },
       "publishedAt": "2026-12-15T19:00:00.000Z"
     },
@@ -521,7 +521,7 @@
           }
         ],
         "githubRepo": "https://github.com/WZDTHU/NativeRUA",
-        "githubStars": 16,
+        "githubStars": 18,
         "id": "2612.28879",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -530,7 +530,7 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Robot manipulation requires precise motion and the ability to revise a plan when the scene changes or a motion fails. Vision-language-action (VLA) and world-action models (WAMs) learn short-horizon actions. Robot-use agents extend pretrained vision-language models (VLMs) to multi-turn control, often delegating perception and grasping to external modules or producing step-level actions with limited access to calibrated 3D geometry. We present Native-RUA, an open-weight VLM post-trained to write executable Python subgoals from RGB views and robot state. The VLM localizes targets in 2D, and calibrated camera geometry lifts those points to 3D anchors for object-relative motion. Guarded execution returns fresh observations and structured receipts at subgoal completion or motion anomalies. State-versioned memory carries forward usable 3D anchors and marks older observations for refresh after the scene changes. We curate robot trajectories and train the VLM to use general robot primitives through continual pre-training, supervised fine-tuning (SFT), and iterative online reinforcement learning with consolidation SFT. Native-RUA-9B achieves 51.3\\% success on RoboDojo, 55.6\\% on randomized RoboTwin~2.0 scenes after clean-only training, and 84.4\\% mean success across LIBERO, LIBERO-PRO, and LIBERO-Plus. Physical dual-arm demonstrations show the runtime operating on calibrated hardware.\n  Keywords: Robot-use-agent, Agentic embodied intelligence.",
         "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
-        "upvotes": 21
+        "upvotes": 22
       },
       "publishedAt": "2026-12-16T19:00:00.000Z"
     },
@@ -558,7 +558,7 @@
           }
         ],
         "githubRepo": "https://github.com/yizhangagi/PITA",
-        "githubStars": 33,
+        "githubStars": 41,
         "id": "2612.30448",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -570,34 +570,6 @@
         "upvotes": 20
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A privacy-preserving framework trains an on-device VLM encoder with a Linkability Suppression Loss to produce video embeddings for a frozen cloud VLM decoder, reducing identification and recording linkage while maintaining action and object question accuracy.",
-        "authors": [
-          {
-            "name": "Carlos Hinojosa"
-          },
-          {
-            "name": "Jhon Lopez"
-          },
-          {
-            "name": "Bernard Ghanem"
-          }
-        ],
-        "githubRepo": "https://github.com/carlosh93/ppvlm",
-        "githubStars": 0,
-        "id": "2612.08468",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://carloshinojosa.me/project/ppvlm/",
-        "publishedAt": "2026-12-05T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We propose a privacy-preserving framework in which a small on-device VLM encoder learns to produce privacy-protected video embeddings for a frozen cloud VLM decoder that answers approved action and object questions. We introduce a Linkability Suppression Loss (LSL) that combines action conditioning and an explicit stopping rule to discourage same-recording matching, while action supervision and decoder consistency retain task information. Experiments on Charades and Toyota Smarthome show reduced identification and recording linkage for people excluded from encoder training and model selection. On Toyota, clip re-identification falls from 0.840 to 0.310, while action accuracy remains close to the baseline (0.626 versus 0.636). These privacy gains persist when attackers combine multiple clips or adapt the cloud decoder to recover private information. On Charades, the cloud decoder also answers approved questions not used during training.",
-        "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
-        "upvotes": 14
-      },
-      "publishedAt": "2026-12-04T19:00:00.000Z"
     },
     {
       "paper": {
@@ -623,7 +595,7 @@
           }
         ],
         "githubRepo": "https://github.com/vharness/veriDSH",
-        "githubStars": 246,
+        "githubStars": 376,
         "id": "2612.20556",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -632,9 +604,37 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Agent harnesses control what large language models (LLMs) see and what they can do on a user's machine. Bugs in a harness can silently corrupt agent reasoning and local execution. E.g., mis-paired tool results can cause repeated work that burns tokens without progress, while unrevoked tool calls can modify files after user cancellation. Preventing these failures requires async safety, a new correctness property we define for agent harnesses. However, achieving async safety is as error-prone as concurrent programming: events can mutate shared control state while a handler waits on I/O. Existing harnesses such as Pi and DeepSeek Harness have repeatedly fixed bugs that violate async safety.\n  We observe that while harness ecosystems (e.g., UIs and plugins) are massive and evolve rapidly, the stateful core governing async safety is compact and stable, motivating a microkernel-like split between unverified harness services and a formally verified harness kernel. We present vHarness, which isolates the control logic governing async safety in a small, verified per-session kernel while host services perform I/O asynchronously. To prove async safety in Verus, we use a three-layer verification architecture that establishes interrupt-safe causal refinement for each run-to-completion kernel call, uses induction over call sequences to prove safety across asynchronous interruptions, and composes the kernel with a model of the asynchronous host. Under these rules, the composition proof extends kernel guarantees to external effects such as tool launches. We apply vHarness to Pi and DeepSeek Harness to build veriPi and veriDSH. Across both integrations, all 17,719 upstream tests pass and all 63 evaluated failure scenarios are blocked. vHarness prevents 440 of 846 (52.0%) historical bugs in Pi and DSH, and adds only ~1 ms of turn latency (<0.5% end-to-end overhead).",
         "title": "vHarness: Formally Verifying AI Agent Harnesses via a Microkernel Architecture",
-        "upvotes": 14
+        "upvotes": 15
       },
       "publishedAt": "2026-12-12T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A privacy-preserving framework trains an on-device VLM encoder with a Linkability Suppression Loss to produce video embeddings for a frozen cloud VLM decoder, reducing identification and recording linkage while maintaining action and object question accuracy.",
+        "authors": [
+          {
+            "name": "Carlos Hinojosa"
+          },
+          {
+            "name": "Jhon Lopez"
+          },
+          {
+            "name": "Bernard Ghanem"
+          }
+        ],
+        "githubRepo": "https://github.com/carlosh93/ppvlm",
+        "githubStars": 0,
+        "id": "2612.08468",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://carloshinojosa.me/project/ppvlm/",
+        "publishedAt": "2026-12-05T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Recent advances in vision-language models (VLMs) enable smart home systems to understand human activities. Collaborative inference keeps raw video local by sending an embedding from the device to the cloud. However, this embedding can still reveal identity, location, and links across recordings. We propose a privacy-preserving framework in which a small on-device VLM encoder learns to produce privacy-protected video embeddings for a frozen cloud VLM decoder that answers approved action and object questions. We introduce a Linkability Suppression Loss (LSL) that combines action conditioning and an explicit stopping rule to discourage same-recording matching, while action supervision and decoder consistency retain task information. Experiments on Charades and Toyota Smarthome show reduced identification and recording linkage for people excluded from encoder training and model selection. On Toyota, clip re-identification falls from 0.840 to 0.310, while action accuracy remains close to the baseline (0.626 versus 0.636). These privacy gains persist when attackers combine multiple clips or adapt the cloud decoder to recover private information. On Charades, the cloud decoder also answers approved questions not used during training.",
+        "title": "Privacy-Preserving Video Understanding with Small Vision-Language Models",
+        "upvotes": 13
+      },
+      "publishedAt": "2026-12-04T19:00:00.000Z"
     },
     {
       "paper": {
@@ -678,6 +678,37 @@
     },
     {
       "paper": {
+        "ai_summary": "ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.",
+        "authors": [
+          {
+            "name": "Remy Sabathier"
+          },
+          {
+            "name": "David Novotny"
+          },
+          {
+            "name": "Niloy J. Mitra"
+          },
+          {
+            "name": "Tom Monnier"
+          }
+        ],
+        "githubRepo": "https://github.com/facebookresearch/ActionMeshV2",
+        "githubStars": 344,
+        "id": "2612.29558",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://actionmeshv2.rsabathier.com/",
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of pretrained 3D generators. Our key insight is to factorize this 3D latent into a fixed identity, describing the shape of the asset, and a compact pose, given by a sparse set of explicit deformation nodes on its surface. Specifically, a learned decoupler extracts an identity from the latent, and, its counterpart, the coupler combines it with the nodes of any new pose to recover the latent of the animated asset. Animation thus reduces to generating pose sequences, with a motion diffusion model conditioned on the video and on the identity extracted once from the reference. This motion space is compact, with only 128 nodes per frame instead of thousands of latent tokens, and representation-agnostic, so that a single motion diffusion model animates both meshes and 3D Gaussians. Moreover, since the identity is never generated, it cannot drift, even on long sequences. On ActionBench, ActionMeshV2 outperforms prior work for both representations while being 11x faster than ActionMesh end to end, and improves over it by up to 23% on long sequences.",
+        "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
+        "upvotes": 12
+      },
+      "publishedAt": "2026-12-16T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -700,40 +731,9 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Activation oracles (AOs) are models trained to answer natural-language questions about a model's activations. Here, we investigate to what extent activation oracles are suitable as chain-of-thought (CoT) monitors to flag potentially dangerous reasoning traces. Crucially, we study AOs' efficacy on CoT-related tasks, whether AOs are able to extract more information than surfaced in the reasoning trace, and to what extent trained monitors are robust against distribution shift. To facilitate our experiments, we introduce CoTWatch, a benchmark of seven mid-reasoning monitoring tasks labeled by the monitored model's own behavior, with a multilingual split in Chinese, German, Persian, and Swahili. Our results show that existing AOs encode more information than their supplied answers -- which we call the readout gap. To close this gap, we train MonitorAO as a multi-task CoT monitor. MonitorAO turns out to be the strongest and best-calibrated AO on CoTWatch, matches the average performance of task-specific linear probes, and outperforms a trained transcript monitor (TTM) that reads the surfaced reasoning trace at matched positions, though not one reading the full trace. On existing testbeds for AOs, MonitorAO scores similarly to or better than existing AOs. These results suggest that activation oracles are well-suited for CoT monitoring, which we deem particularly important as frontier models reason increasingly in latent space.",
         "title": "CoTWatch: Activation Oracles as Chain-of-Thought Monitors",
-        "upvotes": 12
-      },
-      "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "ActionMeshV2 animates a 3D asset by separating its identity from pose and generating compact pose sequences with a video-conditioned motion diffusion model, enabling fast, stable animation for meshes and 3D Gaussians.",
-        "authors": [
-          {
-            "name": "Remy Sabathier"
-          },
-          {
-            "name": "David Novotny"
-          },
-          {
-            "name": "Niloy J. Mitra"
-          },
-          {
-            "name": "Tom Monnier"
-          }
-        ],
-        "githubRepo": "https://github.com/facebookresearch/ActionMeshV2",
-        "githubStars": 282,
-        "id": "2612.29558",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://actionmeshv2.rsabathier.com/",
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Animating a 3D asset should change how it moves, not what it is. Yet recent feed-forward video-to-4D methods either regenerate the 3D latent of the asset at every frame, which is costly and lets its shape degrade, or only generate motion specific to mesh vertices or 3D Gaussians. We introduce ActionMeshV2, which animates a given 3D asset to follow the motion of a video, by building on generic VecSet latents of pretrained 3D generators. Our key insight is to factorize this 3D latent into a fixed identity, describing the shape of the asset, and a compact pose, given by a sparse set of explicit deformation nodes on its surface. Specifically, a learned decoupler extracts an identity from the latent, and, its counterpart, the coupler combines it with the nodes of any new pose to recover the latent of the animated asset. Animation thus reduces to generating pose sequences, with a motion diffusion model conditioned on the video and on the identity extracted once from the reference. This motion space is compact, with only 128 nodes per frame instead of thousands of latent tokens, and representation-agnostic, so that a single motion diffusion model animates both meshes and 3D Gaussians. Moreover, since the identity is never generated, it cannot drift, even on long sequences. On ActionBench, ActionMeshV2 outperforms prior work for both representations while being 11x faster than ActionMesh end to end, and improves over it by up to 23% on long sequences.",
-        "title": "ActionMeshV2: Self-Supervised 3D Shape Factorization for Long 4D Generation",
         "upvotes": 11
       },
-      "publishedAt": "2026-12-16T19:00:00.000Z"
+      "publishedAt": "2026-12-17T19:00:00.000Z"
     },
     {
       "paper": {
@@ -777,7 +777,7 @@
           }
         ],
         "githubRepo": "https://github.com/ZYT-AIM/WorldWalker",
-        "githubStars": 5,
+        "githubStars": 6,
         "id": "2612.30215",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -786,7 +786,7 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Recent advances in embodied AI demonstrate the navigation capabilities of vision-language models (VLMs). However, many specialized vision-and-language navigation (VLN) systems use fixed, task-specific interaction loops, limiting their ability to adapt to complex, long-horizon navigation and to general-purpose tasks beyond navigation. Even with a harness designed to help them complete navigation tasks, frontier VLMs still exhibit failures such as losing their bearings during extended exploration or stopping prematurely after mistaking a visually similar candidate for the intended target. We introduce WorldWalker, an approach for equipping general-purpose agents with embodied navigation capabilities. We build WorldWalker-Harness (WWH) by extending a general coding agent with navigation capabilities to support interaction with both the physical and digital worlds. We use supervised fine-tuning (SFT) on interleaved image-text navigation trajectories and general-purpose agent data, then apply large-scale closed-loop reinforcement learning (RL) in simulation. Across four navigation benchmarks, WorldWalker-122B achieves an average success rate (SR) of 83.4%, up from 42.7% for its Qwen3.5-122B-A10B base model and surpassing GPT-6 Astra (79.2%). The more efficient WorldWalker-35B achieves 81.7% mean SR after on-policy distillation (OPD) from WorldWalker-122B followed by closed-loop RL.",
         "title": "WorldWalker: Embodied Navigation as a Subtask for General-Purpose Agents",
-        "upvotes": 6
+        "upvotes": 7
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
     },
@@ -875,6 +875,40 @@
     },
     {
       "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Filipe Laitenberger"
+          },
+          {
+            "name": "Dawid Jan Kopiczko"
+          },
+          {
+            "name": "Patrick Haller"
+          },
+          {
+            "name": "Yuki M Asano"
+          },
+          {
+            "name": "Alan Akbik"
+          }
+        ],
+        "githubRepo": "https://github.com/Thiggel/Spinning-Straw-into-Gold",
+        "githubStars": 1,
+        "id": "2612.04365",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at depth 3 by up to 15 points, above Qwen2.5-14B and 32B trained on the same corpus, and by up to 6.4 points on FOLIO, 6.7 on the multi-step subtasks of BIG-Bench Hard and 4.4 on GPQA-Diamond, while general benchmarks stay mostly unchanged. With 1% of the mixture, 93-98% of the model's derivations for held-out 25-step problems are correct, against 0.3% for the baseline. The same number of additional model-written reasoning examples gains at most a fifth as much. Procedural traces without logic recover much of the ProofWriter and FOLIO gain, whereas the gain on held-out generator problems and most of the gain on web of lies need the deduction data. With English derivations the ProofWriter gain holds on six models from three families, and the direct-answer gains persist through reinforcement learning on math. Since such data needs neither a teacher model nor human annotation, program-written procedures could play a larger role in future instruction-tuning corpora.",
+        "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
+        "upvotes": 4
+      },
+      "publishedAt": "2026-12-17T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "An evaluation framework combining formal bounds, multi-seed designs, and diagnostics separates genuine pretraining gains from random seed noise and supports principled scaling decisions for language model recipes.",
         "authors": [
           {
@@ -935,7 +969,7 @@
           }
         ],
         "githubRepo": "https://github.com/sailab-ai/claws",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2612.13841",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -975,40 +1009,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Filipe Laitenberger"
-          },
-          {
-            "name": "Dawid Jan Kopiczko"
-          },
-          {
-            "name": "Patrick Haller"
-          },
-          {
-            "name": "Yuki M Asano"
-          },
-          {
-            "name": "Alan Akbik"
-          }
-        ],
-        "githubRepo": "https://github.com/Thiggel/Spinning-Straw-into-Gold",
-        "githubStars": 1,
-        "id": "2612.04365",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Synthetic instruction-tuning data is usually written by another language model. We study the opposite extreme, multi-hop deduction problems and solutions written by a short program, which are correct by construction and contain no world knowledge. Replacing 5-40% of an instruction-tuning mixture with such documents raises the accuracy of Qwen2.5-7B on ProofWriter at depth 3 by up to 15 points, above Qwen2.5-14B and 32B trained on the same corpus, and by up to 6.4 points on FOLIO, 6.7 on the multi-step subtasks of BIG-Bench Hard and 4.4 on GPQA-Diamond, while general benchmarks stay mostly unchanged. With 1% of the mixture, 93-98% of the model's derivations for held-out 25-step problems are correct, against 0.3% for the baseline. The same number of additional model-written reasoning examples gains at most a fifth as much. Procedural traces without logic recover much of the ProofWriter and FOLIO gain, whereas the gain on held-out generator problems and most of the gain on web of lies need the deduction data. With English derivations the ProofWriter gain holds on six models from three families, and the direct-answer gains persist through reinforcement learning on math. Since such data needs neither a teacher model nor human annotation, program-written procedures could play a larger role in future instruction-tuning corpora.",
-        "title": "Spinning Straw into Gold: Small Amounts of Synthetic Derivations Improve Reasoning in Instruction-Tuned Models",
-        "upvotes": 3
-      },
-      "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "SOLO enables on-policy reinforcement learning from recorded offline trajectories by turning them into self-supervised tasks that teach LLM agents to reason about environment dynamics, improving generalization and reducing forgetting compared with behavior cloning.",
         "authors": [
           {
@@ -1040,6 +1040,114 @@
         "upvotes": 3
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Ruixuan An"
+          },
+          {
+            "name": "Zeyu Zhang"
+          },
+          {
+            "name": "Xinxin Tang"
+          },
+          {
+            "name": "Dong Gong"
+          }
+        ],
+        "githubRepo": "https://github.com/Artificer-AI-Lab/TurboReflect",
+        "githubStars": 2,
+        "id": "2612.27680",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://artificer-ai-lab.github.io/TurboReflect/",
+        "publishedAt": "2026-11-15T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor's KV cache in place, KV cache quantization fits more resident contexts, and locality-aware prefill-decode (P/D) disaggregation favors the instance that holds each stage's context, within a relative decode-latency budget δ. For the second, adaptive draft length sets draft lengths from verification times measured on the deployment. Evaluated on offline batches over an internal agentic benchmark, LongBench-Internal, across four models spanning latent, grouped-query, and hybrid attention, TurboReflect reduces cost by up to 3.1x and decode latency by up to 5.2x relative to vLLM, and reduces cost by up to 2.7x even when vLLM enables its native speculative decoding, KV cache quantization, and P/D disaggregation, while preserving overall task performance.",
+        "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-11-14T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Uni-MapX is a robot-use agent that shares perception, planning, and manipulation in an online metric 3D point cloud derived from RGB wrist-camera motion without a depth sensor, achieving top scores on RoboDojo Agent tasks without task-specific training.",
+        "authors": [
+          {
+            "name": "Zhaolin Sun"
+          },
+          {
+            "name": "Fengyu Yang"
+          },
+          {
+            "name": "Sifan Zhou"
+          },
+          {
+            "name": "Ziyao Zeng"
+          },
+          {
+            "name": "Zhi Tao"
+          },
+          {
+            "name": "Zequn Qin"
+          },
+          {
+            "name": "Hanbin Zhao"
+          },
+          {
+            "name": "Hui Qian"
+          },
+          {
+            "name": "Alex Wong"
+          }
+        ],
+        "githubRepo": "https://github.com/zhaolin-Sun-AI/Uni-MapX",
+        "githubStars": 8,
+        "id": "2612.22483",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-17T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera motion, without a depth sensor. Each point records its precision and recency; contradicted points are removed, and unseen space stays empty. The controller acts and previews against this cloud, while the planner queries it as measurements and metric views before committing to motion. On the RoboDojo Agent tasks without task-specific training, Uni-MapX scores 98.58/100 with GPT-6.3 Astra (98.7% success) and 92.36 with Gemini 4 Neon, both above all entries on the public Agent board. Complete code and raw evaluation data are available at https://github.com/zhaolin-Sun-AI/Uni-MapX.",
+        "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-16T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "GenMap combines pretrained video diffusion transformers with direct geometric decoding to predict scene geometry, camera poses, intrinsics, and metric scale from sparse unposed images, showing video diffusion pretraining scales feed-forward 3D reconstruction better than DINO-based encoders.",
+        "authors": [
+          {
+            "name": "Qi Wu"
+          },
+          {
+            "name": "Tarasha Khurana"
+          },
+          {
+            "name": "Deva Ramanan"
+          },
+          {
+            "name": "Khiem Vuong"
+          }
+        ],
+        "githubRepo": "https://github.com/szqwu/GenMap",
+        "githubStars": 46,
+        "id": "2612.22925",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://gen-map.github.io/",
+        "publishedAt": "2026-12-14T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything models spanning 0.3B to 6.7B. After further training on the same datasets as MapAnything (Apache), our 14B model achieves the best pointmap accuracy in MapAnything's published benchmark, surpassing VGGT-Ω, Depth Anything 3, and MapAnything in both two- and four-view reconstruction. It reduces average pointmap error by over 30% relative to MapAnything (Apache) while seeing substantially fewer training images. These results establish video generative pretraining as a practical foundation for scaling feed-forward 3D reconstruction. Project page: https://gen-map.github.io/",
+        "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1090,7 +1198,7 @@
           }
         ],
         "githubRepo": "https://github.com/ExecWorld/execworld",
-        "githubStars": 5,
+        "githubStars": 7,
         "id": "2612.31059",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1102,83 +1210,6 @@
         "upvotes": 2
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Ruixuan An"
-          },
-          {
-            "name": "Zeyu Zhang"
-          },
-          {
-            "name": "Xinxin Tang"
-          },
-          {
-            "name": "Dong Gong"
-          }
-        ],
-        "githubRepo": "https://github.com/Artificer-AI-Lab/TurboReflect",
-        "githubStars": 2,
-        "id": "2612.27680",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://artificer-ai-lab.github.io/TurboReflect/",
-        "publishedAt": "2026-11-15T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Agentic reflection improves the reliability of large language models (LLMs) by chaining generation, feedback, and refinement stages over a shared context, while multiplying their inference cost. However, efficient agentic reflection faces two coupled challenges: inference engines run each stage as an independent request, causing redundant prefill of the shared context, and accelerating redundant decoding under KV cache quantization incurs deployment-dependent verification time over this context that can cancel its gains. We propose TurboReflect, a training-free, model-agnostic system that accelerates each reflection program as one unit. For the first challenge, program-level context reuse resumes each later stage from its predecessor's KV cache in place, KV cache quantization fits more resident contexts, and locality-aware prefill-decode (P/D) disaggregation favors the instance that holds each stage's context, within a relative decode-latency budget δ. For the second, adaptive draft length sets draft lengths from verification times measured on the deployment. Evaluated on offline batches over an internal agentic benchmark, LongBench-Internal, across four models spanning latent, grouped-query, and hybrid attention, TurboReflect reduces cost by up to 3.1x and decode latency by up to 5.2x relative to vLLM, and reduces cost by up to 2.7x even when vLLM enables its native speculative decoding, KV cache quantization, and P/D disaggregation, while preserving overall task performance.",
-        "title": "TurboReflect: Infrastructure Optimization for Efficient Agentic Reflection",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-11-14T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Uni-MapX is a robot-use agent that shares perception, planning, and manipulation in an online metric 3D point cloud derived from RGB wrist-camera motion without a depth sensor, achieving top scores on RoboDojo Agent tasks without task-specific training.",
-        "authors": [
-          {
-            "name": "Zhaolin Sun"
-          },
-          {
-            "name": "Fengyu Yang"
-          },
-          {
-            "name": "Sifan Zhou"
-          },
-          {
-            "name": "Ziyao Zeng"
-          },
-          {
-            "name": "Zhi Tao"
-          },
-          {
-            "name": "Zequn Qin"
-          },
-          {
-            "name": "Hanbin Zhao"
-          },
-          {
-            "name": "Hui Qian"
-          },
-          {
-            "name": "Alex Wong"
-          }
-        ],
-        "githubRepo": "https://github.com/zhaolin-Sun-AI/Uni-MapX",
-        "githubStars": 5,
-        "id": "2612.22483",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Language models can now operate robots: they look through the robot's cameras, write control code, and read back what happened. Yet manipulation is metric. A plug meets its socket within millimetres, and images do not say where things are. We present Uni-MapX, a robot-use agent whose perception, planning and manipulation share one state: a metric 3D point cloud built online from RGB wrist-camera motion, without a depth sensor. Each point records its precision and recency; contradicted points are removed, and unseen space stays empty. The controller acts and previews against this cloud, while the planner queries it as measurements and metric views before committing to motion. On the RoboDojo Agent tasks without task-specific training, Uni-MapX scores 98.58/100 with GPT-6.3 Astra (98.7% success) and 92.36 with Gemini 4 Neon, both above all entries on the public Agent board. Complete code and raw evaluation data are available at https://github.com/zhaolin-Sun-AI/Uni-MapX.",
-        "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
-        "upvotes": 2
-      },
-      "publishedAt": "2026-12-16T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1250,37 +1281,6 @@
         "upvotes": 1
       },
       "publishedAt": "2026-12-16T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "GenMap combines pretrained video diffusion transformers with direct geometric decoding to predict scene geometry, camera poses, intrinsics, and metric scale from sparse unposed images, showing video diffusion pretraining scales feed-forward 3D reconstruction better than DINO-based encoders.",
-        "authors": [
-          {
-            "name": "Qi Wu"
-          },
-          {
-            "name": "Tarasha Khurana"
-          },
-          {
-            "name": "Deva Ramanan"
-          },
-          {
-            "name": "Khiem Vuong"
-          }
-        ],
-        "githubRepo": "https://github.com/szqwu/GenMap",
-        "githubStars": 44,
-        "id": "2612.22925",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://gen-map.github.io/",
-        "publishedAt": "2026-12-14T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Most multi-view feed-forward 3D reconstruction models build on image encoders pretrained through self-distillation (e.g., DINO). We show that video diffusion models offer a stronger foundation for scaling 3D reconstruction, delivering greater gains in geometric accuracy as pretrained model capacity increases. Video generation provides scalable self-supervision for learning relationships across observations, but transferring these priors to multi-view geometric prediction requires an effective architecture. We introduce GenMap, a feed-forward model that combines pretrained video diffusion transformers with direct geometric decoding to jointly predict scene geometry, camera poses, intrinsics, and metric scale from sparse, unposed images in a single forward pass. Using the same training data, geometric supervision, and training schedule, video diffusion backbones ranging from 1.3B to 14B parameters exhibit substantially steeper accuracy improvements than DINO-initialized MapAnything models spanning 0.3B to 6.7B. After further training on the same datasets as MapAnything (Apache), our 14B model achieves the best pointmap accuracy in MapAnything's published benchmark, surpassing VGGT-Ω, Depth Anything 3, and MapAnything in both two- and four-view reconstruction. It reduces average pointmap error by over 30% relative to MapAnything (Apache) while seeing substantially fewer training images. These results establish video generative pretraining as a practical foundation for scaling feed-forward 3D reconstruction. Project page: https://gen-map.github.io/",
-        "title": "GenMap: Scaling Feed-Forward 3D Reconstruction with Video Generative Priors",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-12-13T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1446,6 +1446,6 @@
       "publishedAt": "2026-12-11T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-23T11:21:16.237638+00:00",
+  "fetched_at": "2026-12-25T08:38:12.994472+00:00",
   "limit": 100
 }

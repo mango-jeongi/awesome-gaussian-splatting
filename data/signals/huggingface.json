@@ -8456,6 +8456,123 @@
       "status": "not_found",
       "values": {}
     },
+    "2406.06216": {
+      "fetched_at": "2026-12-25T08:38:36.605091Z",
+      "last_attempt_at": "2026-12-25T08:38:36.605091Z",
+      "next_retry_at": null,
+      "provider": "huggingface",
+      "provider_id": "2406.06216",
+      "response_schema_version": "hf-paper-v2",
+      "status": "ok",
+      "values": {
+        "linked_spaces": [],
+        "linked_spaces_complete": true,
+        "linked_spaces_total": 0,
+        "project_page_evidence": "https://srameo.github.io/projects/le3d",
+        "provider_ai_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2406.06216",
+          "text": "LE3D enhances 3D Gaussian Splatting for real-time HDR rendering from RAW images, particularly in low light, by improving structure-from-motion and using a Color MLP for color representation."
+        },
+        "provider_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2406.06216",
+          "text": "Volumetric rendering based methods, like NeRF, excel in HDR view synthesis\nfrom RAWimages, especially for nighttime scenes. While, they suffer from long\ntraining times and cannot perform real-time rendering due to dense sampling\nrequirements. The advent of 3D Gaussian Splatting (3DGS) enables real-time\nrendering and faster training. However, implementing RAW image-based view\nsynthesis directly using 3DGS is challenging due to its inherent drawbacks: 1)\nin nighttime scenes, extremely low SNR leads to poor structure-from-motion\n(SfM) estimation in distant views; 2) the limited representation capacity of\nspherical harmonics (SH) function is unsuitable for RAW linear color space; and\n3) inaccurate scene structure hampers downstream tasks such as refocusing. To\naddress these issues, we propose LE3D (Lighting Every darkness with 3DGS). Our\nmethod proposes Cone Scatter Initialization to enrich the estimation of SfM,\nand replaces SH with a Color MLP to represent the RAW linear color space.\nAdditionally, we introduce depth distortion and near-far regularizations to\nimprove the accuracy of scene structure for downstream tasks. These designs\nenable LE3D to perform real-time novel view synthesis, HDR rendering,\nrefocusing, and tone-mapping changes. Compared to previous volumetric rendering\nbased methods, LE3D reduces training time to 1% and improves rendering speed by\nup to 4,000 times for 2K resolution images in terms of FPS. Code and viewer can\nbe found in https://github.com/Srameo/LE3D ."
+        },
+        "repository_evidence": {
+          "ownership": "unverified",
+          "url": "https://github.com/Srameo/LE3D"
+        },
+        "source_url": "https://huggingface.co/papers/2406.06216",
+        "stars": 236,
+        "submitted_on_daily_at": "2024-06-11T00:00:00.000Z",
+        "upvotes": 19
+      }
+    },
+    "2406.06367": {
+      "fetched_at": "2026-12-25T08:38:36.605091Z",
+      "last_attempt_at": "2026-12-25T08:38:36.605091Z",
+      "next_retry_at": null,
+      "provider": "huggingface",
+      "provider_id": "2406.06367",
+      "response_schema_version": "hf-paper-v2",
+      "status": "ok",
+      "values": {
+        "linked_spaces": [],
+        "linked_spaces_complete": true,
+        "linked_spaces_total": 0,
+        "project_page_evidence": null,
+        "provider_ai_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2406.06367",
+          "text": "MVGamba, a lightweight Gaussian reconstruction model using a state space model, enhances 3D content generation by addressing multi-view inconsistency with fewer resources."
+        },
+        "provider_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2406.06367",
+          "text": "Recent 3D large reconstruction models (LRMs) can generate high-quality 3D\ncontent in sub-seconds by integrating multi-view diffusion models with scalable\nmulti-view reconstructors. Current works further leverage 3D Gaussian Splatting\nas 3D representation for improved visual quality and rendering efficiency.\nHowever, we observe that existing Gaussian reconstruction models often suffer\nfrom multi-view inconsistency and blurred textures. We attribute this to the\ncompromise of multi-view information propagation in favor of adopting powerful\nyet computationally intensive architectures (e.g., Transformers). To address\nthis issue, we introduce MVGamba, a general and lightweight Gaussian\nreconstruction model featuring a multi-view Gaussian reconstructor based on the\nRNN-like State Space Model (SSM). Our Gaussian reconstructor propagates causal\ncontext containing multi-view information for cross-view self-refinement while\ngenerating a long sequence of Gaussians for fine-detail modeling with linear\ncomplexity. With off-the-shelf multi-view diffusion models integrated, MVGamba\nunifies 3D generation tasks from a single image, sparse images, or text\nprompts. Extensive experiments demonstrate that MVGamba outperforms\nstate-of-the-art baselines in all 3D content generation scenarios with\napproximately only 0.1times of the model size."
+        },
+        "repository_evidence": null,
+        "source_url": "https://huggingface.co/papers/2406.06367",
+        "submitted_on_daily_at": null,
+        "upvotes": 1
+      }
+    },
+    "2406.06521": {
+      "fetched_at": "2026-12-25T08:38:36.605091Z",
+      "last_attempt_at": "2026-12-25T08:38:36.605091Z",
+      "next_retry_at": null,
+      "provider": "huggingface",
+      "provider_id": "2406.06521",
+      "response_schema_version": "hf-paper-v2",
+      "status": "ok",
+      "values": {
+        "linked_spaces": [
+          {
+            "id": "WitneyWW/weekly-1008",
+            "relationship": "provider_linked_not_verified_official",
+            "url": "https://huggingface.co/spaces/WitneyWW/weekly-1008"
+          }
+        ],
+        "linked_spaces_complete": true,
+        "linked_spaces_total": 1,
+        "project_page_evidence": null,
+        "provider_ai_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2406.06521",
+          "text": "PGSR improves 3D Gaussian Splatting surface reconstruction via unbiased depth rendering, geometric regularization, and exposure compensation for high-fidelity geometry and rendering."
+        },
+        "provider_summary": {
+          "provider": "huggingface",
+          "source_url": "https://huggingface.co/papers/2406.06521",
+          "text": "Recently, 3D Gaussian Splatting (3DGS) has attracted widespread attention due to its high-quality rendering, and ultra-fast training and rendering speed. However, due to the unstructured and irregular nature of Gaussian point clouds, it is difficult to guarantee geometric reconstruction accuracy and multi-view consistency simply by relying on image reconstruction loss. Although many studies on surface reconstruction based on 3DGS have emerged recently, the quality of their meshes is generally unsatisfactory. To address this problem, we propose a fast planar-based Gaussian splatting reconstruction representation (PGSR) to achieve high-fidelity surface reconstruction while ensuring high-quality rendering. Specifically, we first introduce an unbiased depth rendering method, which directly renders the distance from the camera origin to the Gaussian plane and the corresponding normal map based on the Gaussian distribution of the point cloud, and divides the two to obtain the unbiased depth. We then introduce single-view geometric, multi-view photometric, and geometric regularization to preserve global geometric accuracy. We also propose a camera exposure compensation model to cope with scenes with large illumination variations. Experiments on indoor and outdoor scenes show that our method achieves fast training and rendering while maintaining high-fidelity rendering and geometric reconstruction, outperforming 3DGS-based and NeRF-based methods."
+        },
+        "repository_evidence": null,
+        "source_url": "https://huggingface.co/papers/2406.06521",
+        "submitted_on_daily_at": null,
+        "upvotes": 0
+      }
+    },
+    "2406.07329": {
+      "fetched_at": null,
+      "last_attempt_at": "2026-12-25T08:38:36.605091Z",
+      "next_retry_at": "2027-01-01T08:38:36.605091Z",
+      "provider": "huggingface",
+      "provider_id": null,
+      "response_schema_version": "1",
+      "status": "not_found",
+      "values": {}
+    },
+    "2406.07499": {
+      "fetched_at": null,
+      "last_attempt_at": "2026-12-25T08:38:36.605091Z",
+      "next_retry_at": "2027-01-01T08:38:36.605091Z",
+      "provider": "huggingface",
+      "provider_id": null,
+      "response_schema_version": "1",
+      "status": "not_found",
+      "values": {}
+    },
     "2611.07902": {
       "fetched_at": null,
       "last_attempt_at": "2026-11-09T16:21:42.441841Z",

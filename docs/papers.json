@@ -1,8 +1,536 @@
 {
   "schema_version": "1.0.0",
-  "last_updated": "2026-12-24T08:20:42Z",
-  "total_count": 4460,
+  "last_updated": "2026-12-25T08:38:09Z",
+  "total_count": 4469,
   "papers": [
+    {
+      "id": "2612.40948",
+      "arxiv_id": "2612.40948",
+      "doi": null,
+      "source": "arxiv",
+      "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+      "authors": [
+        "Wenzhi He",
+        "Yang Li"
+      ],
+      "first_author": "He et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": "AAAI 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.40948",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.40948v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.40948",
+            "value": "AAAI 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.40948",
+      "pdf_url": "https://arxiv.org/pdf/2612.40948.pdf",
+      "code_url": null,
+      "project_url": "https://vpx-ecnu.github.io/SplatWorlds-web",
+      "abstract": "Vision-language-action (VLA) models and visuomotor policies have advanced robot manipulation, yet their generalization to unseen environments remains limited by the lack of environment diversity in training data. Real-world data collection is costly, while existing synthetic data generation approaches often struggle to simultaneously achieve environment diversity, visual realism, scalability, and efficiency. We introduce SplatWorlds, a generative robot data engine built on 3D Gaussian Splatting (3DGS) world model that efficiently scales visual environment diversity. Our key insight is to decouple static visual environments from dynamic robot-object interactions. SplatWorlds automatically generates diverse and visually realistic 3DGS scenes, converts them into robot manipulation environments, collects physics-grounded interaction seeds once, and reuses them across multiple environments through low-cost offline environment recomposition. On a single H20 GPU, offline recomposition takes 3.2 seconds per sample, providing a $2{,}076.8\\times$ marginal speedup over the 2D world model Cosmos 3. Moreover, we construct SplatWorlds-1K with 1,116 3DGS manipulation environments for diverse robot data synthesis, and SplatWorlds-Benchmark for policy evaluation across four unseen environment sources. Across these environments, $π_{0.5}$ trained on SplatWorlds data achieves an average success rate of 82.7%, compared with 72.4% for the best RoboSplat setting. When combined with limited real-world data, SplatWorlds further improves the real-world success rate of $π_{0.5}$ from 72.2% to 91.1%. These results demonstrate efficient scaling of environment diversity and improved cross-environment generalization.",
+      "tldr": "Introduces SplatWorlds, a generative robot data engine built on 3D Gaussian Splatting (3DGS) world model that efficiently scales visual environment diversity.",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction",
+        "Active Perception, SLAM & Robotics"
+      ],
+      "tags": [
+        "Feed-Forward",
+        "Physics & Simulation",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.RO",
+      "comment": "Accepted at AAAI 2027. Project page: https://vpx-ecnu.github.io/SplatWorlds-web",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.40864",
+      "arxiv_id": "2612.40864",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Semantic-ATDOM: Open-Vocabulary Semantic Active TDOM Generation from UAV Imagery",
+      "authors": [
+        "Wanyun Li",
+        "Zipeng Xu",
+        "Shiquan Liu",
+        "Yifei Yu",
+        "Tengfei Wang",
+        "Zongqian Zhan",
+        "Xin Wang"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.40864",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.40864v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.40864",
+      "pdf_url": "https://arxiv.org/pdf/2612.40864.pdf",
+      "code_url": null,
+      "project_url": "https://semantic-atdom.pages.dev/",
+      "abstract": "Near real-time semantic TDOM (True Digital Orthophoto Map) generation from UAV imagery is crucial for disaster response, demanding active, low-latency processing during image acquisition. We present Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary segmentation. Specifically, we enhance incremental 3D Gaussian optimization with a hierarchical structure, propagating pixel-wise semantic labels from foundation models to 3D Gaussians via reliability-weighted mapping. To address inconsistent cross-view semantic labels, we introduce a multi-view fusion mechanism that incrementally updates semantic states of Gaussians using historical and incoming image contexts. For robust orthographic output, a heuristic strategy eliminates Gaussians with excessive scale and insufficient viewing-direction support. Experiments show that our framework achieves competitive performance compared to state-of-the-art methods on indoor scenes, and consistently outperforms existing approaches in semantic accuracy and per-image latency on large-scale UAV scenes. Project page: https://semantic-atdom.pages.dev/",
+      "tldr": "Presents Semantic-ATDOM, a novel framework that actively generates semantic 2D panoramic maps via integrating online SfM, incremental 3D Gaussian Splatting (3DGS) optimization, and 2D open-vocabulary...",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes"
+      ],
+      "tags": [
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Project page: https://semantic-atdom.pages.dev/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.40339",
+      "arxiv_id": "2612.40339",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Motion from Doppler: Evaluating and Correcting Vehicle Motion in Dynamic Gaussian Splatting of Driving Scenes",
+      "authors": [
+        "Jianyu Wang",
+        "Junchen Liu",
+        "Yinhe Li",
+        "Xuyuan Lin",
+        "Zeyu Li",
+        "Mingxuan Song",
+        "Kaizhi Wang"
+      ],
+      "first_author": "Wang et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.40339",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.40339v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.40339",
+      "pdf_url": "https://arxiv.org/pdf/2612.40339.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Dynamic Gaussian splatting reconstructs driving scenes that re-render convincingly, yet the reconstructed vehicles do not necessarily move correctly. On OmniHD-Scenes, three recent self-supervised methods achieve up to 29.9 dB PSNR on held-out frames while moving vehicles at only 1-17% of the ground-truth speed. The error remains hidden because a monocular camera can barely observe motion along its line of sight and held-out frames lie between training frames, which bound the position error. We evaluate motion causally: a reconstruction built from 3 s of history must extrapolate the next 1.9 s, so velocity errors become position errors that images cannot hide. This exposes a second problem: even for rigid vehicle instances started from a LiDAR-track velocity, photometric training makes this velocity unreliable at the last training frame. Automotive radar measures the missing line-of-sight component through Doppler. MoDo (Motion from Doppler) initializes each instance from a velocity fused from the LiDAR track and Doppler and keeps it in training with an instance-gated Doppler loss. On 20 test scenes, MoDo halves the 1-2 s forecast error of the same instances trained without radar. Constraining the velocity to the LiDAR track during training reduces this error by about a third, and Doppler yields a further one-third reduction. MoDo matches direct extrapolation of the fused measurement and produces a renderable scene. A shuffled-Doppler control and twelve synthetic scenes with exact motion confirm that the gain arises from the Doppler values.",
+      "tldr": "Dynamic Gaussian splatting reconstructs driving scenes that re-render convincingly, yet the reconstructed vehicles do not necessarily move correctly.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "Autonomous Driving & Urban Scenes"
+      ],
+      "tags": [
+        "4DGS",
+        "LiDAR-Fusion",
+        "Autonomous Driving",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "36 pages, including supplementary material",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.41122",
+      "arxiv_id": "2612.41122",
+      "doi": null,
+      "source": "arxiv",
+      "title": "HyViGS-SLAM: Hybrid Gaussian Splatting SLAM with Classical Visual-Inertial Estimation and Geometric Foundation Model",
+      "authors": [
+        "Junxiang Pang",
+        "Lipu Zhou"
+      ],
+      "first_author": "Pang et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.41122",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.41122v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.41122",
+      "pdf_url": "https://arxiv.org/pdf/2612.41122.pdf",
+      "code_url": null,
+      "project_url": "https://geneta2580.github.io/HyViGS-SLAM.io/",
+      "abstract": "Gaussian Splatting (GS) enables SLAM systems to construct dense maps with high-quality rendering, but balancing localization accuracy, rendering quality, and computational efficiency remains challenging. Classical sparse SLAM provides efficient localization but limited geometric priors for Gaussian mapping, while learning-based dense visual estimation introduces substantial computational costs. Geometric foundation models (GFMs) offer an alternative by providing dense geometric priors through feed-forward inference. Therefore, we propose HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture. A classical visual-inertial estimator provides real-time pose estimates, while a GFM predicts dense geometric priors. The Gaussian mapper incrementally constructs and optimizes the map using these geometric priors. To further improve mapping efficiency, we organize Gaussian map expansion and optimization at the batch level and decouple density control from the number of optimization iterations. Experiments on multiple real-world datasets demonstrate that HyViGS-SLAM achieves competitive localization accuracy and high-quality rendering while reducing computational and memory requirements. Across ORI sequences R03-R05, HyViGS-SLAM achieves 2.36 to 3.02 times the reported frame rates of VINGS-Mono and VIGS-SLAM, with 57.9% to 71.8% lower reported peak GPU memory usage. We will release our source code at https://geneta2580.github.io/HyViGS-SLAM.io/.",
+      "tldr": "Therefore, we propose HyViGS-SLAM, an efficient hybrid GS-SLAM system that combines classical visual-inertial estimation with GFM in an asynchronous architecture.",
+      "primary_category": "Active Perception, SLAM & Robotics",
+      "categories": [
+        "Active Perception, SLAM & Robotics",
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "SLAM",
+        "Feed-Forward",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.RO",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.41358",
+      "arxiv_id": "2612.41358",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Group-Splat: Ray-Consistently Quantized Gaussian Features for 3D Scene Segmentation",
+      "authors": [
+        "Gilhan Park",
+        "Tae-Young Kim",
+        "SuBeen Lee",
+        "Sanghoon Han",
+        "Jae-Pil Heo"
+      ],
+      "first_author": "Park et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": "AAAI 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.41358",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.41358v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.41358",
+            "value": "AAAI 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.41358",
+      "pdf_url": "https://arxiv.org/pdf/2612.41358.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "3D scene segmentation aims to assign consistent instance labels to each element of a 3D representation, enabling applications like scene editing. Recent approaches built on 3D Gaussian Splatting (3DGS) achieve this by augmenting each Gaussian with a learnable feature vector. Since obtaining consistent instance annotations across multiple views is costly, these approaches commonly rely on 2D pseudo-labels from zero-shot tracking models to supervise Gaussian features and lift 2D instance identities into 3D representations. However, these pseudo-labels are not guaranteed to be consistent across views: the same object can be assigned different instance IDs, particularly at occlusions and viewpoint transitions. Under conflicting supervision, Gaussian features struggle to converge to a single instance representation. Moreover, $α$-blending poses a challenge at the pixel level: when different Gaussian features are blended along a ray, the weighted aggregation produces less discriminative pixel representations. To address these issues, we propose Group-Splat, which quantizes each Gaussian feature vector to its nearest prototype in a learnable codebook, with an orthogonality constraint to preserve discriminative power, forcing every Gaussian to commit to a single group rather than converging to intermediate representations. Moreover, beyond the Gaussian level, we also address pixel feature degradation by encouraging Gaussians along a ray to share the same group, reducing feature mixing during rendering. Finally, a noise-robust objective stabilizes training against imperfect pseudo-labels. Our experiments demonstrate that Group-Splat achieves state-of-the-art performance through its robustness to noisy pseudo-label supervision.",
+      "tldr": "Proposes Group-Splat, which quantizes each Gaussian feature vector to its nearest prototype in a learnable codebook, with an orthogonality constraint to preserve discriminative power, forcing every Gaussian...",
+      "primary_category": "Generative Priors & 3D Reconstruction",
+      "categories": [
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "Accepted to AAAI 2027. Extended version with technical appendix",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.40687",
+      "arxiv_id": "2612.40687",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Compact and Unified Feed-Forward 4D Gaussian Splatting",
+      "authors": [
+        "Minseo Lee",
+        "Joonhyuk Park",
+        "Byeonghyeon Lee",
+        "Minhyeok Roh",
+        "Bongho Lee",
+        "Joonsoo Kim",
+        "Eunbyung Park"
+      ],
+      "first_author": "Lee et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.40687",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.40687v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.40687",
+      "pdf_url": "https://arxiv.org/pdf/2612.40687.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "4D Gaussian Splatting (4DGS) enables high-fidelity reconstruction and real-time rendering of dynamic scenes. Despite advances in feed-forward methods that avoid costly per-scene optimization, producing compact, spatiotemporally consistent representations of long multi-view sequences remains challenging. We present a pose-free, feed-forward framework that reconstructs a unified, compact 4D Gaussian representation from unposed videos captured by static, synchronized cameras. First, we introduce an autoregressive reconstruction scheme that combines efficient chunk-wise processing with reference and previous-chunk memories maintained in a key--value (KV) cache. These memories promote spatial and temporal consistency without the computational overhead of global attention across the entire sequence. Second, inspired by the predict-and-correct principle of video compression, we reuse previously reconstructed Gaussians and allocate new ones only where reconstruction errors indicate they are needed, reducing redundancy within and across chunks. Applying this strategy during autoregressive training encourages Gaussians to persist across chunks. Our method achieves higher PSNR than NoPo4D with 93--95% fewer Gaussians on N3DV and ExoRecon and reduces chunk-boundary jitter on N3DV.",
+      "tldr": "Presents a pose-free, feed-forward framework that reconstructs a unified, compact 4D Gaussian representation from unposed videos captured by static, synchronized cameras.",
+      "primary_category": "Dynamic & 4DGS",
+      "categories": [
+        "Dynamic & 4DGS",
+        "2D Gaussians, Geometry & Compression"
+      ],
+      "tags": [
+        "4DGS",
+        "Feed-Forward",
+        "Sparse-View",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.41138",
+      "arxiv_id": "2612.41138",
+      "doi": null,
+      "source": "arxiv",
+      "title": "C$^3$Splat: Causal Cross-View Compression for Feed-Forward 3D Gaussian Splatting",
+      "authors": [
+        "Jiazhen Dong",
+        "Lei Liu"
+      ],
+      "first_author": "Dong et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.41138",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.41138v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.41138",
+      "pdf_url": "https://arxiv.org/pdf/2612.41138.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Recent feed-forward 3D Gaussian Splatting (3DGS) compression methods achieve substantial rate-distortion gains over directly compressing large sets of unordered Gaussian primitives by coding multi-view intermediate features. However, these view-wise latent streams are still entropy-coded independently, underexploiting cross-view redundancy and its strong dependence on inter-view geometry. To address this, we introduce C$^3$Splat, a Causal Cross-view Compression framework for feed-forward 3DGS, in which each view's entropy model is conditioned on previously decoded views and decoder-available geometry. C$^3$Splat aligns decoded reference features to the current view using predicted depth and camera geometry, adaptively aggregates references according to spatial reliability, and combines the resulting cross-view condition with the existing single-view hierarchical prior to refine the probability distribution used for arithmetic coding. On the 8-view DL3DV-Benchmark, C$^3$Splat achieves a PSNR BD-rate of $-21.26\\%$ over CodecSplat. We further find that bitrate savings are strongly correlated with geometric view overlap and increase with the number of input views. These results establish cross-view causal entropy modeling as an effective mechanism for exploiting cross-view redundancy toward more compact feed-forward 3DGS representations.",
+      "tldr": "To address this, we introduce C$^3$Splat, a Causal Cross-view Compression framework for feed-forward 3DGS, in which each view's entropy model is conditioned on previously decoded views and decoder-available...",
+      "primary_category": "2D Gaussians, Geometry & Compression",
+      "categories": [
+        "2D Gaussians, Geometry & Compression",
+        "Generative Priors & 3D Reconstruction"
+      ],
+      "tags": [
+        "Feed-Forward",
+        "Compression",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.40857",
+      "arxiv_id": "2612.40857",
+      "doi": null,
+      "source": "arxiv",
+      "title": "Adaptive Multi-Primitive Splatting for 3D Scene Reconstruction",
+      "authors": [
+        "Stanley Edward",
+        "Alejandro Amat",
+        "Albert Mosella-Montoro",
+        "Francisco Vicente Carrasco",
+        "Fernando De la Torre"
+      ],
+      "first_author": "Edward et al.",
+      "published_date": "2026-12-24",
+      "updated_date": "2026-12-24",
+      "year": 2026,
+      "month": 12,
+      "venue": "3DV 2027",
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.40857",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.40857v1",
+            "value": "2026-12-24",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2612.40857",
+            "value": "3DV 2027",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.40857",
+      "pdf_url": "https://arxiv.org/pdf/2612.40857.pdf",
+      "code_url": null,
+      "project_url": "https://humansensinglab.github.io/amps/",
+      "abstract": "3D Gaussian Splatting (3DGS) enables real-time novel view synthesis with high fidelity, but existing methods commit to a single primitive type uniformly across the scene, paying its representational cost everywhere regardless of whether local content warrants it. We introduce Adaptive Multi-Primitive Splatting (AMPS), a framework to adaptively reassign splatting primitives across heterogeneous types during training within a unified system. AMPS assigns primitives based on local geometry and appearance, guided by scene-specific signals including specular, depth, visibility, and edge information. Our unified rasterizer renders all primitive types in a single pass, along with heterogeneous densification and an adaptive budget for capacity allocation. We evaluate AMPS using Gaussian, Beta, and Triangle primitives across diverse indoor and outdoor scenes, matching or exceeding state-of-the-art baselines in reconstruction quality with fewer primitives. These results suggest that adaptive heterogeneous composition is primarily a capacity-efficiency mechanism: routing primitives to where they are cost-effective outperforms committing to any single type globally.The project page: https://humansensinglab.github.io/amps/",
+      "tldr": "Introduces Adaptive Multi-Primitive Splatting (AMPS), a framework to adaptively reassign splatting primitives across heterogeneous types during training within a unified system.",
+      "primary_category": "Foundations & Acceleration",
+      "categories": [
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "CUDA & Rasterization",
+        "Densification & Pruning",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": "3DV 2027. Project page: https://humansensinglab.github.io/amps/ . 17 pages, 14 figures, 13 tables",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
     {
       "id": "2612.38455",
       "arxiv_id": "2612.38455",
@@ -192,6 +720,72 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page : https://wwwjjn.github.io/VCSplat-project_page/",
+      "citation_count": 0,
+      "influential_citation_count": 0,
+      "openalex_id": null,
+      "referenced_works": [],
+      "db_citation_count": 0,
+      "db_citations": [],
+      "db_references": []
+    },
+    {
+      "id": "2612.39900",
+      "arxiv_id": "2612.39900",
+      "doi": null,
+      "source": "arxiv",
+      "title": "SpecGS: Frequency-Spatial Support Coupled Gaussian Splatting for Memory-Efficient Large-Scale Scene Reconstruction",
+      "authors": [
+        "Changbai Li",
+        "Shuo Yang",
+        "Huobin Tan",
+        "Linlin Yang",
+        "Kaiyao Zhu",
+        "Tongfei Chen",
+        "Shuwei Shao",
+        "Sheng Xu",
+        "Baochang Zhang"
+      ],
+      "first_author": "Li et al.",
+      "published_date": "2026-12-23",
+      "updated_date": "2026-12-23",
+      "year": 2026,
+      "month": 12,
+      "venue": null,
+      "published_date_precision": "day",
+      "date_placement": "observed",
+      "publication_date": null,
+      "publication_year": null,
+      "publication_date_precision": "unknown",
+      "arxiv_doi": "10.48550/arxiv.2612.39900",
+      "metadata_evidence": {
+        "published_date": [
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.39900v1",
+            "value": "2026-12-23",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ]
+      },
+      "paper_url": "https://arxiv.org/abs/2612.39900",
+      "pdf_url": "https://arxiv.org/pdf/2612.39900.pdf",
+      "code_url": null,
+      "project_url": null,
+      "abstract": "Despite the success of 3D Gaussian Splatting (3DGS) in real-time rendering, reconstructing large-scale urban scenes remains challenging. Due to the inherent low-pass nature of Gaussian primitives, capturing high-frequency details (e.g., sharp edges and intricate textures) typically requires excessive primitive densification. Consequently, many existing methods rely on multi-GPU training or scene partitioning to scale reconstruction. We propose SpecGS, a 3DGS framework that improves scalability through frequency-guided Gaussian adaptation. SpecGS estimates Gaussian-level high-frequency evidence from image-space frequency responses and couples it with spatial-support regulation and densification prioritization, enabling representation capacity to be preferentially allocated to regions requiring fine-detail reconstruction. Moreover, to ensure stable optimization at scale, we introduce a three-stage optimization strategy with an Adaptive Convergence Trigger (ACT) that automatically schedules coarse-to-fine resolution progression based on optimization saturation. At the final stage, Difference-of-Gaussian (DoG) supervision further emphasizes high-frequency reconstruction while providing the frequency evidence used for Gaussian adaptation. Experiments on multiple urban datasets demonstrate that SpecGS achieves a favorable quality-efficiency trade-off with significantly fewer primitives and reduced memory consumption, enabling practical city-scale reconstruction on a single GPU.",
+      "tldr": "Proposes SpecGS, a 3DGS framework that improves scalability through frequency-guided Gaussian adaptation.",
+      "primary_category": "Autonomous Driving & Urban Scenes",
+      "categories": [
+        "Autonomous Driving & Urban Scenes",
+        "Foundations & Acceleration"
+      ],
+      "tags": [
+        "Densification & Pruning",
+        "Foundations"
+      ],
+      "primary_arxiv_category": "cs.CV",
+      "comment": null,
       "citation_count": 0,
       "influential_citation_count": 0,
       "openalex_id": null,
@@ -6356,7 +6950,7 @@
       ],
       "first_author": "Deng et al.",
       "published_date": "2026-12-11",
-      "updated_date": "2026-12-11",
+      "updated_date": "2026-12-24",
       "year": 2026,
       "month": 12,
       "venue": null,
@@ -6371,6 +6965,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2612.18550v1",
+            "value": "2026-12-11",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2612.18550v2",
             "value": "2026-12-11",
             "observed_at": null,
             "reviewed_by": null,
@@ -30457,7 +31059,7 @@
       ],
       "first_author": "Ryu et al.",
       "published_date": "2026-11-09",
-      "updated_date": "2026-11-09",
+      "updated_date": "2026-12-24",
       "year": 2026,
       "month": 11,
       "venue": null,
@@ -30476,12 +31078,20 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2611.12319v2",
+            "value": "2026-11-09",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2611.12319",
       "pdf_url": "https://arxiv.org/pdf/2611.12319.pdf",
-      "code_url": null,
+      "code_url": "https://github.com/junharyu/lachesis",
       "project_url": null,
       "abstract": "3D Gaussian Splatting (3DGS) enables photorealistic, real-time rendering on commodity GPUs and is increasingly adopted in generative world models and autonomous driving simulators. However, existing optimizations rely on algorithmic changes that often require retraining, or on specialized accelerators that lack flexibility across evolving 3DGS variants. In this paper, we identify a fundamental inefficiency in GPU-based 3DGS rendering: severe SM-level load imbalance caused by uneven workloads across screen tiles. This imbalance creates a long execution tail, leaving most SMs idle while a few process computationally intensive tiles, particularly in large-scale urban scenes. To address this, we present a software-defined GPU scheduling approach that mitigates the execution tail. Our approach uses a persistent kernel to schedule heavy tiles first and selectively chunks outlier tiles across multiple CTAs. A lightweight per-frame policy determines when and how much to chunk using tile statistics already available in the rendering pipeline. Our approach requires neither retraining nor specialized hardware and can be applied orthogonally to existing optimizations across diverse 3DGS variants. Averaged per scene, it accelerates alpha blending by up to 2.93x on a large-scale urban scene, and by up to 5.6x on its most imbalanced frames, while retaining the original alpha blending formulation.",
       "tldr": "To address this, we present a software-defined GPU scheduling approach that mitigates the execution tail.",
@@ -90721,7 +91331,7 @@
       ],
       "first_author": "Pham et al.",
       "published_date": "2026-08-13",
-      "updated_date": "2026-08-13",
+      "updated_date": "2026-12-24",
       "year": 2026,
       "month": 8,
       "venue": null,
@@ -90736,6 +91346,14 @@
           {
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2608.12860v1",
+            "value": "2026-08-13",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2608.12860v2",
             "value": "2026-08-13",
             "observed_at": null,
             "reviewed_by": null,
@@ -100476,7 +101094,7 @@
       ],
       "first_author": "Huang et al.",
       "published_date": "2026-07-28",
-      "updated_date": "2026-07-28",
+      "updated_date": "2026-12-23",
       "year": 2026,
       "month": 7,
       "venue": null,
@@ -100495,6 +101113,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2607.25219v2",
+            "value": "2026-07-28",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -100502,8 +101128,8 @@
       "pdf_url": "https://arxiv.org/pdf/2607.25219.pdf",
       "code_url": null,
       "project_url": null,
-      "abstract": "Social navigation has progressed from simplified 2D environments toward a more general vision-based setting, in which a robot needs to achieve socially compliant behavior purely from onboard visual observations. Yet supporting simulation platforms have not kept pace: existing options either lack visual observations, lack moving human avatars, or fall short of real-world fidelity in appearance and pedestrian behavior, offering limited support for advancing vision-based social navigation. We introduce SONG, a SOcial Navigation platform powered by 3D Gaussian splatting (3DGS). It leverages 3DGS for both scene and avatar representations, drives pedestrians using semantically grounded trajectories generated by a large language model, and synthesizes their full-body motion with a trajectory-conditioned generator to produce continuous, natural movement. On top of the platform, we curate SONG-Bench, a set of evaluation episodes stratified by difficulty, and propose a multi-dimensional metric suite covering effectiveness, safety, and social compliance. A systematic evaluation of representative navigation baselines reveals three findings: (a) vision-based social navigation is far from solved; (b) a critical safety deficit precedes social etiquette; (c) real-world data matters more than model scale. Crucially, we demonstrate that fine-tuning on our curated data effectively improves the success rate in real-world environments. We hope our platform provides a faithful and rigorous testbed for the next generation of vision-based social navigation research.",
-      "tldr": "Introduces SONG, a SOcial Navigation platform powered by 3D Gaussian splatting (3DGS).",
+      "abstract": "Visual navigation in populated environments requires robots to give way to pedestrians and respect their social space. Yet existing benchmarks cannot adequately measure this capability: many simplify scenes into 2D planes, while their 3D counterparts often lack moving human avatars or offer limited visual realism and little variation in pedestrian behavior. To address this gap, we introduce SONG, a scenario-driven benchmark for visual social navigation. SONG features 203 indoor scenes and 247 human avatars represented using 3D Gaussian splatting (3DGS), along with a library of 20 common social motions. These assets are composed into diverse social scenarios through pedestrian activity sequences generated by a vision-language model conditioned on scene semantics. Of the 1,029 test episodes, 629 isolate pedestrian encounters, bottleneck passage, or group navigation. The other 400 evaluate crowd navigation on longer routes with background pedestrians. Across five policies, fine-tuning on expert demonstrations from both populated and pedestrian-free scenes yields absolute gains of 5.6% to 25.4% in overall success rate over fine-tuning on pedestrian-free demonstrations alone. The strongest of the five policies we evaluate succeeds in 64.6% of isolated encounters but only 12.5% of crowd navigation episodes. Across nine scenarios at three physical sites, the robot's success rate rises from 11.1% before fine-tuning to 75.6% afterward. Consistent gains in simulation and physical trials position SONG as a benchmark for advancing real-world social navigation.",
+      "tldr": "To address this gap, we introduce SONG, a scenario-driven benchmark for visual social navigation.",
       "primary_category": "Human Avatars & VR",
       "categories": [
         "Human Avatars & VR",
@@ -148677,10 +149303,10 @@
       ],
       "first_author": "Wang et al.",
       "published_date": "2026-05-13",
-      "updated_date": "2026-08-11",
+      "updated_date": "2026-12-24",
       "year": 2026,
       "month": 5,
-      "venue": null,
+      "venue": "AAAI 2027",
       "published_date_precision": "day",
       "date_placement": "observed",
       "publication_date": null,
@@ -148693,6 +149319,24 @@
             "source": "arxiv",
             "source_url": "http://arxiv.org/abs/2605.13794v2",
             "value": "2026-05-13",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2605.13794v3",
+            "value": "2026-05-13",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
+          }
+        ],
+        "venue": [
+          {
+            "source": "author_comment",
+            "source_url": "https://arxiv.org/abs/2605.13794",
+            "value": "AAAI 2027",
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
@@ -175987,7 +176631,7 @@
     {
       "id": "2604.01884",
       "arxiv_id": "2604.01884",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.03102",
       "source": "arxiv",
       "title": "GS^2: Graph-based Spatial Distribution Optimization for Compact 3D Gaussian Splatting",
       "authors": [
@@ -176039,7 +176683,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 3,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148981762",
       "referenced_works": [
@@ -176073,6 +176717,7 @@
         "https://openalex.org/W4403843633",
         "https://openalex.org/W4403990489",
         "https://openalex.org/W4404002612",
+        "https://openalex.org/W4404308557",
         "https://openalex.org/W4404545288",
         "https://openalex.org/W4404624588",
         "https://openalex.org/W4404725206",
@@ -176173,7 +176818,7 @@
       ],
       "primary_arxiv_category": "cs.AR",
       "comment": "Accepted by the 63rd Design Automation Conference (DAC 2026)",
-      "citation_count": 3,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148700904",
       "referenced_works": [
@@ -176295,7 +176940,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted at the European Conference on Computer Vision (ECCV) 2026",
-      "citation_count": 3,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148642873",
       "referenced_works": [
@@ -176366,7 +177011,6 @@
         "https://openalex.org/W4412596292",
         "https://openalex.org/W4413145176",
         "https://openalex.org/W4413145243",
-        "https://openalex.org/W4414578484",
         "https://openalex.org/W4415797695",
         "https://openalex.org/W4415797787",
         "https://openalex.org/W4417321165",
@@ -176374,7 +177018,8 @@
         "https://openalex.org/W6926576761",
         "https://openalex.org/W6950020960",
         "https://openalex.org/W7128622802",
-        "https://openalex.org/W7160030285"
+        "https://openalex.org/W7160030285",
+        "https://openalex.org/W7196985812"
       ],
       "db_citation_count": 2,
       "db_citations": [
@@ -176580,7 +177225,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page: https://caiyw2023.github.io/Director/",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148988521",
       "referenced_works": [
@@ -176755,6 +177400,8 @@
       "referenced_works": [
         "https://openalex.org/W1975514318",
         "https://openalex.org/W2003537776",
+        "https://openalex.org/W2552742658",
+        "https://openalex.org/W2600605915",
         "https://openalex.org/W2738551266",
         "https://openalex.org/W2811296358",
         "https://openalex.org/W2898387366",
@@ -176771,10 +177418,8 @@
         "https://openalex.org/W3215769467",
         "https://openalex.org/W4200150166",
         "https://openalex.org/W4221151978",
-        "https://openalex.org/W4243564364",
         "https://openalex.org/W4247800551",
         "https://openalex.org/W4248023924",
-        "https://openalex.org/W4251617126",
         "https://openalex.org/W4288753057",
         "https://openalex.org/W4312318483",
         "https://openalex.org/W4312538174",
@@ -176998,7 +177643,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page: https://wwwjjn.github.io/TRiGS-project_page/",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148535326",
       "referenced_works": [
@@ -177038,7 +177683,6 @@
         "https://openalex.org/W4415798979",
         "https://openalex.org/W4417220501",
         "https://openalex.org/W6947891765",
-        "https://openalex.org/W7083825751",
         "https://openalex.org/W7160187671",
         "https://openalex.org/W7160212804",
         "https://openalex.org/W7168185501",
@@ -177129,7 +177773,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "9 pages, 9 figures",
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148516551",
       "referenced_works": [
@@ -177139,7 +177783,6 @@
         "https://openalex.org/W3215769467",
         "https://openalex.org/W4289785045",
         "https://openalex.org/W4298187450",
-        "https://openalex.org/W4306820534",
         "https://openalex.org/W4312872987",
         "https://openalex.org/W4366208220",
         "https://openalex.org/W4385018097",
@@ -177170,7 +177813,6 @@
         "https://openalex.org/W4415241228",
         "https://openalex.org/W4415338288",
         "https://openalex.org/W4417170947",
-        "https://openalex.org/W4417298784",
         "https://openalex.org/W4417461805",
         "https://openalex.org/W6948505238",
         "https://openalex.org/W6966874861",
@@ -177180,6 +177822,8 @@
         "https://openalex.org/W7125799006",
         "https://openalex.org/W7128784268",
         "https://openalex.org/W7133205559",
+        "https://openalex.org/W7133250524",
+        "https://openalex.org/W7138440803",
         "https://openalex.org/W7163548225"
       ],
       "db_citation_count": 0,
@@ -177194,7 +177838,6 @@
         "2412.00518",
         "2412.07984",
         "2502.05176",
-        "2505.14537",
         "2602.11638",
         "cvf:Lee_EditSplat_Multi-View_Fusion_and_Attention-Guided_Optimization_for_View-Consistent_3D_Scene_CVPR_2025_paper",
         "paper:2023-70a2202d04"
@@ -177253,7 +177896,7 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": null,
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148371267",
       "referenced_works": [
@@ -177365,7 +178008,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to ECCV 2026",
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148570692",
       "referenced_works": [
@@ -177543,7 +178186,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "ECCV 2026",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148681563",
       "referenced_works": [
@@ -177571,14 +178214,14 @@
         "https://openalex.org/W4416750169",
         "https://openalex.org/W6966929562",
         "https://openalex.org/W7092292440",
-        "https://openalex.org/W7106787744",
         "https://openalex.org/W7120017383",
         "https://openalex.org/W7124313270",
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133213856",
         "https://openalex.org/W7138183780",
         "https://openalex.org/W7160038030",
-        "https://openalex.org/W7160150509"
+        "https://openalex.org/W7160150509",
+        "https://openalex.org/W7220940908"
       ],
       "db_citation_count": 1,
       "db_citations": [
@@ -177603,7 +178246,7 @@
     {
       "id": "2604.00648",
       "arxiv_id": "2604.00648",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.00464",
       "source": "arxiv",
       "title": "DirectFisheye-GS: Enabling Native Fisheye Input in Gaussian Splatting with Cross-View Joint Optimization",
       "authors": [
@@ -177667,13 +178310,14 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "CVPR 2026 Highlight; Fix NSFC ID",
-      "citation_count": 2,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148459373",
       "referenced_works": [
         "https://openalex.org/W2100893637",
         "https://openalex.org/W2471962767",
         "https://openalex.org/W2738551266",
+        "https://openalex.org/W3044538714",
         "https://openalex.org/W3196570390",
         "https://openalex.org/W3215589927",
         "https://openalex.org/W4200150166",
@@ -177816,7 +178460,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page: https://liu115.github.io/diff3r, Video: https://www.youtube.com/watch?v=IxzNSAdUY70",
-      "citation_count": 5,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148532796",
       "referenced_works": [
@@ -177859,10 +178503,10 @@
         "https://openalex.org/W4416653335",
         "https://openalex.org/W4417000825",
         "https://openalex.org/W4417098485",
-        "https://openalex.org/W7082144516",
         "https://openalex.org/W7105740705",
         "https://openalex.org/W7120080513",
-        "https://openalex.org/W7133186768"
+        "https://openalex.org/W7133186768",
+        "https://openalex.org/W7162498741"
       ],
       "db_citation_count": 3,
       "db_citations": [
@@ -177943,7 +178587,7 @@
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": null,
-      "citation_count": 4,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148580125",
       "referenced_works": [
@@ -178149,7 +178793,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project Page: https://steimich96.github.io/AAP-3DGA/",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7148281066",
       "referenced_works": [
@@ -178491,7 +179135,7 @@
     {
       "id": "2603.29296",
       "arxiv_id": "2603.29296",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01108",
       "source": "arxiv",
       "title": "MotionScale: Reconstructing Appearance, Geometry, and Motion of Dynamic Scenes with Scalable 4D Gaussian Splatting",
       "authors": [
@@ -178549,7 +179193,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to CVPR 2026",
-      "citation_count": 2,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147116985",
       "referenced_works": [
@@ -178579,6 +179223,7 @@
         "https://openalex.org/W4387725608",
         "https://openalex.org/W4390871746",
         "https://openalex.org/W4390871749",
+        "https://openalex.org/W4390874575",
         "https://openalex.org/W4399574574",
         "https://openalex.org/W4400141455",
         "https://openalex.org/W4401307635",
@@ -178589,7 +179234,6 @@
         "https://openalex.org/W4402727915",
         "https://openalex.org/W4402728154",
         "https://openalex.org/W4402816534",
-        "https://openalex.org/W4403575373",
         "https://openalex.org/W4403906568",
         "https://openalex.org/W4403990489",
         "https://openalex.org/W4404344221",
@@ -178605,10 +179249,11 @@
         "https://openalex.org/W4415798746",
         "https://openalex.org/W4415821356",
         "https://openalex.org/W4416063870",
-        "https://openalex.org/W7082144516",
         "https://openalex.org/W7124541057",
         "https://openalex.org/W7133182943",
         "https://openalex.org/W7133213682",
+        "https://openalex.org/W7160156004",
+        "https://openalex.org/W7162498741",
         "https://openalex.org/W764651262"
       ],
       "db_citation_count": 2,
@@ -178696,7 +179341,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7146984899",
       "referenced_works": [
@@ -178767,7 +179412,7 @@
     {
       "id": "2603.29185",
       "arxiv_id": "2603.29185",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.03819",
       "source": "arxiv",
       "title": "Hierarchical Visual Relocalization with Nearest View Synthesis from Feature Gaussian Splatting",
       "authors": [
@@ -178827,7 +179472,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to CVPR 2026",
-      "citation_count": 1,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7146995809",
       "referenced_works": [
@@ -178885,6 +179530,7 @@
         "https://openalex.org/W4402916422",
         "https://openalex.org/W4403562352",
         "https://openalex.org/W4403620462",
+        "https://openalex.org/W4403849937",
         "https://openalex.org/W4403998282",
         "https://openalex.org/W4404002617",
         "https://openalex.org/W4405785299",
@@ -178909,6 +179555,7 @@
       "db_references": [
         "2312.03203",
         "2403.17888",
+        "2408.11085",
         "2409.14067",
         "2409.16502",
         "2410.06165",
@@ -179169,7 +179816,7 @@
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": null,
-      "citation_count": 6,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147276878",
       "referenced_works": [
@@ -179178,7 +179825,6 @@
         "https://openalex.org/W2981626359",
         "https://openalex.org/W3007255615",
         "https://openalex.org/W3136635488",
-        "https://openalex.org/W4296151377",
         "https://openalex.org/W4319452940",
         "https://openalex.org/W4323572061",
         "https://openalex.org/W4366208220",
@@ -179187,12 +179833,13 @@
         "https://openalex.org/W4385430679",
         "https://openalex.org/W4386185624",
         "https://openalex.org/W4387415226",
+        "https://openalex.org/W4389519459",
         "https://openalex.org/W4392781441",
         "https://openalex.org/W4394974290",
-        "https://openalex.org/W4398192846",
         "https://openalex.org/W4399695759",
         "https://openalex.org/W4400573485",
         "https://openalex.org/W4401415287",
+        "https://openalex.org/W4402353985",
         "https://openalex.org/W4402354047",
         "https://openalex.org/W4402354093",
         "https://openalex.org/W4402354111",
@@ -179214,7 +179861,6 @@
         "https://openalex.org/W4414051092",
         "https://openalex.org/W4414051108",
         "https://openalex.org/W4414079054",
-        "https://openalex.org/W4414528058",
         "https://openalex.org/W4414928220",
         "https://openalex.org/W4414940256",
         "https://openalex.org/W4415029221",
@@ -179230,7 +179876,6 @@
         "https://openalex.org/W4417221662",
         "https://openalex.org/W6891991949",
         "https://openalex.org/W6910626880",
-        "https://openalex.org/W7082144516",
         "https://openalex.org/W7133227460",
         "https://openalex.org/W7133243744",
         "https://openalex.org/W7138156399",
@@ -179451,7 +180096,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 3,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141992199",
       "referenced_works": [
@@ -179518,7 +180163,7 @@
     {
       "id": "2603.28020",
       "arxiv_id": "2603.28020",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01103",
       "source": "arxiv",
       "title": "Physically Inspired Gaussian Splatting for HDR Novel View Synthesis",
       "authors": [
@@ -179576,7 +180221,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to CVPR 2026",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147483471",
       "referenced_works": [
@@ -179590,29 +180235,35 @@
         "https://openalex.org/W3091807662",
         "https://openalex.org/W3214908466",
         "https://openalex.org/W4200150166",
+        "https://openalex.org/W4245933748",
         "https://openalex.org/W4312480149",
         "https://openalex.org/W4313065482",
         "https://openalex.org/W4319299978",
         "https://openalex.org/W4382463801",
         "https://openalex.org/W4385318467",
+        "https://openalex.org/W4385483056",
         "https://openalex.org/W4386065724",
         "https://openalex.org/W4390873447",
         "https://openalex.org/W4401807143",
         "https://openalex.org/W4402426946",
+        "https://openalex.org/W4402716293",
         "https://openalex.org/W4402716405",
         "https://openalex.org/W4402754024",
         "https://openalex.org/W4403842381",
         "https://openalex.org/W4403852340",
+        "https://openalex.org/W4404195220",
         "https://openalex.org/W4405079052",
         "https://openalex.org/W4405903237",
         "https://openalex.org/W4406073997",
         "https://openalex.org/W4409367267",
         "https://openalex.org/W4409370015",
         "https://openalex.org/W4413144821",
+        "https://openalex.org/W4413146852",
         "https://openalex.org/W4413156449",
         "https://openalex.org/W4414198103",
         "https://openalex.org/W4414770810",
         "https://openalex.org/W4414787371",
+        "https://openalex.org/W4415539689",
         "https://openalex.org/W4415795897",
         "https://openalex.org/W4415796318",
         "https://openalex.org/W4415797158",
@@ -179630,12 +180281,14 @@
         "2403.19495",
         "2405.15125",
         "2406.06216",
+        "2406.07329",
         "2406.08300",
         "2406.10373",
         "2407.16503",
         "2408.06543",
         "2412.19483",
         "2504.10809",
+        "2504.17728",
         "2504.19557",
         "2509.20400",
         "cvf:Liu_GaussHDR_High_Dynamic_Range_Gaussian_Splatting_via_Learning_Unified_3D_CVPR_2025_paper",
@@ -179645,7 +180298,7 @@
     {
       "id": "2603.28152",
       "arxiv_id": "2603.28152",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.00547",
       "source": "arxiv",
       "title": "ObjectMorpher: 3D-Aware Image Editing via Deformable 3DGS Models",
       "authors": [
@@ -179698,7 +180351,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "11 pages, 8 figures",
-      "citation_count": 1,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147700658",
       "referenced_works": [
@@ -179709,7 +180362,9 @@
         "https://openalex.org/W2942890911",
         "https://openalex.org/W2962736171",
         "https://openalex.org/W2962785568",
+        "https://openalex.org/W3036167779",
         "https://openalex.org/W3096831136",
+        "https://openalex.org/W3199003182",
         "https://openalex.org/W3212516020",
         "https://openalex.org/W3216352822",
         "https://openalex.org/W4286974649",
@@ -179728,6 +180383,7 @@
         "https://openalex.org/W4390832578",
         "https://openalex.org/W4390872636",
         "https://openalex.org/W4390872653",
+        "https://openalex.org/W4390874575",
         "https://openalex.org/W4396822423",
         "https://openalex.org/W4402715996",
         "https://openalex.org/W4402727040",
@@ -179825,7 +180481,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "10",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147074188",
       "referenced_works": [
@@ -180038,7 +180694,7 @@
     {
       "id": "2603.28064",
       "arxiv_id": "2603.28064",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.02103",
       "source": "arxiv",
       "title": "\\textit{4DSurf}: High-Fidelity Dynamic Scene Surface Reconstruction",
       "authors": [
@@ -180099,7 +180755,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to CVPR 2026. Project Page: https://github.com/RyansLearning/4DSurf",
-      "citation_count": 2,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7146954661",
       "referenced_works": [
@@ -180131,7 +180787,6 @@
         "https://openalex.org/W4394972253",
         "https://openalex.org/W4399401538",
         "https://openalex.org/W4402660132",
-        "https://openalex.org/W4402701859",
         "https://openalex.org/W4402704609",
         "https://openalex.org/W4402704621",
         "https://openalex.org/W4402704624",
@@ -180158,7 +180813,8 @@
         "https://openalex.org/W7133190291",
         "https://openalex.org/W7133192157",
         "https://openalex.org/W7133229511",
-        "https://openalex.org/W7135256840"
+        "https://openalex.org/W7135256840",
+        "https://openalex.org/W7164334793"
       ],
       "db_citation_count": 2,
       "db_citations": [
@@ -180177,7 +180833,6 @@
         "2403.17888",
         "2404.12379",
         "2406.01593",
-        "2408.13972",
         "2409.14072",
         "2409.18852",
         "2410.20815",
@@ -180194,7 +180849,7 @@
     {
       "id": "2603.27516",
       "arxiv_id": "2603.27516",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.02427",
       "source": "arxiv",
       "title": "SGS-Intrinsic: Semantic-Invariant Gaussian Splatting for Sparse-View Indoor Inverse Rendering",
       "authors": [
@@ -180256,16 +180911,18 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "CVPR2026",
-      "citation_count": 0,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147235276",
       "referenced_works": [
         "https://openalex.org/W2024913359",
+        "https://openalex.org/W2471962767",
         "https://openalex.org/W2962785568",
         "https://openalex.org/W3135367836",
         "https://openalex.org/W3215769467",
         "https://openalex.org/W4221151978",
         "https://openalex.org/W4226452378",
+        "https://openalex.org/W4234605946",
         "https://openalex.org/W4298187450",
         "https://openalex.org/W4311134465",
         "https://openalex.org/W4385318467",
@@ -180303,10 +180960,13 @@
         "https://openalex.org/W4413146238",
         "https://openalex.org/W4413146309",
         "https://openalex.org/W4413147145",
+        "https://openalex.org/W4413157525",
+        "https://openalex.org/W4413157533",
         "https://openalex.org/W4413157798",
         "https://openalex.org/W4414322177",
         "https://openalex.org/W4415345324",
         "https://openalex.org/W4415795938",
+        "https://openalex.org/W4415796308",
         "https://openalex.org/W4415797167",
         "https://openalex.org/W4415798384",
         "https://openalex.org/W4415800701",
@@ -180334,8 +180994,10 @@
         "2410.16266",
         "2410.18822",
         "2410.24204",
+        "2411.03637",
         "2412.02225",
         "2503.01774",
+        "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
         "cvf:Gu_IRGS_Inter-Reflective_Gaussian_Splatting_with_2D_Gaussian_Ray_Tracing_CVPR_2025_paper",
         "cvf:Sun_SVG-IR_Spatially-Varying_Gaussian_Splatting_for_Inverse_Rendering_CVPR_2025_paper",
         "cvf:Wu_Sparse2DGS_Geometry-Prioritized_Gaussian_Splatting_for_Surface_Reconstruction_from_Sparse_Views_CVPR_2025_paper",
@@ -180398,7 +181060,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by ACM MM 2024",
-      "citation_count": 49,
+      "citation_count": 53,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W4403792110",
       "referenced_works": [
@@ -180496,7 +181158,7 @@
     {
       "id": "2603.27455",
       "arxiv_id": "2603.27455",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.03484",
       "source": "arxiv",
       "title": "From None to All: Self-Supervised 3D Reconstruction via Novel View Synthesis",
       "authors": [
@@ -180546,11 +181208,12 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 7,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147468600",
       "referenced_works": [
         "https://openalex.org/W1986528120",
+        "https://openalex.org/W2033819227",
         "https://openalex.org/W2085261163",
         "https://openalex.org/W2085905957",
         "https://openalex.org/W2117228865",
@@ -180561,6 +181224,7 @@
         "https://openalex.org/W2471962767",
         "https://openalex.org/W2500113743",
         "https://openalex.org/W2609883120",
+        "https://openalex.org/W2626778328",
         "https://openalex.org/W2750215633",
         "https://openalex.org/W2775929773",
         "https://openalex.org/W2806446538",
@@ -180622,11 +181286,11 @@
         "https://openalex.org/W4417000825",
         "https://openalex.org/W4417098485",
         "https://openalex.org/W4417260787",
-        "https://openalex.org/W7082144516",
-        "https://openalex.org/W7106246037",
         "https://openalex.org/W7120080513",
         "https://openalex.org/W7133227474",
-        "https://openalex.org/W7160123576"
+        "https://openalex.org/W7160123576",
+        "https://openalex.org/W7162498741",
+        "https://openalex.org/W7220925975"
       ],
       "db_citation_count": 1,
       "db_citations": [
@@ -180656,7 +181320,7 @@
     {
       "id": "2603.27228",
       "arxiv_id": "2603.27228",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.00473",
       "source": "arxiv",
       "title": "NimbusGS: Unified 3D Scene Reconstruction under Hybrid Weather",
       "authors": [
@@ -180721,6 +181385,7 @@
       "openalex_id": "https://openalex.org/W7146956006",
       "referenced_works": [
         "https://openalex.org/W1986266272",
+        "https://openalex.org/W1990592195",
         "https://openalex.org/W2128254161",
         "https://openalex.org/W3136202831",
         "https://openalex.org/W3137071915",
@@ -180732,7 +181397,6 @@
         "https://openalex.org/W4385318467",
         "https://openalex.org/W4386057761",
         "https://openalex.org/W4393148265",
-        "https://openalex.org/W4399270647",
         "https://openalex.org/W4399563881",
         "https://openalex.org/W4401415638",
         "https://openalex.org/W4402704549",
@@ -180741,6 +181405,7 @@
         "https://openalex.org/W4402716100",
         "https://openalex.org/W4402727316",
         "https://openalex.org/W4402727532",
+        "https://openalex.org/W4402727539",
         "https://openalex.org/W4402727905",
         "https://openalex.org/W4402753279",
         "https://openalex.org/W4402774366",
@@ -180756,7 +181421,6 @@
         "https://openalex.org/W4403941750",
         "https://openalex.org/W4404025089",
         "https://openalex.org/W4405079116",
-        "https://openalex.org/W4406191828",
         "https://openalex.org/W4408281405",
         "https://openalex.org/W4408955770",
         "https://openalex.org/W4409367446",
@@ -180766,6 +181430,7 @@
         "https://openalex.org/W4413144905",
         "https://openalex.org/W4413145398",
         "https://openalex.org/W4413145793",
+        "https://openalex.org/W4413146288",
         "https://openalex.org/W4413146393",
         "https://openalex.org/W4413147638",
         "https://openalex.org/W4413556729",
@@ -180774,8 +181439,11 @@
         "https://openalex.org/W4415137584",
         "https://openalex.org/W4415797158",
         "https://openalex.org/W4415798746",
+        "https://openalex.org/W7075692159",
+        "https://openalex.org/W7138215774",
         "https://openalex.org/W7160047115",
-        "https://openalex.org/W7196958637"
+        "https://openalex.org/W7196958637",
+        "https://openalex.org/W7220849966"
       ],
       "db_citation_count": 2,
       "db_citations": [
@@ -180789,7 +181457,6 @@
         "2403.19495",
         "2404.11401",
         "2405.12110",
-        "2405.20323",
         "2406.06216",
         "2406.20055",
         "2408.08206",
@@ -180798,11 +181465,11 @@
         "2409.14067",
         "2409.17345",
         "2412.18862",
-        "2501.03659",
         "2506.02751",
         "2510.23205",
         "cvf:Choi_Exploiting_Deblurring_Networks_for_Radiance_Fields_CVPR_2025_paper",
         "cvf:Lin_HybridGS_Decoupling_Transients_and_Statics_with_2D_and_3D_Gaussian_CVPR_2025_paper",
+        "cvf:Lu_BARD-GS_Blur-Aware_Reconstruction_of_Dynamic_Scenes_via_Gaussian_Splatting_CVPR_2025_paper",
         "paper:2023-65d4217c16",
         "paper:2023-70a2202d04"
       ]
@@ -180810,7 +181477,7 @@
     {
       "id": "2603.27151",
       "arxiv_id": "2603.27151",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.00783",
       "source": "arxiv",
       "title": "DiffSoup: Direct Differentiable Rasterization of Triangle Soup for Extreme Radiance Field Simplification",
       "authors": [
@@ -180858,10 +181525,11 @@
       ],
       "primary_arxiv_category": "cs.GR",
       "comment": "v2: Corrected all parameter counts in the \"# Params\" column of Table 3, which were incorrectly reported as 10 times smaller. This correction does not affect the discussion or conclusions drawn from the comparison",
-      "citation_count": 7,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7147331672",
       "referenced_works": [
+        "https://openalex.org/W1522301498",
         "https://openalex.org/W1533861849",
         "https://openalex.org/W183071939",
         "https://openalex.org/W2046765929",
@@ -180906,8 +181574,10 @@
         "https://openalex.org/W4389340251",
         "https://openalex.org/W4390873657",
         "https://openalex.org/W4393248012",
+        "https://openalex.org/W4403778873",
         "https://openalex.org/W4404199644",
         "https://openalex.org/W4404407726",
+        "https://openalex.org/W4405029886",
         "https://openalex.org/W4405562427",
         "https://openalex.org/W4409261801",
         "https://openalex.org/W4412587820",
@@ -180929,11 +181599,13 @@
       "db_references": [
         "2103.13415",
         "2201.05989",
+        "2403.10050",
         "2403.17888",
         "2404.09591",
         "2409.12954",
         "2411.08508",
         "2411.18625",
+        "2411.18966",
         "2412.12734",
         "2503.24366",
         "2505.19175",
@@ -180944,7 +181616,7 @@
     {
       "id": "2603.26584",
       "arxiv_id": "2603.26584",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.03111",
       "source": "arxiv",
       "title": "Scene Grounding In the Wild",
       "authors": [
@@ -181016,8 +181688,11 @@
         "https://openalex.org/W2156598602",
         "https://openalex.org/W2471962767",
         "https://openalex.org/W2479295454",
+        "https://openalex.org/W2519911873",
         "https://openalex.org/W2520405764",
+        "https://openalex.org/W2775929773",
         "https://openalex.org/W29210613",
+        "https://openalex.org/W2953381901",
         "https://openalex.org/W2963760790",
         "https://openalex.org/W2986382673",
         "https://openalex.org/W2995439012",
@@ -181031,9 +181706,12 @@
         "https://openalex.org/W3187293622",
         "https://openalex.org/W3194532238",
         "https://openalex.org/W3203189017",
+        "https://openalex.org/W3206233589",
         "https://openalex.org/W3210613940",
         "https://openalex.org/W3215270085",
         "https://openalex.org/W4200150166",
+        "https://openalex.org/W4226452378",
+        "https://openalex.org/W4256017923",
         "https://openalex.org/W4281707540",
         "https://openalex.org/W4312360915",
         "https://openalex.org/W4312606103",
@@ -181043,30 +181721,39 @@
         "https://openalex.org/W4383109184",
         "https://openalex.org/W4385318467",
         "https://openalex.org/W4386065635",
+        "https://openalex.org/W4386065759",
         "https://openalex.org/W4386075506",
         "https://openalex.org/W4388855808",
+        "https://openalex.org/W4390872022",
         "https://openalex.org/W4390872507",
         "https://openalex.org/W4390872744",
         "https://openalex.org/W4390872990",
+        "https://openalex.org/W4390874575",
         "https://openalex.org/W4394818990",
         "https://openalex.org/W4399563713",
         "https://openalex.org/W4402716032",
         "https://openalex.org/W4402727529",
+        "https://openalex.org/W4402771875",
         "https://openalex.org/W4402774571",
+        "https://openalex.org/W4402816534",
         "https://openalex.org/W4402916825",
         "https://openalex.org/W4404002617",
         "https://openalex.org/W4404003096",
         "https://openalex.org/W4404600552",
+        "https://openalex.org/W4404690013",
+        "https://openalex.org/W4404725027",
         "https://openalex.org/W4413146018",
         "https://openalex.org/W4413146238",
         "https://openalex.org/W4413147064",
         "https://openalex.org/W4413156496",
+        "https://openalex.org/W4413556455",
         "https://openalex.org/W4416063870",
         "https://openalex.org/W4417124910"
       ],
       "db_citation_count": 0,
       "db_citations": [],
       "db_references": [
+        "2311.18482",
         "2312.03203",
         "2312.16084",
         "2407.05254",
@@ -181130,7 +181817,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Under review",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7143472335",
       "referenced_works": [
@@ -181230,7 +181917,7 @@
     {
       "id": "2603.26181",
       "arxiv_id": "2603.26181",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.00681",
       "source": "arxiv",
       "title": "GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport",
       "authors": [
@@ -181291,15 +181978,17 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "CVPR 2026, Project page: https://youngju-na.github.io/GLINT",
-      "citation_count": 5,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7143427856",
       "referenced_works": [
         "https://openalex.org/W1994281242",
         "https://openalex.org/W2040692352",
+        "https://openalex.org/W2050513283",
         "https://openalex.org/W2133665775",
         "https://openalex.org/W2771421919",
         "https://openalex.org/W2962785568",
+        "https://openalex.org/W3007962889",
         "https://openalex.org/W3035679997",
         "https://openalex.org/W3201922548",
         "https://openalex.org/W4251841159",
@@ -181432,12 +182121,13 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page: https://nicolasvonluetzow.github.io/GaussianGPT/ - Project video: https://youtu.be/zVnMHkFzHDg - Accepted at ECCV 2026",
-      "citation_count": 6,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7143421602",
       "referenced_works": [
         "https://openalex.org/W104184427",
         "https://openalex.org/W1483804921",
+        "https://openalex.org/W1522301498",
         "https://openalex.org/W1686810756",
         "https://openalex.org/W1920022804",
         "https://openalex.org/W2010855047",
@@ -181454,12 +182144,12 @@
         "https://openalex.org/W2963981733",
         "https://openalex.org/W2964121744",
         "https://openalex.org/W2986615800",
-        "https://openalex.org/W3011537551",
         "https://openalex.org/W3030163527",
         "https://openalex.org/W3036167779",
         "https://openalex.org/W3099096615",
         "https://openalex.org/W3107517429",
         "https://openalex.org/W3109420014",
+        "https://openalex.org/W3109585842",
         "https://openalex.org/W3201922548",
         "https://openalex.org/W3214266825",
         "https://openalex.org/W3215807011",
@@ -181507,10 +182197,10 @@
         "https://openalex.org/W4415280018",
         "https://openalex.org/W4417000825",
         "https://openalex.org/W4417098952",
-        "https://openalex.org/W4417257688",
         "https://openalex.org/W4417474429",
         "https://openalex.org/W6893755354",
         "https://openalex.org/W7105740705",
+        "https://openalex.org/W7118691851",
         "https://openalex.org/W7133190492",
         "https://openalex.org/W7138420520",
         "https://openalex.org/W7164862275"
@@ -181521,7 +182211,6 @@
         "2611.32202"
       ],
       "db_references": [
-        "2003.08934",
         "2309.16585",
         "2309.16653",
         "2312.00109",
@@ -181533,7 +182222,6 @@
         "2411.06390",
         "2505.23716",
         "2506.01799",
-        "2506.08710",
         "2508.01464",
         "paper:2023-65d4217c16",
         "paper:2023-70a2202d04"
@@ -181603,7 +182291,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to ECCV 2026",
-      "citation_count": 3,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141332733",
       "referenced_works": [
@@ -181838,7 +182526,7 @@
     {
       "id": "2603.25042",
       "arxiv_id": "2603.25042",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.03825",
       "source": "arxiv",
       "title": "MoRGS: Efficient Per-Gaussian Motion Reasoning for Streamable Dynamic 3D Scenes",
       "authors": [
@@ -181889,12 +182577,13 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 3,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141570566",
       "referenced_works": [
         "https://openalex.org/W2471962767",
         "https://openalex.org/W3109476562",
+        "https://openalex.org/W3109585842",
         "https://openalex.org/W3114462840",
         "https://openalex.org/W3163847416",
         "https://openalex.org/W4311033863",
@@ -181927,7 +182616,8 @@
         "https://openalex.org/W4415797938",
         "https://openalex.org/W4415798979",
         "https://openalex.org/W6947891765",
-        "https://openalex.org/W7083825751",
+        "https://openalex.org/W7133229511",
+        "https://openalex.org/W7196954299",
         "https://openalex.org/W7236553540"
       ],
       "db_citation_count": 3,
@@ -182013,7 +182703,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 1,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141231348",
       "referenced_works": [
@@ -182088,7 +182778,7 @@
     {
       "id": "2603.25058",
       "arxiv_id": "2603.25058",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.03105",
       "source": "arxiv",
       "title": "Learning Explicit Continuous Motion Representation for Dynamic Gaussian Splatting from Monocular Videos",
       "authors": [
@@ -182150,18 +182840,19 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to CVPR 2026",
-      "citation_count": 3,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141091233",
       "referenced_works": [
+        "https://openalex.org/W1522301498",
         "https://openalex.org/W2019321876",
         "https://openalex.org/W2055174129",
         "https://openalex.org/W2133665775",
         "https://openalex.org/W2962785568",
         "https://openalex.org/W2964121744",
-        "https://openalex.org/W3011537551",
         "https://openalex.org/W3014445370",
         "https://openalex.org/W3109476562",
+        "https://openalex.org/W3109585842",
         "https://openalex.org/W3114462840",
         "https://openalex.org/W3163847416",
         "https://openalex.org/W4200382072",
@@ -182174,10 +182865,12 @@
         "https://openalex.org/W4386075787",
         "https://openalex.org/W4386076557",
         "https://openalex.org/W4387725608",
+        "https://openalex.org/W4390719155",
         "https://openalex.org/W4390873331",
         "https://openalex.org/W4399574574",
         "https://openalex.org/W4400141455",
         "https://openalex.org/W4400573485",
+        "https://openalex.org/W4402660132",
         "https://openalex.org/W4402704624",
         "https://openalex.org/W4402713101",
         "https://openalex.org/W4402715996",
@@ -182205,7 +182898,6 @@
         "2611.20089"
       ],
       "db_references": [
-        "2003.08934",
         "2308.09713",
         "2309.13101",
         "2310.08528",
@@ -182231,7 +182923,7 @@
     {
       "id": "2603.25053",
       "arxiv_id": "2603.25053",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01441",
       "source": "arxiv",
       "title": "GaussFusion: Improving 3D Reconstruction in the Wild with A Geometry-Informed Video Generator",
       "authors": [
@@ -182293,7 +182985,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "CVPR 2026 main paper camera-ready. Project page: http://research.zhuliyuan.net/projects/GaussFusion/",
-      "citation_count": 9,
+      "citation_count": 10,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141029954",
       "referenced_works": [
@@ -182313,6 +183005,7 @@
         "https://openalex.org/W4384648639",
         "https://openalex.org/W4385018097",
         "https://openalex.org/W4385318467",
+        "https://openalex.org/W4389539288",
         "https://openalex.org/W4390872297",
         "https://openalex.org/W4390873915",
         "https://openalex.org/W4392538976",
@@ -182342,10 +183035,12 @@
         "https://openalex.org/W4413156478",
         "https://openalex.org/W4413157191",
         "https://openalex.org/W4413157519",
+        "https://openalex.org/W4413157533",
         "https://openalex.org/W4413157798",
         "https://openalex.org/W4413157969",
         "https://openalex.org/W4413558613",
         "https://openalex.org/W4413559338",
+        "https://openalex.org/W4414432428",
         "https://openalex.org/W4414565121",
         "https://openalex.org/W4414934390",
         "https://openalex.org/W4415192213",
@@ -182360,12 +183055,14 @@
         "https://openalex.org/W4417221662",
         "https://openalex.org/W4417281296",
         "https://openalex.org/W6929369832",
-        "https://openalex.org/W7082144516",
+        "https://openalex.org/W6929439023",
         "https://openalex.org/W7104053249",
         "https://openalex.org/W7120080513",
+        "https://openalex.org/W7131859906",
         "https://openalex.org/W7160086368",
         "https://openalex.org/W7160123637",
-        "https://openalex.org/W7160137720"
+        "https://openalex.org/W7160137720",
+        "https://openalex.org/W7162498741"
       ],
       "db_citation_count": 5,
       "db_citations": [
@@ -182385,6 +183082,7 @@
         "2406.11672",
         "2408.10154",
         "2408.13912",
+        "2408.16767",
         "2410.12781",
         "2410.16266",
         "2410.24207",
@@ -182395,6 +183093,7 @@
         "2504.01647",
         "2505.23716",
         "2509.18759",
+        "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
         "cvf:Xu_DepthSplat_Connecting_Gaussian_Splatting_and_Depth_CVPR_2025_paper",
         "paper:2023-65d4217c16",
         "paper:2023-70a2202d04",
@@ -182561,7 +183260,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page: https://kaist-viclab.github.io/airsplat-site, accepted to ECCV 2026",
-      "citation_count": 3,
+      "citation_count": 7,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141733695",
       "referenced_works": [
@@ -182720,7 +183419,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to ECCV 2026. Project page: https://avigailco.github.io/SpectralSplats/",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140555484",
       "referenced_works": [
@@ -182790,7 +183489,7 @@
     {
       "id": "2603.23891",
       "arxiv_id": "2603.23891",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.02430",
       "source": "arxiv",
       "title": "FilterGS: Traversal-Free Parallel Filtering and Adaptive Shrinking for Large-Scale LoD 3D Gaussian Splatting",
       "authors": [
@@ -182842,7 +183541,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 8,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140758127",
       "referenced_works": [
@@ -182853,6 +183552,7 @@
         "https://openalex.org/W4312280420",
         "https://openalex.org/W4312842946",
         "https://openalex.org/W4313031684",
+        "https://openalex.org/W4380875568",
         "https://openalex.org/W4380881106",
         "https://openalex.org/W4385318467",
         "https://openalex.org/W4386083004",
@@ -183082,7 +183782,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project Page: https://r4dl.github.io/CoMe/",
-      "citation_count": 6,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7141298656",
       "referenced_works": [
@@ -183267,6 +183967,7 @@
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7167362101",
       "referenced_works": [
+        "https://openalex.org/W1490590450",
         "https://openalex.org/W2010221273",
         "https://openalex.org/W2117248802",
         "https://openalex.org/W2129404737",
@@ -183277,8 +183978,7 @@
         "https://openalex.org/W4409225177",
         "https://openalex.org/W4412832269",
         "https://openalex.org/W4413032727",
-        "https://openalex.org/W4415423338",
-        "https://openalex.org/W7135531457"
+        "https://openalex.org/W4415423338"
       ],
       "db_citation_count": 0,
       "db_citations": [],
@@ -183290,7 +183990,7 @@
     {
       "id": "2603.23637",
       "arxiv_id": "2603.23637",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01773",
       "source": "arxiv",
       "title": "Stochastic Ray Tracing for the Reconstruction of 3D Gaussian Splatting",
       "authors": [
@@ -183343,11 +184043,12 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project Page: https://xupaya.github.io/stoch3DGS/",
-      "citation_count": 6,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140719318",
       "referenced_works": [
         "https://openalex.org/W2050513283",
+        "https://openalex.org/W2103607478",
         "https://openalex.org/W2138624212",
         "https://openalex.org/W2139618623",
         "https://openalex.org/W2295325384",
@@ -183363,15 +184064,19 @@
         "https://openalex.org/W4402704577",
         "https://openalex.org/W4403574049",
         "https://openalex.org/W4403843633",
+        "https://openalex.org/W4403885181",
         "https://openalex.org/W4404524696",
+        "https://openalex.org/W4404654733",
         "https://openalex.org/W4404965819",
         "https://openalex.org/W4406677837",
         "https://openalex.org/W4407091538",
         "https://openalex.org/W4412795940",
         "https://openalex.org/W4413145012",
         "https://openalex.org/W4413145243",
+        "https://openalex.org/W4413145335",
         "https://openalex.org/W4413147145",
         "https://openalex.org/W4413147636",
+        "https://openalex.org/W4415796646",
         "https://openalex.org/W4417057074",
         "https://openalex.org/W6926485848"
       ],
@@ -183384,17 +184089,21 @@
         "2611.25338"
       ],
       "db_references": [
+        "2311.16043",
         "2311.16473",
         "2402.00525",
         "2403.14166",
+        "2404.09591",
         "2405.15425",
         "2406.15643",
         "2407.07090",
         "2409.19702",
+        "2410.01804",
         "2410.11419",
         "2501.12255",
         "2501.19196",
         "2503.24366",
+        "cvf:Gu_IRGS_Inter-Reflective_Gaussian_Splatting_with_2D_Gaussian_Ray_Tracing_CVPR_2025_paper",
         "cvf:Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper",
         "cvf:Sun_SVG-IR_Spatially-Varying_Gaussian_Splatting_for_Inverse_Rendering_CVPR_2025_paper",
         "cvf:Wu_3DGUT_Enabling_Distorted_Cameras_and_Secondary_Rays_in_Gaussian_Splatting_CVPR_2025_paper",
@@ -183465,7 +184174,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted at ECCV26. Project Page: https://chumsy0725.github.io/3DGS-Uncertainty/",
-      "citation_count": 9,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140326385",
       "referenced_works": [
@@ -183570,7 +184279,7 @@
     {
       "id": "2603.23324",
       "arxiv_id": "2603.23324",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.00458",
       "source": "arxiv",
       "title": "Pose-Free Omnidirectional Gaussian Splatting for 360-Degree Videos with Consistent Depth Priors",
       "authors": [
@@ -183624,7 +184333,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 2,
+      "citation_count": 5,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140288791",
       "referenced_works": [
@@ -183773,7 +184482,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to the IEEE International Conference on Robotics and Automation (ICRA) 2026",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7220864392",
       "referenced_works": [
@@ -183881,7 +184590,7 @@
       ],
       "primary_arxiv_category": "cs.RO",
       "comment": "10 pages, 9 figures",
-      "citation_count": 0,
+      "citation_count": 1,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140291210",
       "referenced_works": [
@@ -184180,9 +184889,9 @@
         "https://openalex.org/W4416255501",
         "https://openalex.org/W4417000825",
         "https://openalex.org/W4417474429",
-        "https://openalex.org/W6966722934",
         "https://openalex.org/W7120080513",
-        "https://openalex.org/W7124138726"
+        "https://openalex.org/W7124138726",
+        "https://openalex.org/W7196993990"
       ],
       "db_citation_count": 1,
       "db_citations": [
@@ -184211,6 +184920,7 @@
         "2412.02803",
         "2501.18672",
         "2503.01774",
+        "2503.22204",
         "2505.23716",
         "2507.14501",
         "2509.19296",
@@ -184281,7 +184991,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140224107",
       "referenced_works": [
@@ -184344,7 +185054,7 @@
     {
       "id": "2603.22650",
       "arxiv_id": "2603.22650",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.02016",
       "source": "arxiv",
       "title": "MAGICIAN: Efficient Long-Term Planning with Imagined Gaussians for Active Mapping",
       "authors": [
@@ -184403,7 +185113,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted at CVPR 2026 (Oral). Project webpage: https://shiyao-li.github.io/magician/",
-      "citation_count": 5,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140309623",
       "referenced_works": [
@@ -184413,6 +185123,7 @@
         "https://openalex.org/W1684737195",
         "https://openalex.org/W1969483458",
         "https://openalex.org/W2021319744",
+        "https://openalex.org/W2107667896",
         "https://openalex.org/W2152671441",
         "https://openalex.org/W2172103629",
         "https://openalex.org/W2309574746",
@@ -184432,12 +185143,15 @@
         "https://openalex.org/W3125164440",
         "https://openalex.org/W3131818940",
         "https://openalex.org/W3176634028",
+        "https://openalex.org/W4249532607",
         "https://openalex.org/W4285102272",
         "https://openalex.org/W4306248542",
         "https://openalex.org/W4312790183",
         "https://openalex.org/W4385318467",
         "https://openalex.org/W4386066515",
+        "https://openalex.org/W4390872753",
         "https://openalex.org/W4393248012",
+        "https://openalex.org/W4394671432",
         "https://openalex.org/W4402704609",
         "https://openalex.org/W4402716177",
         "https://openalex.org/W4402816534",
@@ -184517,7 +185231,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 1,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140211963",
       "referenced_works": [
@@ -184654,7 +185368,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140288202",
       "referenced_works": [
@@ -184696,8 +185410,8 @@
         "https://openalex.org/W4415796646",
         "https://openalex.org/W4415798784",
         "https://openalex.org/W4415798800",
-        "https://openalex.org/W4417257688",
         "https://openalex.org/W6910554155",
+        "https://openalex.org/W7118691851",
         "https://openalex.org/W7125783323",
         "https://openalex.org/W7133205402",
         "https://openalex.org/W7160112575",
@@ -184724,14 +185438,13 @@
         "2407.08447",
         "2412.06250",
         "2505.19883",
-        "2506.08710",
         "2508.20080"
       ]
     },
     {
       "id": "2603.22102",
       "arxiv_id": "2603.22102",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01100",
       "source": "arxiv",
       "title": "FreeArtGS: Articulated Gaussian Splatting Under Free-moving Scenario",
       "authors": [
@@ -184792,7 +185505,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to CVPR 2026",
-      "citation_count": 5,
+      "citation_count": 12,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140188914",
       "referenced_works": [
@@ -184809,6 +185522,7 @@
         "https://openalex.org/W4390873395",
         "https://openalex.org/W4399563623",
         "https://openalex.org/W4399694973",
+        "https://openalex.org/W4401307635",
         "https://openalex.org/W4401416335",
         "https://openalex.org/W4401416532",
         "https://openalex.org/W4402354170",
@@ -184821,6 +185535,7 @@
         "https://openalex.org/W4403928958",
         "https://openalex.org/W4403995285",
         "https://openalex.org/W4404330874",
+        "https://openalex.org/W4404344221",
         "https://openalex.org/W4405786800",
         "https://openalex.org/W4407186942",
         "https://openalex.org/W4413144432",
@@ -184829,16 +185544,18 @@
         "https://openalex.org/W4413155739",
         "https://openalex.org/W4413158071",
         "https://openalex.org/W4414452231",
+        "https://openalex.org/W4415100193",
         "https://openalex.org/W4415307419",
         "https://openalex.org/W4416073136",
+        "https://openalex.org/W4416749908",
         "https://openalex.org/W4417095746",
         "https://openalex.org/W4417129338",
         "https://openalex.org/W4417300067",
-        "https://openalex.org/W4417423675",
         "https://openalex.org/W6910554155",
         "https://openalex.org/W6910677275",
-        "https://openalex.org/W6966347251",
-        "https://openalex.org/W7133217272"
+        "https://openalex.org/W7133217272",
+        "https://openalex.org/W7160058165",
+        "https://openalex.org/W7196942213"
       ],
       "db_citation_count": 0,
       "db_citations": [],
@@ -184846,6 +185563,7 @@
         "2310.08528",
         "2312.03431",
         "2312.14937",
+        "2503.06677",
         "2505.11868",
         "2506.03594",
         "cvf:Guo_ArticulatedGS_Self-supervised_Digital_Twin_Modeling_of_Articulated_Objects_using_3D_CVPR_2025_paper",
@@ -185031,7 +185749,6 @@
         "https://openalex.org/W4413146606",
         "https://openalex.org/W4415795828",
         "https://openalex.org/W4415797698",
-        "https://openalex.org/W6910909276",
         "https://openalex.org/W7196962274"
       ],
       "db_citation_count": 3,
@@ -185060,7 +185777,7 @@
     {
       "id": "2603.21936",
       "arxiv_id": "2603.21936",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.00469",
       "source": "arxiv",
       "title": "Cross-Instance Gaussian Splatting Registration via Geometry-Aware Feature-Guided Alignment",
       "authors": [
@@ -185117,12 +185834,14 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to CVPR 2026",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140212477",
       "referenced_works": [
+        "https://openalex.org/W1522301498",
         "https://openalex.org/W1580389772",
         "https://openalex.org/W1993267444",
+        "https://openalex.org/W2049981393",
         "https://openalex.org/W2083624955",
         "https://openalex.org/W2094694151",
         "https://openalex.org/W2128019145",
@@ -185145,8 +185864,10 @@
         "https://openalex.org/W4386075660",
         "https://openalex.org/W4389821140",
         "https://openalex.org/W4390872022",
+        "https://openalex.org/W4390874575",
         "https://openalex.org/W4394671432",
         "https://openalex.org/W4399510853",
+        "https://openalex.org/W4401523508",
         "https://openalex.org/W4402660104",
         "https://openalex.org/W4402716032",
         "https://openalex.org/W4402727529",
@@ -185154,6 +185875,7 @@
         "https://openalex.org/W4402753712",
         "https://openalex.org/W4402753826",
         "https://openalex.org/W4403562352",
+        "https://openalex.org/W4403844619",
         "https://openalex.org/W4403995944",
         "https://openalex.org/W4404600552",
         "https://openalex.org/W4413145640",
@@ -185172,6 +185894,8 @@
         "2312.06741",
         "2312.09031",
         "2312.16084",
+        "2401.01970",
+        "2404.13679",
         "2407.05254",
         "2408.10154",
         "2410.14462",
@@ -185267,7 +185991,7 @@
         "https://openalex.org/W4415795580",
         "https://openalex.org/W4415800390",
         "https://openalex.org/W4416509995",
-        "https://openalex.org/W6967696354",
+        "https://openalex.org/W4417052711",
         "https://openalex.org/W7105593704",
         "https://openalex.org/W7117660921",
         "https://openalex.org/W7119041483",
@@ -185282,6 +186006,7 @@
         "2312.04564",
         "2403.14166",
         "2405.18784",
+        "2504.01844",
         "2506.22973",
         "2512.22882",
         "2601.00913",
@@ -185294,7 +186019,7 @@
     {
       "id": "2603.21055",
       "arxiv_id": "2603.21055",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01767",
       "source": "arxiv",
       "title": "SGAD-SLAM: Splatting Gaussians at Adjusted Depth for Better Radiance Fields in RGBD SLAM",
       "authors": [
@@ -185351,22 +186076,27 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "CVPR 2026",
-      "citation_count": 4,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140211874",
       "referenced_works": [
         "https://openalex.org/W2021851106",
         "https://openalex.org/W2133665775",
+        "https://openalex.org/W2165736859",
+        "https://openalex.org/W2179042386",
+        "https://openalex.org/W2229412420",
         "https://openalex.org/W2471962767",
         "https://openalex.org/W2519683295",
-        "https://openalex.org/W2594519801",
         "https://openalex.org/W2776330782",
         "https://openalex.org/W2949830259",
+        "https://openalex.org/W2950493473",
         "https://openalex.org/W2962785568",
+        "https://openalex.org/W3109585842",
         "https://openalex.org/W3138169940",
         "https://openalex.org/W3154129649",
         "https://openalex.org/W3163847416",
         "https://openalex.org/W3172610252",
+        "https://openalex.org/W3181700833",
         "https://openalex.org/W3202821504",
         "https://openalex.org/W4221151978",
         "https://openalex.org/W4233857083",
@@ -185387,6 +186117,7 @@
         "https://openalex.org/W4386072180",
         "https://openalex.org/W4386075953",
         "https://openalex.org/W4389982407",
+        "https://openalex.org/W4390189955",
         "https://openalex.org/W4390872219",
         "https://openalex.org/W4390872562",
         "https://openalex.org/W4390872919",
@@ -185394,6 +186125,9 @@
         "https://openalex.org/W4390873648",
         "https://openalex.org/W4390874599",
         "https://openalex.org/W4393248012",
+        "https://openalex.org/W4394625812",
+        "https://openalex.org/W4399510917",
+        "https://openalex.org/W4399574574",
         "https://openalex.org/W4399655922",
         "https://openalex.org/W4402698355",
         "https://openalex.org/W4402698358",
@@ -185412,31 +186146,44 @@
         "https://openalex.org/W4404520250",
         "https://openalex.org/W4404524486",
         "https://openalex.org/W4404524696",
+        "https://openalex.org/W4404525697",
         "https://openalex.org/W4404601281",
         "https://openalex.org/W4404690875",
         "https://openalex.org/W4404722495",
         "https://openalex.org/W4409262343",
+        "https://openalex.org/W4409346482",
+        "https://openalex.org/W4409368391",
+        "https://openalex.org/W4409368681",
         "https://openalex.org/W4413144456",
+        "https://openalex.org/W4413146300",
         "https://openalex.org/W4413146803",
+        "https://openalex.org/W4413146921",
         "https://openalex.org/W4413147031",
         "https://openalex.org/W4413147688",
+        "https://openalex.org/W4413558613",
+        "https://openalex.org/W4413559025",
         "https://openalex.org/W4414197737",
         "https://openalex.org/W4415134504",
+        "https://openalex.org/W4415233995",
         "https://openalex.org/W4415796048",
         "https://openalex.org/W4415796079",
+        "https://openalex.org/W4415797167",
         "https://openalex.org/W4415797464",
         "https://openalex.org/W4415798086",
+        "https://openalex.org/W4415798565",
         "https://openalex.org/W4416551851",
-        "https://openalex.org/W6910577262",
         "https://openalex.org/W6967172369",
-        "https://openalex.org/W7102534294",
+        "https://openalex.org/W6967716210",
         "https://openalex.org/W7124172924",
         "https://openalex.org/W7131850802",
         "https://openalex.org/W7133205840",
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133246590",
         "https://openalex.org/W7134946254",
-        "https://openalex.org/W7196951017"
+        "https://openalex.org/W7138132166",
+        "https://openalex.org/W7196951017",
+        "https://openalex.org/W7196968143",
+        "https://openalex.org/W7197033620"
       ],
       "db_citation_count": 5,
       "db_citations": [
@@ -185448,12 +186195,14 @@
       ],
       "db_references": [
         "2201.05989",
+        "2308.09713",
         "2311.11700",
         "2312.02126",
         "2312.06741",
         "2312.10070",
         "2312.13150",
         "2402.03246",
+        "2402.04796",
         "2403.14621",
         "2403.16095",
         "2403.17888",
@@ -185464,10 +186213,13 @@
         "2406.06521",
         "2406.07499",
         "2407.07090",
+        "2408.10154",
         "2408.12677",
         "2409.14778",
         "2410.14189",
+        "2410.18822",
         "2506.02741",
+        "2507.18344",
         "2510.11387",
         "2603.09277",
         "paper:2023-65d4217c16",
@@ -185529,7 +186281,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project Page: $\\href{https://mlvlab.github.io/F4Splat}{\\text{this http URL}}$",
-      "citation_count": 11,
+      "citation_count": 17,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7212296501",
       "referenced_works": [
@@ -185659,7 +186411,7 @@
     {
       "id": "2603.21332",
       "arxiv_id": "2603.21332",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01021",
       "source": "arxiv",
       "title": "EmoTaG: Emotion-Aware Talking Head Synthesis on Gaussian Splatting with Few-Shot Personalization",
       "authors": [
@@ -185732,9 +186484,11 @@
         "https://openalex.org/W2604379605",
         "https://openalex.org/W2769666294",
         "https://openalex.org/W2807126412",
+        "https://openalex.org/W2904367110",
         "https://openalex.org/W2908510526",
         "https://openalex.org/W2945052639",
         "https://openalex.org/W2962785568",
+        "https://openalex.org/W3036601975",
         "https://openalex.org/W3099284785",
         "https://openalex.org/W3099782249",
         "https://openalex.org/W3111632845",
@@ -185781,9 +186535,9 @@
         "https://openalex.org/W4417271944",
         "https://openalex.org/W6949533259",
         "https://openalex.org/W6966359219",
-        "https://openalex.org/W7123895637",
         "https://openalex.org/W7147034341",
-        "https://openalex.org/W7160044627"
+        "https://openalex.org/W7160044627",
+        "https://openalex.org/W7220943429"
       ],
       "db_citation_count": 0,
       "db_citations": [],
@@ -185851,7 +186605,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page: https://hwasikjeong.github.io/2Xplat",
-      "citation_count": 5,
+      "citation_count": 6,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140161568",
       "referenced_works": [
@@ -186008,7 +186762,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to ACCV 2026. Sources available at https://github.com/deivse/ivd_splat",
-      "citation_count": 0,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140221497",
       "referenced_works": [
@@ -186108,7 +186862,7 @@
     {
       "id": "2603.20611",
       "arxiv_id": "2603.20611",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.01775",
       "source": "arxiv",
       "title": "GaussianPile: A Unified Sparse Gaussian Splatting Framework for Slice-based Volumetric Reconstruction",
       "authors": [
@@ -186177,12 +186931,13 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by IEEE/CVF Conference on Computer Vision and Pattern Recognition 2026 (CVPR 2026)",
-      "citation_count": 2,
+      "citation_count": 4,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140210176",
       "referenced_works": [
         "https://openalex.org/W164384110",
         "https://openalex.org/W1898703532",
+        "https://openalex.org/W1939739483",
         "https://openalex.org/W1959608418",
         "https://openalex.org/W2018709063",
         "https://openalex.org/W2040903332",
@@ -186316,7 +187071,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 2,
+      "citation_count": 3,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7138867793",
       "referenced_works": [
@@ -186727,7 +187482,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 11,
+      "citation_count": 18,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140095231",
       "referenced_works": [
@@ -186781,14 +187536,13 @@
         "https://openalex.org/W4417095222",
         "https://openalex.org/W4417297074",
         "https://openalex.org/W4417531488",
-        "https://openalex.org/W6966347251",
         "https://openalex.org/W7105740705",
-        "https://openalex.org/W7106850701",
         "https://openalex.org/W7125495212",
         "https://openalex.org/W7125508211",
         "https://openalex.org/W7131068311",
         "https://openalex.org/W7133204112",
-        "https://openalex.org/W7196942213"
+        "https://openalex.org/W7196942213",
+        "https://openalex.org/W7220981791"
       ],
       "db_citation_count": 6,
       "db_citations": [
@@ -186962,7 +187716,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
-      "citation_count": 11,
+      "citation_count": 17,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140082461",
       "referenced_works": [
@@ -187190,7 +187944,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted to the Structure-from-Motion in the Age of Deep Learning Workshop at ECCV 2026",
-      "citation_count": 1,
+      "citation_count": 2,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140195913",
       "referenced_works": [
@@ -187245,7 +187999,7 @@
     {
       "id": "2603.19682",
       "arxiv_id": "2603.19682",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.02429",
       "source": "arxiv",
       "title": "3D Gaussian Splatting with Self-Constrained Priors for High Fidelity Surface Reconstruction",
       "authors": [
@@ -187304,7 +188058,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Accepted by CVPR 2026. Project page: https://takeshie.github.io/GSPrior",
-      "citation_count": 7,
+      "citation_count": 9,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7140123577",
       "referenced_works": [
@@ -187322,6 +188076,7 @@
         "https://openalex.org/W3215589927",
         "https://openalex.org/W3215769467",
         "https://openalex.org/W4221151978",
+        "https://openalex.org/W4233857083",
         "https://openalex.org/W4312234520",
         "https://openalex.org/W4312284889",
         "https://openalex.org/W4312325284",
@@ -187357,12 +188112,15 @@
         "https://openalex.org/W4413146300",
         "https://openalex.org/W4413157519",
         "https://openalex.org/W4414414635",
+        "https://openalex.org/W4414752505",
         "https://openalex.org/W4414929308",
         "https://openalex.org/W4415796079",
         "https://openalex.org/W4415800511",
         "https://openalex.org/W4415800639",
         "https://openalex.org/W4415917254",
         "https://openalex.org/W4416025465",
+        "https://openalex.org/W7124172924",
+        "https://openalex.org/W7124433690",
         "https://openalex.org/W7131850802",
         "https://openalex.org/W7133183852",
         "https://openalex.org/W7133207593",
@@ -187392,12 +188150,14 @@
         "2404.01810",
         "2404.10772",
         "2404.17774",
+        "2406.01467",
         "2406.05774",
         "2406.06521",
         "2410.14189",
         "2411.16392",
         "2501.04628",
         "2503.01199",
+        "2509.18090",
         "2510.11387",
         "2510.11473",
         "2603.09277",
@@ -187536,7 +188296,7 @@
     {
       "id": "2603.18510",
       "arxiv_id": "2603.18510",
-      "doi": null,
+      "doi": "10.1109/cvpr54509.2026.03103",
       "source": "arxiv",
       "title": "OnlinePG: Online Open-Vocabulary Panoptic Mapping with 3D Gaussian Splatting",
       "authors": [
@@ -187598,7 +188358,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "CVPR 2026",
-      "citation_count": 4,
+      "citation_count": 8,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7139946773",
       "referenced_works": [
@@ -187634,6 +188394,7 @@
         "https://openalex.org/W4390872744",
         "https://openalex.org/W4390873648",
         "https://openalex.org/W4390873847",
+        "https://openalex.org/W4390874575",
         "https://openalex.org/W4393100241",
         "https://openalex.org/W4401307635",
         "https://openalex.org/W4401417460",
@@ -187658,12 +188419,14 @@
         "https://openalex.org/W4413144660",
         "https://openalex.org/W4413145675",
         "https://openalex.org/W4413146238",
+        "https://openalex.org/W4413146712",
         "https://openalex.org/W4413147688",
         "https://openalex.org/W4413925329",
         "https://openalex.org/W4415798623",
         "https://openalex.org/W4416980078",
         "https://openalex.org/W7138360973",
         "https://openalex.org/W7139075955",
+        "https://openalex.org/W7139091869",
         "https://openalex.org/W7196936218"
       ],
       "db_citation_count": 1,
@@ -187677,6 +188440,7 @@
         "2312.06741",
         "2312.16084",
         "2401.01970",
+        "2403.15624",
         "2406.02058",
         "2409.14067",
         "2411.19235",
@@ -187748,7 +188512,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "project page: https://zhilinguo.github.io/MGS",
-      "citation_count": 9,
+      "citation_count": 11,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7139934969",
       "referenced_works": [
@@ -187985,7 +188749,7 @@
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": "Project page at https://vulab-ai.github.io/GSMem/",
-      "citation_count": 10,
+      "citation_count": 15,
       "influential_citation_count": 0,
       "openalex_id": "https://openalex.org/W7139945768",
       "referenced_works": [
@@ -187999,7 +188763,6 @@
         "https://openalex.org/W4327810158",
         "https://openalex.org/W4385318467",
         "https://openalex.org/W4386083015",
-        "https://openalex.org/W4389218100",
         "https://openalex.org/W4391743427",
         "https://openalex.org/W4401306886",
         "https://openalex.org/W4401414715",
@@ -188012,6 +188775,7 @@
         "https://openalex.org/W4402727529",
         "https://openalex.org/W4402727764",
         "https://openalex.org/W4402776116",
+        "https://openalex.org/W4403770427",
         "https://openalex.org/W4404330874",
         "https://openalex.org/W4405035502",
         "https://openalex.org/W4413145795",
@@ -188034,7 +188798,8 @@
         "2412.01807",
         "2503.01774",
         "2503.09447",
-        "paper:2023-70a2202d04"
+        "paper:2023-70a2202d04",
+        "paper:2023-da7e44bf57"
       ]
     },
     {
@@ -284655,12 +285420,13 @@
         "https://openalex.org/W7133227697",
         "https://openalex.org/W7165631289"
       ],
-      "db_citation_count": 11,
+      "db_citation_count": 12,
       "db_citations": [
         "2406.01467",
         "2510.11878",
         "2601.17720",
         "2601.17835",
+        "2603.19682",
         "2603.24725",
         "2605.12494",
         "2605.26616",
@@ -284717,7 +285483,7 @@
       ],
       "first_author": "Huang et al.",
       "published_date": "2025-09-22",
-      "updated_date": "2025-09-22",
+      "updated_date": "2026-12-24",
       "year": 2025,
       "month": 9,
       "venue": null,
@@ -284736,21 +285502,32 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2509.17789v2",
+            "value": "2025-09-22",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
       "paper_url": "https://arxiv.org/abs/2509.17789",
       "pdf_url": "https://arxiv.org/pdf/2509.17789.pdf",
-      "code_url": null,
+      "code_url": "https://github.com/edhuang1/R-Splatting",
       "project_url": null,
-      "abstract": "Underwater image degradation poses significant challenges for 3D reconstruction, where simplified physical models often fail in complex scenes. We propose \\textbf{R-Splatting}, a unified framework that bridges underwater image restoration (UIR) with 3D Gaussian Splatting (3DGS) to improve both rendering quality and geometric fidelity. Our method integrates multiple enhanced views produced by diverse UIR models into a single reconstruction pipeline. During inference, a lightweight illumination generator samples latent codes to support diverse yet coherent renderings, while a contrastive loss ensures disentangled and stable illumination representations. Furthermore, we propose \\textit{Uncertainty-Aware Opacity Optimization (UAOO)}, which models opacity as a stochastic function to regularize training. This suppresses abrupt gradient responses triggered by illumination variation and mitigates overfitting to noisy or view-specific artifacts. Experiments on Seathru-NeRF and our new BlueCoral3D dataset demonstrate that R-Splatting outperforms strong baselines in both rendering quality and geometric accuracy.",
-      "tldr": "Proposes \\textbf{R-Splatting}, a unified framework that bridges underwater image restoration (UIR) with 3D Gaussian Splatting (3DGS) to improve both rendering quality and geometric fidelity.",
-      "primary_category": "Medical, Defense & Multimodal Sensors",
+      "abstract": "Underwater 3D reconstruction must contend with wavelength-selective absorption, scattering veil, and sweeping caustics that obscure distant structures, distort color, and bake mid-water floaters into radiance fields. Single-medium physical 3D models remain ill-posed without restoration priors, whereas cascading 2D underwater image restoration (UIR) models either corrupts 3D geometry through cross-view inconsistencies and single-model bias or forfeits real-time rendering. We present Restoration Splatting (R-Splatting), which turns cross-model disparities among multiple 2D restorers from conflicting targets into complementary medium observations of one raw-anchored 3D Gaussian scene. To harvest multi-UIR priors without pretrained 2D backbones or per-frame neural latency, a View-Shared Neural Field (VSNF) factors intrinsic spherical-harmonic color adaptation and 3D Beer-Lambert transport onto a view-invariant appearance space, caching modulated parameters once per medium state for real-time rendering across raw, restored, and reference-guided water conditions. In parallel, Per-Gaussian Stochastic Opacity (PGSO) calibrates 3D primitive reliability from cross-view opacity-gradient sign conflict alongside ray depth-variance regularization, eliminating floaters without global opacity resets that erode fine coral geometry. Evaluated with our physics-calibrated Track-Referenced Assessment of Contrast (TRAC) across SeaThru-NeRF and our six-scene $360^\\circ$ BlueCoral3D benchmark, R-Splatting achieves top overall surface contrast, lowest submerged-chart neutral color error at $ΔE_{00}=10.33$, a 35% sparse depth error reduction over 3DGS on BlueCoral3D from 0.045 to 0.029, and 218 FPS cached rendering. Code and data are available at https://github.com/edhuang1/R-Splatting.",
+      "tldr": "Presents Restoration Splatting (R-Splatting), which turns cross-model disparities among multiple 2D restorers from conflicting targets into complementary medium observations of one raw-anchored 3D Gaussian...",
+      "primary_category": "Foundations & Acceleration",
       "categories": [
+        "Foundations & Acceleration",
         "Medical, Defense & Multimodal Sensors"
       ],
       "tags": [
-        "Foundations"
+        "Foundations",
+        "Densification & Pruning",
+        "Physics & Simulation"
       ],
       "primary_arxiv_category": "cs.CV",
       "comment": null,
@@ -303552,7 +304329,7 @@
       ],
       "first_author": "Khatib et al.",
       "published_date": "2025-08-10",
-      "updated_date": "2025-08-10",
+      "updated_date": "2026-12-24",
       "year": 2025,
       "month": 8,
       "venue": null,
@@ -303571,6 +304348,14 @@
             "observed_at": null,
             "reviewed_by": null,
             "reviewed_at": null
+          },
+          {
+            "source": "arxiv",
+            "source_url": "http://arxiv.org/abs/2508.07372v2",
+            "value": "2025-08-10",
+            "observed_at": null,
+            "reviewed_by": null,
+            "reviewed_at": null
           }
         ]
       },
@@ -303579,11 +304364,12 @@
       "code_url": null,
       "project_url": null,
       "abstract": "3D Gaussian Splatting (3DGS) is a leading 3D scene reconstruction method, obtaining high-quality reconstruction with real-time rendering runtime performance. The main idea behind 3DGS is to represent the scene as a collection of 3D gaussians, while learning their parameters to fit the given views of the scene. While achieving superior performance in the presence of many views, 3DGS struggles with sparse view reconstruction, where the input views are sparse and do not fully cover the scene and have low overlaps. In this paper, we propose DIP-GS, a Deep Image Prior (DIP) 3DGS representation. By using the DIP prior, which utilizes internal structure and patterns, with coarse-to-fine manner, DIP-based 3DGS can operate in scenarios where vanilla 3DGS fails, such as sparse view recovery. Note that our approach does not use any pre-trained models such as generative models and depth estimation, but rather relies only on the input frames. Among such methods, DIP-GS obtains state-of-the-art (SOTA) competitive results on various sparse-view reconstruction tasks, demonstrating its capabilities.",
-      "tldr": "Proposes DIP-GS, a Deep Image Prior (DIP) 3DGS representation.",
-      "primary_category": "Generative Priors & 3D Reconstruction",
+      "tldr": "Proposes DIP-GS, which generates the Gaussians with Deep Image Prior (DIP) networks instead of optimizing them directly.",
+      "primary_category": "Foundations & Acceleration",
       "categories": [
-        "Generative Priors & 3D Reconstruction",
-        "Foundations & Acceleration"
+        "Foundations & Acceleration",
+        "Dynamic & 4DGS",
+        "Generative Priors & 3D Reconstruction"
       ],
       "tags": [
         "Sparse-View",
@@ -314921,9 +315707,10 @@
         "https://openalex.org/W4403705798",
         "https://openalex.org/W4404132771"
       ],
-      "db_citation_count": 6,
+      "db_citation_count": 7,
       "db_citations": [
         "2602.04251",
+        "2603.21055",
         "2606.21258",
         "2607.04127",
         "2609.25746",
@@ -335769,10 +336556,8 @@
         "https://openalex.org/W7139091869",
         "https://openalex.org/W7160112575"
       ],
-      "db_citation_count": 4,
+      "db_citation_count": 2,
       "db_citations": [
-        "2603.22572",
-        "2603.26661",
         "2607.15536",
         "2609.04602"
       ],
@@ -351960,9 +352745,8 @@
         "https://openalex.org/W7133219165",
         "https://openalex.org/W7133250524"
       ],
-      "db_citation_count": 2,
+      "db_citation_count": 1,
       "db_citations": [
-        "2604.01207",
         "2610.35756"
       ],
       "db_references": [
@@ -362980,10 +363764,11 @@
         "https://openalex.org/W4415797198",
         "https://openalex.org/W7160191341"
       ],
-      "db_citation_count": 2,
+      "db_citation_count": 3,
       "db_citations": [
         "2510.18489",
-        "2603.11298"
+        "2603.11298",
+        "2603.28020"
       ],
       "db_references": [
         "2201.05989",
@@ -375013,13 +375798,14 @@
         "https://openalex.org/W4405079052",
         "https://openalex.org/W4415796646"
       ],
-      "db_citation_count": 5,
+      "db_citation_count": 6,
       "db_citations": [
         "2509.07021",
         "2510.09489",
         "2512.00850",
         "2512.05113",
-        "2603.20714"
+        "2603.20714",
+        "2603.21933"
       ],
       "db_references": [
         "2103.13415",
@@ -377426,11 +378212,13 @@
         "https://openalex.org/W7133185504",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 5,
+      "db_citation_count": 7,
       "db_citations": [
         "2507.16406",
         "2509.19073",
         "2510.12099",
+        "2603.25053",
+        "2603.27516",
         "2604.04576",
         "2609.34579"
       ],
@@ -379147,12 +379935,13 @@
         "https://openalex.org/W7133213856",
         "https://openalex.org/W7133238713"
       ],
-      "db_citation_count": 9,
+      "db_citation_count": 10,
       "db_citations": [
         "2508.09977",
         "2601.03510",
         "2602.19323",
         "2603.14301",
+        "2603.23686",
         "2605.26576",
         "2607.01708",
         "2610.16177",
@@ -387354,7 +388143,7 @@
         "https://openalex.org/W4415798746",
         "https://openalex.org/W7133210684"
       ],
-      "db_citation_count": 16,
+      "db_citation_count": 17,
       "db_citations": [
         "2412.06424",
         "2506.16262",
@@ -387366,6 +388155,7 @@
         "2512.10369",
         "2602.19323",
         "2603.10893",
+        "2603.27228",
         "2605.07192",
         "2606.28840",
         "2609.00994",
@@ -396684,7 +397474,7 @@
         "https://openalex.org/W4413945064",
         "https://openalex.org/W4415800639"
       ],
-      "db_citation_count": 10,
+      "db_citation_count": 11,
       "db_citations": [
         "2408.06975",
         "2506.09663",
@@ -396693,6 +397483,7 @@
         "2511.17059",
         "2511.17092",
         "2602.22666",
+        "2603.22102",
         "2604.07728",
         "2605.16582",
         "2605.24304"
@@ -422756,9 +423547,8 @@
         "https://openalex.org/W4415798746",
         "https://openalex.org/W7088218848"
       ],
-      "db_citation_count": 4,
+      "db_citation_count": 3,
       "db_citations": [
-        "2603.27228",
         "2606.16163",
         "2606.16168",
         "2609.11223"
@@ -432739,7 +433529,7 @@
         "https://openalex.org/W7133236972",
         "https://openalex.org/W7230941080"
       ],
-      "db_citation_count": 51,
+      "db_citation_count": 52,
       "db_citations": [
         "2408.16982",
         "2412.01543",
@@ -432768,6 +433558,7 @@
         "2601.23065",
         "2602.08724",
         "2603.01491",
+        "2603.23637",
         "2603.27516",
         "2604.10994",
         "2604.13333",
@@ -453945,7 +454736,7 @@
         "https://openalex.org/W6926378124",
         "https://openalex.org/W7147086567"
       ],
-      "db_citation_count": 12,
+      "db_citation_count": 13,
       "db_citations": [
         "2506.13348",
         "2511.14357",
@@ -453956,6 +454747,7 @@
         "2512.10572",
         "2601.09243",
         "2603.25745",
+        "2603.27151",
         "2605.18334",
         "2605.24964",
         "2607.00595"
@@ -468496,7 +469288,7 @@
         "https://openalex.org/W4410204460",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 15,
+      "db_citation_count": 16,
       "db_citations": [
         "2411.00144",
         "2505.22279",
@@ -468508,6 +469300,7 @@
         "2511.23221",
         "2512.25073",
         "2601.17185",
+        "2603.27516",
         "2606.16638",
         "2607.00885",
         "2607.01628",
@@ -474649,7 +475442,7 @@
         "https://openalex.org/W7133191977",
         "https://openalex.org/W7133192762"
       ],
-      "db_citation_count": 34,
+      "db_citation_count": 35,
       "db_citations": [
         "2410.14189",
         "2410.19657",
@@ -474669,6 +475462,7 @@
         "2602.21535",
         "2603.02893",
         "2603.09277",
+        "2603.21055",
         "2603.27516",
         "2604.06739",
         "2605.11424",
@@ -487622,7 +488416,7 @@
         "https://openalex.org/W4415796646",
         "https://openalex.org/W6984702751"
       ],
-      "db_citation_count": 46,
+      "db_citation_count": 47,
       "db_citations": [
         "2411.12788",
         "2502.01157",
@@ -487646,6 +488440,7 @@
         "2601.17835",
         "2601.20429",
         "2602.09999",
+        "2603.23637",
         "2604.00648",
         "2604.07337",
         "2604.24994",
@@ -501955,7 +502750,7 @@
         "https://openalex.org/W7134583938",
         "https://openalex.org/W7237370443"
       ],
-      "db_citation_count": 45,
+      "db_citation_count": 46,
       "db_citations": [
         "2404.10318",
         "2410.24207",
@@ -501992,6 +502787,7 @@
         "2602.19766",
         "2602.21535",
         "2603.00492",
+        "2603.25053",
         "2605.14135",
         "2606.24799",
         "2606.27071",
@@ -503494,10 +504290,9 @@
         "https://openalex.org/W4404132771",
         "https://openalex.org/W7128598505"
       ],
-      "db_citation_count": 4,
+      "db_citation_count": 3,
       "db_citations": [
         "2406.01593",
-        "2603.28064",
         "2604.02915",
         "2604.06671"
       ],
@@ -506086,7 +506881,7 @@
         "https://openalex.org/W4413925831",
         "https://openalex.org/W4413925833"
       ],
-      "db_citation_count": 13,
+      "db_citation_count": 14,
       "db_citations": [
         "2409.16502",
         "2410.04646",
@@ -506098,6 +506893,7 @@
         "2508.17876",
         "2601.19843",
         "2603.16538",
+        "2603.29185",
         "2604.05402",
         "2608.05704",
         "2608.10938"
@@ -506580,7 +507376,7 @@
         "https://openalex.org/W7124433690",
         "https://openalex.org/W7133205840"
       ],
-      "db_citation_count": 62,
+      "db_citation_count": 63,
       "db_citations": [
         "2403.11247",
         "2405.20031",
@@ -506618,6 +507414,7 @@
         "2602.04251",
         "2603.09673",
         "2603.20443",
+        "2603.21055",
         "2603.21936",
         "2603.22786",
         "2603.25053",
@@ -527671,7 +528468,7 @@
         "https://openalex.org/W4404025089",
         "https://openalex.org/W4415797198"
       ],
-      "db_citation_count": 10,
+      "db_citation_count": 11,
       "db_citations": [
         "2504.10331",
         "2504.10809",
@@ -527680,6 +528477,7 @@
         "2511.10316",
         "2511.21697",
         "2603.16103",
+        "2603.28020",
         "2608.17682",
         "cvf:Liu_GaussHDR_High_Dynamic_Range_Gaussian_Splatting_via_Learning_Unified_3D_CVPR_2025_paper",
         "cvf:Shen_DoF-Gaussian_Controllable_Depth-of-Field_for_3D_Gaussian_Splatting_CVPR_2025_paper"
@@ -532113,7 +532911,7 @@
         "https://openalex.org/W4415800639",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 102,
+      "db_citation_count": 103,
       "db_citations": [
         "2403.20309",
         "2407.11840",
@@ -532175,6 +532973,7 @@
         "2601.17835",
         "2602.09999",
         "2602.12796",
+        "2603.19682",
         "2603.23192",
         "2603.24725",
         "2604.07337",
@@ -534604,12 +535403,11 @@
         "https://openalex.org/W4402727915",
         "https://openalex.org/W4402754225"
       ],
-      "db_citation_count": 14,
+      "db_citation_count": 13,
       "db_citations": [
         "2405.18416",
         "2412.03566",
         "2511.19235",
-        "2603.27228",
         "2604.05908",
         "2605.04435",
         "2605.11594",
@@ -550197,7 +550995,7 @@
         "https://openalex.org/W7133197446",
         "https://openalex.org/W7133208604"
       ],
-      "db_citation_count": 27,
+      "db_citation_count": 28,
       "db_citations": [
         "2404.14249",
         "2410.12262",
@@ -550216,6 +551014,7 @@
         "2509.19937",
         "2511.06457",
         "2603.02986",
+        "2603.21936",
         "2605.00498",
         "2605.09662",
         "2606.27584",
@@ -553320,7 +554119,7 @@
         "https://openalex.org/W4402816534",
         "https://openalex.org/W4403620462"
       ],
-      "db_citation_count": 284,
+      "db_citation_count": 285,
       "db_citations": [
         "2404.12547",
         "2406.15643",
@@ -553469,6 +554268,7 @@
         "2603.21695",
         "2603.22572",
         "2603.22786",
+        "2603.23637",
         "2603.24725",
         "2603.25053",
         "2603.26181",
@@ -564064,7 +564864,7 @@
         "https://openalex.org/W7133238713",
         "https://openalex.org/W7160555316"
       ],
-      "db_citation_count": 55,
+      "db_citation_count": 56,
       "db_citations": [
         "2404.14249",
         "2406.02058",
@@ -564106,6 +564906,7 @@
         "2603.00952",
         "2603.02548",
         "2603.14316",
+        "2603.18510",
         "2604.05070",
         "2604.11401",
         "2604.17155",
@@ -571685,7 +572486,7 @@
         "https://openalex.org/W4404439871",
         "https://openalex.org/W7160555316"
       ],
-      "db_citation_count": 38,
+      "db_citation_count": 39,
       "db_citations": [
         "2407.09733",
         "2408.07540",
@@ -571718,6 +572519,7 @@
         "2601.09243",
         "2603.02887",
         "2603.25745",
+        "2603.27151",
         "2604.01204",
         "2604.19127",
         "2607.13808",
@@ -580358,7 +581160,7 @@
         "https://openalex.org/W7133213953",
         "https://openalex.org/W7160768208"
       ],
-      "db_citation_count": 42,
+      "db_citation_count": 43,
       "db_citations": [
         "2312.15856",
         "2402.01459",
@@ -580390,6 +581192,7 @@
         "2602.01844",
         "2602.12796",
         "2602.14493",
+        "2603.21055",
         "2604.15941",
         "2605.09362",
         "2606.29379",
@@ -586165,7 +586968,7 @@
         "https://openalex.org/W7133213953",
         "https://openalex.org/W7133238713"
       ],
-      "db_citation_count": 69,
+      "db_citation_count": 70,
       "db_citations": [
         "2402.07181",
         "2403.08321",
@@ -586218,6 +587021,7 @@
         "2603.18402",
         "2603.18510",
         "2603.19682",
+        "2603.21936",
         "2604.14706",
         "2605.04506",
         "2605.09662",
@@ -603512,7 +604316,7 @@
         "https://openalex.org/W7133213953",
         "https://openalex.org/W7133238713"
       ],
-      "db_citation_count": 175,
+      "db_citation_count": 176,
       "db_citations": [
         "2401.01970",
         "2402.07181",
@@ -603625,6 +604429,7 @@
         "2603.17605",
         "2603.18510",
         "2603.23686",
+        "2603.26584",
         "2603.27781",
         "2603.29209",
         "2604.01388",
@@ -607294,7 +608099,7 @@
         "https://openalex.org/W7133208604",
         "https://openalex.org/W7133235045"
       ],
-      "db_citation_count": 201,
+      "db_citation_count": 202,
       "db_citations": [
         "2311.16096",
         "2312.05133",
@@ -607438,6 +608243,7 @@
         "2603.14001",
         "2603.20714",
         "2603.22036",
+        "2603.23637",
         "2603.26067",
         "2603.26181",
         "2603.27516",
@@ -614436,7 +615242,7 @@
         "https://openalex.org/W4402774473",
         "https://openalex.org/W7133242616"
       ],
-      "db_citation_count": 68,
+      "db_citation_count": 69,
       "db_citations": [
         "2403.11396",
         "2409.06407",
@@ -614476,6 +615282,7 @@
         "2603.06852",
         "2603.09673",
         "2603.16538",
+        "2603.19137",
         "2603.22650",
         "2603.22786",
         "2603.24725",
@@ -619005,7 +619812,7 @@
         "https://openalex.org/W7133182943",
         "https://openalex.org/W7133213682"
       ],
-      "db_citation_count": 550,
+      "db_citation_count": 551,
       "db_citations": [
         "2305.20082",
         "2309.13101",
@@ -619408,6 +620215,7 @@
         "2603.17975",
         "2603.18402",
         "2603.19552",
+        "2603.21055",
         "2603.22572",
         "2603.24036",
         "2603.24994",
@@ -626951,7 +627759,7 @@
         "https://openalex.org/W4237648096",
         "https://openalex.org/W4394671432"
       ],
-      "db_citation_count": 40,
+      "db_citation_count": 38,
       "db_citations": [
         "2309.16585",
         "2311.16099",
@@ -626965,8 +627773,6 @@
         "2408.03516",
         "2411.18675",
         "2511.12930",
-        "2603.25058",
-        "2603.26661",
         "2604.00494",
         "2604.03069",
         "2604.06358",
@@ -631601,6 +632407,15 @@
     "arxiv:2612.39461": "2612.39461",
     "arxiv:2612.39566": "2612.39566",
     "arxiv:2612.39578": "2612.39578",
+    "arxiv:2612.39900": "2612.39900",
+    "arxiv:2612.40339": "2612.40339",
+    "arxiv:2612.40687": "2612.40687",
+    "arxiv:2612.40857": "2612.40857",
+    "arxiv:2612.40864": "2612.40864",
+    "arxiv:2612.40948": "2612.40948",
+    "arxiv:2612.41122": "2612.41122",
+    "arxiv:2612.41138": "2612.41138",
+    "arxiv:2612.41358": "2612.41358",
     "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper": "cvf:Aira_Gaussian_Splatting_for_Efficient_Satellite_Image_Photogrammetry_CVPR_2025_paper",
     "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper": "cvf:Bao_Free360_Layered_Gaussian_Splatting_for_Unbounded_360-Degree_View_Synthesis_from_CVPR_2025_paper",
     "cvf:Barda_Instant3dit_Multiview_Inpainting_for_Fast_Editing_of_3D_Objects_CVPR_2025_paper": "2412.00518",
@@ -636555,6 +637370,15 @@
     "doi:10.48550/arxiv.2612.39461": "2612.39461",
     "doi:10.48550/arxiv.2612.39566": "2612.39566",
     "doi:10.48550/arxiv.2612.39578": "2612.39578",
+    "doi:10.48550/arxiv.2612.39900": "2612.39900",
+    "doi:10.48550/arxiv.2612.40339": "2612.40339",
+    "doi:10.48550/arxiv.2612.40687": "2612.40687",
+    "doi:10.48550/arxiv.2612.40857": "2612.40857",
+    "doi:10.48550/arxiv.2612.40864": "2612.40864",
+    "doi:10.48550/arxiv.2612.40948": "2612.40948",
+    "doi:10.48550/arxiv.2612.41122": "2612.41122",
+    "doi:10.48550/arxiv.2612.41138": "2612.41138",
+    "doi:10.48550/arxiv.2612.41358": "2612.41358",
     "doi:10.5194/isprs-annals-x-2-2024-209-2024": "2404.17215",
     "doi:10.5194/isprs-annals-x-m-2-2025-215-2025": "paper:2025-a9c59fcf3c",
     "doi:10.5194/isprs-archives-xlviii-g-2025-1283-2025": "2502.13803",
