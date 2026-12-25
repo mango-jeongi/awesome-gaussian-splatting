@@ -62,7 +62,31 @@
         const cytoscape=await library(); if (!valid()) return;
         const positions = new Map(nodes.map((node,index)=>{let seed=2166136261;for(const char of node.id)seed=Math.imul(seed^char.charCodeAt(0),16777619)>>>0;const angle=2*Math.PI*index/nodes.length;const radius=180+(seed%41);return [node.id,{x:radius*Math.cos(angle),y:radius*Math.sin(angle)}];}));
         cy=cytoscape({container:canvas,elements:[...nodes.map(n=>({data:{id:n.id,label:n.title.slice(0,45)},position:positions.get(n.id)})),...edges.map((e,i)=>({data:{id:'edge:'+i,...e}}))],style:[{selector:'node',style:{'background-color':'#0284c7',label:'data(label)','font-size':9,color:'#64748b','text-wrap':'wrap','text-max-width':100}},{selector:'edge',style:{width:1,'line-color':'#94a3b8','target-arrow-color':'#94a3b8','target-arrow-shape':'triangle','curve-style':'bezier'}}],layout:{name:'preset'},minZoom:.1,maxZoom:4});
+        // Cytoscape styles use model units. Convert bounded screen sizes back
+        // to model units so zooming still changes size without losing readability.
+        const graph = cy;
+        let resizePending = false;
+        const resizeNodes = () => {
+          resizePending = false;
+          if (graph.destroyed()) return;
+          const zoom = graph.zoom();
+          const scale = Math.sqrt(zoom);
+          const diameter = Math.max(10, Math.min(58, 30 * scale));
+          const fontSize = Math.max(8, Math.min(20, 10 * scale));
+          graph.nodes().style({
+            width: diameter / zoom,
+            height: diameter / zoom,
+            'font-size': fontSize / zoom,
+            'text-max-width': 10 * fontSize / zoom
+          });
+        };
+        graph.on('zoom', () => {
+          if (resizePending) return;
+          resizePending = true;
+          requestAnimationFrame(resizeNodes);
+        });
         layout=cy.layout({name:'preset',positions:node=>positions.get(node.id()),fit:true,padding:30,animate:false});layout.run();
+        resizeNodes();
         cy.on('tap','node',event=>navigate(event.target.id()));
         canvas.dataset.ready='true';canvas.dataset.nodes=nodes.length;canvas.dataset.edges=edges.length;
       } catch(error) { if(valid()) canvas.textContent='Interactive graph unavailable. Use the paper and relationship links below.'; }

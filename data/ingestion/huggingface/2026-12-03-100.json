@@ -1,0 +1,549 @@
+{
+  "contract_version": 2,
+  "day": "2026-12-03",
+  "entries": [
+    {
+      "paper": {
+        "ai_summary": "A new full-cycle game-production benchmark evaluates large language models and multimodal generative systems across construction, asset generation, and playtesting, showing that current models cannot reliably produce complete complex games.",
+        "authors": [
+          {
+            "name": "Yifan Yang"
+          },
+          {
+            "name": "Bohan Zeng"
+          },
+          {
+            "name": "Kaixin Zhu"
+          },
+          {
+            "name": "Tianqi Xiao"
+          },
+          {
+            "name": "Yuanyi Yan"
+          },
+          {
+            "name": "Jinhang Liu"
+          },
+          {
+            "name": "Dongge Yu"
+          },
+          {
+            "name": "Zhou Liu"
+          },
+          {
+            "name": "Chengyu Shen"
+          },
+          {
+            "name": "Zeli Su"
+          },
+          {
+            "name": "Mingkun Chang"
+          },
+          {
+            "name": "Daili Hua"
+          },
+          {
+            "name": "Zihao Wu"
+          },
+          {
+            "name": "Yifan Dai"
+          },
+          {
+            "name": "Yuran Wang"
+          },
+          {
+            "name": "Chengzhuo Tong"
+          },
+          {
+            "name": "Hao Liang"
+          },
+          {
+            "name": "Xiaochen Ma"
+          },
+          {
+            "name": "Ruichuan An"
+          },
+          {
+            "name": "Zhen Hao Wong"
+          },
+          {
+            "name": "Mingrui Chen"
+          },
+          {
+            "name": "Yang Shi"
+          },
+          {
+            "name": "Hongcheng Gao"
+          },
+          {
+            "name": "Heng Chang"
+          },
+          {
+            "name": "jinhaozhang"
+          },
+          {
+            "name": "Tianyi Bai"
+          },
+          {
+            "name": "Zeno Zeng"
+          },
+          {
+            "name": "Penghao Zhao"
+          },
+          {
+            "name": "Yuanbo Peng"
+          },
+          {
+            "name": "Key Zhang"
+          },
+          {
+            "name": "Qihui Zhao"
+          },
+          {
+            "name": "Wentao Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/OpenDCAI/GameFactory-3A",
+        "githubStars": 1557,
+        "id": "2612.01413",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generation tasks. We present 3AGameFactory-GameBench, a full-cycle game benchmark and, to our knowledge, the first to evaluate the capability of current models to build games across the entire production pipeline. Rather than judging only the final outcome, 3AGameFactory-GameBench decomposes game production into three stages: white-box construction, standalone asset generation, and playtesting with refinement. This design enables stage-level diagnosis while retaining the final integrated game as the ultimate evaluation target. We construct multiple complex game-production cases that cover a wide range of assets and refinement tests, and evaluate LLM-based agents and state-of-the-art generative models at each stage. Our results show that current systems remain far from reliably producing complete games: reference consistency remains generally weak, while white-box quality varies substantially across models. Moreover, high-quality standalone assets do not guarantee successful integration into a playable game. We hope 3AGameFactory-GameBench provides a foundation for diagnosing bottlenecks and guiding future research on full-cycle game generation.",
+        "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+        "upvotes": 15
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Kehan Li"
+          },
+          {
+            "name": "Kun Xiang"
+          },
+          {
+            "name": "Zesen Cheng"
+          },
+          {
+            "name": "Pengchong Qiao"
+          },
+          {
+            "name": "Minghao Zhu"
+          },
+          {
+            "name": "Bohan Hou"
+          },
+          {
+            "name": "Xin Li"
+          },
+          {
+            "name": "Minghua Zeng"
+          },
+          {
+            "name": "Siteng Huang"
+          },
+          {
+            "name": "Yaxi Zhao"
+          },
+          {
+            "name": "Xu Wang"
+          },
+          {
+            "name": "Siheng Li"
+          },
+          {
+            "name": "Chengju Liu"
+          },
+          {
+            "name": "Jianfei Yang"
+          },
+          {
+            "name": "Deli Zhao"
+          },
+          {
+            "name": "Mingxiu Chen"
+          }
+        ],
+        "githubRepo": "https://github.com/molinx-ai/Neso",
+        "githubStars": 16,
+        "id": "2612.02557",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://molinx.com/research/neso/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "We introduce Neso, a family of open-weight robot-use agent (RUA) with 4B and 27B variants for closed-loop robot manipulation. Both models issue end-effector commands directly from task instructions, visual observa- tions, and robot state. We train Neso-27B through simulated interaction on LIBERO-Spatial tasks, without expert demonstrations or external action policies. To facilitate efficient reinforcement learning (RL) for Neso-27B, we devise Neso-RL that uses a tree-structured curriculum to accelerate exploration on full tasks, verifiable task progress to address sparse rewards, and staged context annealing to reduce the cost of long rollouts. We further distill the successful RL rollouts of Neso-27B into Neso-4B and refine it with RL to enable local deployment of RUA. On LIBERO-Spatial, post-training raises the success rate of Neso-27B from 0.2% to 70.6%, and the 4B model even reaches 71.6%. In addition, Neso-27B shows strong robustness to various task perturbations, obtaining 67.8% and 68.2% success rates on the Spatial subsets of LIBERO-Plus and LIBERO-PRO, respectively. More surprisingly, although trained only on a single-arm Franka in simulation, it achieves 60.0% zero-shot success rate on the general-pickup task of RoboDojo (dual-arm ARX-X5 in simulation) and succeeds in 12 of 40 trials on four unseen real-robot tasks (OpenARM). This study provides an efficient approach for robot-use agent training, showing promising potential for scaling and generalizing to demanding real-world tasks",
+        "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+        "upvotes": 8
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "An LLM-driven agent framework improves its assembly skill through nested runtime and self-improvement loops, using a new benchmark of articulated objects, to raise kinematic assembly fitness on held-out categories without human edits.",
+        "authors": [
+          {
+            "name": "Lian Fu"
+          },
+          {
+            "name": "Fengbi Lan"
+          },
+          {
+            "name": "Ruihan Yu"
+          },
+          {
+            "name": "Kaipeng Zhang"
+          },
+          {
+            "name": "Zhixiang Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/AlayaLab/AgentAssemble",
+        "githubStars": 5,
+        "id": "2611.40798",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://alaya-lab.github.io/AgentAssemble/",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Articulated 3D assets, doors, drawers, faucets, appliances, are essential ingredients for physical simulation, embodied AI training, and interactive content, yet authoring them remains expensive, because every part must be placed at the right pose and scale and every joint must be given the right pivot and axis. Feed-forward models are trained on a fixed set of categories and struggle with out-of-distribution objects, and procedural scripts must be written by hand for every new category. LLM agents that operate 3D tools generalize further, but they follow a procedure that a human writes once, so the same mistakes recur on every object. We instead let this procedure, the agent's Skill, improve from its own experience. An LLM-driven agent is given separate part meshes, a reference image, and a kinematic template, and must produce a valid description file. We present AgentAssemble, a self-improvement framework with two nested loops. In the inner Runtime Assembly Loop, an Executor agent assembles the parts under the current Skill, while a Runtime Validator script checks intermediate results without ground truth. In the outer Self-Improvement Loop, a GT-based Evaluator script scores each predicted URDF kinematically, invariant to naming, axis sign, and offset placement, and a Skill Evolver agent rewrites the Skill, including its checks and helper tools, from the resulting diagnostics. Both loops run on a lightweight, agent-native simulation and rendering engine on which many agents assemble in parallel. We also introduce ArtiAssembly, a benchmark of 300 articulated objects with ground-truth URDFs and sanitized part meshes. Experiments show that, through self-improvement alone and without any human edit, AgentAssemble raises the fitness on objects of held-out categories from 0.474 to 0.681, and that the improved Skill transfers to other Executor models.",
+        "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A recurrent framework generates personalized LoRA adapters from raw user interactions using a shared hypernetwork, enabling continual streaming personalization with update costs independent of history length.",
+        "authors": [
+          {
+            "name": "Linxi Xie"
+          },
+          {
+            "name": "Chonghua Liao"
+          },
+          {
+            "name": "Mengxuan Wu"
+          },
+          {
+            "name": "Guandao Yang"
+          },
+          {
+            "name": "Zhangyang Wang"
+          },
+          {
+            "name": "Kai Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/LafouCC/WASP",
+        "githubStars": null,
+        "id": "2611.30134",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://lafoucc.github.io/WASP/",
+        "publishedAt": "2026-11-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Personalized large language models (LLMs) should continually adapt to users' evolving preferences. Yet extracting preference changes from noisy interaction histories while supporting inexpensive updates remains challenging. We introduce WASP (Weight Adaptation for Streaming Personalization), a recurrent framework that captures fine-grained preferences directly from raw user interactions and generates personalized LoRA adapters without expensive per-user optimization. Specifically, WASP achieves this by training a shared hypernetwork that maintains a compact user representation and outputs adapter weights in a single forward pass. As new interactions arrive, WASP updates this representation without reprocessing full interaction history, enabling continual adaptation with per-update costs independent of history length. Experiments on personalization benchmarks and chronological interaction streams show that WASP sustains high-quality personalization over long horizons under fixed compute and storage budgets. Together, these results support efficient streaming personalization and facilitate privacy-preserving on-device deployment.",
+        "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-11-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Rui Xiao"
+          },
+          {
+            "name": "Yiran Huang"
+          },
+          {
+            "name": "Stephan Alaniz"
+          },
+          {
+            "name": "Zeynep Akata"
+          }
+        ],
+        "githubRepo": "https://github.com/ExplainableML/verve",
+        "githubStars": 2,
+        "id": "2612.00589",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://sean-xr.github.io/verve_project/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Recent visual search methods improve perception in high-resolution images, but these gains can come at a cost: reduced ability to recognize when no target satisfies the query (hallucination). We introduce Verified Visual Search (VERVE), a framework for measuring and mitigating this perception-hallucination trade-off. Our VERVE-MCQ benchmark pairs positive visual search queries with minimally edited negative counterparts for which no matching target exists, testing both target identification and query verification. We find that state-of-the-art visual search methods surprisingly underperform their own base models on VERVE-MCQ. To diagnose the root cause, VERVE-Binary simplifies the queries into a yes/no task. Yet the failure persists for open methods, indicating a broader loss of discriminativeness. To tackle this, we propose VERVE-Train, a GRPO-based method that trains models to verify rather than assume target existence, adding negative queries (plain mode) and further on-policy self-verification rewards (OPSV mode). Notably, our trained Qwen3.5-9B surpasses Gemini-3.7-Flash by 13.8% on VERVE-MCQ. Crucially, VERVE-Train effectively reduces hallucinations across six benchmarks and remains competitive on eight perception benchmarks. Furthermore, these improvements broadly extend to seven external benchmarks across tasks, domains, and modalities. Code and data are available at our project page: https://sean-xr.github.io/verve_project/.",
+        "title": "VERVE: Verified Visual Search",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Zijun Cui"
+          },
+          {
+            "name": "Weiguo Pian"
+          },
+          {
+            "name": "Kai Wang"
+          },
+          {
+            "name": "Saksham Singh Kushwaha"
+          },
+          {
+            "name": "Sayan Nag"
+          },
+          {
+            "name": "Qi Chen"
+          },
+          {
+            "name": "Kuldeep Kulkarni"
+          },
+          {
+            "name": "Yapeng Tian"
+          }
+        ],
+        "githubRepo": "https://github.com/ZijunCui02/GRAVITY",
+        "githubStars": 10,
+        "id": "2612.00215",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://zijuncui.com/GRAVITY/",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Removing an object from interactions changes the state of the world, and a different state leads to a different future: other objects could take new paths, contact new objects of different materials, and make new sounds. Recent video object removal methods begin to delete an object together with some of its effects: if a hand were deleted, the balloon it held would float up. However, these models fail when the removal leads to new contacts with different objects, and they do not generate the sounds of these new contacts. We introduce physically grounded audio-visual object removal, a new task that requires the edited audio and video to follow the causal consequences described in the removal instruction consistently with mechanics and acoustics. To observe how the same scene evolves from different world states, we simulate each scene with and without the target object in Isaac Sim and solve for the sound with modal synthesis and a GPU-accelerated wave solver. From these simulations, we build IsaacWave, the first dataset of its kind, with 49.6 hours of audio and video counterfactual pairs. We then train GRAVITY by fine-tuning a pretrained joint audio-video diffusion model (LTX-2.5) on IsaacWave and using two control branches to condition the model on a visual mask and an audio mask. On simulated scenes, given the same instructions, GRAVITY generates the new contacts and their sounds more faithfully than video removal, audio-visual editing, and cascaded methods, including those fine-tuned on IsaacWave. Trained only in simulation, GRAVITY generalizes what it learns to recordings of the real world. Removing an object is one of many ways to change the state of the world. We will release IsaacWave and we hope it will serve as a testbed for research on audio-visual world models.",
+        "title": "GRAVITY: Physically Grounded Audio-Visual Object Removal",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Mingxin Wang"
+          },
+          {
+            "name": "Enyi Wang"
+          },
+          {
+            "name": "Yikun Wang"
+          },
+          {
+            "name": "Haoning Wu"
+          },
+          {
+            "name": "Chuxi Xu"
+          },
+          {
+            "name": "Bowen Jing"
+          },
+          {
+            "name": "Bin Qian"
+          },
+          {
+            "name": "Yingdong Hu"
+          },
+          {
+            "name": "Yan Wang"
+          },
+          {
+            "name": "Houde Liu"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.03426",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://thu-wangmx.github.io/MemE-WAM/",
+        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "World action models (WAMs) have demonstrated promising capabilities in robotic manipulation, yet their limited access to historical observations hinders performance on memory-dependent tasks. Retaining extensive history incurs substantial computational costs, while aggressive compression risks discarding crucial temporal dynamics and fine-grained spatial details. To address these challenges, we propose MemE-WAM, a memory-efficient world action model that combines multiscale visual context with latent transition (LT) supervision. Our multiscale representation preserves recent observations at higher spatiotemporal resolutions while progressively compressing distant history, enabling efficient long-term context modeling. Crucially, rather than jointly generating latent actions for policy inference, we employ a training-only latent-action expert to predict past and future transitions, shaping compressed historical representations to retain task-relevant spatiotemporal information without additional inference-time computation. Extensive experiments demonstrate strong performance on RMBench (87.0%), RoboMME (69.5%), and real-world manipulation tasks. For action-chunk inference, MemE-WAM achieves a 2.8times speedup over LingBot-VA by default and a 4.0times speedup when both models use the same optimizations. These results highlight the effectiveness of LT-supervised multiscale memory for efficient long-horizon robotic manipulation.",
+        "title": "MemE-WAM: Memory-Efficient World Action Models with Multiscale Context and Latent Transition Supervision",
+        "upvotes": 1
+      },
+      "publishedAt": "2026-12-01T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "By modeling token-based reasoning as transitions over compressed KV-cache prefixes, the work shows that autoregressive LLMs perform latent descent-like search whose dynamics can be used to improve inference-time scaling and answer diversity, while RL post-training alters the latent basin structure.",
+        "authors": [
+          {
+            "name": "Prateek Humane"
+          },
+          {
+            "name": "Supriyo Chakraborty"
+          },
+          {
+            "name": "Atharv Naphade"
+          },
+          {
+            "name": "Sabmit Sahu"
+          },
+          {
+            "name": "Irina Rish"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.02425",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://prateekhumane.github.io/latent-reasoning-dynamics/",
+        "publishedAt": "2026-12-01T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Reasoning in LLMs is typically explained through two distinct mechanisms: the autoregressive generation of discrete tokens, and the looped refinement of a continuous latent state. Both improve performance by increasing inference-time computation, yet the continuous computational dynamics underlying an off-the-shelf, token-based model's reasoning have not been directly observed. We bridge this gap by formalizing token-based reasoning as state transitions over KV-cache prefixes, compressing this high-dimensional space with a KV-cache VAE. Our broader goal is to characterize these reasoning dynamics and better understand the underlying computations driving them. Analyzing the resulting state-space dynamics, we find that standard autoregressive LLMs implicitly perform latent reasoning: their trajectories closely mimic descent over error basins. Specific tokens drive this descent, some rapidly exploiting the error gradient and others escaping local minima to explore. We find trajectories to be relatively stable, quickly recovering their descent path after off-policy perturbations. Applying these mechanistic insights, we causally improve inference-time scaling by optimizing the token-budget tradeoff between trajectory depth and breadth. Specifically, we demonstrate that initializing diverse latent ``random seeds,\" much like in vanilla gradient descent, steers trajectories toward distinct local minima and yields a larger diversity in correct answers. Finally, we find that RL post-training reshapes the latent space to contain fewer basins, along with faster and more likely convergence to basins correlated with improved performance.",
+        "title": "Characterizing Latent Reasoning Dynamics in LLMs",
+        "upvotes": 1
+      },
+      "publishedAt": "2026-11-30T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A vision-language model trained on complementary spatial relations rather than isolated answers better distinguishes histories and exposes consistency differences that accuracy alone misses.",
+        "authors": [
+          {
+            "name": "Yihao Hu"
+          },
+          {
+            "name": "Pan Wang"
+          },
+          {
+            "name": "Yitong Lin"
+          },
+          {
+            "name": "Xianglong Zeng"
+          },
+          {
+            "name": "Deyuan Liu"
+          },
+          {
+            "name": "Mingda Wan"
+          },
+          {
+            "name": "Hang Wang"
+          },
+          {
+            "name": "Yongqi Tong"
+          },
+          {
+            "name": "Wei Wu"
+          },
+          {
+            "name": "Zhihao Wen"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.41228",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Spatial answers do not uniquely determine the world they describe: two visual histories can agree on when a sink and a plant appeared together but not on which way the observer turned. Trained on one answer at a time, a model can therefore merge histories that other questions must tell apart, which we call query-induced state aliasing. We instead cast spatial representation learning as relational state identification: a representation should keep every distinction that a family of grounded operations needs. WorldIDE, an 8B vision-language model fine-tuned on four complementary relation families (categorical, metric, trajectory, and observer motion) with source-verifiable targets, improves mean accuracy on OST-Bench, UCS-Bench, and SIS-Bench by 13.25 points over its matched base model. Controlled history pairs show that WorldIDE better separates histories that differ in timing, and geometric probes find that models with similar accuracy can recover spatial quantities with different consistency. In short, relations teach what single answers leave out, and probes reveal what accuracy alone hides.",
+        "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+        "upvotes": 1
+      },
+      "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Litong Liu"
+          },
+          {
+            "name": "Tianxin Wei"
+          },
+          {
+            "name": "Yuanchen Bei"
+          },
+          {
+            "name": "Sikai Cheng"
+          },
+          {
+            "name": "Xuying Ning"
+          },
+          {
+            "name": "Zihao Li"
+          },
+          {
+            "name": "Zhining Liu"
+          },
+          {
+            "name": "Jiaru Zou"
+          },
+          {
+            "name": "Haonan Wang"
+          },
+          {
+            "name": "Zhenrui Yue"
+          },
+          {
+            "name": "Dongqi Fu"
+          },
+          {
+            "name": "Jianhui Sun"
+          },
+          {
+            "name": "Haixu Ma"
+          },
+          {
+            "name": "Yao Zhang"
+          },
+          {
+            "name": "Qifei Wang"
+          },
+          {
+            "name": "Ruiyi Li"
+          },
+          {
+            "name": "Serena Li"
+          },
+          {
+            "name": "Xiangjun Fan"
+          },
+          {
+            "name": "Bo Peng"
+          },
+          {
+            "name": "Weiwei Li"
+          },
+          {
+            "name": "Lizhu Zhang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2611.36706",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://litong-liu.github.io/MemRSI/",
+        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Effective memory management enables personalized agents to use historical interactions and adapt to evolving user needs, and recent advances in reinforcement learning (RL) have opened new opportunities for learning memory management policies. However, memory policy learning typically relies on a harness designed in advance. As the policy improves, its remaining failure modes and learning needs change, while a fixed harness continues to organize interaction, feedback, and optimization according to its original design, which can limit further improvement. To address this challenge, this paper introduces MemRSI, a framework for learning self-improving personal memory agents through recursive policy-harness evolution. MemRSI builds a multimodal Memory Environment with a structured Memory Bank, validated operations, source evidence, and outcome feedback; initializes the manager through Memory Policy Learning with SFT and State-Conditioned GRPO (SC-GRPO); and applies Recursive Policy-Harness Evolution, in which the manager diagnoses its own failures, revises the harness, and keeps a revision only when further learning improves memory utility. On three main multimodal long-term conversational memory benchmarks, MemRSI raises the average judge score by 8.6 points over the strongest controlled baseline. A policy trained only on Mem-Gallery also improves over its untrained manager in all seven unseen evaluation settings without adaptation, by up to 11.3 points. The benefits hold across 4B, 9B, and 27B memory managers and extend to diverse answer models, including proprietary LLMs such as GPT and Claude.",
+        "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-11-25T19:00:00.000Z"
+    }
+  ],
+  "fetched_at": "2026-12-03T03:38:50.693157+00:00",
+  "limit": 100
+}
