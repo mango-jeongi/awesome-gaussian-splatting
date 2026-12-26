@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
@@ -48,6 +49,14 @@ def main(argv=None):
     )
     coverage_parser.add_argument("--reviewed", type=Path)
     coverage_parser.add_argument("--local-sources", type=Path)
+    coverage_parser.add_argument("--prior-data", type=Path)
+    coverage_parser.add_argument("--prior-coverage", type=Path)
+    coverage_parser.add_argument(
+        "--prior-reviewed-sha256", help="Trusted digest of the unchanged review ledger"
+    )
+    coverage_parser.add_argument(
+        "--prior-sha256", help="Trusted SHA-256 of the prior coverage file"
+    )
     coverage_parser.add_argument("--extractor-version", required=True)
     coverage_parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args(argv)
@@ -83,7 +92,7 @@ def main(argv=None):
         )
     elif args.command == "coverage":
         from src.schema import PaperDatabase
-        from src.workers.coverage import scan_coverage
+        from src.workers.coverage import ExtractionCoverage, retain_terminal_jobs, scan_coverage
         from src.workers.review import ReviewedExtractionStore
 
         for path in args.queue:
@@ -91,23 +100,57 @@ def main(argv=None):
                 parser.error(
                     f"--queue requires an existing queue directory containing queue.json: {path}"
                 )
+        ledger = args.reviewed.read_bytes() if args.reviewed else None
         reviewed = (
-            ReviewedExtractionStore.model_validate_json(args.reviewed.read_bytes())
-            if args.reviewed
-            else None
+            ReviewedExtractionStore.model_validate_json(ledger) if ledger is not None else None
         )
         local_sources = (
             json.loads(args.local_sources.read_text(encoding="utf-8"))
             if args.local_sources
             else None
         )
+        db = PaperDatabase.load(args.data)
         coverage = scan_coverage(
-            PaperDatabase.load(args.data),
+            db,
             [ExtractionQueue(path) for path in args.queue],
             extractor_version=args.extractor_version,
             reviewed=reviewed,
             local_sources=local_sources,
         )
+        retained = []
+        if any(
+            x is not None
+            for x in (
+                args.prior_data,
+                args.prior_coverage,
+                args.prior_sha256,
+                args.prior_reviewed_sha256,
+            )
+        ):
+            if not (
+                args.prior_data
+                and args.prior_coverage
+                and args.prior_sha256
+                and args.prior_reviewed_sha256
+                and reviewed
+            ):
+                parser.error(
+                    "Retention requires --prior-data, --prior-coverage, --prior-sha256, --prior-reviewed-sha256 and --reviewed"
+                )
+            if args.output.exists():
+                parser.error("Write reconciled coverage to a new file for review")
+            if hashlib.sha256(ledger).hexdigest() != args.prior_reviewed_sha256:
+                parser.error("Prior reviewed ledger SHA-256 mismatch")
+            raw = args.prior_coverage.read_bytes()
+            if hashlib.sha256(raw).hexdigest() != args.prior_sha256:
+                parser.error("Prior inventory SHA-256 mismatch")
+            coverage, retained = retain_terminal_jobs(
+                coverage,
+                db,
+                prior=ExtractionCoverage.model_validate_json(raw),
+                prior_db=PaperDatabase.load(args.prior_data),
+                reviewed=reviewed,
+            )
         coverage.save(args.output)
         print(
             json.dumps(
@@ -115,6 +158,7 @@ def main(argv=None):
                     "records": len(coverage.records),
                     "summary": coverage.summary,
                     "source_tasks": len(coverage.source_tasks),
+                    "retained_historical_jobs": retained,
                 }
             )
         )

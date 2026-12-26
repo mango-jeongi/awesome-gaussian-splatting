@@ -1,0 +1,619 @@
+{
+  "comparison": {
+    "calls": [
+      {
+        "attempts": 1,
+        "finished_at": "2026-12-01T22:21:42.798659+00:00",
+        "maximum_estimated_cost_usd": 0.00757475,
+        "model": "gemini-3.1-flash-lite",
+        "receipt_sha256": "b8cc929984c3876c707b40ddc44484ac3f817736f1f98957a6d11cb40d5c235b",
+        "request_sha256": "c09a6a3abc1a773c64551716c69b163662702560e30622f11bf636f470f7b9e6",
+        "status": "completed"
+      },
+      {
+        "attempts": 1,
+        "finished_at": "2026-12-01T16:57:15.836183+00:00",
+        "maximum_estimated_cost_usd": 0.007886,
+        "model": "gemini-3.1-flash-lite",
+        "receipt_sha256": "cf2b6468fa27911ffe2b8bce92d238cf24f003384eb114f3ed35c6dde1000f58",
+        "request_sha256": "c5992b0f6e50bd9e0260e29eaa05964a3ec49710e4a7adccc7969144342bd8ba",
+        "status": "failed"
+      },
+      {
+        "attempts": 1,
+        "finished_at": "2026-12-01T16:58:02.269140+00:00",
+        "maximum_estimated_cost_usd": 0.007886,
+        "model": "gemini-3.1-flash-lite",
+        "receipt_sha256": "49d6714f5380f4978e312a5500c5e1c055f15688d9e79eded2844b5185f26b8d",
+        "request_sha256": "c5992b0f6e50bd9e0260e29eaa05964a3ec49710e4a7adccc7969144342bd8ba",
+        "status": "failed"
+      },
+      {
+        "attempts": 1,
+        "finished_at": "2026-12-01T16:58:27.483279+00:00",
+        "maximum_estimated_cost_usd": 0.007886,
+        "model": "gemini-3.1-flash-lite",
+        "receipt_sha256": "ad65106d8ac69f50e7843d5ac53b280bb62e1706710b0b7099c3beb625652d7a",
+        "request_sha256": "c5992b0f6e50bd9e0260e29eaa05964a3ec49710e4a7adccc7969144342bd8ba",
+        "status": "completed"
+      },
+      {
+        "attempts": 1,
+        "finished_at": "2026-12-01T16:56:34.686522+00:00",
+        "maximum_estimated_cost_usd": 0.00254,
+        "model": "gemini-2.5-flash-lite",
+        "receipt_sha256": "27144163de2dd1a27745658eb39560a9031a1b2cdfaf3e6193ccbf706f10aaf3",
+        "request_sha256": "c5992b0f6e50bd9e0260e29eaa05964a3ec49710e4a7adccc7969144342bd8ba",
+        "status": "failed"
+      }
+    ],
+    "cost_note": "Sum of per-attempt upper bounds including failed attempts, not a provider invoice. No new model calls during this audit.",
+    "local_cap_usd": 1,
+    "maximum_estimated_usd": 0.03377275,
+    "pages": [
+      {
+        "deterministic": 4,
+        "flash_lite": 2,
+        "gemma": 2,
+        "paper": "RadSplat",
+        "reference_count": 4
+      },
+      {
+        "deterministic": 8,
+        "flash_lite": 3,
+        "flash_lite_context_holds": 3,
+        "gemma": null,
+        "gemma_status": "rejected_invalid_indices",
+        "paper": "2403.17888v1",
+        "physical_page": 6,
+        "reference_count": 8
+      }
+    ],
+    "scope": "Exact value at reviewed positions. Rejected output has no score. Unreviewed predictions are not scored, and model candidates require benchmark context review."
+  },
+  "context_correction": {
+    "candidate_index": 24,
+    "corrected_split": "MeetRoom, Table 1 online-method comparison. The caption does not specify an averaging window for FPS.",
+    "method": "Dynamic-3DGS*",
+    "original_review_time_preserved": true,
+    "original_split": "Reported evaluation averaged over 300 frames per scene, Table 1",
+    "paper_id": "paper:2025-e8a7c16f09",
+    "physical_page": 6,
+    "rationale": "The Table 1 caption names PSNR, storage, training time and Ewarp as averaged over 300 frames per scene. It does not specify that averaging window for rendering FPS. The value, row, dataset and unit match.",
+    "reviewed_by": "Codex, source table and caption inspection",
+    "table": 1,
+    "unit": "frames/second",
+    "value": "280"
+  },
+  "current_records": 4269,
+  "evidence_by_paper": {
+    "2403.17888": {
+      "cells": [
+        {
+          "candidate_sha256": "90769ec30d8c5880b3955b17952710c10975096c97a22b0ce0f77030d4e9fc17",
+          "disposition": "rejected",
+          "index": 9,
+          "page": 6,
+          "source_word": "1.14"
+        },
+        {
+          "candidate_sha256": "f51f3d83e5430866b4deff9b7becaaeacb1440a199a51c0de0412d7a6cb729e2",
+          "disposition": "rejected",
+          "index": 10,
+          "page": 6,
+          "source_word": "1.26"
+        },
+        {
+          "candidate_sha256": "683b757e5a4758965fbf19469a3e78624bf39ee2ba788fba9b462844d9f115d7",
+          "disposition": "rejected",
+          "index": 11,
+          "page": 6,
+          "source_word": "0.81"
+        },
+        {
+          "candidate_sha256": "5ae08b9c8696e16c79c91b2b9f9d185257e692f9090079d4da848f8cb114a1ac",
+          "disposition": "rejected",
+          "index": 12,
+          "page": 6,
+          "source_word": "0.70"
+        },
+        {
+          "candidate_sha256": "d61d28461d8fa1f0d25775501c57064c9c49d04c138a2b6dc443fad5012f0a0a",
+          "disposition": "rejected",
+          "index": 13,
+          "page": 6,
+          "source_word": "0.72"
+        },
+        {
+          "candidate_sha256": "34b11e284377c7b353941c22ba4b6414ed545aefca4aa9ea39a2d25b4ba63966",
+          "disposition": "rejected",
+          "index": 14,
+          "page": 6,
+          "source_word": "1.29"
+        },
+        {
+          "candidate_sha256": "58c6f3e78957870d139965715609246a82ae145c54008de13c251966ccfa6698",
+          "disposition": "rejected",
+          "index": 15,
+          "page": 6,
+          "source_word": "1.18"
+        },
+        {
+          "candidate_sha256": "9b744f56bb0a3c0563d7dbb450801d8e50ebd77bafc1903a7bdcdd0b4879294e",
+          "disposition": "rejected",
+          "index": 16,
+          "page": 6,
+          "source_word": "0.70"
+        }
+      ],
+      "exact_historical_result": true,
+      "historical_result_sha256": "3bc666682db2f20dad4b19a32f31b8524ecd642102673c70ccab4deabb95dc6a",
+      "job_key": "ae9f3af1f69ba334a7670f071606b41b93a95cd489d59b0374d9a30d62a81c6a",
+      "pdf_sha256": "cdbeb903442f7e8b68b696b6ea671671e81bed713a242760c1cfbdc681860302",
+      "source": "https://arxiv.org/pdf/2403.17888v1",
+      "verified_result_sha256": "3bc666682db2f20dad4b19a32f31b8524ecd642102673c70ccab4deabb95dc6a",
+      "word_box_sha256": "4a0a307127a697256d557e70d4cbbac6d92774f88458455e601fac0d4cdd0785"
+    },
+    "paper:2023-1931f23ec5": {
+      "cells": [
+        {
+          "candidate_sha256": "983c063dbdd45d2a418fdc24c56da309b23dd517b438048eabc535a0ba1d4b11",
+          "disposition": "accepted",
+          "index": 63,
+          "page": 10,
+          "source_word": "0.21"
+        },
+        {
+          "candidate_sha256": "f0e903b4f3f10ff0485a66a4fd63b7691af6a5567c35ae64608d3baad7d47196",
+          "disposition": "accepted",
+          "index": 65,
+          "page": 10,
+          "source_word": "0.14"
+        },
+        {
+          "candidate_sha256": "ab91504b0fb03efb0f85acda56b013b64a576be5d2dc6d2b5888375fd387faf6",
+          "disposition": "accepted",
+          "index": 66,
+          "page": 10,
+          "source_word": "385"
+        },
+        {
+          "candidate_sha256": "b288bb03d1831376f7c95fba90b0195c7db02185c7e7327e7b5f51296d6abe96",
+          "disposition": "accepted",
+          "index": 67,
+          "page": 10,
+          "source_word": "0.321"
+        },
+        {
+          "candidate_sha256": "a20027a134d82124d83fb6c37ef03e9dcdcbb2082af21a94d7f0043e4d46855d",
+          "disposition": "accepted",
+          "index": 68,
+          "page": 10,
+          "source_word": "312"
+        }
+      ],
+      "exact_historical_result": false,
+      "historical_result_sha256": "5b72cde7f8087565f777b6b7377e7cc72a678caf46650fc4812c3da9bb18d7df",
+      "job_key": "93a9054c4104ed546aaa90b473f7f6118ab953f289310ec9d1b5ee0f5e0e4ba1",
+      "pdf_sha256": "b58afa629d53fa02c5896f3431f81b41d520faf8908d5d716ff3faef3cf99a29",
+      "source": "https://arxiv.org/pdf/2312.00451v2",
+      "verified_result_sha256": "f12347d6d2ba177be89bebd992aa3f4a7734f1e4785cafe59cc6d340fbc40346",
+      "word_box_sha256": "dabff40addc6e3c9ac185e1933d503170230e9f92ddd7725779e92abbe58903b"
+    },
+    "paper:2023-4179bfbc1b": {
+      "cells": [
+        {
+          "candidate_sha256": "de7edda5ae643ec2a055cfdf442d99ef98d130f6e94e5e9ff470d2ea54363b29",
+          "disposition": "rejected",
+          "index": 94,
+          "page": 7,
+          "source_word": "17.41"
+        },
+        {
+          "candidate_sha256": "2571991d8a307507d14dc229940bda950b17cbb7930c7852cf0ff90df6ac0d6a",
+          "disposition": "accepted",
+          "index": 95,
+          "page": 7,
+          "source_word": "0.56"
+        },
+        {
+          "candidate_sha256": "97e090bd13077775bd3e6b9a5470e4a4b494d325dfbb8d5e72d3021b6e3d1252",
+          "disposition": "accepted",
+          "index": 96,
+          "page": 7,
+          "source_word": "0.60"
+        },
+        {
+          "candidate_sha256": "1833acfd85740c49183f9d89e4c876af64f57248a9be02cb58af978706beddf3",
+          "disposition": "rejected",
+          "index": 97,
+          "page": 7,
+          "source_word": "14.32"
+        },
+        {
+          "candidate_sha256": "80d8ef4018145bb7f5ee9c6909a7915ac4e2b60845ac69e9112a26b71596633a",
+          "disposition": "accepted",
+          "index": 98,
+          "page": 7,
+          "source_word": "0.62"
+        }
+      ],
+      "exact_historical_result": false,
+      "historical_result_sha256": "485ada3d73ec4523d3bfc4b7520e7adc9c6b50f5a8e82be859c5447c86cc7f01",
+      "job_key": "cdc562b61926fc1132fb43f030e86a899fe61a5d4c019373821c17df69d9e606",
+      "pdf_sha256": "5fe75511bdfdb8678ced2b22f77cdc7451196c35ae3d4144753591ca83c9f7a9",
+      "source": "https://arxiv.org/pdf/2311.17910v1",
+      "verified_result_sha256": "f55f785f2b68aad92a2620bc58c32c46a2cb9ad2ad01442b148dc155b24ce904",
+      "word_box_sha256": "54514a891134a6a1f422a9a08d808188996e24a6b29ee6c93ffc1b31cc583789"
+    },
+    "paper:2023-70a2202d04": {
+      "cells": [
+        {
+          "candidate_sha256": "4710c8c8664f4d29b8fa13f7972b2a0b58e425a1d6b6adf1c41eab1b128954ad",
+          "disposition": "rejected",
+          "index": 79,
+          "page": 8,
+          "source_word": "21.92"
+        },
+        {
+          "candidate_sha256": "6a38fa8d1ca93bc5a6c51f4b4632334dca9e98c7bbdad013c30d65e7248af72f",
+          "disposition": "accepted",
+          "index": 80,
+          "page": 8,
+          "source_word": "0.759"
+        },
+        {
+          "candidate_sha256": "b8bc552482d4b965b7e914f0498f8b56a7d4fa53009141581de19053a38487f6",
+          "disposition": "rejected",
+          "index": 81,
+          "page": 8,
+          "source_word": "22.22"
+        },
+        {
+          "candidate_sha256": "3b2fe0fc30b9dfab9aa96ce0ccc6ad2c9435f86902076664008aa967a074fda2",
+          "disposition": "accepted",
+          "index": 82,
+          "page": 8,
+          "source_word": "0.257"
+        },
+        {
+          "candidate_sha256": "0099e7f63ec52d65c80d057e021a2651de09d807d5a2493020cc511e624794a4",
+          "disposition": "accepted",
+          "index": 83,
+          "page": 8,
+          "source_word": "0.767"
+        }
+      ],
+      "exact_historical_result": false,
+      "historical_result_sha256": "53975dc0bf1233b1a681a9e8736bd53203251d5a42259ff5229378009cdd20e7",
+      "job_key": "ff00f75bf56dbc52ec5fc3f7080a61c4875993611622deb59bc0d6c2bc7209cb",
+      "pdf_sha256": "f4c0c9f27e2d02b0265017f66049d471eb66cb50203bc918f51ba07d20cbbe11",
+      "source": "https://arxiv.org/pdf/2308.04079v1",
+      "verified_result_sha256": "84d2ba1de787177a3413d42d137220a6fe99884007aef2776b1a9f64a915e782",
+      "word_box_sha256": "e7a3fc1b9aa52193c784148016752947424254766273d7ea1bc186971b69ed3a"
+    },
+    "paper:2024-353dac41f1": {
+      "cells": [
+        {
+          "candidate_sha256": "b475b2591133609596697e021859605d0b09f9f3bfbcd3016dc716bed09cea1d",
+          "disposition": "accepted",
+          "index": 8,
+          "page": 6,
+          "source_word": "0.818"
+        },
+        {
+          "candidate_sha256": "cc1996d81ec23a8edeb0d7615ec04d48cf9c4959b1bce77200d1c292dc96741c",
+          "disposition": "rejected",
+          "index": 9,
+          "page": 6,
+          "source_word": "27.99"
+        },
+        {
+          "candidate_sha256": "ef1e2ca28e3d32c07fbb3a61d8d7c5754a515365748b259ce41fb443fa3b533e",
+          "disposition": "accepted",
+          "index": 10,
+          "page": 6,
+          "source_word": "0.211"
+        },
+        {
+          "candidate_sha256": "55eaf3d1932d5c6bcb793388110aa51e92a8fc10795393a188367c637403d6c4",
+          "disposition": "accepted",
+          "index": 11,
+          "page": 6,
+          "source_word": "1.388"
+        },
+        {
+          "candidate_sha256": "e93ce497a956d726d8296c60703699894c9291bddc0e9b23f2c3bc3d11a70497",
+          "disposition": "accepted",
+          "index": 12,
+          "page": 6,
+          "source_word": "1.046"
+        }
+      ],
+      "exact_historical_result": true,
+      "historical_result_sha256": "00a76fc612dae4d37b37b2476ec6bc1d3a50b7c5a3f4aef09da7fdffa3ae6b82",
+      "job_key": "81e736228f6ebbe426c993b3191fa211fd93d334e7b6f1a7640cbd32585ad97e",
+      "pdf_sha256": "a5a3c58ae88f74037b66cc84c737319c58dadf11246a747f2bd9fe2ab43158b1",
+      "source": "https://arxiv.org/pdf/2403.13806v2",
+      "verified_result_sha256": "00a76fc612dae4d37b37b2476ec6bc1d3a50b7c5a3f4aef09da7fdffa3ae6b82",
+      "word_box_sha256": "df311101fc9e7119459b1d2344a03402adeb03cee971821f2bcb3384b90981de"
+    },
+    "paper:2025-e8a7c16f09": {
+      "cells": [
+        {
+          "candidate_sha256": "c25ed7bc375ac7d9003c6ad8f797e905e6cf9b2162858db469d5231041d55685",
+          "disposition": "rejected",
+          "index": 22,
+          "page": 6,
+          "source_word": "0.0100"
+        },
+        {
+          "candidate_sha256": "d1507d95f125df8e9327dc86514c2acd0a2fef190ca8373ecaea0e48eb3e988c",
+          "disposition": "accepted",
+          "index": 23,
+          "page": 6,
+          "source_word": "3.9"
+        },
+        {
+          "candidate_sha256": "219a79bc2ad8e23c243db49ae5012d050fe157d697ab013525d1367bf44863e9",
+          "disposition": "accepted",
+          "index": 24,
+          "page": 6,
+          "source_word": "280"
+        },
+        {
+          "candidate_sha256": "9376ac51462a2c6204dff37e125596e29a70137363e50d8e83ef86e7f3a9cc42",
+          "disposition": "accepted",
+          "index": 26,
+          "page": 6,
+          "source_word": "4.0"
+        },
+        {
+          "candidate_sha256": "0c80c16c662d75bc59f2822f9c287f3150f1f8c659d7bcb8edf7920ea789fa39",
+          "disposition": "accepted",
+          "index": 27,
+          "page": 6,
+          "source_word": "0.132"
+        }
+      ],
+      "exact_historical_result": false,
+      "historical_result_sha256": "39bb6205bf6188e2f60edd131ce65e0ac4a7dfaca276192edf45079b151ae0ca",
+      "job_key": "4c2417708395037923d485df49a78bf5f74a57679d6934bc7615deaf33335114",
+      "pdf_sha256": "21bc3732eaa675f76e1092a6712a0bc52ae28c1324c14775e1b6c4b776ac9c2b",
+      "source": "https://arxiv.org/pdf/2505.13839v1",
+      "verified_result_sha256": "2f7936f6189268aa93bf421f77d25dafb24ae51d0e17c5f466e2f47a9e7604cc",
+      "word_box_sha256": "d9b2bc336aead3eb5e74924243e525ae578d1bd3e05567252c781c263234dae4"
+    },
+    "paper:2026-4e8bafd83b": {
+      "cells": [
+        {
+          "candidate_sha256": "d8edd5488e9cdbb963ab336ade4db1ab6b902f1015671a94c5057fe2031415a9",
+          "disposition": "rejected",
+          "index": 63,
+          "page": 6,
+          "source_word": "20.82"
+        },
+        {
+          "candidate_sha256": "b86387a7d16319097b4f88515e1382674ceaafc16cf8d1bce9e85acf8a8d9eb2",
+          "disposition": "accepted",
+          "index": 64,
+          "page": 6,
+          "source_word": "0.117"
+        },
+        {
+          "candidate_sha256": "807b5ced046293f9b1f3da9f4fbff7e52b53b8fd0742b61188ff575835aba1df",
+          "disposition": "accepted",
+          "index": 65,
+          "page": 6,
+          "source_word": "0.077"
+        },
+        {
+          "candidate_sha256": "09ceaf2e3fb8243a731718f66a9a9164ed210692868430a46c8e23225592869e",
+          "disposition": "accepted",
+          "index": 66,
+          "page": 6,
+          "source_word": "0.190"
+        },
+        {
+          "candidate_sha256": "85b749181a8e1b249e887373061d688be135cf1fae5552325519ce3b381967e7",
+          "disposition": "rejected",
+          "index": 67,
+          "page": 6,
+          "source_word": "23.52"
+        }
+      ],
+      "exact_historical_result": false,
+      "historical_result_sha256": "14f00242ee36c1b1a8819fdfcc4a113dec82824ec1eb0ee85a1ee0aa3a1ddb99",
+      "job_key": "d5f53e88def8c2ead129d94d466560990084c960d545f3cc0ca9bbe538b4828f",
+      "pdf_sha256": "2de00d26c90532ed734e36ff44ffc8a8976c36df77937640078a0fbb4a58b2ab",
+      "source": "https://arxiv.org/pdf/2604.04063v1",
+      "verified_result_sha256": "1f3da1bf5e7d7d5e29ba3ee3bfa8b3d4e9d478295594045176ae77fba9c45d01",
+      "word_box_sha256": "ee5f4324ffdf516465310dab8b2e95d2806335a229f71db88ec40297d99b1cab"
+    }
+  },
+  "extractor_version": "pdfplumber-0.11.10-lines-v1",
+  "figure_review": {
+    "approved": 0,
+    "dispositions": [
+      {
+        "decision": "plot_crop_candidate_for_maintainer_review",
+        "license_link_observed": "http://creativecommons.org/licenses/by/4.0/",
+        "paper_id": "paper:2023-1931f23ec5",
+        "pdf_sha256": "b58afa629d53fa02c5896f3431f81b41d520faf8908d5d716ff3faef3cf99a29",
+        "selected_version": "2312.00451v2",
+        "source": "https://arxiv.org/abs/2312.00451",
+        "source_sha256": "ee6b7121f28edf75a88b06022174b4a66947a361fafd3f54cf93f4c93de2887e"
+      },
+      {
+        "decision": "hold",
+        "license_link_observed": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "paper_id": "paper:2023-4179bfbc1b",
+        "pdf_sha256": "5fe75511bdfdb8678ced2b22f77cdc7451196c35ae3d4144753591ca83c9f7a9",
+        "selected_version": "2311.17910v1",
+        "source": "https://arxiv.org/abs/2311.17910",
+        "source_sha256": "f362cb31e1767e0450802e5ea6783c83f0e9e2e7997b13fdea94ae4aadf4e409"
+      },
+      {
+        "decision": "hold_full_figure_pending_scene_image_provenance",
+        "license_link_observed": "http://creativecommons.org/licenses/by/4.0/",
+        "paper_id": "paper:2023-70a2202d04",
+        "pdf_sha256": "f4c0c9f27e2d02b0265017f66049d471eb66cb50203bc918f51ba07d20cbbe11",
+        "selected_version": "2308.04079v1",
+        "source": "https://arxiv.org/abs/2308.04079",
+        "source_sha256": "e05e4837de427fd30d4884975acf394a95f4a92d29b8c158436729c8f70f1eba"
+      },
+      {
+        "decision": "hold",
+        "license_link_observed": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "paper_id": "paper:2024-353dac41f1",
+        "pdf_sha256": "a5a3c58ae88f74037b66cc84c737319c58dadf11246a747f2bd9fe2ab43158b1",
+        "selected_version": "2403.13806v2",
+        "source": "https://arxiv.org/abs/2403.13806v2",
+        "source_sha256": "250b08368696ce2cde0afb7a363752153522a0f0f13edf6dcf27ea6c69bdf4a0"
+      },
+      {
+        "decision": "hold",
+        "license_link_observed": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "paper_id": "paper:2025-e8a7c16f09",
+        "pdf_sha256": "21bc3732eaa675f76e1092a6712a0bc52ae28c1324c14775e1b6c4b776ac9c2b",
+        "selected_version": "2505.13839v1",
+        "source": "https://arxiv.org/abs/2505.13839",
+        "source_sha256": "a854d744c1bff46da43e3b7e7423fff379b102b61f55d564e7a7ccfce300fd9a"
+      },
+      {
+        "decision": "hold",
+        "license_link_observed": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/",
+        "paper_id": "paper:2026-4e8bafd83b",
+        "pdf_sha256": "2de00d26c90532ed734e36ff44ffc8a8976c36df77937640078a0fbb4a58b2ab",
+        "selected_version": "2604.04063v1",
+        "source": "https://arxiv.org/abs/2604.04063",
+        "source_sha256": "9016c12f5e52ff99af42656ac4778fa64d54a67a69bf2da73aa2c8882c879f46"
+      },
+      {
+        "decision": "hold_pending_figure_level_provenance",
+        "license_link_observed": "http://creativecommons.org/licenses/by/4.0/",
+        "paper_id": "2403.17888",
+        "pdf_sha256": "cdbeb903442f7e8b68b696b6ea671671e81bed713a242760c1cfbdc681860302",
+        "selected_version": "2403.17888v1",
+        "source": "https://arxiv.org/abs/2403.17888v1",
+        "source_sha256": "70cdd313242b47a96c12a5a9f057b6710fe999e975ec8b431ad9341caa76de1b"
+      }
+    ],
+    "panel_checks": [
+      {
+        "decision": "plot_crop_candidate_for_maintainer_review",
+        "figure": 1,
+        "paper_id": "paper:2023-1931f23ec5",
+        "physical_page": 2,
+        "region_xyxy": [
+          270,
+          191,
+          622,
+          455
+        ],
+        "render_sha256": "fafe6195fa9ac5a8447c071a352583713ed321b277e3d2b1c1660839579b094c",
+        "review_note": "Sparse input photographs above a pipeline diagram and an FPS versus SSIM comparison plot."
+      },
+      {
+        "decision": "hold_full_figure_pending_scene_image_provenance",
+        "figure": 1,
+        "paper_id": "paper:2023-70a2202d04",
+        "physical_page": 1,
+        "region_xyxy": null,
+        "render_sha256": "ff2176433cd7c5ddfea756f9c9d1f420e00308499dfd637871150b321a667dfa",
+        "review_note": "Six bicycle scene panels, including baseline results and a photograph labeled Ground Truth."
+      },
+      {
+        "decision": "held for maintainer review",
+        "figure": 2,
+        "paper_id": "2403.17888",
+        "physical_page": 2,
+        "region_xyxy": [
+          444,
+          104,
+          777,
+          222
+        ],
+        "render_sha256": "077cd4521fab6664e2c593f78f39a1a84aeda1517bd702da6ab9170e48d4b015",
+        "review_note": "Two ray intersection schematics"
+      },
+      {
+        "decision": "held for maintainer review",
+        "figure": 3,
+        "paper_id": "2403.17888",
+        "physical_page": 4,
+        "region_xyxy": [
+          100,
+          105,
+          380,
+          256
+        ],
+        "render_sha256": "88301e03a3221c8fab22f8bda497130d709cba5ebb5b597985f85306b2853097",
+        "review_note": "Two coordinate-frame diagrams"
+      }
+    ]
+  },
+  "inventory_summary": {
+    "processed": 12,
+    "queued": 4239,
+    "unavailable": 17,
+    "unsupported": 1
+  },
+  "new_source_tasks": 99,
+  "prior_catalog_revision": "5c09fe794fc6b1f5aac9b6e5dc831ff136f7c039",
+  "prior_records": 4170,
+  "retained_historical_jobs": [
+    "paper:2023-1931f23ec5",
+    "paper:2023-4179bfbc1b",
+    "paper:2023-65d4217c16",
+    "paper:2023-70a2202d04",
+    "paper:2024-9d3962a919",
+    "paper:2025-315736918e",
+    "paper:2025-50dd65d936",
+    "paper:2025-e8a7c16f09",
+    "paper:2026-4e8bafd83b",
+    "paper:2026-bc05244530",
+    "paper:2026-db5f821c7c"
+  ],
+  "review_date": "2026-12-25",
+  "reviewed_subset": {
+    "accepted_values_matched": 22,
+    "additional_context_holds": 0,
+    "approved_figures": 0,
+    "exact_ledger_result_files": 2,
+    "exact_reviewed_pdfs": 7,
+    "fresh_result_replays": 5,
+    "rejected_values_matched": 16,
+    "reviewed_cell_matches": 38
+  },
+  "run_receipt": {
+    "inputs": {
+      "additional_source_audit": "328ad3661895dfa98ae9b99ff9ca6fb2e8623e754f5492d889b9f0eda5c667e8",
+      "catalog": "8bfcc2e91dab268007791b4a619c17c36ba02e2b9692925847c38fc6bb869fad",
+      "comparison": "9825a9c47ea4e538002c8f8454eae2d04fafcad695f24e73629f3877a64113f4",
+      "prior_catalog": "df1f967ffeffcef987832f6cbfcd7ef4d10b4adb594324c5296c98a7d285776d",
+      "prior_coverage": "9932faf1872e2d76c786ac61c280c69809a009daffd45dec72eec31100fdf355",
+      "prior_reviewed": "a2b06a902271ba8666f1a414290f91b990cce22b57459c8b8e777048a16bcbca",
+      "source_audit": "37f4dafc8543ee6975f15c531352b4e65a1a5bb2b5cfbeeb6a7e77d5feda9f7c",
+      "source_revision": "fef7b3a8d0abbd7c353023b094899339d0b150b2",
+      "tool_revision": "e6a6bbb5634075f32562ec2894c33343bd5388f1"
+    },
+    "job": "extraction.pilot_reconciliation",
+    "outputs": {
+      "coverage": "63aca87d2cc41fc146a171281835b026fe07776b8ab7817be1d2166a007f8b30",
+      "evidence": "4bc807f3732d5bd2539d630365dd20e7245220a060eaece283fbf25d60083fbc",
+      "reviewed": "4272c6ef09abeda4a00356aa36a173fee347697775d370ce58f245b7cb845c11"
+    },
+    "run_id": "c4847c2b08a4fbe5b7a0e6b03b1dc9259e936f049f475e832e8370a9b7dd1145",
+    "schema_version": 1,
+    "status": "succeeded"
+  },
+  "scope": [
+    "Two queue outcomes were verified from acknowledged results. Eleven terminal outcomes were carried forward from a reviewed inventory. Source tasks have no claimed parser jobs.",
+    "All 38 reviewed candidate indices and extracted values match independent PDF word boxes. Rejected candidates stay rejected. This is a selected subset, not a population score.",
+    "Five deterministic result replays have new timestamps. Their candidate evidence is recorded separately from the missing historical result bytes.",
+    "All figures remain link-only pending reuse review. No model, worker or production change."
+  ],
+  "source_revision": "fef7b3a8d0abbd7c353023b094899339d0b150b2",
+  "unchanged_records": 4170
+}
