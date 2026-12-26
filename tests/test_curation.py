@@ -55,6 +55,28 @@ def test_exclusion_preserves_record_observation_aliases_and_no_resurrection(tmp_
         assert validate_archive(restored) == validate_archive(db)
 
 
+@pytest.mark.parametrize(
+    ("prior", "expected"),
+    [
+        ("2026-11-07T12:00:00Z", "2026-11-08T00:00:00Z"),
+        ("2026-11-08T02:30:00+02:00", "2026-11-08T02:30:00+02:00"),
+    ],
+)
+def test_archive_replay_is_byte_stable_across_alias_orders(tmp_path, prior, expected):
+    payloads = []
+    for number, order in enumerate([["z", "a"], ["a", "z"]]):
+        db = database()
+        db.aliases = dict.fromkeys(order, "kept")
+        db.last_updated = prior
+        assert archive_paper(db, "old/stable", disposition="excluded", **REVIEW)
+        assert db.last_updated == expected
+        assert list(db.aliases) == sorted(db.aliases)
+        path = tmp_path / f"catalog-{number}.json"
+        db.save(path)
+        payloads.append(path.read_bytes())
+    assert payloads[0] == payloads[1]
+
+
 def test_reviewed_merge_chains_preserve_routes_and_graph():
     db = database()
     assert archive_paper(db, "old/stable", disposition="merged", merged_into="kept", **REVIEW)

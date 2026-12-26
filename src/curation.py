@@ -150,7 +150,7 @@ def archive_paper(
     candidate.total_count = len(candidate.papers)
     candidate.aliases = {
         alias: (merged_into if target == paper_id else target)
-        for alias, target in index.aliases.items()
+        for alias, target in sorted(index.aliases.items())
         if target != paper_id or merged_into is not None
     }
     for store in candidate._signal_stores.values():
@@ -161,7 +161,15 @@ def archive_paper(
     from src.extractors.citations import build_citation_knowledge_graph
 
     build_citation_knowledge_graph(candidate)
-    candidate.last_updated = datetime.now(UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+    # The same reviewed snapshot must serialize identically on a fresh replay.
+    # A late decision must not move the catalog watermark backwards.
+    previous_update = datetime.fromisoformat(db.last_updated)
+    if previous_update.tzinfo is None:
+        previous_update = previous_update.replace(tzinfo=UTC)
+    if entry.reviewed_at > previous_update:
+        candidate.last_updated = (
+            entry.reviewed_at.astimezone(UTC).isoformat().replace("+00:00", "Z")
+        )
     db.papers = candidate.papers
     db.total_count = candidate.total_count
     db.aliases = candidate.aliases
