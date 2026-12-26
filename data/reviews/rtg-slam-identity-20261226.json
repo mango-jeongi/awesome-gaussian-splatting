@@ -1,0 +1,385 @@
+{
+  "controls": [
+    "Keep the original DOI claim as rejected provenance. Correct the active DOI and alias together while preserving the arXiv ID, title and preprint date.",
+    "Keep each disputed provider sample and timestamp in quarantine. Exclude that paper and provider pair from graph, signals, window calculations, coverage and refresh assignment. Do not transfer its count to a new identity.",
+    "Review new provider matches against the corrected publication DOI and title. The same mixed work can recur through the arXiv alias.",
+    "Do not modify cached references on other papers. Rebuild graph and inverse links from the filtered projection and retain all unrelated edges."
+  ],
+  "evidence": {
+    "arxiv_capture": [
+      {
+        "body_sha256": "4fbaf673ea5461748dc20e7dc711fa7a1b99c9a5d3d4e4dca05131851ace239e",
+        "bytes": 44269,
+        "finish": "2026-12-26T06:44:45.360181+00:00",
+        "id": "rtgmeta",
+        "url": "https://arxiv.org/abs/2404.19706v3"
+      },
+      {
+        "body_sha256": "bae05d3f84ac0bc0b03c081cca9a9fe8c9cc743f15a81fd5a76b51d5e44d9552",
+        "bytes": 42293,
+        "finish": "2026-12-26T06:44:51.979977+00:00",
+        "id": "xmeta",
+        "url": "https://arxiv.org/abs/2405.02187"
+      },
+      {
+        "body_sha256": "6fb4d4d7473eaccff2636122c40e6a85ffa7cff60f2ea903e56fa079638ba803",
+        "bytes": 10000118,
+        "finish": "2026-12-26T06:45:10.113468+00:00",
+        "id": "rtgpdf",
+        "url": "https://arxiv.org/pdf/2404.19706v3"
+      }
+    ],
+    "author_pdf": {
+      "extractor": "pdfplumber 0.11.10",
+      "page_text_sha256": "3fc0a48294f7affe40e905a9d69e7eb7b028edde131ba3fe8921c2280475b42f",
+      "physical_page": 1,
+      "printed_doi": "10.1145/3641519.3657455",
+      "sha256": "6fb4d4d7473eaccff2636122c40e6a85ffa7cff60f2ea903e56fa079638ba803",
+      "source": "https://arxiv.org/pdf/2404.19706v3",
+      "venue": "SIGGRAPH Conference Papers 2024"
+    },
+    "frozen_assignment": {
+      "doi": "10.1145/3658233",
+      "fetched_at": "2026-11-10T18:21:59.487098Z",
+      "page_sha256": "f328b5e356706c4d4f4e611dc7c0cf01d3574883f729a8e8823adf3c0e6a3728",
+      "record_sha256": "9eaf47c3e313abed6481e20086dff39fe98288ae003a6dec3df37aae492ff9bc",
+      "source": "data/ingestion/backfill/full-v3-20261110/crawl/pages/4ca777bbdacfde37/00000000.f328b5e356706c4d4f4e611dc7c0cf01d3574883f729a8e8823adf3c0e6a3728.json"
+    },
+    "prior_hold": {
+      "attempt": 2,
+      "curl_exit": 60,
+      "finish": "2026-12-26T06:44:48.771873+00:00",
+      "http_status": 0,
+      "id": "kunzhou",
+      "max_bytes": 3500000,
+      "retry_at": "2026-12-27T06:44:48.771905+00:00",
+      "started": "2026-12-26T06:44:48.360409+00:00",
+      "status": "hold",
+      "url": "https://www.kunzhou.net/"
+    },
+    "publications": [
+      {
+        "arxiv_id": "2404.19706",
+        "authors": [
+          "Zhexi Peng",
+          "Tianjia Shao",
+          "Yong Liu",
+          "Jingke Zhou",
+          "Yin Yang",
+          "Jingdong Wang",
+          "Kun Zhou"
+        ],
+        "container": "Special Interest Group on Computer Graphics and Interactive Techniques Conference Conference Papers",
+        "deposited_row_sha256": "6a5574358197c453d1faa10ec507f0457481d5fe9119ee0dd60c5b1edcdb0198",
+        "index_sha256": "19e9464f55b9c1f08222120af11b59ca8e3fa2d72996b2e902f1d1f2ad494ce4",
+        "observed_at": "2026-12-26T06:40:55.168194+00:00",
+        "observed_via": "Crossref works index",
+        "original_date": "2024-04-30",
+        "publication_date": "2024-07-13",
+        "publication_doi": "10.1145/3641519.3657455",
+        "publication_track": "conference",
+        "related_doi": "10.1145/3658233",
+        "source_url": "https://api.crossref.org/works/10.1145/3641519.3657455",
+        "title": "RTG-SLAM: Real-time 3D Reconstruction at Scale using Gaussian Splatting"
+      },
+      {
+        "arxiv_id": "2405.02187",
+        "authors": [
+          "Zhexi Peng",
+          "Yin Yang",
+          "Tianjia Shao",
+          "Chenfanfu Jiang",
+          "Kun Zhou"
+        ],
+        "container": "ACM Transactions on Graphics",
+        "deposited_row_sha256": "40ee7e25a0dffb64bdd4b0103d0fe485ec751d3a08c67cc0e1bc12be263720ec",
+        "index_sha256": "56e0420e9656e42334b7134304906c135882634edc293f4a4ff916bcd7f4180f",
+        "observed_at": "2026-12-26T06:38:54.317473+00:00",
+        "observed_via": "Crossref works index",
+        "original_date": "2024-05-03",
+        "publication_date": "2024-07-19",
+        "publication_doi": "10.1145/3658233",
+        "publication_track": "tog_issue_4",
+        "related_doi": "10.1145/3658233",
+        "source_url": "https://api.crossref.org/works/10.1145/3658233",
+        "title": "X-SLAM: Scalable Dense SLAM for Task-aware Optimization using CSFD"
+      }
+    ]
+  },
+  "reviewed_assignment": {
+    "corrected_doi": "10.1145/3641519.3657455",
+    "paper_id": "2404.19706",
+    "publication_date": "2024-07-13",
+    "quarantine_provider_id": "https://openalex.org/W4396786122",
+    "reason": "RTG-SLAM page 1 and the conference deposit agree on title and DOI. The seven-author order matches arXiv. The conflicting related DOI belongs to the five-author X-SLAM journal paper. Both preprints appear in one OpenAlex work.",
+    "reject_doi": "10.1145/3658233"
+  },
+  "run_receipt": {
+    "inputs": {
+      "capture": "2d124df3b35e605290024d7f9d7c1353a8da59b093af299fee2ebdeddb536d61",
+      "feed": "2c36dca070ee9327641fd0919751ee3790750dc1",
+      "frozen": "f328b5e356706c4d4f4e611dc7c0cf01d3574883f729a8e8823adf3c0e6a3728",
+      "main": "fef7b3a8d0abbd7c353023b094899339d0b150b2",
+      "siggraph": "a9a5be24d15806ada71ef1216d7bd912187f3ea5ca46de5679c7a88ec1e893e3"
+    },
+    "job": "identity.rtg_slam",
+    "outputs": {
+      "evidence": "c04b214e09e50e6267d8df775937e1d6c375f28c6c1a2945c6a5beb9cb87e88c"
+    },
+    "run_id": "91600f4fd105a0b664440ab0f497a12a3b076d8c482f19caf94e0981a13de0f1",
+    "schema_version": 1,
+    "status": "succeeded"
+  },
+  "schema_version": 1,
+  "scope": "Offline evidence and in-memory projection rehearsal. No canonical edits, network requests, redistribution or provider remapping.",
+  "script_sha256": "9fef0dba5e2aa9cccc9e082394cc6b353c05ca034fbf7765556a242a5a8be670",
+  "snapshots": {
+    "feed": {
+      "all_history_samples": 10775,
+      "cache_sha256": "c08cedeccd8f9437bb2e4c901b453cb039ee7d9e280feace298260d2c662e57a",
+      "catalog_sha256": "3dd385eaf69ea70de295fa55020d74d2ec1b228b80c76445ca00b16b1839bc99",
+      "disputed_samples": [
+        {
+          "citation_count": 4,
+          "observed_at": "2026-11-11T04:47:40.579252Z",
+          "paper_id": "2404.19706",
+          "provider_id": "https://openalex.org/W4396786122"
+        },
+        {
+          "citation_count": 4,
+          "observed_at": "2026-11-19T09:55:40.438137Z",
+          "paper_id": "2404.19706",
+          "provider_id": "https://openalex.org/W4396786122"
+        },
+        {
+          "citation_count": 4,
+          "observed_at": "2026-12-10T16:25:21.781503Z",
+          "paper_id": "2404.19706",
+          "provider_id": "https://openalex.org/W4396786122"
+        }
+      ],
+      "doi_only_still_projects_conflict": true,
+      "legacy_public_sha256": "a7379f87acea72b37a4f645e0e96fdfcff912da81b304657f322cdd0e9416b8f",
+      "manifest_last_updated": "2026-12-26T07:58:30Z",
+      "manifest_sha256": "ceb832bce46c7e7d0d91052ebf2ad6b971e1b514b00d0d471de324dd0591394c",
+      "materialized": {
+        "citation_count": 4,
+        "doi": "10.1145/3658233",
+        "external_references": 84,
+        "incoming": [
+          "2509.06433"
+        ],
+        "openalex_id": "https://openalex.org/W4396786122",
+        "outgoing": [
+          "2309.13101",
+          "2311.11700",
+          "2311.13398",
+          "2312.02126",
+          "2312.06741",
+          "2312.10070",
+          "paper:2023-70a2202d04"
+        ]
+      },
+      "materialized_edges": 55061,
+      "materialized_signal": {
+        "citation_count": 4,
+        "fetched_at": "2026-12-10T16:25:21.781503+00:00",
+        "influential_citation_count": null,
+        "status": "ok"
+      },
+      "observation_sha256": "fd559860ec1214a59e30313f733ee4fb1b1d92b3ae6624e83f4284fd22d90c68",
+      "provider_doi_aliases": [
+        "10.1145/3658233",
+        "10.48550/arxiv.2404.19706",
+        "10.48550/arxiv.2405.02187"
+      ],
+      "provider_location_ids": [
+        "doi:10.1145/3658233",
+        "pmh:oai:arXiv.org:2404.19706",
+        "pmh:oai:arXiv.org:2405.02187"
+      ],
+      "provider_record_sha256": "6c9fda8786e5f3ed5ed23c4583ea6419baec251440bfcd0f8ef3f2095cc99e64",
+      "quarantine_test": {
+        "added_edges": 0,
+        "display_basis": "No trusted OpenAlex observation for RTG-SLAM. A legacy zero is not a verified citation count.",
+        "display_count": null,
+        "edges": 55053,
+        "external_references": 0,
+        "provider_id": null,
+        "removed_edges": [
+          [
+            "2404.19706",
+            "2309.13101"
+          ],
+          [
+            "2404.19706",
+            "2311.11700"
+          ],
+          [
+            "2404.19706",
+            "2311.13398"
+          ],
+          [
+            "2404.19706",
+            "2312.02126"
+          ],
+          [
+            "2404.19706",
+            "2312.06741"
+          ],
+          [
+            "2404.19706",
+            "2312.10070"
+          ],
+          [
+            "2404.19706",
+            "paper:2023-70a2202d04"
+          ],
+          [
+            "2509.06433",
+            "2404.19706"
+          ]
+        ],
+        "unrelated_edge_changes": 0,
+        "velocity": "no_observations"
+      },
+      "records": 4470,
+      "revision": "2c36dca070ee9327641fd0919751ee3790750dc1",
+      "status_only_still_projects_conflict": true,
+      "velocity_at_manifest_time": {
+        "baseline_at": "2026-11-11T04:47:40.579252Z",
+        "current_at": "2026-12-10T16:25:21.781503Z",
+        "elapsed_days": 29.48450465568287,
+        "paper_id": "2404.19706",
+        "positive_velocity": 0.0,
+        "provider": "openalex",
+        "provider_correction": false,
+        "provider_id": "https://openalex.org/W4396786122",
+        "raw_delta": 0,
+        "raw_velocity": 0.0,
+        "status": "ok"
+      }
+    },
+    "main": {
+      "all_history_samples": 7356,
+      "cache_sha256": "bc0f7d1a4a1d6838ac42774bab166ed9fea4fb7464272f7381c1cc11bf5238bd",
+      "catalog_sha256": "8bfcc2e91dab268007791b4a619c17c36ba02e2b9692925847c38fc6bb869fad",
+      "disputed_samples": [
+        {
+          "citation_count": 4,
+          "observed_at": "2026-11-11T04:47:40.579252Z",
+          "paper_id": "2404.19706",
+          "provider_id": "https://openalex.org/W4396786122"
+        },
+        {
+          "citation_count": 4,
+          "observed_at": "2026-11-19T09:55:40.438137Z",
+          "paper_id": "2404.19706",
+          "provider_id": "https://openalex.org/W4396786122"
+        }
+      ],
+      "doi_only_still_projects_conflict": true,
+      "legacy_public_sha256": "c0ed2519f5b0283e023426d2056b415c4b29d2e4f51eebd9fb2b96b27f7e5469",
+      "manifest_last_updated": "2026-12-02T23:55:46Z",
+      "manifest_sha256": "5d86a32f4ef9a31a3a87ee28ccac51e3a5a9a27e0618a8ee275d06f595e15c12",
+      "materialized": {
+        "citation_count": 4,
+        "doi": "10.1145/3658233",
+        "external_references": 84,
+        "incoming": [
+          "2509.06433"
+        ],
+        "openalex_id": "https://openalex.org/W4396786122",
+        "outgoing": [
+          "2309.13101",
+          "2311.11700",
+          "2311.13398",
+          "2312.02126",
+          "2312.06741",
+          "2312.10070",
+          "paper:2023-70a2202d04"
+        ]
+      },
+      "materialized_edges": 46670,
+      "materialized_signal": {
+        "citation_count": 4,
+        "fetched_at": "2026-11-19T09:55:40.438137+00:00",
+        "influential_citation_count": null,
+        "status": "ok"
+      },
+      "observation_sha256": "57c8a334c9d9a575ece9d40a2607961ffac7ce32332321e2f90ccff77124211b",
+      "provider_doi_aliases": [
+        "10.1145/3658233",
+        "10.48550/arxiv.2404.19706",
+        "10.48550/arxiv.2405.02187"
+      ],
+      "provider_location_ids": [
+        "doi:10.1145/3658233",
+        "pmh:oai:arXiv.org:2404.19706",
+        "pmh:oai:arXiv.org:2405.02187",
+        "doi:10.48550/arxiv.2405.02187"
+      ],
+      "provider_record_sha256": "022d64b8881c4eda4472cb9c41680e3e3f23e43a72db8028cebe76139a06a10b",
+      "quarantine_test": {
+        "added_edges": 0,
+        "display_basis": "No trusted OpenAlex observation for RTG-SLAM. A legacy zero is not a verified citation count.",
+        "display_count": null,
+        "edges": 46662,
+        "external_references": 0,
+        "provider_id": null,
+        "removed_edges": [
+          [
+            "2404.19706",
+            "2309.13101"
+          ],
+          [
+            "2404.19706",
+            "2311.11700"
+          ],
+          [
+            "2404.19706",
+            "2311.13398"
+          ],
+          [
+            "2404.19706",
+            "2312.02126"
+          ],
+          [
+            "2404.19706",
+            "2312.06741"
+          ],
+          [
+            "2404.19706",
+            "2312.10070"
+          ],
+          [
+            "2404.19706",
+            "paper:2023-70a2202d04"
+          ],
+          [
+            "2509.06433",
+            "2404.19706"
+          ]
+        ],
+        "unrelated_edge_changes": 0,
+        "velocity": "no_observations"
+      },
+      "records": 4269,
+      "revision": "fef7b3a8d0abbd7c353023b094899339d0b150b2",
+      "status_only_still_projects_conflict": true,
+      "velocity_at_manifest_time": {
+        "baseline_at": "2026-11-11T04:47:40.579252Z",
+        "current_at": "2026-11-19T09:55:40.438137Z",
+        "elapsed_days": 8.213887255613425,
+        "paper_id": "2404.19706",
+        "positive_velocity": 0.0,
+        "provider": "openalex",
+        "provider_correction": false,
+        "provider_id": "https://openalex.org/W4396786122",
+        "raw_delta": 0,
+        "raw_velocity": 0.0,
+        "status": "ok"
+      }
+    }
+  }
+}
