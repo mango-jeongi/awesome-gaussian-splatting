@@ -13,6 +13,7 @@ def public_trending(db, source: Path, config: RankingConfig):
     oa = OpenAlexCache.load(source / "openalex-cache.json")
     if not (source / "openalex-cache.json").exists():
         oa.signals = db._signal_stores.get("openalex", oa.signals)
+    oa = oa.for_analysis(db.papers)
     s2 = SignalStore.load(source / "semanticscholar.json", "semanticscholar")
     if not (source / "semanticscholar.json").exists():
         s2 = db._signal_stores.get("semanticscholar", s2)

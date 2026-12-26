@@ -163,6 +163,7 @@ def cmd_momentum(args: argparse.Namespace) -> int:
     now = datetime.now(UTC)
     if args.provider == "openalex":
         cache = OpenAlexCache.load(args.cache or ROOT_DIR / "data/signals/openalex-cache.json")
+        cache = cache.for_analysis(db.papers)
         samples = cache.history
         observations = cache.signals.observations
     else:

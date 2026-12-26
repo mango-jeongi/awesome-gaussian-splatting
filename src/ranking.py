@@ -77,6 +77,8 @@ def rank_trending(
         raise ValueError("Duplicate paper identities")
     if provider not in ("openalex", "semanticscholar"):
         raise ValueError("Unknown ranking provider")
+    if provider == "openalex":
+        cache = cache.for_analysis(papers)
     store = cache.signals if provider == "openalex" else citation_store
     history = cache.history if provider == "openalex" else citation_history
     if store is None or store.provider != provider or history is None:

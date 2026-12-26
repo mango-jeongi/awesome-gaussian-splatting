@@ -34,6 +34,9 @@ class OpenAlexCitationClient(OpenAlexClient):
     """Compatibility surface backed by the same bounded, exact-ID transport."""
 
     def fetch_batch_by_doi(self, papers: list[PaperRecord]) -> dict[str, dict[str, Any]]:
+        papers = [paper for paper in papers if not paper.openalex_on_hold()]
+        if not papers:
+            return {}
         found = self.by_dois([doi for paper in papers for doi in paper_dois(paper)])
         results = {}
         for paper in papers:
@@ -160,6 +163,8 @@ def apply_cached_citations(db: PaperDatabase, cache: OpenAlexCache) -> dict[str,
     db._signal_stores["openalex"] = signals
     references_observed = set()
     for index, paper in enumerate(db.papers):
+        if paper.openalex_on_hold():
+            continue
         observation = signals.observations.get(paper.id)
         if observation is None or observation.fetched_at is None:
             continue
@@ -220,8 +225,9 @@ def enrich_database_citations(
         return {**stats, "enriched_papers": report["ok"], "provider_refresh": report}
 
     # Split into papers with DOI/arXiv vs. seed papers needing title search
-    papers_with_doi = [p for p in db.papers if p.arxiv_id or p.doi]
-    papers_without_doi = [p for p in db.papers if not p.arxiv_id and not p.doi]
+    eligible = [p for p in db.papers if not p.openalex_on_hold()]
+    papers_with_doi = [p for p in eligible if p.arxiv_id or p.doi]
+    papers_without_doi = [p for p in eligible if not p.arxiv_id and not p.doi]
 
     if max_papers is not None:
         papers_with_doi = papers_with_doi[:max_papers]

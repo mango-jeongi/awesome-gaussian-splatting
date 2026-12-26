@@ -116,6 +116,7 @@ def _providers(inputs, db, now):
     oa = OpenAlexCache.model_validate_json(raw) if raw is not None else OpenAlexCache()
     if raw is None:
         oa.signals = db._signal_stores.get("openalex", oa.signals)
+    oa = oa.for_analysis(db.papers)
     stores = {"openalex": oa.signals}
     for name in ("huggingface", "semanticscholar"):
         raw = inputs.read(f"data/signals/{name}.json", optional=True)

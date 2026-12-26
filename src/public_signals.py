@@ -20,13 +20,16 @@ def public_signals(db, source: Path):
         rows[paper.id] = {}
         for provider, store in stores.items():
             observation = store.observations.get(paper.id)
+            held = provider == "openalex" and paper.openalex_on_hold()
+            if held:
+                observation = None
             usable = (
                 observation
                 and observation.fetched_at
                 and observation.status not in ("unknown", "ambiguous", "not_found")
             )
             rows[paper.id][provider] = {
-                "status": observation.status if observation else "unknown",
+                "status": "ambiguous" if held else observation.status if observation else "unknown",
                 "citation_count": observation.values.get("citation_count") if usable else None,
                 "influential_citation_count": observation.values.get("influential_citation_count")
                 if usable and provider == "semanticscholar"

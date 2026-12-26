@@ -480,6 +480,10 @@ class PaperRecord(BaseModel):
             if any(entry.reviewed_at for entry in entries)
         }
 
+    def openalex_on_hold(self) -> bool:
+        """Only a reviewed null identity blocks enrichment. Unmatched papers stay eligible."""
+        return self.openalex_id is None and "openalex_id" in self.reviewed_fields()
+
     def protected_fields(self) -> set[str]:
         locked = self.reviewed_fields()
         if any(

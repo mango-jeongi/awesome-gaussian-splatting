@@ -629,6 +629,20 @@ graph is an owned cache-backed projection; public manifest metadata is labelled
 separately and is not a replacement for release artifact or deployed-site checks.
 
 
+### Reviewing an OpenAlex identity conflict
+
+When one OpenAlex work combines distinct publications, keep its original cache
+and dated samples intact. Verify each assignment against publication evidence.
+A reviewed `null` in `metadata_evidence.openalex_id` with a null canonical
+`openalex_id` puts the paper on hold. Record the source, observation time,
+reviewer and review time. Unreviewed missing IDs remain eligible for discovery.
+
+During the hold, OpenAlex refresh skips that paper. Its cached counts, edges and
+velocity are excluded from the portal and analysis. Other providers remain
+independent. Before lifting a hold, verify the replacement work, separate the
+disputed observations from usable history and rerun coverage and graph checks.
+Never transfer historical samples between works.
+
 ### Source-bound CVF URL corrections
 
 An official frozen-listing URL returning HTTP 404 may be corrected through
