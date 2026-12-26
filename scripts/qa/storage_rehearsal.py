@@ -15,45 +15,95 @@ from src.schema import PaperDatabase, PaperRecord
 from src.storage import _encode
 
 
-def main():
+def digest(path: Path) -> str:
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def source_inventory(source: Path) -> dict[Path, str]:
+    """Bind the legacy catalog and the provider/review inputs used by its builder."""
+    data = source.parent
+    signals = data / "signals"
+    if signals.is_symlink() or (data / "extraction").is_symlink():
+        raise ValueError("Linked source directories are unsafe for rehearsal")
+    inputs = {
+        source,
+        data / "extraction/reviewed.json",
+        signals / "openalex-cache.json",
+        signals / "semanticscholar.json",
+        signals / "huggingface.json",
+    }
+    for path in signals.rglob("*"):
+        if path.is_symlink():
+            raise ValueError("Linked provider inputs are unsafe for rehearsal")
+        if path.suffix == ".json":
+            inputs.add(path)
+    for path in inputs:
+        if path.is_symlink() or not path.is_file():
+            raise ValueError(f"Missing or unsafe rehearsal input: {path}")
+    return {path.relative_to(data): digest(path) for path in sorted(inputs)}
+
+
+def main(argv=None):
+    if not __debug__:
+        raise RuntimeError("Storage rehearsal needs Python assertions enabled")
     root = Path(__file__).resolve().parents[2]
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--workdir", type=Path, required=True)
     parser.add_argument("--report", type=Path)
-    args = parser.parse_args()
+    parser.add_argument(
+        "--source",
+        type=Path,
+        default=root / "data/papers.json",
+        help="Legacy catalog alongside its signals/ and extraction/reviewed.json",
+    )
+    args = parser.parse_args(argv)
+    if (
+        args.source.is_symlink()
+        or args.workdir.is_symlink()
+        or (args.report and args.report.is_symlink())
+    ):
+        parser.error("Use unlinked source, work and report paths")
     stage = args.workdir.resolve()
-    source = root / "data/papers.json"
+    source = args.source.resolve()
     report_path = (args.report or stage / "rehearsal.json").resolve()
+    protected = (root / "data", root / "docs", source.parent, source.parent.parent / "docs")
     for candidate in (stage, report_path):
-        if candidate == root or any(
-            p == candidate or p in candidate.parents for p in (root / "data", root / "docs")
-        ):
+        if candidate == root or any(candidate.is_relative_to(p) for p in protected):
             parser.error("Use isolated work/report paths outside canonical data and deployed docs")
+    if stage.exists() and (not stage.is_dir() or any(stage.iterdir())):
+        parser.error("Use a new or empty work directory")
+    if (
+        report_path.exists()
+        or stage.is_relative_to(report_path)
+        or any(report_path.is_relative_to(stage / name) for name in ("legacy", "data", "v1", "v2"))
+    ):
+        parser.error("Use a new report path outside the rehearsal inputs and builds")
+
+    inputs = source_inventory(source)
+    frozen = stage / "legacy" / source.name
     data = stage / "data"
-    data.mkdir(parents=True, exist_ok=True)
     manifest = data / "manifest.json"
-
-    def digest(p: Path) -> str:
-        return hashlib.sha256(p.read_bytes()).hexdigest()
-
-    source_hash = digest(source)
-    sidecars = {}
-    for path in (root / "data/signals").glob("*.json"):
-        target = data / "signals" / path.name
-        target.parent.mkdir(exist_ok=True)
-        shutil.copyfile(path, target)
-        sidecars[str(path.relative_to(root))] = digest(path)
-    reviewed = root / "data/extraction/reviewed.json"
-    (data / "extraction").mkdir(exist_ok=True)
-    shutil.copyfile(reviewed, data / "extraction/reviewed.json")
-    sidecars[str(reviewed.relative_to(root))] = digest(reviewed)
-    legacy = PaperDatabase.load(source)
+    for name, expected in inputs.items():
+        target = frozen.parent / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source.parent / name, target)
+        if digest(target) != expected:
+            raise ValueError(f"Rehearsal input changed during copy: {name}")
+        if target != frozen:
+            (data / name).parent.mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(target, data / name)
+    if json.loads(frozen.read_bytes()).get("schema_version") != "1.0.0":
+        parser.error("Rehearsal requires a legacy v1 catalog")
+    legacy = PaperDatabase.load(frozen)
     snapshot = storage.write_store(legacy, manifest)
     loaded = storage.load_store(manifest)
     assert loaded.model_dump() == legacy.model_dump()
     config = RankingConfig.load(root / "config/ranking.yaml")
-    assert public_signals(legacy, root / "data/signals") == public_signals(loaded, data / "signals")
-    assert public_trending(legacy, root / "data/signals", config) == public_trending(
+    assert public_signals(legacy, frozen.parent / "signals") == public_signals(
+        loaded, data / "signals"
+    )
+    assert public_trending(legacy, frozen.parent / "signals", config) == public_trending(
         loaded, data / "signals", config
     )
 
@@ -66,7 +116,7 @@ def main():
     before = inventory()
     loaded.save(manifest)
     assert inventory() == before
-    for name, path in [("v1", source), ("v2", manifest)]:
+    for name, path in [("v1", frozen), ("v2", manifest)]:
         dest = stage / name
         dest.mkdir(exist_ok=True)
         build_artifacts(
@@ -176,9 +226,6 @@ def main():
         and manifest.read_bytes() == baseline_bytes
         and storage.load_store(manifest).model_dump() == legacy.model_dump()
     )
-    assert digest(source) == source_hash
-    for name, sha in sidecars.items():
-        assert digest(root / name) == sha
     base = json.loads((root / "data/baselines/seed-a235a1e.json").read_bytes())
     old_edges = {(p["id"], t) for p in base["papers"] for t in p.get("db_references", [])}
     edges = {(p.id, t) for p in legacy.papers for t in p.db_references}
@@ -192,13 +239,20 @@ def main():
                 "disposition": "Both endpoints are explicitly archived; edge retained in baseline/archival evidence",
             }
         )
+    if source_inventory(source) != inputs or source_inventory(frozen) != inputs:
+        raise ValueError("Rehearsal inputs changed before verification completed")
+    source_hash = inputs.pop(Path(source.name))
+    if any(digest(data / name) != expected for name, expected in inputs.items()):
+        raise ValueError("Migrated sidecars differ from the source snapshot")
     report = {
         "source_raw_sha256": source_hash,
         "source_records": legacy.total_count,
         "v2_monthly_shards": len(snapshot["shards"]),
         "v2_content_sha256": snapshot["content_sha256"],
         "all_record_fields_order_aliases_archive_equal": True,
-        "typed_provider_sidecars_preserved": sidecars,
+        "typed_provider_sidecars_preserved": {
+            (Path("data") / name).as_posix(): expected for name, expected in inputs.items()
+        },
         "public_provider_and_trending_payloads_equal": True,
         "public_build_file_count": len(public_before),
         "v1_v2_generated_bytes_equal": True,
@@ -220,7 +274,8 @@ def main():
         "scope": "Isolated full-corpus rehearsal; canonical activation and remote rollout remain pending.",
     }
     report_path.parent.mkdir(parents=True, exist_ok=True)
-    report_path.write_bytes(_encode(report))
+    with report_path.open("xb") as stream:
+        stream.write(_encode(report))
     print(json.dumps(report))
 
 

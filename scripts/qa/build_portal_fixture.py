@@ -11,14 +11,14 @@ from pathlib import Path
 
 from src.public import build_public
 from src.schema import PaperDatabase
-from src.storage import _encode
+from src.storage import _encode, canonical_data_path
 
 ROOT = Path(__file__).resolve().parents[2]
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--source", type=Path, default=ROOT / "data/papers.json")
+    parser.add_argument("--source", type=Path, default=canonical_data_path(ROOT))
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     output = args.output.resolve()
@@ -28,6 +28,7 @@ def main():
     ):
         parser.error("Use an isolated output directory outside canonical data and docs")
     started = time.perf_counter()
+    source_hash = hashlib.sha256(args.source.read_bytes()).hexdigest()
     source = PaperDatabase.load(args.source)
     if not source.papers:
         parser.error("Source catalog must contain records")
@@ -76,7 +77,7 @@ def main():
     report = {
         "fixture_records": count,
         "fixture": "Current metadata with synthetic IDs; 50 forward ring references per node plus a shared hub",
-        "source_canonical_sha256": hashlib.sha256(args.source.read_bytes()).hexdigest(),
+        "source_canonical_sha256": source_hash,
         "portal_artifact_sha256": {
             str(path.relative_to(ROOT)): hashlib.sha256(path.read_bytes()).hexdigest()
             for path in [ROOT / "docs/index.html", *sorted((ROOT / "docs/assets").glob("*"))]
@@ -96,6 +97,8 @@ def main():
         "build_digest": manifest["build_digest"],
         "canonical_modified": False,
     }
+    if hashlib.sha256(args.source.read_bytes()).hexdigest() != source_hash:
+        raise ValueError("Canonical source changed during fixture generation")
     (output / "fixture-measurements.json").write_bytes(_encode(report))
     print(json.dumps(report))
 
