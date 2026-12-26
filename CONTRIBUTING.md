@@ -81,10 +81,12 @@ validate it with `validate --manifest <path>`.
 
 The full-corpus [migration rehearsal](reports/storage-migration-4102.md) verifies
 record and generated-byte parity, rollback, no-op behavior and failure fencing.
-It can be reproduced with `uv run python -m scripts.qa.storage_rehearsal --workdir
-<isolated-directory> --report <report-path>`. Provider caches and reviewed extraction
-sidecars must remain alongside the active canonical store; metadata parity alone
-does not prove their preservation.
+Run `uv run python -m scripts.qa.storage_rehearsal --source <legacy-data>/papers.json
+--workdir <new-isolated-directory> --report <new-report-path>`. Keep the original
+`signals/` tree and `extraction/reviewed.json` alongside that legacy file. The
+rehearsal freezes these inputs together, compares both builds and checks the
+source hashes again before writing the report. Use a separate checkout for
+the reviewed legacy revision after cutover.
 
 This is an additive compatibility stage. All database callers accept either a
 legacy file or manifest through `--data`. Default catalog commands use
