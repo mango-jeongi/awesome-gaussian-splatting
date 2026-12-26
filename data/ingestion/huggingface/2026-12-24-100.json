@@ -173,7 +173,7 @@
           }
         ],
         "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
-        "githubStars": 1202,
+        "githubStars": 1241,
         "id": "2612.39766",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -182,7 +182,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
         "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-        "upvotes": 211
+        "upvotes": 230
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -231,7 +231,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A content-driven multi-route data pipeline provides supervision for two-stage training. Supervised fine-tuning first produces an SFT model, followed by two sequential reinforcement learning phases that use the same reward formulation combining downstream answer quality with an output-length penalty. The first phase places greater emphasis on answer quality to obtain Quality Writer; the second continues from Quality Writer and places greater emphasis on output-length control to obtain Efficient Writer. On the three internal monitoring sets, the Efficient Writer reduces the total number of serialized memory tokens across valid outputs by 52.1% relative to Quality Writer, while mean offline QA decreases by 3.13 points. During evaluation, we hold the answer model and judge fixed, and assess performance on the private benchmark and eight public benchmarks. Across private and public evaluations, the highest score in each setting is achieved by a MemorySystem instance using either Quality Writer or Efficient Writer. Finally, offline experiments on quality-efficiency unification show that directional preference optimization followed by dual-teacher offline distillation enables a single dense model to switch between Quality and Efficient modes through a system prompt, providing a direction for future deployment.",
         "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
-        "upvotes": 209
+        "upvotes": 213
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
@@ -268,7 +268,7 @@
           }
         ],
         "githubRepo": "https://github.com/ky-ji/OneFlow",
-        "githubStars": 84,
+        "githubStars": 94,
         "id": "2612.37079",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -277,7 +277,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
         "title": "Parallelizing Flows for One-Pass Action Generation",
-        "upvotes": 93
+        "upvotes": 94
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
@@ -317,7 +317,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior tasks depend on. We further observe that this concentration manifests in the dominant directions of recent gradients. Based on this insight, we propose Dominant-direction Gradient Projection (DiGPro), which maintains a short buffer of recent gradient directions, extracts their dominant subspace with adaptive rank selection, and attenuates the parallel component for each optimizer step. Crucially, DiGPro requires no prior-task data or stored subspaces, operating on the current gradient history. Experiments on cross-modal and vision-centric continual learning benchmarks show DiGPro consistently reduces forgetting and attains competitive final results. Project repository: https://github.com/AMAP-ML/DiGPro.",
         "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
-        "upvotes": 63
+        "upvotes": 64
       },
       "publishedAt": "2026-12-18T19:00:00.000Z"
     },
@@ -492,7 +492,7 @@
           }
         ],
         "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
-        "githubStars": 61,
+        "githubStars": 74,
         "id": "2612.39625",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -501,9 +501,40 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
         "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-        "upvotes": 54
+        "upvotes": 56
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency.",
+        "authors": [
+          {
+            "name": "Lixin Wu"
+          },
+          {
+            "name": "Yunfei Liu"
+          },
+          {
+            "name": "Qiao Cheng"
+          },
+          {
+            "name": "Yitao Duan"
+          }
+        ],
+        "githubRepo": "https://github.com/netease-youdao/Confucius4-T3PO",
+        "githubStars": 144,
+        "id": "2612.36232",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/netease-youdao/Confucius4-T3PO",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
+        "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
+        "upvotes": 46
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "paper": {
@@ -547,7 +578,7 @@
           }
         ],
         "githubRepo": "https://github.com/meituan-longcat/EmbodiGrade",
-        "githubStars": 28,
+        "githubStars": 29,
         "id": "2612.34004",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -559,6 +590,64 @@
         "upvotes": 39
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "FeelFormer jointly predicts hand pose, surface interaction, contact, and tactile response from egocentric RGB video, improving accuracy and generalizing to novel objects.",
+        "authors": [
+          {
+            "name": "Yifan Yang"
+          },
+          {
+            "name": "Yanlin Jin"
+          },
+          {
+            "name": "Bowen Yang"
+          },
+          {
+            "name": "Yunliang Wang"
+          },
+          {
+            "name": "Zishuo Li"
+          },
+          {
+            "name": "Zhaowen Zhou"
+          },
+          {
+            "name": "Changtao Miao"
+          },
+          {
+            "name": "Zhao Zhang"
+          },
+          {
+            "name": "Qun Zhang"
+          },
+          {
+            "name": "Yingtian Xu"
+          },
+          {
+            "name": "Bo Zhang"
+          },
+          {
+            "name": "Zhe Li"
+          },
+          {
+            "name": "Kai Zhu"
+          }
+        ],
+        "githubRepo": "https://github.com/ant-research/Touch-AoE",
+        "githubStars": 11,
+        "id": "2612.37032",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://ant-research.github.io/Touch-AoE/",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
+        "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
+        "upvotes": 33
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "paper": {
@@ -617,64 +706,6 @@
     },
     {
       "paper": {
-        "ai_summary": "FeelFormer jointly predicts hand pose, surface interaction, contact, and tactile response from egocentric RGB video, improving accuracy and generalizing to novel objects.",
-        "authors": [
-          {
-            "name": "Yifan Yang"
-          },
-          {
-            "name": "Yanlin Jin"
-          },
-          {
-            "name": "Bowen Yang"
-          },
-          {
-            "name": "Yunliang Wang"
-          },
-          {
-            "name": "Zishuo Li"
-          },
-          {
-            "name": "Zhaowen Zhou"
-          },
-          {
-            "name": "Changtao Miao"
-          },
-          {
-            "name": "Zhao Zhang"
-          },
-          {
-            "name": "Qun Zhang"
-          },
-          {
-            "name": "Yingtian Xu"
-          },
-          {
-            "name": "Bo Zhang"
-          },
-          {
-            "name": "Zhe Li"
-          },
-          {
-            "name": "Kai Zhu"
-          }
-        ],
-        "githubRepo": "https://github.com/ant-research/Touch-AoE",
-        "githubStars": 11,
-        "id": "2612.37032",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://ant-research.github.io/Touch-AoE/",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
-        "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-        "upvotes": 32
-      },
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "WorldRUA lets a language-model agent operate a robot by growing a persistent, foveated world model that rehearses actions and certifies safe steps, improving success and efficiency in simulated and real tasks.",
         "authors": [
           {
@@ -715,37 +746,6 @@
         "upvotes": 31
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A two-stage pipeline trains a text-to-text simultaneous translation model by constructing segment-aligned streaming supervision and using Pareto-aware trajectory optimization to balance translation quality and latency.",
-        "authors": [
-          {
-            "name": "Lixin Wu"
-          },
-          {
-            "name": "Yunfei Liu"
-          },
-          {
-            "name": "Qiao Cheng"
-          },
-          {
-            "name": "Yitao Duan"
-          }
-        ],
-        "githubRepo": "https://github.com/netease-youdao/Confucius4-T3PO",
-        "githubStars": 136,
-        "id": "2612.36232",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://github.com/netease-youdao/Confucius4-T3PO",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
-        "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-        "upvotes": 26
-      },
-      "publishedAt": "2026-12-21T19:00:00.000Z"
     },
     {
       "paper": {
@@ -807,49 +807,6 @@
         "ai_summary": null,
         "authors": [
           {
-            "name": "Weijie Wang"
-          },
-          {
-            "name": "Donny Y. Chen"
-          },
-          {
-            "name": "Zeyu Zhang"
-          },
-          {
-            "name": "Duochao Shi"
-          },
-          {
-            "name": "Akide Liu"
-          },
-          {
-            "name": "Biao Wu"
-          },
-          {
-            "name": "Jianfei Cai"
-          },
-          {
-            "name": "Bohan Zhuang"
-          }
-        ],
-        "githubRepo": "https://github.com/ziplab/ZPressor",
-        "githubStars": 186,
-        "id": "2612.38455",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://lhmd.top/zpressorpp/",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution. Existing compression strategies either rely on fixed anchor budgets and clean camera poses or rebuild target-aware merge trees for each query camera, limiting adaptability to varying scene coverage and pose noise while preventing reusable global 3DGS construction. To address these limitations, we present ZPressor++, a pose-free and query-agnostic view compression framework applicable to both explicit 3DGS and latent NVS. Operating solely on encoded visual features, ZPressor++ constructs a multi-scale spherical RBF similarity matrix and determines the required anchor count from its exponential spectral entropy. Using the same kernel, it selects anchors via deterministic maximum coverage and links each anchor to a bounded overlapping neighborhood of visually similar support views. Cross-view features are then fused with log-affinity attention bias through compression-ratio-conditioned AdaLN-Zero blocks and a zero-initialized residual gate. Across six explicit 3DGS and latent NVS backbones on DL3DV-10K, RealEstate10K, and zero-shot ACID up to 120 input views, a single checkpoint per backbone eliminates memory exhaustion and adapts anchor capacity automatically without retuning. It also substantially accelerates dense latent NVS rendering while consistently improving reconstruction fidelity. Video results, code, and pretrained checkpoints are available at https://lhmd.top/zpressorpp/.",
-        "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
-        "upvotes": 21
-      },
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
             "name": "Thomas De Min"
           },
           {
@@ -878,7 +835,50 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
         "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-        "upvotes": 20
+        "upvotes": 22
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Weijie Wang"
+          },
+          {
+            "name": "Donny Y. Chen"
+          },
+          {
+            "name": "Zeyu Zhang"
+          },
+          {
+            "name": "Duochao Shi"
+          },
+          {
+            "name": "Akide Liu"
+          },
+          {
+            "name": "Biao Wu"
+          },
+          {
+            "name": "Jianfei Cai"
+          },
+          {
+            "name": "Bohan Zhuang"
+          }
+        ],
+        "githubRepo": "https://github.com/ziplab/ZPressor",
+        "githubStars": 188,
+        "id": "2612.38455",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://lhmd.top/zpressorpp/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution. Existing compression strategies either rely on fixed anchor budgets and clean camera poses or rebuild target-aware merge trees for each query camera, limiting adaptability to varying scene coverage and pose noise while preventing reusable global 3DGS construction. To address these limitations, we present ZPressor++, a pose-free and query-agnostic view compression framework applicable to both explicit 3DGS and latent NVS. Operating solely on encoded visual features, ZPressor++ constructs a multi-scale spherical RBF similarity matrix and determines the required anchor count from its exponential spectral entropy. Using the same kernel, it selects anchors via deterministic maximum coverage and links each anchor to a bounded overlapping neighborhood of visually similar support views. Cross-view features are then fused with log-affinity attention bias through compression-ratio-conditioned AdaLN-Zero blocks and a zero-initialized residual gate. Across six explicit 3DGS and latent NVS backbones on DL3DV-10K, RealEstate10K, and zero-shot ACID up to 120 input views, a single checkpoint per backbone eliminates memory exhaustion and adapts anchor capacity automatically without retuning. It also substantially accelerates dense latent NVS rendering while consistently improving reconstruction fidelity. Video results, code, and pretrained checkpoints are available at https://lhmd.top/zpressorpp/.",
+        "title": "ZPressor++: Adaptive Bottleneck-Aware Compression for Scalable Feed-Forward NVS",
+        "upvotes": 21
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -924,7 +924,7 @@
           }
         ],
         "githubRepo": "https://github.com/HarlandZZC/Imagining",
-        "githubStars": 25,
+        "githubStars": 31,
         "id": "2612.38500",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -933,44 +933,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain. To address this challenge, we introduce Imagining, a text-only method that trains omni models for streaming interaction. During training, the model is instructed to imagine a multimodal stream from successive chunks of text descriptions. Each chunk is paired with a target reply or a silence marker. At inference, this instruction is removed, and real video and audio are processed by the original encoders. We convert turn-based Qwen3-Omni into a SOIM by fine-tuning its language component with Imagining on 36,000 text-only dialogues. Our model outperforms four open-source SOIMs on five of six benchmarks.",
         "title": "Imagining: Text-Only Training for Streaming Omni-Modal Interaction",
-        "upvotes": 18
-      },
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A robot-use agent achieves fast, text-free control by having a decision model answer eight multiple-choice questions about the next arm keyframe in one forward pass, with training via supervised learning and robot-use reinforcement learning.",
-        "authors": [
-          {
-            "name": "Tianshan Zhang"
-          },
-          {
-            "name": "Arsh Chawla"
-          },
-          {
-            "name": "Akira Zhao"
-          },
-          {
-            "name": "Yue Yang"
-          },
-          {
-            "name": "Hao Tang"
-          },
-          {
-            "name": "Zeyu Zhang"
-          }
-        ],
-        "githubRepo": "https://github.com/AIGeeksGroup/JevBot",
-        "githubStars": 3,
-        "id": "2612.38446",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://aigeeksgroup.github.io/JevBot/",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1% success at 0.331 s per round on one A800, and on a real robot it succeeds in 100 of 120 trials without any real-robot data.",
-        "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
-        "upvotes": 14
+        "upvotes": 19
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -998,7 +961,7 @@
           }
         ],
         "githubRepo": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models",
-        "githubStars": 6,
+        "githubStars": 9,
         "id": "2612.39608",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1007,7 +970,44 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single explanation, and to judge from a few samples of it. Inspired by this, we estimate the distribution of the latent state. Sampling the latent state directly is costly, since each sample needs a run of the loop of its own. A polyphase looped language model instead parameterizes a neighborhood of the state that its loop has reached with a sinusoidal embedding of a phase, and computes K states in this neighborhood side by side in one forward pass. It predicts with the average of their next-token distributions and is trained on the negative log-likelihood of this average. From 140M to 1.3B parameters, polyphase models reach a lower validation loss and a higher LAMBADA accuracy and CORE than the looped language model Parcae with the same parameters and training tokens, and their training remains stable without any of the techniques that prior looped language models rely on. A model that decodes one state under the same training is comparable to Parcae. Polyphase models also reach the final loss of Parcae with fewer training tokens and generate tokens faster. Directly after pretraining, they score higher than Parcae on ARC, HellaSwag, PIQA and BBH at every size. After the same post-training on math problems, they solve more problems of GSM8K and MATH-500 at 370M parameters and above.",
         "title": "Polyphase Looped Language Models",
-        "upvotes": 12
+        "upvotes": 16
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A robot-use agent achieves fast, text-free control by having a decision model answer eight multiple-choice questions about the next arm keyframe in one forward pass, with training via supervised learning and robot-use reinforcement learning.",
+        "authors": [
+          {
+            "name": "Tianshan Zhang"
+          },
+          {
+            "name": "Arsh Chawla"
+          },
+          {
+            "name": "Akira Zhao"
+          },
+          {
+            "name": "Yue Yang"
+          },
+          {
+            "name": "Hao Tang"
+          },
+          {
+            "name": "Zeyu Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/AIGeeksGroup/JevBot",
+        "githubStars": 4,
+        "id": "2612.38446",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://aigeeksgroup.github.io/JevBot/",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use reinforcement learning (RURL): after supervised training on keyframes from demonstrations, the model learns from its own rollouts in simulation with a binary task reward. On RLBench-18, JevBot reaches 59.1% success at 0.331 s per round on one A800, and on a real robot it succeeds in 100 of 120 trials without any real-robot data.",
+        "title": "JevBot: Embodied Decision Models as Efficient Robot-Use Agents",
+        "upvotes": 15
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -1089,7 +1089,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/memor",
-        "githubStars": 85,
+        "githubStars": 109,
         "id": "2612.38632",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1120,7 +1120,7 @@
           }
         ],
         "githubRepo": "https://github.com/MemoryAsProgram/MemAP-code",
-        "githubStars": 1,
+        "githubStars": 3,
         "id": "2612.38570",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1129,6 +1129,37 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory traces through a programmable symbolic interface, allowing executable programs to compare their decision contexts and use the associated feedback. During execution, these programs retrieve transferable experience, compute return-grounded action values, and enforce admissibility constraints, using novelty to guide exploration when return support is insufficient. Interaction feedback updates MemAP's program state, revising where stored experience applies and how it influences subsequent decisions while leaving program definitions fixed. On WebArena, MemAP achieves 61.9% success with GPT-4o, outperforming the evaluated memory-based baselines in overall success, and reaches 68.7% with GPT-5. Ablations also show that executing the same experience outperforms contextual reuse and that program-state adaptation further improves success. MemAP also better preserves transferable-precedent retrieval as memory grows, achieving twice A-MEM's Hit@5 at the largest tested scale, and reuses fixed source-site memory on held-out real-world websites with higher success and shorter successful trajectories than A-MEM. Code is available at https://github.com/MemoryAsProgram/MemAP-code.",
         "title": "Memory as Program: Should Agents Run Their Experience Instead of Rereading It?",
+        "upvotes": 10
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Taekhyun Park"
+          },
+          {
+            "name": "Minseop Kim"
+          },
+          {
+            "name": "Sunghyun Sim"
+          },
+          {
+            "name": "Hyerim Bae"
+          }
+        ],
+        "githubRepo": "https://github.com/Thrillcrazyer/SunyaWM",
+        "githubStars": 1,
+        "id": "2612.38982",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://thrillcrazyer.github.io/SunyaWM",
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg imposes an isotropic prior with no privileged coordinate axes, 4-mode Masked Rectified Flow infers missing states and actions jointly, and Mutual Phase-Coupled Attention lets intervening actions modulate attention between states. The same model plans by completing the trajectory between current and goal images and checks each plan by predicting its outcome. Without knowing the remaining horizon, SunyaWM reaches 90.8% mean success across seven settings in six environments, beating the strongest baseline (85.1%) using a far more compact, lower-rank latent space.",
+        "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
         "upvotes": 10
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
@@ -1181,37 +1212,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Taekhyun Park"
-          },
-          {
-            "name": "Minseop Kim"
-          },
-          {
-            "name": "Sunghyun Sim"
-          },
-          {
-            "name": "Hyerim Bae"
-          }
-        ],
-        "githubRepo": "https://github.com/Thrillcrazyer/SunyaWM",
-        "githubStars": 1,
-        "id": "2612.38982",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://thrillcrazyer.github.io/SunyaWM",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "Visual world models still believe in Platonic Forms. A latent state is treated as an Idea, an essence of its own (svabhāva), prior to and apart from the actions it serves. Yet we uncover a Rank--Control Paradox, where states with higher effective rank or linear probe R^2 can yield worse control, because control depends on how a state relates to action. The paradox points to Nāgārjuna, for whom nothing has an intrinsic nature (Śūnyatā) and things exist only in mutual dependence (Pratītyasamutpāda). Taking both as design principles, we propose SunyaWM, an end-to-end World Action Model. SIGReg imposes an isotropic prior with no privileged coordinate axes, 4-mode Masked Rectified Flow infers missing states and actions jointly, and Mutual Phase-Coupled Attention lets intervening actions modulate attention between states. The same model plans by completing the trajectory between current and goal images and checks each plan by predicting its outcome. Without knowing the remaining horizon, SunyaWM reaches 90.8% mean success across seven settings in six environments, beating the strongest baseline (85.1%) using a far more compact, lower-rank latent space.",
-        "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
-        "upvotes": 9
-      },
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A two-loop agent workflow edits videos by reconstructing them as executable 3D scene code, enabling instruction-guided changes with geometric and physical consistency and no video-editing training.",
         "authors": [
           {
@@ -1240,7 +1240,7 @@
           }
         ],
         "githubRepo": "https://github.com/nagara214/video-editing-as-coding",
-        "githubStars": 6,
+        "githubStars": 20,
         "id": "2612.39604",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1292,7 +1292,7 @@
           }
         ],
         "githubRepo": "https://github.com/script-Yang/SegScale",
-        "githubStars": 3,
+        "githubStars": 5,
         "id": "2612.39464",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1301,9 +1301,37 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
         "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
-        "upvotes": 7
+        "upvotes": 8
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Multimodal large language models can improve robotic manipulation by actively choosing when and where to gather additional visual observations, increasing success without extra policy training.",
+        "authors": [
+          {
+            "name": "Sohyun An"
+          },
+          {
+            "name": "Tong Xie"
+          },
+          {
+            "name": "Cho-Jui Hsieh"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.20083",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4\\% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80\\% of requested views adequately revealing the intended targets and 15\\% partially revealing them. Beyond target visibility, 88\\% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
+        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+        "upvotes": 8
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1335,7 +1363,7 @@
           }
         ],
         "githubRepo": "https://github.com/teee000/Roll-JEPA",
-        "githubStars": 642,
+        "githubStars": 662,
         "id": "2612.37438",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1347,34 +1375,6 @@
         "upvotes": 7
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Multimodal large language models can improve robotic manipulation by actively choosing when and where to gather additional visual observations, increasing success without extra policy training.",
-        "authors": [
-          {
-            "name": "Sohyun An"
-          },
-          {
-            "name": "Tong Xie"
-          },
-          {
-            "name": "Cho-Jui Hsieh"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.20083",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-12T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4\\% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80\\% of requested views adequately revealing the intended targets and 15\\% partially revealing them. Beyond target visibility, 88\\% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
-        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
-        "upvotes": 7
-      },
-      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1406,7 +1406,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming state by γ_l=1-η_lλ_l. DDL-2 jointly corrects the r most recent predictions with an update of rank at most r. GDL-2 combines both extensions. For the resulting update, we derive a descent condition and the spectrum of the homogeneous operator. At a fixed pretraining budget, GDL-2 achieves the lowest LAMBADA perplexity when its learned window weights initially favor the current key. Initializing those weights equally gives the highest mean accuracy on BABILong QA1-QA5 with distractors. Rank-1 GDL leads on MQAR and StateBench. The trained models rely on directions that carry little energy. Across four windowed checkpoints, the leading singular component captures 95.8-98.7% of correction energy on average. Keeping only that component raises next-token loss on every tested window, even after we restore the original norm. A layer's influence can also persist as its write fades. Gating reduces the fraction of a write retained six layers later, yet skipping the source layer changes later updates by similar amounts with and without the gate.",
         "title": "Gated and Higher-Rank Delta Learning",
-        "upvotes": 4
+        "upvotes": 5
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -1422,7 +1422,7 @@
           }
         ],
         "githubRepo": "https://github.com/ChaoyiHuang/sandswap",
-        "githubStars": 27,
+        "githubStars": 29,
         "id": "2612.29884",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1468,6 +1468,85 @@
         "upvotes": 3
       },
       "publishedAt": "2026-12-18T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Balancing the train-to-rollout node ratio in disaggregated asynchronous reinforcement learning improves throughput and stability, and maximum weight staleness should be tuned only after this balance.",
+        "authors": [
+          {
+            "name": "Kazuki Fujii"
+          },
+          {
+            "name": "Hayate Iso"
+          },
+          {
+            "name": "Yueying Li"
+          },
+          {
+            "name": "Pavani Majety"
+          },
+          {
+            "name": "Pantea Zardoshti"
+          },
+          {
+            "name": "Zichao Yue"
+          },
+          {
+            "name": "Shreya Gupta"
+          },
+          {
+            "name": "Rahul Raman"
+          },
+          {
+            "name": "Akash Mehra"
+          },
+          {
+            "name": "Parth Mannan"
+          },
+          {
+            "name": "Terry Kong"
+          },
+          {
+            "name": "Jon Barker"
+          },
+          {
+            "name": "Vitaly Kurin"
+          },
+          {
+            "name": "Jorge Albericio Latorre"
+          },
+          {
+            "name": "Preyesh Dalmia"
+          },
+          {
+            "name": "Jonathan Raiman"
+          },
+          {
+            "name": "Saurabh Mishra"
+          },
+          {
+            "name": "Ashwath Aithal"
+          },
+          {
+            "name": "Mohammad Shoeybi"
+          },
+          {
+            "name": "Bita Darvish Rouhani"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.39594",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight W_{max} settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by 1.80--2.15times, reduces 300-step wall-clock time by 1.70--2.11times, and accelerates time to target AIME accuracy by 1.47--2.24times at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting W_{max} as an upper bound on staleness.",
+        "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+        "upvotes": 2
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1546,7 +1625,7 @@
           }
         ],
         "githubRepo": "https://github.com/Inception3D/ALBUM",
-        "githubStars": 14,
+        "githubStars": 24,
         "id": "2612.39740",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1586,7 +1665,7 @@
           }
         ],
         "githubRepo": "https://github.com/cvg/dmap",
-        "githubStars": 111,
+        "githubStars": 146,
         "id": "2612.35478",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1598,85 +1677,6 @@
         "upvotes": 2
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Balancing the train-to-rollout node ratio in disaggregated asynchronous reinforcement learning improves throughput and stability, and maximum weight staleness should be tuned only after this balance.",
-        "authors": [
-          {
-            "name": "Kazuki Fujii"
-          },
-          {
-            "name": "Hayate Iso"
-          },
-          {
-            "name": "Yueying Li"
-          },
-          {
-            "name": "Pavani Majety"
-          },
-          {
-            "name": "Pantea Zardoshti"
-          },
-          {
-            "name": "Zichao Yue"
-          },
-          {
-            "name": "Shreya Gupta"
-          },
-          {
-            "name": "Rahul Raman"
-          },
-          {
-            "name": "Akash Mehra"
-          },
-          {
-            "name": "Parth Mannan"
-          },
-          {
-            "name": "Terry Kong"
-          },
-          {
-            "name": "Jon Barker"
-          },
-          {
-            "name": "Vitaly Kurin"
-          },
-          {
-            "name": "Jorge Albericio Latorre"
-          },
-          {
-            "name": "Preyesh Dalmia"
-          },
-          {
-            "name": "Jonathan Raiman"
-          },
-          {
-            "name": "Saurabh Mishra"
-          },
-          {
-            "name": "Ashwath Aithal"
-          },
-          {
-            "name": "Mohammad Shoeybi"
-          },
-          {
-            "name": "Bita Darvish Rouhani"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.39594",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL runs (Qwen3-4B, Qwen3-30B-A3B) and multi-turn agentic RL. Once rollout regeneration no longer limits batch supply, relaxing W_{max} yields no throughput gain in either regime and increases staleness in the train-bound regime, while overly tight W_{max} settings discard completed rollouts. In reasoning RL, balancing the node ratio over a train-bound allocation improves steady-state update throughput by 1.80--2.15times, reduces 300-step wall-clock time by 1.70--2.11times, and accelerates time to target AIME accuracy by 1.47--2.24times at comparable or higher final accuracy, with staleness near 2--3 on the rollout-bound side of the balance point. Across all 59 runs, all eight collapses occur under train-bound allocations above staleness 15. Sample-level loss maintains stability at higher staleness than token-level loss, and train--rollout log-probability mismatch normalized by each run's early-step mean anticipates all eight observed collapses before training reward declines. Multi-turn agentic RL exhibits the same bottleneck and queueing behavior, where higher in-flight concurrency raises empty-buffer staleness. We recommend balancing the node ratio first, then setting W_{max} as an upper bound on staleness.",
-        "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
-        "upvotes": 1
-      },
-      "publishedAt": "2026-12-22T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1874,7 +1874,7 @@
           }
         ],
         "githubRepo": "https://github.com/SaintExup3ry/GAIN-GS",
-        "githubStars": 5,
+        "githubStars": 10,
         "id": "2612.33904",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1896,7 +1896,7 @@
           }
         ],
         "githubRepo": "https://github.com/lsliwko/session-master-kit",
-        "githubStars": 14,
+        "githubStars": 15,
         "id": "2612.39690",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1950,6 +1950,6 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-25T08:38:12.994472+00:00",
+  "fetched_at": "2026-12-26T10:54:29.077028+00:00",
   "limit": 100
 }

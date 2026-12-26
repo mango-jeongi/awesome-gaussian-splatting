@@ -35,37 +35,9 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "Teams of language model agents promise Collective Intelligence: achieving together what independent agents cannot at the same cost. For a team, intelligence lies as much in organizing the work as in doing it. Yet most multi-agent systems hand the work to the whole team but leave the organizing to a single mind: a designer who fixes roles, team size, or information flow in advance, or an orchestrator who decides for everyone. In long-horizon tasks, organizing outgrows a single mind just as the work does: the right organization shifts with progress that no designer can foresee and no orchestrator can follow. We introduce Self-Managing Agent Teams (SMAT), in which organizing, like the work itself, belongs to the whole team. Every member holds equal authority to shape the team, deciding when members join, pause, resume, and leave. Every member can also change what the team knows, curating shared context to keep it current. Across ProgramBench, SWE-sweep, and Terminal-Bench 4.1, SMAT surpasses independent runs in aggregate as well as orchestrator-led and fixed-size decentralized teams at no greater cost, beating 32-agent teams by 8.9 points at 43% lower cost on ProgramBench. To test whether agent teams can surpass in hours what human experts build over years, we tasked SMAT with building an SMT solver from scratch: in three hours, it outscored all five SMT-COMP 2026 track winners with up to 147 active agents. As members reorganize the team to fit the work and in turn reshape the work to fit the team, SMAT shows that collective intelligence emerges when organizing becomes as collective as the work itself.",
         "title": "Self-Managing Agent Teams Achieve Collective Intelligence",
-        "upvotes": 201
+        "upvotes": 203
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-        "authors": [
-          {
-            "name": "Maria Ivanova"
-          },
-          {
-            "name": "Vitaly Kadulin"
-          },
-          {
-            "name": "Dmitrii Babaev"
-          }
-        ],
-        "githubRepo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
-        "githubStars": 4,
-        "id": "2612.33656",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/collections/GigaCode/megacode",
-        "publishedAt": "2026-12-20T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
-        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-        "upvotes": 115
-      },
-      "publishedAt": "2026-12-19T19:00:00.000Z"
     },
     {
       "paper": {
@@ -190,7 +162,7 @@
           }
         ],
         "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
-        "githubStars": 43,
+        "githubStars": 47,
         "id": "2612.31362",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -199,7 +171,7 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
         "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-        "upvotes": 91
+        "upvotes": 157
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
     },
@@ -236,7 +208,7 @@
           }
         ],
         "githubRepo": "https://github.com/cyberplayground-bench/cyberplayground",
-        "githubStars": 102,
+        "githubStars": 123,
         "id": "2612.18102",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -245,9 +217,37 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
         "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-        "upvotes": 91
+        "upvotes": 141
       },
       "publishedAt": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
+        "authors": [
+          {
+            "name": "Maria Ivanova"
+          },
+          {
+            "name": "Vitaly Kadulin"
+          },
+          {
+            "name": "Dmitrii Babaev"
+          }
+        ],
+        "githubRepo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+        "githubStars": 4,
+        "id": "2612.33656",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/collections/GigaCode/megacode",
+        "publishedAt": "2026-12-20T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
+        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+        "upvotes": 115
+      },
+      "publishedAt": "2026-12-19T19:00:00.000Z"
     },
     {
       "paper": {
@@ -258,7 +258,7 @@
           }
         ],
         "githubRepo": "https://github.com/AQ-MedAI/Ichnia",
-        "githubStars": 30,
+        "githubStars": 34,
         "id": "2612.34550",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -298,7 +298,7 @@
           }
         ],
         "githubRepo": "https://github.com/lllab-org/llscenes",
-        "githubStars": 32,
+        "githubStars": 36,
         "id": "2612.34577",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -332,7 +332,7 @@
           }
         ],
         "githubRepo": "https://github.com/SuhZhang/AsyncRUA",
-        "githubStars": 48,
+        "githubStars": 49,
         "id": "2612.35234",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -363,7 +363,7 @@
           }
         ],
         "githubRepo": "https://github.com/cyw-3d/CoSiT",
-        "githubStars": 13,
+        "githubStars": 14,
         "id": "2612.34071",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -505,7 +505,7 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "How well open-weight models handle long-running agentic work depends on co-designing post-training data, environments, agent harnesses, and reinforcement learning (RL) infrastructure. We present INTELLECT-4, a 284B-parameter Mixture-of-Experts model post-trained from DeepSeek-V4-Flash-Base on a single unified stack spanning data generation, supervised fine-tuning, asynchronous RL (1,130 steps, 9.5 days on 456 B200 GPUs), and evaluation. We open-source the model weights on Hugging Face alongside the core stack: prime-rl, verifiers, and prime-agent. We train INTELLECT-4 in prime-agent, so it operates natively as a recursive language model (RLM): writing Python in a persistent kernel, calling tools from code, compacting context beyond the context window, and delegating subtasks to sub-agents. Across 14 agentic benchmarks covering coding, knowledge work, and frontier environments, INTELLECT-4 outperforms DeepSeek-V4-Flash-0731 (post-trained from the same base model) on 13 of 14 suites, ranks first overall and on seven individual suites among six evaluated open-weight models, and defines the overall score-versus-inference-cost Pareto frontier. In cross-harness evaluations holding INTELLECT-4 weights fixed, model-harness co-training pays off directly: running natively as an RLM inside prime-agent places INTELLECT-4 at the top of the pass-rate versus cost frontier over external harnesses.",
         "title": "INTELLECT-4: Technical Report",
-        "upvotes": 36
+        "upvotes": 37
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
@@ -648,7 +648,7 @@
           }
         ],
         "githubRepo": "https://github.com/xiarunyang/awesome-Rua-Harness",
-        "githubStars": 22,
+        "githubStars": 24,
         "id": "2612.33998",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -657,7 +657,7 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "Foundation models, including language, vision-language, visuomotor, and world-action models, have substantially expanded the capabilities of robotic systems. However, translating conditional model predictions into reliable physical operation depends on the surrounding runtime system, which we refer to as the embodied agent harness. Unlike purely digital agent harnesses in discrete, largely reversible software environments, embodied harnesses mediate interaction with the physical world under continuous dynamics, partial observability, embodiment heterogeneity, and irreversible risks. Yet the runtime mechanisms that support embodied agents remain fragmented across robotic pipelines and implementation appendices, without a unified architectural perspective. This work establishes the embodied agent harness as a first-class architectural research object and develops a closed-loop analytical framework linking deliberative reasoning with low-level control. Building on this framework, we decompose the design space around three fundamental gaps: the grounding, continuity, and experience gaps. We examine how harnesses bind model intent to action--perception contracts across sim--real backends, sustain stateful multi-timescale execution with failure recovery, and turn episodic memory into runtime adaptation and continual data flywheels. We further synthesize multidimensional evaluation metrics and examine existing benchmark coverage, identifying persistent limitations in disentangling model and harness contributions to closed-loop performance. Even as foundation models advance, moving generalist robots from resettable laboratory trials to dependable long-term deployment remains a system-level challenge that depends on model--harness co-evolution with verifiable safety and evidence-grounded adaptation.",
         "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
-        "upvotes": 26
+        "upvotes": 27
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -797,7 +797,7 @@
           }
         ],
         "githubRepo": "https://github.com/Einsia/ProgramBench-Pro",
-        "githubStars": 24,
+        "githubStars": 25,
         "id": "2612.33947",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -806,7 +806,7 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "Coding agents have made substantial progress in bug fixing and feature development, yet their ability to independently build complete, real-world software remains insufficiently evaluated. Existing benchmarks either rely on predefined codebases and specifications, restrict black-box reconstruction to CLI tools, or evaluate isolated UI rendering rather than complete end-to-end workflows. To close this gap, we introduce ProgramBench Pro, a benchmark of 37 mature applications spanning 5 categories: full-stack web, browser front-end, desktop document, desktop media, and terminal TUI. Agents explore reference software through a black-box interface and build an independent implementation within eight hours, without access to source code, feature lists, or hidden tests. Evaluation is organized into episodes, each covering one complete usage scenario: an agentic verifier judges frontend behavior, deterministic scripts check backend state, and an episode earns credit only if all of its checkpoints pass. Across 21 model-effort combinations of 11 frontier models, the best score is 69.1, and 7 models score below 35 at their best configurations, indicating that current models still fall well short of independently developing complete software. Further trajectory analysis and ablations show that models overlook complex behavioral variants, struggle to develop desktop applications that rely on visual interaction, and frequently misjudge remaining time and completion. Multi-agent orchestration that combines parallel exploration, distributed implementation, and differential verification improves behavioral coverage. Overall, ProgramBench Pro provides a unified benchmark for studying real-world application development, long-horizon planning, and reliable self-verification.",
         "title": "ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?",
-        "upvotes": 18
+        "upvotes": 19
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -840,7 +840,7 @@
           }
         ],
         "githubRepo": "https://github.com/bennidict23/Datum-4B",
-        "githubStars": 36,
+        "githubStars": 39,
         "id": "2612.35146",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -852,6 +852,37 @@
         "upvotes": 16
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Lai Wei"
+          },
+          {
+            "name": "Xiangyu Zou"
+          },
+          {
+            "name": "Linghe Kong"
+          },
+          {
+            "name": "Weiran Huang"
+          }
+        ],
+        "githubRepo": "https://github.com/waltonfuture/Riemann-8K",
+        "githubStars": 25,
+        "id": "2612.32252",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/waltonfuture/Riemann-8K/",
+        "publishedAt": "2026-12-19T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
+        "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
+        "upvotes": 16
+      },
+      "publishedAt": "2026-12-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -892,37 +923,6 @@
         "upvotes": 16
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Lai Wei"
-          },
-          {
-            "name": "Xiangyu Zou"
-          },
-          {
-            "name": "Linghe Kong"
-          },
-          {
-            "name": "Weiran Huang"
-          }
-        ],
-        "githubRepo": "https://github.com/waltonfuture/Riemann-8K",
-        "githubStars": 14,
-        "id": "2612.32252",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://github.com/waltonfuture/Riemann-8K/",
-        "publishedAt": "2026-12-19T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "In November 2026, Levent Alpöge released a proof of the Riemann hypothesis developed with Claude, ending a 167-year search. The accompanying library spans more than 17 million lines of Lean. Replaying a proof in this library up to a chosen step recovers both the goal and the facts available to prove it. We use this context to turn intermediate theorems and unfinished proofs into training problems. Four teacher models propose solutions, which we verify in Lean against the original statement. The resulting dataset, Riemann-8K, pairs reasoning with verified formal answers in 8,058 demonstrations drawn from 4,139 theorems. We fine-tune three open-weight models and evaluate them on four public benchmarks. In all twelve comparisons, one attempt after training succeeds more often than four attempts before training. For each model, theorems missed in all four original attempts contribute over three quarters of the gain in mean pass@1. For Qwen3.8-27B, pass@4 rises from 39.34% to 70.49% on miniF2F and from 8.60% to 22.04% on ProofNet. Our project page is at https://github.com/waltonfuture/Riemann-8K.",
-        "title": "Riemann-8K: Mining a Riemann Hypothesis Formalization for High-Quality Verified Training Data",
-        "upvotes": 15
-      },
-      "publishedAt": "2026-12-18T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1085,7 +1085,7 @@
           }
         ],
         "githubRepo": "https://github.com/COOLPKU/SpaghettiCodeBench",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2612.25624",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1119,7 +1119,7 @@
           }
         ],
         "githubRepo": "https://github.com/iPPLab/StrideKV",
-        "githubStars": 19,
+        "githubStars": 40,
         "id": "2612.35527",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1226,7 +1226,7 @@
           }
         ],
         "githubRepo": "https://github.com/WenxuJia-dev/OEABench",
-        "githubStars": 1,
+        "githubStars": 3,
         "id": "2612.19105",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1238,6 +1238,31 @@
         "upvotes": 12
       },
       "publishedAt": "2026-11-29T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Hanke Chen"
+          },
+          {
+            "name": "Bo Zhu"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.20310",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://waifu2d.com/",
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the limit, and Rendering & Simulation executes them in real time. The resulting characters follow the motion of the video and respond to interactions beyond it, including face capture. Unlike prior decomposition methods and an agent without our harness, Waifu2D keeps fine line art, completes hidden surfaces and moves naturally under interaction.",
+        "title": "Waifu2D: We Animate Illustrations For You",
+        "upvotes": 10
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1284,7 +1309,7 @@
           }
         ],
         "githubRepo": "https://github.com/CSU-JPG/LabAtlas",
-        "githubStars": 51,
+        "githubStars": 54,
         "id": "2612.35038",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1321,31 +1346,6 @@
     },
     {
       "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Hanke Chen"
-          },
-          {
-            "name": "Bo Zhu"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.20310",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://waifu2d.com/",
-        "publishedAt": "2026-12-12T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "In VTubing, visual novels and 2D games, illustrated characters are animated through hand-built rigs. An artist cuts the image into layers and keyframes how each deforms. Image-to-video models skip this labor but output fixed clips that cannot react to input. We present Waifu2D, an agentic system that turns one illustration into an executable, interactive 2D character by using a generated video as a motion reference. In Asset Preparation, a harness has VLM and image-model agents build and repair layered textures, a rig and physical parameters until checks pass or a repeated failure reaches the limit, and Rendering & Simulation executes them in real time. The resulting characters follow the motion of the video and respond to interactions beyond it, including face capture. Unlike prior decomposition methods and an agent without our harness, Waifu2D keeps fine line art, completes hidden surfaces and moves naturally under interaction.",
-        "title": "Waifu2D: We Animate Illustrations For You",
-        "upvotes": 9
-      },
-      "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A benchmark evaluates how different academic writing tasks and humanizer rewrites affect the detectability of AI-generated text, revealing low detector recall and complementary evasion strategies.",
         "authors": [
           {
@@ -1374,7 +1374,7 @@
           }
         ],
         "githubRepo": "https://github.com/SpeedAI-Lab/SciDet-Bench",
-        "githubStars": 5,
+        "githubStars": 6,
         "id": "2612.35160",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1420,7 +1420,7 @@
           }
         ],
         "githubRepo": "https://github.com/YS-IMTech/EmbodiedStudio",
-        "githubStars": 18,
+        "githubStars": 20,
         "id": "2612.33569",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1793,7 +1793,7 @@
           }
         ],
         "githubRepo": "https://github.com/fansunqi/IntentLoc",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2612.32063",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1895,7 +1895,7 @@
           }
         ],
         "githubRepo": "https://github.com/ictnlp/LiveAct",
-        "githubStars": 5,
+        "githubStars": 6,
         "id": "2612.32383",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1963,7 +1963,7 @@
           }
         ],
         "githubRepo": "https://github.com/harel147/DNPMorph",
-        "githubStars": 2,
+        "githubStars": 3,
         "id": "2612.33102",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2089,7 +2089,7 @@
           }
         ],
         "githubRepo": "https://github.com/BinCVER/Flash4DGS",
-        "githubStars": 57,
+        "githubStars": 71,
         "id": "2612.30011",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2132,7 +2132,7 @@
           }
         ],
         "githubRepo": "https://github.com/guangzhaoli/DragAV",
-        "githubStars": 8,
+        "githubStars": 9,
         "id": "2612.34078",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2361,6 +2361,6 @@
       "publishedAt": "2026-12-17T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-25T08:38:12.994472+00:00",
+  "fetched_at": "2026-12-26T10:54:29.077028+00:00",
   "limit": 100
 }
