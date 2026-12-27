@@ -173,7 +173,7 @@
           }
         ],
         "githubRepo": "https://github.com/TIGER-AI-Lab/WebsiteBench",
-        "githubStars": 1241,
+        "githubStars": 1251,
         "id": "2612.39766",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -182,7 +182,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight frontier models, overall test pass rates range from 7.3% to 26.1%. The best-performing model, Claude Opus 5.5, passes 71.2% of tests for individual page responses but only 21.8% of tests for interactive workflows. Our trajectory analysis reveals three failure modes: (1) underexploration, (2) failure to implement observed behavior, and (3) early stopping despite substantial time remaining. Agents fail to reproduce 89.7% of the stateful workflows they explore on the reference websites. In a separate experiment on 18 websites, providing Grok 4.6 with human exploration traces increases its mean per-site score from 2.8% to 9.8%. These findings suggest that both discovering how a website works and translating that understanding into working code remain significant challenges for current AI agents. Code and data are available on the project page: https://website-bench.com/",
         "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
-        "upvotes": 230
+        "upvotes": 233
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -268,7 +268,7 @@
           }
         ],
         "githubRepo": "https://github.com/ky-ji/OneFlow",
-        "githubStars": 94,
+        "githubStars": 95,
         "id": "2612.37079",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -277,7 +277,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass. In this paper, we present OneFlow, a universal framework for one-pass action generation of any pretrained flow-based robot policy. Specifically, OneFlow maintains a rolling pipeline of action chunks at staggered noise levels. At each replanning step, it advances the chunks in parallel with a single forward pass, fully denoising the final chunk for execution. As execution progresses, OneFlow introduces streaming alignment to slide the chunks along the advancing action horizon and parallel reconstruction to update them with the latest observation. To further accelerate inference, we introduce a system-level execution engine optimized for our parallel denoising pipeline. Experiments on RoboTwin, SimplerEnv, and RoboMimic demonstrate that OneFlow matches or exceeds multi-step task performance with a single forward pass across flow-matching policies, vision--language--action models, and world action models. With the execution engine, OneFlow+ delivers up to 30times end-to-end action-generation speedups relative to native implementations, reducing latency to 9.77 ms for GR00T N1.7 and 16.62 ms for Fast-WAM.",
         "title": "Parallelizing Flows for One-Pass Action Generation",
-        "upvotes": 94
+        "upvotes": 91
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
@@ -492,7 +492,7 @@
           }
         ],
         "githubRepo": "https://github.com/inclusionAI/Agent-Venus",
-        "githubStars": 74,
+        "githubStars": 90,
         "id": "2612.39625",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -501,7 +501,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses recurring failures and costly successes to co-evolve verifiable environments, execution harnesses, and process-audited supervision. On the same executable environments, counterfactual controls over intent, evidence, and permission under a unified safety taxonomy train agents to enforce risk and authorization boundaries while completing safe work. We consolidate these signals through three-stage post-training combining early safety exposure, turn-level loss masking, and compact safety annealing, supported by a 256K-context multimodal stack on domestic AI accelerators. Across 20 capability benchmarks, Agent-Venus-125BA6B outperforms all evaluated baselines on 18 with 6B active parameters while cutting generated tokens on 12 of 16 matched-harness benchmarks versus its backbone (up to 61.7%). On safety, both Agent-Venus models outperform all evaluated baselines on the 10-benchmark agentic behavioral safety aggregate while preserving high task utility, and lead all evaluated open-weight models on our locally reproduced Artificial Analysis Safety Index v1.",
         "title": "Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
-        "upvotes": 56
+        "upvotes": 58
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -523,7 +523,7 @@
           }
         ],
         "githubRepo": "https://github.com/netease-youdao/Confucius4-T3PO",
-        "githubStars": 144,
+        "githubStars": 145,
         "id": "2612.36232",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -532,7 +532,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic weights and iterative beam search scored by full-text translation quality, providing model-aligned supervision for streaming cold-start. Second, Frontier-Aware Trajectory-GRPO (FAT-GRPO) augments sampled rollouts with shared-prefix alternatives that explore earlier or later commitment. Its Satisficing Pareto Advantage (SPA) prioritizes quality-aware Pareto ranks and regulates within-rank latency preferences, rather than ordering all trajectories by a fixed-weight scalar reward. This encourages exploration of quality--latency trade-offs while discouraging low-quality, low-latency shortcuts. Built on Qwen2.5-14B-Instruct, our model achieves 86.95 COMET with a mean source-segment length of 4.50 words on ACL 60/60 English--Chinese; its low-latency setting achieves 85.65 COMET at 2.82 words. Evaluations on RealSI, newstest2021, and CoVoST 2 further characterize its quality--latency trade-offs, and training comparisons show greater frontier advancement than a scalar-reward GRPO baseline. We release the model at https://github.com/netease-youdao/Confucius4-T3PO.",
         "title": "Confucius4-T3PO: simulTaneous Translation via pareTo Policy Optimization",
-        "upvotes": 46
+        "upvotes": 54
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
@@ -636,7 +636,7 @@
           }
         ],
         "githubRepo": "https://github.com/ant-research/Touch-AoE",
-        "githubStars": 11,
+        "githubStars": 13,
         "id": "2612.37032",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -645,7 +645,7 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object motion capture, and tactile glove measurements synchronized with egocentric video. Our public evaluation spans 14 datasets. Bidirectional appearance pairing and regional contrastive learning reduce aligned joint error by 2.0 mm on real gloved video and raise response cIoU by 9.0 percentage points on edited bare-hand video. FeelFormer improves response vIoU over tactile specialists. Two high-precision systems provide geometry and touch for Touch-AoE GT. Qualitative examples on in-the-wild egocentric video show FeelFormer generalizing to novel objects in unseen scenes. We validate the transferability and scaling effects of FeelFormer Annotations for tactile forecasting on a physical dexterous hand. We publicly release FeelFormer, Touch-AoE GT, and FeelFormer Annotations.",
         "title": "Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation",
-        "upvotes": 33
+        "upvotes": 34
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
@@ -691,7 +691,7 @@
           }
         ],
         "githubRepo": "https://github.com/ShuqiLu/LiveGeneBench",
-        "githubStars": 23,
+        "githubStars": 24,
         "id": "2612.34691",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -734,7 +734,7 @@
           }
         ],
         "githubRepo": "https://github.com/WURO-AI/WorldRUA",
-        "githubStars": 7,
+        "githubStars": 9,
         "id": "2612.38306",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -744,6 +744,43 @@
         "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps that the rehearsal certifies as safe. Growing the model raises three questions. How much to model: only enough to decide the next step, a criterion we call plan sufficiency, which yields a foveated model, coarse everywhere and precise where the next contact depends on it. When to look: only when a step cannot be certified; the model then names what is in doubt, and the agent actively moves a camera to find out. What to keep: the model itself, which is persistent and stays with the scene, so later tasks start from what is already known. On RoboTwin 2.0, WorldRUA succeeds in 90.6% of episodes, against 85.0% for the strongest robot-use agent with the same agent model, and takes 37% less time per episode. The gain holds with a weaker open-weights agent model, with which WorldRUA takes 58% fewer environment steps than the same baseline on LIBERO-PRO. Relative to the stronger model, the weaker one doubles the model calls but adds only a tenth more environment steps: its extra trial and error stays in the world model, off the robot. On a real dual-arm robot, the same system completes 8 of 12 trials across three multi-stage tasks without human intervention, against 5 for the best prior robot-use agent, and scene memory makes later tasks in a familiar scene 1.7x faster.",
         "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
         "upvotes": 31
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Thomas De Min"
+          },
+          {
+            "name": "Dawid J. Kopiczko"
+          },
+          {
+            "name": "Stéphane Lathuilière"
+          },
+          {
+            "name": "Elisa Ricci"
+          },
+          {
+            "name": "Massimiliano Mancini"
+          },
+          {
+            "name": "Yuki M. Asano"
+          }
+        ],
+        "githubRepo": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
+        "githubStars": 2,
+        "id": "2612.38888",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
+        "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+        "upvotes": 24
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -799,43 +836,6 @@
         "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. The tasks connect observations from images and videos to professional judgments and usable work products. Our construction pipeline begins with occupational demands, assembles realistic workspaces, and inspects their materials to build evidence maps. These maps ground task design, public queries, and grading rubrics, with human review of the evidence, assignments, and assessment criteria. Each task also provides a production skill tailored to its workflow. Evaluation focuses on final artifacts through validity checks, content assessment, and dual-agent verification of functionality, with independent adjudication by a stronger model when judgments disagree. Across nine model-harness configurations, rubric pass rates range from 46.3% to 68.9%, while only 2.5% to 11.7% of tasks satisfy every criterion. These results reveal a substantial gap between partial fulfillment and complete delivery of professional work.",
         "title": "See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
         "upvotes": 23
-      },
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Thomas De Min"
-          },
-          {
-            "name": "Dawid J. Kopiczko"
-          },
-          {
-            "name": "Stéphane Lathuilière"
-          },
-          {
-            "name": "Elisa Ricci"
-          },
-          {
-            "name": "Massimiliano Mancini"
-          },
-          {
-            "name": "Yuki M. Asano"
-          }
-        ],
-        "githubRepo": "https://github.com/tdemin16/Measuring-Factual-Knowledge-Forgetting",
-        "githubStars": 2,
-        "id": "2612.38888",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory. Using repeated rollouts across intermediate checkpoints, we show that individual facts' recall probabilities fluctuate substantially during post-training, repeatedly increasing and decreasing even when aggregate accuracy remains relatively stable. Although changes in the underlying probability of recalling each fact largely explain the magnitude of these fluctuations, sampling variability alone produces a large share of disappearances and reappearances. Thus, we show that prior methods can substantially overestimate persistent knowledge loss. Finally, we derive a certified lower bound on factual knowledge loss, measured in bits. We show that our metric is more consistent than existing ones and can be easily extended to account for recall fluctuations.",
-        "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
-        "upvotes": 22
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
     },
@@ -924,7 +924,7 @@
           }
         ],
         "githubRepo": "https://github.com/HarlandZZC/Imagining",
-        "githubStars": 31,
+        "githubStars": 41,
         "id": "2612.38500",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -961,7 +961,7 @@
           }
         ],
         "githubRepo": "https://github.com/ndrsn0208/Polyphase-Looped-Language-Models",
-        "githubStars": 9,
+        "githubStars": 10,
         "id": "2612.39608",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -998,7 +998,7 @@
           }
         ],
         "githubRepo": "https://github.com/AIGeeksGroup/JevBot",
-        "githubStars": 4,
+        "githubStars": 6,
         "id": "2612.38446",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1089,7 +1089,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/memor",
-        "githubStars": 109,
+        "githubStars": 120,
         "id": "2612.38632",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1120,7 +1120,7 @@
           }
         ],
         "githubRepo": "https://github.com/MemoryAsProgram/MemAP-code",
-        "githubStars": 3,
+        "githubStars": 8,
         "id": "2612.38570",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1240,7 +1240,7 @@
           }
         ],
         "githubRepo": "https://github.com/nagara214/video-editing-as-coding",
-        "githubStars": 20,
+        "githubStars": 26,
         "id": "2612.39604",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1307,34 +1307,6 @@
     },
     {
       "paper": {
-        "ai_summary": "Multimodal large language models can improve robotic manipulation by actively choosing when and where to gather additional visual observations, increasing success without extra policy training.",
-        "authors": [
-          {
-            "name": "Sohyun An"
-          },
-          {
-            "name": "Tong Xie"
-          },
-          {
-            "name": "Cho-Jui Hsieh"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.20083",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-12T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
-        "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4\\% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80\\% of requested views adequately revealing the intended targets and 15\\% partially revealing them. Beyond target visibility, 88\\% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
-        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
-        "upvotes": 8
-      },
-      "publishedAt": "2026-12-11T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "Roll-JEPA is a joint-embedding predictive architecture that compresses robot manipulation representations by combining future prediction with action supervision, achieving competitive control with compact features and small policies.",
         "authors": [
           {
@@ -1363,7 +1335,7 @@
           }
         ],
         "githubRepo": "https://github.com/teee000/Roll-JEPA",
-        "githubStars": 662,
+        "githubStars": 667,
         "id": "2612.37438",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1372,9 +1344,37 @@
         "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
         "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target networks or explicit anti-collapse regularization. Roll-JEPA factorizes future latent prediction into successive updates conditioned on short blocks of expert actions. We establish conditions under which a constant encoder is suboptimal and bound the fraction of feature variance attributable to appearance changes. We evaluate Roll-JEPA on five simulation benchmarks and two real-world tasks. With 20M parameters at inference, Roll-JEPA achieves 96.7\\% success across 40 LIBERO tasks after two hours of training on one RTX~5090. It also achieves 64.3\\% on DexJoCo and 86.3\\%/83.7\\% on RoboTwin~2.0. On LIBERO, future prediction reduces the effective rank of the feature covariance by 79\\% while improving success by 4.17 percentage points. Using only the top 32 of 384 principal components, the policy succeeds in 113 of 120 trials. These findings suggest that small robot policies can achieve competitive performance with compact representations of the world.\n  Homepage: https://teee000.github.io/Roll-JEPA/{https://teee000.github.io/Roll-JEPA/} \\quad Code: https://github.com/teee000/Roll-JEPA/{https://github.com/teee000/Roll-JEPA}",
         "title": "Roll-JEPA: Compressing the World Without Losing Control",
-        "upvotes": 7
+        "upvotes": 8
       },
       "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Multimodal large language models can improve robotic manipulation by actively choosing when and where to gather additional visual observations, increasing success without extra policy training.",
+        "authors": [
+          {
+            "name": "Sohyun An"
+          },
+          {
+            "name": "Tong Xie"
+          },
+          {
+            "name": "Cho-Jui Hsieh"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.20083",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-12T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-24T00:00:00.000Z",
+        "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment state for view generation, active perception improves task success rates from 22.4\\% to 56.5\\% on 17 RoboLab tasks and from 26.7\\% to 51.7\\% on 6 Ditto-Bench Hard tasks. Without access to the complete environment state, as is typical in real-world settings, RGB-D-based view generation retains much of the improvement (49.4\\% on RoboLab). We find that the policy identifies context-dependent visual information needs and selects viewpoints accordingly, with approximately 80\\% of requested views adequately revealing the intended targets and 15\\% partially revealing them. Beyond target visibility, 88\\% of requested views provide visual information complementary to existing observations. The policy leverages acquired visual evidence in action decisions, with active perception improving action success across manipulation phases and enabling more effective failure recovery. Nevertheless, failure cases reveal persistent limitations in visual interpretation, embodiment-aware planning, and reasoning about manipulation affordances.",
+        "title": "Understanding Active Perception in MLLM-Based Robot Policies",
+        "upvotes": 8
+      },
+      "publishedAt": "2026-12-11T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1422,7 +1422,7 @@
           }
         ],
         "githubRepo": "https://github.com/ChaoyiHuang/sandswap",
-        "githubStars": 29,
+        "githubStars": 31,
         "id": "2612.29884",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1625,7 +1625,7 @@
           }
         ],
         "githubRepo": "https://github.com/Inception3D/ALBUM",
-        "githubStars": 24,
+        "githubStars": 27,
         "id": "2612.39740",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1665,7 +1665,7 @@
           }
         ],
         "githubRepo": "https://github.com/cvg/dmap",
-        "githubStars": 146,
+        "githubStars": 167,
         "id": "2612.35478",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1846,7 +1846,7 @@
           }
         ],
         "githubRepo": "https://github.com/Infraste03/B2B-Parts-Rec",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2612.36801",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1874,7 +1874,7 @@
           }
         ],
         "githubRepo": "https://github.com/SaintExup3ry/GAIN-GS",
-        "githubStars": 10,
+        "githubStars": 13,
         "id": "2612.33904",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1896,7 +1896,7 @@
           }
         ],
         "githubRepo": "https://github.com/lsliwko/session-master-kit",
-        "githubStars": 15,
+        "githubStars": 16,
         "id": "2612.39690",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1950,6 +1950,6 @@
       "publishedAt": "2026-12-22T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-26T10:54:29.077028+00:00",
+  "fetched_at": "2026-12-27T11:03:52.363577+00:00",
   "limit": 100
 }

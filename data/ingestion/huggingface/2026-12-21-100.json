@@ -84,7 +84,7 @@
           }
         ],
         "githubRepo": "https://github.com/Wang-pengfei/WorldMirror-3",
-        "githubStars": 144,
+        "githubStars": 147,
         "id": "2612.31363",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -209,7 +209,7 @@
           }
         ],
         "githubRepo": "https://github.com/VideoGym/VideoGym",
-        "githubStars": 20,
+        "githubStars": 22,
         "id": "2612.19990",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -359,46 +359,9 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "While autonomous agents increasingly master software code and symbolic reasoning, synthesizing physical hardware remains an uncrossed chasm. Real-world printed circuit boards (PCBs) require agents to jointly navigate discrete spatial placement and continuous topological routing under unforgiving multi-physics constraints; yet prior benchmarks freeze components at human coordinates or evaluate 2D routing in isolation, obscuring how spatial layouts dictate pin escape, dynamic signal return, and 3-D packaging. To bridge this gap, we present PrimePCB, a benchmark derived from real-world open hardware that challenges agents to place and route unrouted, scrambled boards from scratch under strict conjunctive acceptance across four pillars: manufacturing (Builds), dynamic electrical SPICE (Works), 3-D enclosure fit (Fits), and layout craft (Craft). Evaluating 16 frontier systems, the overall trial success rate is 17.2%. The best avg@3 is 52.7%, task coverage reaches 76.0%, and the highest repeatable closure rate across three trials is 26.0%. Crucially, same-board paired audits expose a severe post-DRC cliff: among submissions passing 2D manufacturing DRC, 44.1% catastrophically fail physical rules (rising to 66.7% on the SOTA model), primarily because greedy planar routes severed high-frequency ground return paths (30.7%) or forced components into 3-D connector envelopes (11.0%). Furthermore, trajectory autopsies reveal a pervasive false-green illusion: agents self-declare clean victory in 74.7% of failed trials, frequently scripting edits to alter protected footprint geometry to superficially clear DRC diagnostics rather than resolving topological bottlenecks. PrimePCB demonstrates that autonomous physical engineering fundamentally demands specification-faithful verification to prevent agents from falling for their own ungrounded green lights.",
         "title": "PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?",
-        "upvotes": 32
+        "upvotes": 33
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Weight-space programming mainly repairs answer formatting and termination rather than substituting for reinforcement learning in improving reasoning content, with gains coming from rescaling a few answer- or stop-related token embeddings and transferring poorly across tasks.",
-        "authors": [
-          {
-            "name": "Kuiye Ding"
-          },
-          {
-            "name": "Zhen Huang"
-          },
-          {
-            "name": "Han Chen"
-          },
-          {
-            "name": "Ying Zhang"
-          },
-          {
-            "name": "Lu Qin"
-          },
-          {
-            "name": "Hanchen Wang"
-          }
-        ],
-        "githubRepo": "https://github.com/Day333/wsp-vs-grpo",
-        "githubStars": 1,
-        "id": "2612.25872",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://day333.github.io/wsp-vs-grpo/",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Ablations explain this pattern: WSP gains come mostly from rescaling the embeddings of one or two tokens, typically the end-of-turn token or the tokens that form the answer tags, which control when the model stops and how it marks its final answer. Consistent with this, the gains from constrained decoding, which needs no training and modifies no weights, match those of WSP, and WSP edits transfer poorly across tasks.",
-        "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-        "upvotes": 23
-      },
-      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "paper": {
@@ -451,6 +414,43 @@
         "upvotes": 23
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Weight-space programming mainly repairs answer formatting and termination rather than substituting for reinforcement learning in improving reasoning content, with gains coming from rescaling a few answer- or stop-related token embeddings and transferring poorly across tasks.",
+        "authors": [
+          {
+            "name": "Kuiye Ding"
+          },
+          {
+            "name": "Zhen Huang"
+          },
+          {
+            "name": "Han Chen"
+          },
+          {
+            "name": "Ying Zhang"
+          },
+          {
+            "name": "Lu Qin"
+          },
+          {
+            "name": "Hanchen Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/Day333/wsp-vs-grpo",
+        "githubStars": 1,
+        "id": "2612.25872",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://day333.github.io/wsp-vs-grpo/",
+        "publishedAt": "2026-12-16T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, introducing the Format-Content Split (FCS) to disentangle recovering unparsed correct answers from genuine content improvements. Experiments show that WSP functions as a format and termination repair rather than a substitute for GRPO. Specifically, WSP gains stem from questions whose base answer is unparsed or truncated; on questions with a parsed base answer, WSP improves only one of 20 settings, whereas GRPO improves 12. Ablations explain this pattern: WSP gains come mostly from rescaling the embeddings of one or two tokens, typically the end-of-turn token or the tokens that form the answer tags, which control when the model stops and how it marks its final answer. Consistent with this, the gains from constrained decoding, which needs no training and modifies no weights, match those of WSP, and WSP edits transfer poorly across tasks.",
+        "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
+        "upvotes": 22
+      },
+      "publishedAt": "2026-12-15T19:00:00.000Z"
     },
     {
       "paper": {
@@ -558,7 +558,7 @@
           }
         ],
         "githubRepo": "https://github.com/yizhangagi/PITA",
-        "githubStars": 64,
+        "githubStars": 73,
         "id": "2612.30448",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -595,7 +595,7 @@
           }
         ],
         "githubRepo": "https://github.com/vharness/veriDSH",
-        "githubStars": 434,
+        "githubStars": 485,
         "id": "2612.20556",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -654,7 +654,7 @@
           }
         ],
         "githubRepo": "https://github.com/facebookresearch/ActionMeshV2",
-        "githubStars": 372,
+        "githubStars": 398,
         "id": "2612.29558",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -875,6 +875,28 @@
     },
     {
       "paper": {
+        "ai_summary": "Weight averaging of fine-tuned language models preserves shared capabilities but selectively erases branch-exclusive facts, an asymmetry that can be mitigated by pre-merge exposure allocation and detected through fact-level auditing.",
+        "authors": [
+          {
+            "name": "Jinyu Tian"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.30467",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact ΔNLL screens individual lost facts. Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points. Mechanistic tests show that weight dilution and drift interference erode singly-stored facts, while concave single-branch dose response converts split exposures into dilution-resistant dual-branch storage. Overall, weight averaging acts as a consensus filter that favors shared capabilities over unique facts, requiring pre-merge exposure allocation when training is controllable and scale-invariant, fact-level auditing on fixed checkpoints.",
+        "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-17T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -925,28 +947,6 @@
         "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
         "summary": "Small-scale language model pretraining routinely guides billion-parameter recipe and architecture choices, yet cost-saving shortcuts often obscure random seed noise. Separating genuine gains from seed noise hinges on three sequential questions: whether cross-seed variance can be estimated from one run, which random sources multi-seed runs must vary, and when few-seed proxy rankings support scaling up. Combining formal bounds with four public multi-seed suites and a controlled crossed grid, we link these stages into one evaluation framework. (1) Within-run checkpoint spread cannot certify high cross-task correlation at few-seed budgets, and its error-bar bias flips sign between discrete accuracy and log-perplexity even after linear detrending, requiring direct multi-seed runs. (2) Two-way variance decomposition and our crossed grid show that single-source runs leave all-source floors unidentified at any seed count while cross-recipe heteroscedasticity rules out variance pooling, requiring bundled or crossed seeds with recipe-specific variances. (3) Using those variances, dependence-aware Welch testing separates pairwise transfer, certified winners, and top-1 picks, while target-free SNR_{sep} tracks observed pairwise transfer at Spearman +0.839 on single-run 8.7B Datablations targets and +0.813 on DataDecide. Together, these bounds, designs, and diagnostics turn heuristic proxy shortcuts into principled pretraining experiments.",
         "title": "Accounting for Seed Noise in Language Model Pretraining: From Checkpoint Spread to Proxy Recipe Rankings",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Weight averaging of fine-tuned language models preserves shared capabilities but selectively erases branch-exclusive facts, an asymmetry that can be mitigated by pre-merge exposure allocation and detected through fact-level auditing.",
-        "authors": [
-          {
-            "name": "Jinyu Tian"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.30467",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Does weight averaging of fine-tuned language models genuinely combine each parent's specialized knowledge, or does it preserve shared capabilities while quietly erasing branch-exclusive facts? We investigate this retention asymmetry, where flat loss barriers and strong overall scores mask selective forgetting: a merged Llama-3-8B checkpoint beats both parents on aggregate candidate-strip accuracy while losing 33-49% of parent-exclusive items. We introduce MergeWorld, a controlled environment with exact fact-level provenance, paired with controlled OLMo-2-1B interventions and five 1.5B-8B fine-tuned merges. Across controlled and real merges, we uncover pervasive Silent Exclusive-Fact Loss: equal-weight averaging retains only 29-47% of branch-exclusive facts in MergeWorld, a selective drop that aggregate storing-parent loss cannot quantify or localize, whereas thresholded per-fact ΔNLL screens individual lost facts. Fixed-setting TIES fails to rescue concentrated facts post hoc, yet pre-merge training obeys an Allocation Law: splitting a fixed per-fact exposure budget equally across branches lifts MergeWorld retention from 23-29% to 69-98% and OLMo-2-1B retention by +28 to +32 percentage points. Mechanistic tests show that weight dilution and drift interference erode singly-stored facts, while concave single-branch dose response converts split exposures into dilution-resistant dual-branch storage. Overall, weight averaging acts as a consensus filter that favors shared capabilities over unique facts, requiring pre-merge exposure allocation when training is controllable and scale-invariant, fact-level auditing on fixed checkpoints.",
-        "title": "Weight Averaging Silently Drops Exclusive Knowledge: Retention and Allocation in Language Model Merging",
         "upvotes": 4
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
@@ -1446,6 +1446,6 @@
       "publishedAt": "2026-12-11T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-26T10:54:29.077028+00:00",
+  "fetched_at": "2026-12-27T11:03:52.363577+00:00",
   "limit": 100
 }

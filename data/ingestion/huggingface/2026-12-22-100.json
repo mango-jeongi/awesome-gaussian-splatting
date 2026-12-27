@@ -41,6 +41,142 @@
     },
     {
       "paper": {
+        "ai_summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
+        "authors": [
+          {
+            "name": "Yiyang Chen"
+          },
+          {
+            "name": "Longfei Chen"
+          },
+          {
+            "name": "Junjie Li"
+          },
+          {
+            "name": "Zihan Wang"
+          },
+          {
+            "name": "Keyun Luo"
+          },
+          {
+            "name": "Jiaming Wang"
+          },
+          {
+            "name": "Long Wang"
+          },
+          {
+            "name": "XiaoFeng Wang"
+          },
+          {
+            "name": "Chao Zhang"
+          }
+        ],
+        "githubRepo": "https://github.com/cyberplayground-bench/cyberplayground",
+        "githubStars": 137,
+        "id": "2612.18102",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://cyberplayground-bench.github.io/",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
+        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+        "upvotes": 141
+      },
+      "publishedAt": "2026-12-10T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
+        "authors": [
+          {
+            "name": "Maria Ivanova"
+          },
+          {
+            "name": "Vitaly Kadulin"
+          },
+          {
+            "name": "Dmitrii Babaev"
+          }
+        ],
+        "githubRepo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
+        "githubStars": 4,
+        "id": "2612.33656",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/collections/GigaCode/megacode",
+        "publishedAt": "2026-12-20T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
+        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+        "upvotes": 114
+      },
+      "publishedAt": "2026-12-19T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
+        "authors": [
+          {
+            "name": "The Ichnia Project Team"
+          }
+        ],
+        "githubRepo": "https://github.com/AQ-MedAI/Ichnia",
+        "githubStars": 35,
+        "id": "2612.34550",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
+        "title": "Ichnia: From General to Medical Deep Research",
+        "upvotes": 53
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Yuheng Liu"
+          },
+          {
+            "name": "Yuelin Xin"
+          },
+          {
+            "name": "Baihan Yang"
+          },
+          {
+            "name": "Chen Wang"
+          },
+          {
+            "name": "Xin Lin"
+          },
+          {
+            "name": "Tiexin Li"
+          },
+          {
+            "name": "Xinke Li"
+          }
+        ],
+        "githubRepo": "https://github.com/lllab-org/llscenes",
+        "githubStars": 37,
+        "id": "2612.34577",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://lllab.org/project/llscenes",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We review every scene manually before release. Each Blender project preserves the camera trajectory alongside the geometry, materials, and lighting. Users can edit individual objects, add joints and physical properties, and render the resulting changes from the original viewpoints.",
+        "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
+        "upvotes": 46
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": null,
         "authors": [
           {
@@ -162,7 +298,7 @@
           }
         ],
         "githubRepo": "https://github.com/spatial-agi/awesome-spatial-intelligence",
-        "githubStars": 47,
+        "githubStars": 51,
         "id": "2612.31362",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -171,179 +307,9 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "The pursuit of spatial intelligence, i.e., enabling agents to perceive, represent, reason about, and act within complex environments, is a foundational pillar on the path toward Artificial General Intelligence (AGI). From embodied perception to multimodal understanding and interactive world modeling, spatial intelligence spans a broad range of research domains and applications. This handbook offers a systematic and forward-looking overview of spatial intelligence, bridging insights across computer vision, natural language processing, 3D/4D modeling, robotics, and cognitive reasoning. We organize it into five parts. Part I motivates why spatial intelligence matters now, traces how the representation of space has evolved, and gives a working definition. Part II lays the groundwork in Spatially Aware Representation, where we study representations across single modalities (2D, 3D, 4D, language, audio, etc.) and their cross-modal alignment. Part III follows the full pipeline from Perception to Generation, including perception (e.g., detection, segmentation), reasoning (e.g., symbolic, geometric, LLM-driven), and generation (e.g., scene, video, world synthesis). Part IV turns to Applications, spanning embodied agents, virtual/augmented realities, geo-spatial systems, biomedical domains, intelligent assistants, and further fields such as construction, sports, and cultural heritage. Finally, Part V, Discussions and Futures, examines what spatial intelligence requires and discusses research gaps, benchmarking, and directions for real-world deployment. By synthesizing principles from AI, cognitive science, and spatial computing, this handbook aims to serve as both a reference for researchers and a practical guide for developers. We hope it inspires work toward building agents and systems that are spatially aware, robustly generalizable, and deeply grounded in real-world interactions.",
         "title": "Spatial Intelligence: Foundations, Architectures, Methodologies, Applications and Challenges",
-        "upvotes": 157
+        "upvotes": 43
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A controllable, realistic benchmark of synthesized vulnerabilities across real open-source projects evaluates LLM agents on repository-level vulnerability discovery and exposes bottlenecks in exploration, identification, and exhaustiveness.",
-        "authors": [
-          {
-            "name": "Yiyang Chen"
-          },
-          {
-            "name": "Longfei Chen"
-          },
-          {
-            "name": "Junjie Li"
-          },
-          {
-            "name": "Zihan Wang"
-          },
-          {
-            "name": "Keyun Luo"
-          },
-          {
-            "name": "Jiaming Wang"
-          },
-          {
-            "name": "Long Wang"
-          },
-          {
-            "name": "XiaoFeng Wang"
-          },
-          {
-            "name": "Chao Zhang"
-          }
-        ],
-        "githubRepo": "https://github.com/cyberplayground-bench/cyberplayground",
-        "githubStars": 123,
-        "id": "2612.18102",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://cyberplayground-bench.github.io/",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "LLM agents are increasingly used to audit software repositories, yet benchmarking agentic vulnerability discovery is limited by its data sources: evaluations on known CVEs risk pre-training contamination, and existing synthetic corpora often lack realism. More fundamentally, with inflexible designs and outcome-only evaluation, prior benchmarks mostly reveal which models find more vulnerabilities, while providing limited insight into why auditing agents find some and miss others. We introduce CyberPlayground, a controllable, realistic, and challenging benchmark to systematically evaluate repository-level agentic vulnerability discovery. CyberPlayground comprises 178 audit tasks and 501 synthesized vulnerabilities across 90 real-world open-source projects. Rather than transplanting known CVEs, which is constrained by their limited portability and fixed patterns, CyberPlayground synthesizes novel vulnerabilities, from local flaws to project-level flaws that require agents to connect clues scattered across the codebase, and systematically verifies their realism. This synthesis offers considerable flexibility in where vulnerabilities reside, what patterns they exhibit, and how coexisting ones interact, enabling us to curate a multi-dimensional benchmark to analyze how each of these factors shapes agentic auditing behavior. Evaluating 9 frontier models on CyberPlayground shows that it remains unsaturated, with even the strongest model scoring only 61.7% verified recall. Our multi-dimensional analysis exposes key structural bottlenecks across exploration scaling, vulnerability identification, and audit exhaustiveness, revealing that current agentic auditing paradigms still leave substantial model capability untapped.",
-        "title": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
-        "upvotes": 141
-      },
-      "publishedAt": "2026-12-10T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A unified LLM-judged evaluation protocol and a 193M-pair semantically curated dataset enable code retrieval embedding models to outperform larger baselines.",
-        "authors": [
-          {
-            "name": "Maria Ivanova"
-          },
-          {
-            "name": "Vitaly Kadulin"
-          },
-          {
-            "name": "Dmitrii Babaev"
-          }
-        ],
-        "githubRepo": "https://github.com/GigaCode-AI/MegaCode-Embeddings",
-        "githubStars": 4,
-        "id": "2612.33656",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/collections/GigaCode/megacode",
-        "publishedAt": "2026-12-20T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Text-code embeddings underpin modern code intelligence systems, but progress in this area is held back by a systemic problem: code retrieval benchmarks routinely treat valid alternative implementations as negatives, making cross-model comparison unstable and depressing measured performance. In a six-benchmark audit of 11{,}861 sampled query-code pairs, between 58.9% and 92.6% of candidates marked as relevant by GPT-5.4 are absent from the original positive labels. To address this evaluation inconsistency, we adopt a unified protocol in which a single LLM judge re-annotates the top-10 retrieved candidates for every model under a fixed prompt, replacing heterogeneous annotation protocols with a consistent semantic standard. Applying a related idea at training time, we use a smaller LLM-supervised reranker to construct MegaCode, the largest semantically curated dataset for code search to date, with 193M positive (text, code) pairs, roughly an order of magnitude larger than prior curated corpora, and train a family of embedding models on it at four scales (0.5B-7B) with contrastive learning. Under the unified LLM-judged protocol, our fine-tuned 0.5B model achieves a higher average MRR@10 than the evaluated prior open code-retrieval embeddings with up to 8B parameters, while the fine-tuned 7B model outperforms the strongest baseline by 4.6 points.",
-        "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
-        "upvotes": 115
-      },
-      "publishedAt": "2026-12-19T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "Ichnia is a family of 35B-A3B agents for general and medical deep research that maintain structured research states and are trained with supervised fine-tuning and reinforcement learning to improve evidence synthesis and guideline revision.",
-        "authors": [
-          {
-            "name": "The Ichnia Project Team"
-          }
-        ],
-        "githubRepo": "https://github.com/AQ-MedAI/Ichnia",
-        "githubStars": 34,
-        "id": "2612.34550",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Deep research agents search iteratively to answer factual questions or synthesize evidence from multiple sources into reports. In medicine, these agents must assess the strength and applicability of evidence and determine when new findings warrant revising scientific understanding or clinical recommendations. We introduce Ichnia, a family of 35B-A3B agents for general (Ichnia-base) and medical (Ichnia-med) deep research. To preserve key information across context compression, both agents maintain a structured research state that records candidate answers, supporting and conflicting evidence, and open questions. Each state update is checked against tool outputs to maintain consistency and source traceability. Training combines supervised fine-tuning and reinforcement learning on multi-step research tasks, with trajectories selected for factual accuracy, evidence support, and search quality. Ichnia-med additionally draws on medical literature curated for relevance and timeliness and receives specialized training in medical evidence synthesis. Ichnia-base led agents below 40B parameters across six general benchmarks, scoring 88.1% on BrowseComp and 63.5% on the text-only subset of Humanity's Last Exam with tools. Ichnia-med scored 52.4/100 on MedProbeBench for guideline generation and 20.8/100 on GuideEvo-Bench for guideline revision, leading compact agents and outperforming two of three larger open-weight models on each benchmark. Analysis of execution traces showed that Ichnia reformulated queries in response to new clues and adjusted the balance between search and reading across tasks. We will open-source Ichnia-base and release a subset of our training data to support further research on medical evidence synthesis and guideline updates, helping connect emerging medical evidence with clinical practice.",
-        "title": "Ichnia: From General to Medical Deep Research",
-        "upvotes": 53
-      },
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Yuheng Liu"
-          },
-          {
-            "name": "Yuelin Xin"
-          },
-          {
-            "name": "Baihan Yang"
-          },
-          {
-            "name": "Chen Wang"
-          },
-          {
-            "name": "Xin Lin"
-          },
-          {
-            "name": "Tiexin Li"
-          },
-          {
-            "name": "Xinke Li"
-          }
-        ],
-        "githubRepo": "https://github.com/lllab-org/llscenes",
-        "githubStars": 36,
-        "id": "2612.34577",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://lllab.org/project/llscenes",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "We present LLScenes, a collection of editable 3D scenes reconstructed from images of real environments. The models reproduce the captured views and provide a starting point for physical simulation. The first release includes 1,000 outdoor scenes from DL3DV and 1,000 indoor scenes from ScanNet++. For each scene, a coding agent estimates the layout from multiple views and writes Python code to construct the geometry, assign materials, and set up lighting. It then renders the scene from the original camera viewpoints and compares the results with the source images to guide further revisions. We review every scene manually before release. Each Blender project preserves the camera trajectory alongside the geometry, materials, and lighting. Users can edit individual objects, add joints and physical properties, and render the resulting changes from the original viewpoints.",
-        "title": "LLScenes: A Dataset of High-Fidelity 3D Scenes Modeled Agentically from Real-World Scans",
-        "upvotes": 45
-      },
-      "publishedAt": "2026-12-20T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
-        "authors": [
-          {
-            "name": "Shihua Zhang"
-          },
-          {
-            "name": "Zhenxiong Tan"
-          },
-          {
-            "name": "Shizun Wang"
-          },
-          {
-            "name": "Qiuhong Shen"
-          },
-          {
-            "name": "Xinchao Wang"
-          }
-        ],
-        "githubRepo": "https://github.com/SuhZhang/AsyncRUA",
-        "githubStars": 49,
-        "id": "2612.35234",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://suhzhang.github.io/AsyncRUA/",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
-        "title": "Keep Moving, Robot",
-        "upvotes": 39
-      },
-      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "paper": {
@@ -373,6 +339,40 @@
         "summary": "Real-world trial and error is costly, limiting opportunities for robots to acquire experience. We present CoSiT, a real-to-sim-to-real framework in which an agent policy evolves through varied simulated trials and uses the resulting trial record to act on the real robot. At the core of CoSiT is a simulation system that combines physical fidelity with photorealistic rendering. A vision-language agent writes code to construct a 3D scene from a visual observation of the real world. A physics engine simulates robot-object interactions, which we render as physical proxy videos using simplified geometry and materials. To make these proxy videos photorealistic, we curate 3,944 paired real and simulated episodes to train and evaluate an autoregressive video diffusion renderer. On the test set of 191 episodes, CoSiT outperforms all four baselines on all six metrics for autoregressive rollouts. In our ablation, including robot-object interactions in the physical proxy improves video prediction fidelity, reducing LPIPS by 10.4% relative to a proxy that shows only robot motion. To test whether experience gained in CoSiT improves real-robot execution, we deploy the same fixed policy on four tasks with and without its simulation trial record. Using the record reduced the total number of action segments by 62.0% and total active execution time by 39.7%.",
         "title": "CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
         "upvotes": 39
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "AsyncRUA is an asynchronous framework for vision-language robot-use agents that uses speculative forecasting, command correction, and motion blending to improve motion continuity and smoothness while maintaining comparable success rates.",
+        "authors": [
+          {
+            "name": "Shihua Zhang"
+          },
+          {
+            "name": "Zhenxiong Tan"
+          },
+          {
+            "name": "Shizun Wang"
+          },
+          {
+            "name": "Qiuhong Shen"
+          },
+          {
+            "name": "Xinchao Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/SuhZhang/AsyncRUA",
+        "githubStars": 51,
+        "id": "2612.35234",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://suhzhang.github.io/AsyncRUA/",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Vision-language models (VLMs) have emerged as native robot-use agents (RUAs). Given camera views, robot states, and a language instruction, an RUA can directly generate one end-effector (EEF) command per inference. In a typical synchronous loop, the robot observes the effect of each motion and waits for the VLM to decode the next command, disrupting motion continuity. Even if the VLM responds instantly, conventional controllers may still require the robot to stop at intermediate targets, compromising motion smoothness. To keep the robot moving, we propose AsyncRUA, an asynchronous framework for native RUAs that improves both motion continuity and smoothness. With Speculative Forecasting, the VLM drafts the next command while the robot executes the current one. The robot can thus start executing the forecast command while the VLM processes the new observation, reducing or even eliminating the wait between motions. Since the forecast may be misaligned with the required command, Command Correction uses the new observation to revise the forecast as needed. Reusing the forecast as a draft for speculative decoding accelerates this correction. Furthermore, Motion Blending uses the same forecast to switch targets early, enabling smoother transitions between nearly aligned motions. Together, these three components of AsyncRUA turn a native RUA's synchronous loop into an asynchronous one. Experiments on LIBERO, LIBERO-Plus, and LIBERO-PRO show that AsyncRUA enables faster and smoother robot execution while maintaining comparable success rates. The project page is available at https://suhzhang.github.io/AsyncRUA/.",
+        "title": "Keep Moving, Robot",
+        "upvotes": 38
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -533,7 +533,7 @@
           }
         ],
         "githubRepo": "https://github.com/DAGroup-PKU/SwiftWAM",
-        "githubStars": 6,
+        "githubStars": 8,
         "id": "2612.29342",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -679,7 +679,7 @@
           }
         ],
         "githubRepo": "https://github.com/ebartrum/syncstream",
-        "githubStars": 5,
+        "githubStars": 6,
         "id": "2612.35477",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -688,7 +688,7 @@
         "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
         "summary": "We introduce SyncStream, an implicit few-step model that streams synchronised two-view video: two views of one dynamic scene, generated jointly in four denoising steps per chunk, with the first frames ready in about a second. One network streams both text-to-two-view generation and video re-angling, which existing streaming methods treat separately. It reconstructs no scene geometry at inference: a 3D network is used only in training, to reward the relative pose of the generated views. Training combines DMD distillation from a bidirectional two-view teacher with GRPO on the relative pose reward. With fixed cameras, the student has lower pose error than its teacher and produces an 81-frame two-view video 24x faster, and the reward, although defined on the first frame only, improves pose accuracy over the whole video. On text-to-multi-view generation, SyncStream is more pose-accurate than the reconstruction-based MV-Forcing at two and a half times its steady-state frame rate, also on videos twice its training length. For video re-angling, SyncStream is fully auto-regressive, is not conditioned on future source-view frames, and has the lowest camera error and processing time of the compared implicit methods.",
         "title": "SyncStream: Implicit Two-View Video Streaming",
-        "upvotes": 19
+        "upvotes": 20
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -840,7 +840,7 @@
           }
         ],
         "githubRepo": "https://github.com/bennidict23/Datum-4B",
-        "githubStars": 39,
+        "githubStars": 40,
         "id": "2612.35146",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -871,7 +871,7 @@
           }
         ],
         "githubRepo": "https://github.com/waltonfuture/Riemann-8K",
-        "githubStars": 25,
+        "githubStars": 29,
         "id": "2612.32252",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -911,7 +911,7 @@
           }
         ],
         "githubRepo": "https://github.com/SihuiJi/StateFlow",
-        "githubStars": 28,
+        "githubStars": 29,
         "id": "2612.31529",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -923,6 +923,40 @@
         "upvotes": 16
       },
       "publishedAt": "2026-12-17T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Bin Xiao"
+          },
+          {
+            "name": "Yuanhao Guo"
+          },
+          {
+            "name": "Li Yuan"
+          },
+          {
+            "name": "Yonghong Tian"
+          },
+          {
+            "name": "Weihao Yu"
+          }
+        ],
+        "githubRepo": "https://github.com/iPPLab/StrideKV",
+        "githubStars": 46,
+        "id": "2612.35527",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using the current query, while intervening steps reuse the GPU-resident working set across all requests simultaneously, eliminating selection, CPU-to-GPU transfer, and synchronization stalls. Across four models on 128K RULER and LongBench v2, StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 points on average on RULER and 0.34 points on LongBench v2), while improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts and outperforming same-backend adaptations of LServe, TokenSelect, RefreshKV, and FreeKV by 4.5-26.2x at 60K (B=48).",
+        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+        "upvotes": 14
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1097,40 +1131,6 @@
         "upvotes": 14
       },
       "publishedAt": "2026-12-12T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Bin Xiao"
-          },
-          {
-            "name": "Yuanhao Guo"
-          },
-          {
-            "name": "Li Yuan"
-          },
-          {
-            "name": "Yonghong Tian"
-          },
-          {
-            "name": "Weihao Yu"
-          }
-        ],
-        "githubRepo": "https://github.com/iPPLab/StrideKV",
-        "githubStars": 40,
-        "id": "2612.35527",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": null,
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a correction only when the query shifts substantially, but faces two bottlenecks in large batches of distinct requests: (1) unaligned per-request corrections amplify batch-level correction rates sharply with batch size (13.98% to 83.50% from B=1 to B=32 at 15K in a ShadowKV-based adaptive port, and 15.87% to 88.97% at 60K in FreeKV); and (2) in FreeKV, speculative recall overlap with computation collapses from 71.50% (B=1) to 3.60% (B=32), exposing 96.40% of recall on the critical path. Meanwhile, adjacent queries select largely overlapping tokens, and retrieving every other step matches per-step top-1 predictions on 99.4% of decoding steps. We introduce StrideKV, which retrieves KV entries once every s steps on a fixed schedule shared across the batch. Retrieval steps select entries using the current query, while intervening steps reuse the GPU-resident working set across all requests simultaneously, eliminating selection, CPU-to-GPU transfer, and synchronization stalls. Across four models on 128K RULER and LongBench v2, StrideKV (s=2) matches ShadowKV accuracy closely (within 0.60 points on average on RULER and 0.34 points on LongBench v2), while improving A100 decoding throughput by 34.4-66.0% over ShadowKV across 60K-244K contexts and outperforming same-backend adaptations of LServe, TokenSelect, RefreshKV, and FreeKV by 4.5-26.2x at 60K (B=48).",
-        "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-        "upvotes": 13
-      },
-      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1420,7 +1420,7 @@
           }
         ],
         "githubRepo": "https://github.com/YS-IMTech/EmbodiedStudio",
-        "githubStars": 20,
+        "githubStars": 21,
         "id": "2612.33569",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1448,7 +1448,7 @@
           }
         ],
         "githubRepo": "https://github.com/YeyingLab/GameCrafter",
-        "githubStars": 10,
+        "githubStars": 11,
         "id": "2612.31544",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1666,6 +1666,28 @@
     },
     {
       "paper": {
+        "ai_summary": "A training-free decoding algorithm, SAND, steers non-thinking drafts with a thinking nudge and selectively invokes reasoning when drafts disagree, closing most of the accuracy gap between hybrid reasoning modes while reducing token generation, with QuickSAND offering faster hardware-aware execution.",
+        "authors": [
+          {
+            "name": "John T. Halloran"
+          }
+        ],
+        "githubRepo": "https://github.com/johnhalloran321/sand-steer",
+        "githubStars": 2,
+        "id": "2612.35187",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://huggingface.co/sand-steer",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by just 2 points, compared to 8 points for reasoning. Thus, rather than replace reasoning, we introduce Steerable Activation Nudge Decoding (SAND), a training-free algorithm which decodes two non-thinking drafts, one steered by a thinking nudge, and invokes reasoning only when the drafts disagree. Across three hybrid reasoning models and two benchmarks (GSM8K and MATH-500), we show that SAND closes 87-104% of the accuracy gap between the two modes, while generating up to 41% fewer tokens than reasoning. As these token savings shrink for models with larger thinking gaps, we further introduce QuickSAND, a hardware-aware implementation of SAND for Apple silicon, which runs 1.4 to 2.9 times faster than reasoning across all three models and both benchmarks. Code is available at https://github.com/johnhalloran321/sand-steer.",
+        "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "A unified policy-optimization view of diffusion reinforcement learning reveals mechanisms and trade-offs across reverse-process, forward-process, and mixed paradigms, enabling more efficient algorithms and practical recipes for scalable visual generation.",
         "authors": [
           {
@@ -1740,28 +1762,6 @@
         "upvotes": 4
       },
       "publishedAt": "2026-12-18T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": "A training-free decoding algorithm, SAND, steers non-thinking drafts with a thinking nudge and selectively invokes reasoning when drafts disagree, closing most of the accuracy gap between hybrid reasoning modes while reducing token generation, with QuickSAND offering faster hardware-aware execution.",
-        "authors": [
-          {
-            "name": "John T. Halloran"
-          }
-        ],
-        "githubRepo": "https://github.com/johnhalloran321/sand-steer",
-        "githubStars": 2,
-        "id": "2612.35187",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://huggingface.co/sand-steer",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybrid models by directly editing their weights, without any training. However, whether WSP may transfer the accuracy of reasoning to a model's non-thinking mode remains unexplored. To fill this gap, we evaluate 42 WSP configurations, spanning steering vectors and weight edits, and show that none closes the gap between the two modes; for Qwen3-1.7B on GSM8K, the best raises non-thinking accuracy by just 2 points, compared to 8 points for reasoning. Thus, rather than replace reasoning, we introduce Steerable Activation Nudge Decoding (SAND), a training-free algorithm which decodes two non-thinking drafts, one steered by a thinking nudge, and invokes reasoning only when the drafts disagree. Across three hybrid reasoning models and two benchmarks (GSM8K and MATH-500), we show that SAND closes 87-104% of the accuracy gap between the two modes, while generating up to 41% fewer tokens than reasoning. As these token savings shrink for models with larger thinking gaps, we further introduce QuickSAND, a hardware-aware implementation of SAND for Apple silicon, which runs 1.4 to 2.9 times faster than reasoning across all three models and both benchmarks. Code is available at https://github.com/johnhalloran321/sand-steer.",
-        "title": "Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "paper": {
@@ -2089,7 +2089,7 @@
           }
         ],
         "githubRepo": "https://github.com/BinCVER/Flash4DGS",
-        "githubStars": 71,
+        "githubStars": 80,
         "id": "2612.30011",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2361,6 +2361,6 @@
       "publishedAt": "2026-12-17T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-26T10:54:29.077028+00:00",
+  "fetched_at": "2026-12-27T11:03:52.363577+00:00",
   "limit": 100
 }
