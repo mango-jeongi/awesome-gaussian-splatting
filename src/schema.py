@@ -520,6 +520,25 @@ class PaperRecord(BaseModel):
             and incoming.doi != self.doi
         ):
             raise ValueError("Unverified conference DOI requires publication source verification")
+        # A stable identifier can cover several distinct arXiv revisions. Atom
+        # snapshots carry original-date evidence. Do this before merging any
+        # fields so a newer date cannot legitimize a mixed title and byline.
+        if (
+            incoming.source == "arxiv"
+            and incoming.arxiv_id
+            and any(
+                entry.source == "arxiv"
+                for entry in incoming.metadata_evidence.get("published_date", [])
+            )
+        ):
+            fields = ["title"]
+            if self.authors != ["Unknown"]:
+                fields.extend(("authors", "first_author"))
+            if self.abstract:
+                fields.append("abstract")
+            changed = [key for key in fields if getattr(self, key) != getattr(incoming, key)]
+            if changed:
+                raise ValueError(f"arXiv source revision requires review: {', '.join(changed)}")
         update = {
             field: getattr(incoming, field) or getattr(self, field)
             for field in (
