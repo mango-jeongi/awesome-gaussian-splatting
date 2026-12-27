@@ -54,6 +54,12 @@ failure injection occurs in the isolated directory. It refuses work/report paths
 inside canonical data or deployed docs. Successful execution does not switch
 writer defaults or activate a remote store.
 
+For every missing baseline citation, the rehearsal checks that each inactive
+endpoint has a reviewed exclusion. The archived source must name the target in
+its references, or the archived target must name the source in its citations.
+A missing edge between active papers, a merge, or a reversed citation cannot
+serve as exclusion evidence.
+
 ## Full offline CLI performance budget
 
 ```sh

@@ -8,6 +8,7 @@ from pathlib import Path
 
 import src.storage as storage
 from src.builder import build_artifacts
+from src.curation import validate_archive
 from src.public_signals import public_signals
 from src.public_trending import public_trending
 from src.ranking import RankingConfig
@@ -42,6 +43,39 @@ def source_inventory(source: Path) -> dict[Path, str]:
         if path.is_symlink() or not path.is_file():
             raise ValueError(f"Missing or unsafe rehearsal input: {path}")
     return {path.relative_to(data): digest(path) for path in sorted(inputs)}
+
+
+def account_removed_edges(db: PaperDatabase, missing: set[tuple[str, str]]) -> list[dict]:
+    """Require a reviewed exclusion and a preserved copy of each lost directed edge."""
+    archive = validate_archive(db).entries
+    active = {paper.id for paper in db.papers}
+    removed = []
+    for source, target in sorted(missing):
+        endpoints = {source, target}
+        excluded = endpoints - active
+        if not excluded or any(
+            key not in archive or archive[key].disposition != "excluded" for key in excluded
+        ):
+            raise ValueError(f"Unexplained baseline edge loss: {source} -> {target}")
+        # An earlier exclusion can remove the reverse link before the second
+        # endpoint is archived. One directionally correct archive copy suffices.
+        evidence = []
+        if source in excluded and target in archive[source].paper.db_references:
+            evidence.append("source.db_references")
+        if target in excluded and source in archive[target].paper.db_citations:
+            evidence.append("target.db_citations")
+        if not evidence:
+            raise ValueError(f"No archived evidence for baseline edge: {source} -> {target}")
+        removed.append(
+            {
+                "source": source,
+                "target": target,
+                "disposition": "Reviewed exclusion with archived citation evidence",
+                "excluded_ids": sorted(excluded),
+                "evidence": evidence,
+            }
+        )
+    return removed
 
 
 def main(argv=None):
@@ -229,16 +263,7 @@ def main(argv=None):
     base = json.loads((root / "data/baselines/seed-a235a1e.json").read_bytes())
     old_edges = {(p["id"], t) for p in base["papers"] for t in p.get("db_references", [])}
     edges = {(p.id, t) for p in legacy.papers for t in p.db_references}
-    removed = []
-    for a, b in sorted(old_edges - edges):
-        assert a in legacy.archive and b in legacy.archive
-        removed.append(
-            {
-                "source": a,
-                "target": b,
-                "disposition": "Both endpoints are explicitly archived; edge retained in baseline/archival evidence",
-            }
-        )
+    removed = account_removed_edges(legacy, old_edges - edges)
     if source_inventory(source) != inputs or source_inventory(frozen) != inputs:
         raise ValueError("Rehearsal inputs changed before verification completed")
     source_hash = inputs.pop(Path(source.name))

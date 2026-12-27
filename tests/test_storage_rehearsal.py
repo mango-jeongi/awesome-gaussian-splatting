@@ -1,13 +1,17 @@
 """Exercise the offline migration rehearsal with a separate legacy checkout."""
 
 import json
+from datetime import UTC, datetime
 from pathlib import Path
 
 import pytest
 
 from scripts.qa import storage_rehearsal as rehearsal
+from src.contracts import FieldEvidence
+from src.curation import archive_paper
 from src.observations import SignalStore
 from src.openalex_cache import OpenAlexCache
+from src.schema import PaperDatabase, PaperRecord
 from src.workers.review import ReviewedExtractionStore
 
 
@@ -89,3 +93,62 @@ def test_changed_input_refuses_report(source, tmp_path, monkeypatch):
     with pytest.raises(ValueError, match="inputs changed"):
         rehearsal.main(["--source", str(source), "--workdir", str(stage)])
     assert not (stage / "rehearsal.json").exists()
+
+
+def citation_pair():
+    return PaperDatabase(
+        total_count=2,
+        papers=[
+            PaperRecord(id="a", title="Citing paper", db_references=["b"]),
+            PaperRecord(id="b", title="Cited paper", db_citations=["a"], db_citation_count=1),
+        ],
+    )
+
+
+def exclude(db, key, *, merge=False):
+    archive_paper(
+        db,
+        key,
+        disposition="merged" if merge else "excluded",
+        merged_into="b" if merge else None,
+        reason="Reviewed fixture",
+        evidence=[FieldEvidence(source="fixture", value="review")],
+        reviewed_by="reviewer",
+        reviewed_at=datetime(2026, 11, 8, tzinfo=UTC),
+    )
+
+
+@pytest.mark.parametrize(
+    ("keys", "evidence"),
+    [
+        (("a",), "source.db_references"),
+        (("b",), "target.db_citations"),
+        (("a", "b"), "source.db_references"),
+        (("b", "a"), "target.db_citations"),
+    ],
+)
+def test_removed_edge_keeps_archived_direction(keys, evidence):
+    db = citation_pair()
+    for key in keys:
+        exclude(db, key)
+    [change] = rehearsal.account_removed_edges(db, {("a", "b")})
+    assert change["excluded_ids"] == sorted(keys)
+    assert change["evidence"] == [evidence]
+    with pytest.raises(ValueError, match="No archived evidence"):
+        rehearsal.account_removed_edges(db, {("b", "a")})
+
+
+def test_removed_edge_rejects_active_missing_or_merged_endpoints():
+    db = citation_pair()
+    with pytest.raises(ValueError, match="Unexplained baseline edge loss"):
+        rehearsal.account_removed_edges(db, {("a", "b")})
+    exclude(db, "a", merge=True)
+    with pytest.raises(ValueError, match="Unexplained baseline edge loss"):
+        rehearsal.account_removed_edges(db, {("a", "b")})
+    db = citation_pair()
+    exclude(db, "a")
+    with pytest.raises(ValueError, match="Unexplained baseline edge loss"):
+        rehearsal.account_removed_edges(db, {("a", "unknown")})
+    db.archive["a"]["paper"]["db_references"] = []
+    with pytest.raises(ValueError, match="No archived evidence"):
+        rehearsal.account_removed_edges(db, {("a", "b")})
