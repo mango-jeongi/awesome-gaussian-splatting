@@ -59,7 +59,7 @@
         "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
         "summary": "As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference raises concerns about data privacy and inference costs. Recent advances have enabled on-device models to handle a wide range of desktop tasks. However, complex, long-horizon tasks often require the complementary capabilities of local and cloud models. We present WorkX, a desktop agent that integrates on-device and cloud inference. At each turn, WorkX selects a model based on reasoning complexity and anticipated tool use. WorkX maintains model-specific working contexts over a shared execution history, enabling incremental context updates across model switches under different token budgets. Building on this shared history, the desktop client provides a unified view of tool calls and generated artifacts, allowing users to steer ongoing tasks in real time. To sustain efficient inference within the computational and thermal limits of consumer devices, WorkX combines mixed-precision quantization, speculative decoding, hierarchical state caching, and adaptive thermal control. We compare hybrid and cloud-only inference across nine simulated multi-turn conversations. Hybrid inference reduces cloud token consumption by 42.61% and estimated API charges by 38.05%, while the mean composite score decreases from 95.53 to 86.44. In separate on-device tests, our optimizations yield decoding speedups of 2.83x on LFM3-1.7B and 3.40x on MiniCPM-V-4.7-35B-A3B over their respective BF16 baselines. These results suggest that local-cloud collaboration can help desktop agents balance task performance and inference efficiency.",
         "title": "WorkX: A Privacy-first and Cost-efficient AI Assistant",
-        "upvotes": 100
+        "upvotes": 101
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
     },
@@ -87,7 +87,7 @@
           }
         ],
         "githubRepo": "https://github.com/MiG-NJU/MiniSkydive",
-        "githubStars": 1469,
+        "githubStars": 1566,
         "id": "2612.35593",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -96,7 +96,7 @@
         "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
         "summary": "Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open-source CUAs remain turn-based and rely on heavyweight reasoning, failing to meet real-time requirements, whereas emerging full-duplex multimodal models (e.g., MiniCPM-o 4.5) are designed primarily for spoken dialogue and fall short on desktop tasks. This paper presents MiniSkydive, a training-free full-duplex agent for real-time computer use and interaction. MiniSkydive is based on three core designs. First, we decouple continuous audio-visual perception from action execution, allowing the agent to act proactively as the user speaks and respond immediately to interruptions. Second, we unify fast execution (System 1) and slow reasoning (System 2) over a shared context, combining low-latency GUI control with on-demand deliberate planning. Third, we pair a compact rolling context with on-demand recall of raw interaction history, bounding context length without losing memory details. Coupling these designs enables responsive desktop collaboration and reliable long-horizon computer use. We conduct experiments to validate the effectiveness of MiniSkydive. On desktop tasks, MiniSkydive matches deliberative CUAs on OSWorld-Verified with 18.4% fewer steps while surpassing the real-time CUA Freefall by 28.1%. On our controlled real-time benchmark Skydive-Arena, we reveal a clear gap between current open-source agents and closed-source Skydive, yet MiniSkydive still surpasses the real-time CUA Open-Skydive by 22.6% in normalized score. For streaming interaction on OmniInteract, it outperforms all full-duplex and omni-modal baselines (e.g., Gemini 2.5 Flash Live and MiniCPM-o 4.5) by at least 12.9% in Global IA-QTF1, delivering a more responsive and reliable user experience.",
         "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
-        "upvotes": 91
+        "upvotes": 92
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -256,7 +256,7 @@
           }
         ],
         "githubRepo": "https://github.com/uni-medical/med-e1",
-        "githubStars": 89,
+        "githubStars": 109,
         "id": "2612.35112",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -265,7 +265,7 @@
         "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through plugin-level recursive self-improvement. Specifically, a step proposer reads a task agent's sessions and edits the plugins, using sources that human supply on request, and validation tasks periodically decide whether the edited library is kept or rolled back. An outer proposer further revises the strategy that guides later step proposers, which lets the evolution mechanism evolve itself. The engine also guards against fitting plugins to individual tasks and isolates roles and services. Evolved with Qwen3.8-27B, med-e1 consistently improves the agent on MedXpertQA, HealthBench Professional, and MentalHealthBench over the same agent without plugins. The evolved plugins also transfer to base models from several other model families. These results show that integrating generalizable medical plugins is an effective way to improve the performance of medical agents. We release the engine and the plugin library, and hope to build an open ecosystem of action infrastructure for medical agents together with the community.",
         "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
-        "upvotes": 64
+        "upvotes": 65
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -296,7 +296,7 @@
         "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
         "summary": "We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' reasoning, tool use, and continual learning. Our approach rests on three insights: (1) high-DoF whole-body motion can be produced by editable code, (2) comparing kinematic references with physical execution reveals kinematic-dynamic mismatches, and (3) language-only recursive self-improvement distills verified reflections, tools, and skills into transferable context without weight updates. We present SIMON, built on code as self-improving motion synthesis: it writes 50 Hz whole-body motion programs, executes them via a physical verifier (our odometry-aware global tracker HERO-S), diagnoses failures, and distills skills. From scratch, with language specifications and no motion priors or walking policy, SIMON solves 98.4% of 1,856 simulated scenes in one session/group (100.0% across eight), beating a learned-walking agent (76.5%) and a local tracker (56.6%). Transferred context lifts first-attempt manipulation success from 34.7% to 77.3% (vs. 20.7% isolated). On public benchmarks with onboard vision, zero demos, and zero weight updates, SIMON solves 89/90 SIMPLE layouts agent-free over HERO-S (90/90 online, vs. 87/90 ATLAS, 84/90 best 100-demo policy) and reaches 48.3% on 40-task HumanoidDojo under disclosed low-level control (vs. 30.8% best 50-demo policy; 48.8% vs. 4.8% GPT-6-Astra on default starts). Beyond simulation, SIMON enables three applications: compiling skills into an agent-free generator yields ~600K episodes for agentic sim-to-real (53/60 real trials); running on hardware without simulation enables test-time RGB-D learning across six two-stage tasks (60.0% over 10 trials/task; 54.0% on five unseen tasks without task priors); and rollout revision improves agentic motion retargeting by +2.1% to +4.8%.",
         "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
-        "upvotes": 61
+        "upvotes": 62
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -426,7 +426,7 @@
           }
         ],
         "githubRepo": "https://github.com/LiixTT/BeyondDRC",
-        "githubStars": 52,
+        "githubStars": 53,
         "id": "2612.35410",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -607,7 +607,7 @@
           }
         ],
         "githubRepo": "https://github.com/KlingAIResearch/WorldFlow",
-        "githubStars": 57,
+        "githubStars": 85,
         "id": "2612.35523",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -690,7 +690,7 @@
           }
         ],
         "githubRepo": "https://github.com/PolyU-VCLab/VOVR",
-        "githubStars": 61,
+        "githubStars": 65,
         "id": "2612.37737",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -733,7 +733,7 @@
           }
         ],
         "githubRepo": "https://github.com/yuhengliu02/scene-to-scene",
-        "githubStars": 14,
+        "githubStars": 15,
         "id": "2612.36757",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -884,7 +884,7 @@
           }
         ],
         "githubRepo": "https://github.com/Yuanhong-Zheng/proxyeditor",
-        "githubStars": 13,
+        "githubStars": 16,
         "id": "2612.10888",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -893,7 +893,7 @@
         "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
         "summary": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end editors entangle spatio-temporal planning with pixel synthesis, making it difficult to coordinate multi-step motion, physical interactions, and 3D structural changes directly in pixel space. We present ProxyEditor, which decouples planning from rendering via executable 3D visual proxies: a multimodal coding agent plans timing, motion trajectories, physical contacts, and target geometry in explicit 3D code, rendering a proxy video that conditions a pretrained video generator for photorealistic, source-consistent synthesis. Because video editing is grounded in a source video, full 3D scene reconstruction is redundant and cost-prohibitive, and we instead model only the edit-local structural delta. We therefore design a structured Edit-Local Proxy Compiler via a plan-compile-verify-patch pipeline that cuts proxy cost by over 20x relative to full-scene reconstruction, paired with a video generator adapted for structural rendering. Trained solely on temporal corpus ProxyTemp-5K, ProxyEditor improves open-weight INT8 MiniMax-H3 on OmniEdit-Bench by 27.2% overall, 93.2% on Temporal, and zero-shot by 45.8% on Reasoning and 25.1% on Reference, surpassing commercial editors including MiniMax-H3 (Proprietary), Wan 3.0, and Seedance 2.5. It further generalizes zero-shot, achieving state-of-the-art performance on the physical benchmark PhyCoVE and competitive results against leading closed-source models on CoVEBench. Rather than scaling paired editing data for every task, our results point to a modular paradigm where lightweight edit-local 3D programs handle open-world planning and a video generator learns source-grounded structural rendering once.",
         "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
-        "upvotes": 19
+        "upvotes": 20
       },
       "publishedAt": "2026-12-20T19:00:00.000Z"
     },
@@ -1035,7 +1035,7 @@
           }
         ],
         "githubRepo": "https://github.com/aim-uofa/MOPD-Bench",
-        "githubStars": 61,
+        "githubStars": 63,
         "id": "2612.36522",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1231,7 +1231,7 @@
           }
         ],
         "githubRepo": "https://github.com/xwzhang221/RUA-Arena",
-        "githubStars": 24,
+        "githubStars": 25,
         "id": "2612.37516",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -1296,6 +1296,67 @@
         "upvotes": 6
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Lai Wei"
+          },
+          {
+            "name": "Yatai Li"
+          },
+          {
+            "name": "Junhao Zhou"
+          },
+          {
+            "name": "Xing Wang"
+          },
+          {
+            "name": "Jin Wang"
+          },
+          {
+            "name": "Xiaoyu Chen"
+          },
+          {
+            "name": "Xuerui Qiu"
+          },
+          {
+            "name": "Xiangyu Zou"
+          },
+          {
+            "name": "Jun Lan"
+          },
+          {
+            "name": "Huijia Zhu"
+          },
+          {
+            "name": "Weiqiang Wang"
+          },
+          {
+            "name": "Yue Wang"
+          },
+          {
+            "name": "Linghe Kong"
+          },
+          {
+            "name": "Weiran Huang"
+          }
+        ],
+        "githubRepo": "https://github.com/Zed-deZ/VS-Code-Bench",
+        "githubStars": 1,
+        "id": "2612.34255",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://github.com/Zed-deZ/VS-Code-Bench",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
+        "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+        "upvotes": 6
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1380,6 +1441,37 @@
     },
     {
       "paper": {
+        "ai_summary": "A training-free method improves consistency in unobserved regions of camera-controlled video diffusion by using a grounding gate and cross-view attention routing without explicit geometry estimation.",
+        "authors": [
+          {
+            "name": "Gal Fiebelman"
+          },
+          {
+            "name": "Ishay Be'ery"
+          },
+          {
+            "name": "Ianir Ideses"
+          },
+          {
+            "name": "Sagie Benaim"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.37715",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://galfiebelman.github.io/camsistency/",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone, and instead uses the geometric correspondences implicit in its attention. Our key insight is that the attention of a frozen camera-controlled model already separates unobserved from observed content, and locates the corresponding content in a previously generated view. Building on this, a grounding gate detects the unobserved tokens of each new view, and cross-view attention routing aligns only their content with a previously generated view, keeping the observed regions faithful to the input video. Across three backbones from two model families, Camsistency increases the ratio of matched pixels between views in unobserved regions by up to 2.8x, outperforms methods that enforce consistency through explicit geometry, and improves the held-out PSNR of 4D reconstruction in these regions by up to 4.2 dB.",
+        "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
+        "upvotes": 5
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
         "ai_summary": "A unified egocentric world model jointly generates and reconstructs video, camera trajectory, and full-body motion by representing poses as 2D maps and coupling an embodied tower with a pretrained video transformer.",
         "authors": [
           {
@@ -1420,67 +1512,6 @@
         "upvotes": 5
       },
       "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "paper": {
-        "ai_summary": null,
-        "authors": [
-          {
-            "name": "Lai Wei"
-          },
-          {
-            "name": "Yatai Li"
-          },
-          {
-            "name": "Junhao Zhou"
-          },
-          {
-            "name": "Xing Wang"
-          },
-          {
-            "name": "Jin Wang"
-          },
-          {
-            "name": "Xiaoyu Chen"
-          },
-          {
-            "name": "Xuerui Qiu"
-          },
-          {
-            "name": "Xiangyu Zou"
-          },
-          {
-            "name": "Jun Lan"
-          },
-          {
-            "name": "Huijia Zhu"
-          },
-          {
-            "name": "Weiqiang Wang"
-          },
-          {
-            "name": "Yue Wang"
-          },
-          {
-            "name": "Linghe Kong"
-          },
-          {
-            "name": "Weiran Huang"
-          }
-        ],
-        "githubRepo": "https://github.com/Zed-deZ/VS-Code-Bench",
-        "githubStars": 1,
-        "id": "2612.34255",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://github.com/Zed-deZ/VS-Code-Bench",
-        "publishedAt": "2026-12-21T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its source or correct in isolation. In contrast, programs offer an explicit, compositional alternative. Building on this explicit representation, coding agents powered by multimodal large language models can reason about a scene and compose it from visual primitives (e.g., in SVG, Pillow, or Blender), enabling precise control over task requirements while making individual drawing operations traceable to editable code. Moreover, executable code provides a shared interface for image and video generation, editing, and pixel-level prediction, allowing language models to tackle all task types through the same autoregressive next-token prediction mechanism. To study how well coding agents turn reasoning into visual outputs through code, we introduce ViSual-Code Bench (VS-Code Bench), extending multimodal evaluation beyond visual understanding to visual production and pixel-level prediction. VS-Code Bench comprises 1,373 instances, with 523 for image generation and editing, 500 for video generation and editing, and 350 for seven pixel-level vision tasks. We compare language models against open-source visual generative models and task-specific vision models using source-derived evaluation criteria, with documented adaptations. Coding agents excel at structured tasks and can even transfer styles across subjects. Their strengths extend to pixel-level prediction, where GPT-6.3 Astra with Codex beats specialists on five of seven tasks, though its denoising lead hinges on one exact reconstruction. Yet visual generators still lead on some appearance and motion metrics, pointing to a gap between precision and realism.",
-        "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
-        "upvotes": 5
-      },
-      "publishedAt": "2026-12-20T19:00:00.000Z"
     },
     {
       "paper": {
@@ -1543,37 +1574,6 @@
     },
     {
       "paper": {
-        "ai_summary": "A training-free method improves consistency in unobserved regions of camera-controlled video diffusion by using a grounding gate and cross-view attention routing without explicit geometry estimation.",
-        "authors": [
-          {
-            "name": "Gal Fiebelman"
-          },
-          {
-            "name": "Ishay Be'ery"
-          },
-          {
-            "name": "Ianir Ideses"
-          },
-          {
-            "name": "Sagie Benaim"
-          }
-        ],
-        "githubRepo": null,
-        "githubStars": null,
-        "id": "2612.37715",
-        "linkedSpaces": null,
-        "numTotalSpaces": null,
-        "projectPage": "https://galfiebelman.github.io/camsistency/",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "submittedOnDailyAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Camera-controlled video diffusion models re-render a monocular video of a dynamic scene along a novel camera trajectory. Along multiple trajectories, however, they generate each view independently, and the views are inconsistent in the unobserved regions, those not visible in the input video. Existing approaches either train on scarce multi-view video data or warp the views with error-prone depth. We present Camsistency, a training-free framework that adds no geometry estimation to the backbone, and instead uses the geometric correspondences implicit in its attention. Our key insight is that the attention of a frozen camera-controlled model already separates unobserved from observed content, and locates the corresponding content in a previously generated view. Building on this, a grounding gate detects the unobserved tokens of each new view, and cross-view attention routing aligns only their content with a previously generated view, keeping the observed regions faithful to the input video. Across three backbones from two model families, Camsistency increases the ratio of matched pixels between views in unobserved regions by up to 2.8x, outperforms methods that enforce consistency through explicit geometry, and improves the held-out PSNR of 4D reconstruction in these regions by up to 4.2 dB.",
-        "title": "Camsistency: Consistent Multi-Trajectory Video Re-Rendering via Training-Free Attention Routing",
-        "upvotes": 4
-      },
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "paper": {
         "ai_summary": "A reinforcement learning framework couples retained-state reward design with conversation-level credit assignment to improve memory usefulness in multi-turn search agents, yielding higher exact match on question-answering benchmarks.",
         "authors": [
           {
@@ -1630,7 +1630,7 @@
           }
         ],
         "githubRepo": "https://github.com/odysseyml/atlas",
-        "githubStars": 3,
+        "githubStars": 4,
         "id": "2612.35528",
         "linkedSpaces": null,
         "numTotalSpaces": null,
@@ -2195,6 +2195,6 @@
       "publishedAt": "2026-12-20T19:00:00.000Z"
     }
   ],
-  "fetched_at": "2026-12-27T11:03:52.363577+00:00",
+  "fetched_at": "2026-12-28T12:57:32.752595+00:00",
   "limit": 100
 }
