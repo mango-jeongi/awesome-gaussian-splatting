@@ -577,6 +577,10 @@ supply an `AuthorReview` with the complete `listing_authors` and
 `approved_authors` arrays. Both types require source URL, frozen listing and
 retained HTTP-200 body SHA-256, dated reviewer/reason and source evidence.
 Review the actual source and independent evidence before preparing either form.
+If the listing is correct and one citation-author tag is malformed, include
+`malformed_author_tag` and `corrected_author_tag` as complete meta elements.
+Keep both author arrays equal to the verified listing. The correction applies
+only during parsing. Capture and replay preserve the original response digest.
 
 Application is offline and holds the capture lock. It only replaces the reviewed
 field in the expected in-memory row; raw listing/body bytes and the original
@@ -624,6 +628,20 @@ Stale seed/extraction bindings are visible rather than declared complete. The
 graph is an owned cache-backed projection; public manifest metadata is labelled
 separately and is not a replacement for release artifact or deployed-site checks.
 
+
+### Reviewing an OpenAlex identity conflict
+
+When one OpenAlex work combines distinct publications, keep its original cache
+and dated samples intact. Verify each assignment against publication evidence.
+A reviewed `null` in `metadata_evidence.openalex_id` with a null canonical
+`openalex_id` puts the paper on hold. Record the source, observation time,
+reviewer and review time. Unreviewed missing IDs remain eligible for discovery.
+
+During the hold, OpenAlex refresh skips that paper. Its cached counts, edges and
+velocity are excluded from the portal and analysis. Other providers remain
+independent. Before lifting a hold, verify the replacement work, separate the
+disputed observations from usable history and rerun coverage and graph checks.
+Never transfer historical samples between works.
 
 ### Source-bound CVF URL corrections
 

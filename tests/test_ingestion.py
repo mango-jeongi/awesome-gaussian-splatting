@@ -3,9 +3,12 @@
 from datetime import UTC, datetime
 from pathlib import Path
 
+import pytest
+
 from src.contracts import FieldEvidence
 from src.curation import archive_paper
 from src.enricher import MultiProviderEnricher
+from src.extractors.arxiv import ArxivExtractor
 from src.ingestion import prepare_ingestion
 from src.relevance import RelevancePolicy
 from src.schema import PaperDatabase, PaperRecord
@@ -104,3 +107,115 @@ def test_all_conflicting_records_leave_database_unchanged():
     candidate, report = prepare_ingestion(db, [bad], RelevancePolicy(), enricher())
     assert candidate.model_dump() == before
     assert report["outcomes"]["review"] == 1
+
+
+def arxiv_revision(
+    rev,
+    title="Gaussian Splatting Rendering",
+    abstract="We propose a rendering method for Gaussian splatting.",
+    names=("Ava First", "Ben Last"),
+    day=None,
+):
+    authors = "".join(f"<author><name>{n}</name></author>" for n in names)
+    body = f"""<feed xmlns="http://www.w3.org/2005/Atom"><entry>
+    <id>http://arxiv.org/abs/2401.00001v{rev}</id>
+    <title>{title}</title><summary>{abstract}</summary>{authors}
+    <published>2024-01-01T01:00:00Z</published><updated>2024-01-{day or rev:02d}T01:00:00Z</updated>
+    </entry></feed>"""
+    (rec,) = ArxivExtractor.parse_atom_xml(body)
+    return rec
+
+
+def staged(old, new):
+    db = PaperDatabase(papers=[old], total_count=1)
+    before = db.model_dump()
+    original = new.model_dump()
+    candidate, report = prepare_ingestion(db, [new], RelevancePolicy(), enricher())
+    assert db.model_dump() == before and new.model_dump() == original
+    (row,) = report["dispositions"]
+    return db, candidate, row
+
+
+def reviewed(p):
+    data = p.model_dump()
+    data["source"] = "manual"
+    data["id"] = "stable:curated"
+    for field in ("title", "authors", "first_author", "abstract", "tldr"):
+        data["metadata_evidence"][field] = [
+            FieldEvidence(
+                source="manual",
+                value=data[field],
+                reviewed_at=datetime(2024, 1, 2, tzinfo=UTC),
+                reviewed_by="Fixture",
+            )
+        ]
+    return PaperRecord.model_validate(data)
+
+
+@pytest.mark.parametrize(
+    ("old", "new", "field"),
+    [
+        (arxiv_revision(1), arxiv_revision(2, title="Gaussian Splatting Updated"), "title"),
+        (arxiv_revision(1), arxiv_revision(2, abstract="Shorter."), "abstract"),
+        (
+            arxiv_revision(1),
+            arxiv_revision(
+                2, abstract="A longer description of a new rendering method for Gaussian splatting."
+            ),
+            "abstract",
+        ),
+        (arxiv_revision(1), arxiv_revision(2, names=("Ben Last", "Ava First")), "authors"),
+        (arxiv_revision(1), arxiv_revision(2, day=1, names=("Bob First", "Ben Last")), "authors"),
+        (
+            arxiv_revision(2),
+            arxiv_revision(1, abstract="An obsolete and much longer rendering method description."),
+            "abstract",
+        ),
+        (
+            reviewed(arxiv_revision(1)),
+            arxiv_revision(2, title="Gaussian Splatting Updated"),
+            "title",
+        ),
+        (arxiv_revision(1), arxiv_revision(2, abstract="", names=()), "abstract"),
+    ],
+    ids=["title", "shorter", "longer", "reordered", "same-day", "stale", "reviewed", "incomplete"],
+)
+def test_revision_requires_atomic_review(old, new, field):
+    db, result, row = staged(old, new)
+    assert (row["outcome"], row["operation"], row["canonical_id"]) == ("review", "none", old.id)
+    assert field in row["reason"]
+    assert result.model_dump() == db.model_dump()
+    with pytest.raises(ValueError, match="revision"):
+        db.upsert([new])
+    assert db.papers == [old] and not db.aliases
+
+
+def test_unchanged_can_advance_with_both_evidence_records():
+    old, new = arxiv_revision(1), arxiv_revision(2)
+    _, result, row = staged(old, new)
+    assert (row["outcome"], row["operation"]) == ("include", "updated")
+    merged = result.papers[0]
+    assert merged.updated_date == new.updated_date
+    assert (
+        merged.metadata_evidence["published_date"]
+        == old.metadata_evidence["published_date"] + new.metadata_evidence["published_date"]
+    )
+    _, replay, row = staged(merged, new)
+    assert row["operation"] == "unchanged" and replay.papers == [merged]
+
+
+def test_unknown_backfill_allowed():
+    old, new = arxiv_revision(1, names=(), abstract=""), arxiv_revision(2)
+    _, result, row = staged(old, new)
+    assert row["outcome"] == "include"
+    assert (result.papers[0].authors, result.papers[0].abstract) == (new.authors, new.abstract)
+
+
+def test_unrelated_good_record_proceeds():
+    old, new = arxiv_revision(1), arxiv_revision(2, names=("Ben Last", "Ava First"))
+    db = PaperDatabase(papers=[old], total_count=1)
+    unrelated = PaperRecord(arxiv_id="2401.00002", title="Gaussian Splatting Alternative Method")
+    result, report = prepare_ingestion(db, [new, unrelated], RelevancePolicy(), enricher())
+    assert report["outcomes"] == {"review": 1, "include": 1, "exclude": 0}
+    assert result.get(old.id) == old and result.get(unrelated.id)
+    assert db.papers == [old]

@@ -480,6 +480,10 @@ class PaperRecord(BaseModel):
             if any(entry.reviewed_at for entry in entries)
         }
 
+    def openalex_on_hold(self) -> bool:
+        """Only a reviewed null identity blocks enrichment. Unmatched papers stay eligible."""
+        return self.openalex_id is None and "openalex_id" in self.reviewed_fields()
+
     def protected_fields(self) -> set[str]:
         locked = self.reviewed_fields()
         if any(
@@ -516,6 +520,25 @@ class PaperRecord(BaseModel):
             and incoming.doi != self.doi
         ):
             raise ValueError("Unverified conference DOI requires publication source verification")
+        # A stable identifier can cover several distinct arXiv revisions. Atom
+        # snapshots carry original-date evidence. Do this before merging any
+        # fields so a newer date cannot legitimize a mixed title and byline.
+        if (
+            incoming.source == "arxiv"
+            and incoming.arxiv_id
+            and any(
+                entry.source == "arxiv"
+                for entry in incoming.metadata_evidence.get("published_date", [])
+            )
+        ):
+            fields = ["title"]
+            if self.authors != ["Unknown"]:
+                fields.extend(("authors", "first_author"))
+            if self.abstract:
+                fields.append("abstract")
+            changed = [key for key in fields if getattr(self, key) != getattr(incoming, key)]
+            if changed:
+                raise ValueError(f"arXiv source revision requires review: {', '.join(changed)}")
         update = {
             field: getattr(incoming, field) or getattr(self, field)
             for field in (

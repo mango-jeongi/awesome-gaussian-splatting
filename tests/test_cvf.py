@@ -70,3 +70,48 @@ def test_publication_candidate_does_not_move_existing_arxiv_date():
     db.upsert([record])
     assert len(db.papers) == 1 and db.papers[0].id == "stable"
     assert db.papers[0].published_date == "2024-08-01" and db.papers[0].publication_year == 2025
+
+
+def test_workshop_segment_accepts_official_metadata_and_rejects_wrong_paths():
+    from src.extractors.cvf import CVFListingEntry
+
+    url = "https://openaccess.thecvf.com/content/CVPR2021W/SAIAD/html/Example_Method_paper.html"
+    row = CVFListingEntry(
+        title="Gaussian Splatting & Methods",
+        authors=["Alice Example"],
+        venue="CVPR",
+        year=2021,
+        track="workshop",
+        source_url=url,
+    )
+    paper = PAPER.replace("2025", "2021").replace(
+        "/content/CVPR2021/papers/", "/content/CVPR2021W/SAIAD/papers/"
+    )
+    assert parse_publication(paper, row).title == row.title
+    for invalid_url in (
+        url.replace("/SAIAD/", "/SAIAD/extra/"),
+        url.replace("openaccess.thecvf.com", "example.com"),
+        url.replace("CVPR2021W", "CVPR2021"),
+    ):
+        with pytest.raises(ValueError):
+            parse_publication(paper, row.model_copy(update={"source_url": invalid_url}))
+    with pytest.raises(ValueError):
+        parse_publication(paper.replace("/SAIAD/papers/", "/Other/papers/"), row)
+    with pytest.raises(ValueError):
+        parse_publication(paper, row.model_copy(update={"track": "main"}))
+
+
+def test_workshop_listing_accepts_official_workshop_segment():
+    html = LISTING.replace("/content/CVPR2025/html/", "/content/CVPR2025W/TCV/html/")
+    row = parse_listing(html, venue="CVPR", year=2025, track="workshop")[0]
+    assert row.authors == ["Alice Example"]
+    assert row.source_url.endswith("/CVPR2025W/TCV/html/Example_Method_paper.html")
+    for invalid in (
+        html.replace("/TCV/html/", "/TCV/extra/html/"),
+        html.replace("CVPR2025W", "CVPR2024W"),
+        html.replace("/TCV/html/", "/TCV/papers/"),
+    ):
+        with pytest.raises(ValueError):
+            parse_listing(invalid, venue="CVPR", year=2025, track="workshop")
+    with pytest.raises(ValueError):
+        parse_listing(html, venue="CVPR", year=2025, track="main")

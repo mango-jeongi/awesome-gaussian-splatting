@@ -11,7 +11,7 @@ from pydantic import BaseModel, ConfigDict, Field, model_validator
 from src.extractors.openalex import OpenAlexClient, OpenAlexFailure, OpenAlexWork
 from src.file_lock import exclusive_file
 from src.identity import normalize_arxiv, normalize_doi, normalize_openalex
-from src.observations import SignalStore, citation_sampling_ttl, refresh_order
+from src.observations import Observation, SignalStore, citation_sampling_ttl, refresh_order
 from src.schema import PaperRecord
 from src.storage import _atomic_write, _encode
 
@@ -53,6 +53,27 @@ class OpenAlexCache(BaseModel):
     @classmethod
     def load(cls, path: Path):
         return cls.model_validate_json(path.read_bytes()) if path.exists() else cls()
+
+    def for_analysis(self, papers: list[PaperRecord]) -> OpenAlexCache:
+        """Project identity holds without changing the writer's observations or history."""
+        held = {paper.id for paper in papers if paper.openalex_on_hold()}
+        if not held:
+            return self
+        observations = self.signals.observations.copy()
+        for key in held:
+            original = observations.pop(key, None)
+            if original and original.last_attempt_at:
+                observations[key] = Observation(
+                    provider="openalex",
+                    status="ambiguous",
+                    last_attempt_at=original.last_attempt_at,
+                )
+        return self.model_copy(
+            update={
+                "signals": self.signals.model_copy(update={"observations": observations}),
+                "history": [sample for sample in self.history if sample.paper_id not in held],
+            }
+        )
 
     def save(self, path: Path):
         # Callers serialize the entire load/refresh/save transaction with exclusive_file.
@@ -130,9 +151,10 @@ def refresh_openalex(
         raise ValueError("Refresh requires aware time and a nonnegative limit")
     with exclusive_file(path.with_suffix(path.suffix + ".run.lock"), resource="OpenAlex refresh"):
         cache = OpenAlexCache.load(path)
+        eligible = [paper for paper in papers if not paper.openalex_on_hold()]
         due = [
             paper
-            for paper in papers
+            for paper in eligible
             if paper.id not in cache.signals.observations
             or cache.signals.observations[paper.id].due(
                 now,
@@ -159,6 +181,8 @@ def refresh_openalex(
             "cache_only": cache_only,
             "deferred": 0,
         }
+        if len(eligible) != len(papers):
+            report["identity_holds"] = len(papers) - len(eligible)
         if cache_only:
             return report
         selected = due[:limit]

@@ -68,3 +68,23 @@ and incoming edge and citation count, checks that the canonical source is unchan
 and exits unsuccessfully when the 60-second budget is exceeded. Output paths inside
 canonical data and deployed docs are refused. The receipt records source/code
 hashes, fixture hashes, operation timings and environment details.
+
+## NeurIPS workshop schedules
+
+The [organizer inventory](../../reports/runs/neurips-workshops-20261227.json)
+covers event listings from 2020 through 2026. Use the frozen SSD directory
+containing the original `checkpoint.json`, `scheduleYYYY.body` and
+`blogYYYY.body` files. The command only reads local captures.
+
+```sh
+uv run python -m scripts.qa.neurips_workshops \
+  --capture-dir "$WORKSHOP_CAPTURE" \
+  --checkpoint-sha256 f66d125eaf1f6aa2e3b5181bc4fbfa1e1b913cfe157e3280e09db5e151393bb7 \
+  | cmp - reports/runs/neurips-workshops-20261227.json
+```
+
+A workshop ID identifies an event. Its individual submissions still need
+paper-level source checks. The 2022 announcement explicitly cancels one
+event. The 2025 schedule also lists an oral presentation inside a workshop.
+Only the eight Mexico City workshops have a separate regional cross-check
+for that year. The 2020 count comes from the schedule alone.

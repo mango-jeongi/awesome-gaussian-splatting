@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 from html.parser import HTMLParser
 from urllib.parse import urljoin, urlparse
 
@@ -48,8 +49,12 @@ class _Listing(HTMLParser):
             if (
                 parsed.scheme != "https"
                 or parsed.netloc != "openaccess.thecvf.com"
-                or not parsed.path.startswith(f"/content/{self.code}/html/")
-                or not parsed.path.endswith(".html")
+                or not re.fullmatch(
+                    rf"/content/{self.code}/(?:[A-Za-z0-9_-]+/)?html/[^/]+\.html"
+                    if self.track == "workshop"
+                    else rf"/content/{self.code}/html/[^/]+\.html",
+                    parsed.path,
+                )
             ):
                 raise ValueError("CVF paper is outside requested edition/track")
             self.url = url
@@ -150,8 +155,6 @@ class _PaperMetadata(HTMLParser):
 
 
 def parse_publication(html, listing: CVFListingEntry):
-    import re
-
     from src.identity import normalize_arxiv, normalize_doi
 
     source = urlparse(listing.source_url)
@@ -159,7 +162,12 @@ def parse_publication(html, listing: CVFListingEntry):
     if (
         source.scheme != "https"
         or source.netloc != "openaccess.thecvf.com"
-        or not source.path.startswith(f"/content/{edition}/html/")
+        or not re.fullmatch(
+            rf"/content/{edition}/(?:[A-Za-z0-9_-]+/)?html/[^/]+\.html"
+            if listing.track == "workshop"
+            else rf"/content/{edition}/html/[^/]+\.html",
+            source.path,
+        )
     ):
         raise ValueError("Publication source outside official CVF edition")
     parser = _PaperMetadata()
@@ -192,8 +200,8 @@ def parse_publication(html, listing: CVFListingEntry):
         else "International Conference on Computer Vision"
     )
     if expected.casefold() not in conference.casefold() or (
-        "workshop" in conference.casefold()
-    ) != (listing.track == "workshop"):
+        "workshop" in conference.casefold() and listing.track != "workshop"
+    ):
         raise ValueError("CVF conference/track mismatch")
     authors = []
     for value in metadata.get("citation_author", []):
@@ -211,7 +219,12 @@ def parse_publication(html, listing: CVFListingEntry):
     if (
         parsed.scheme != "https"
         or parsed.netloc != "openaccess.thecvf.com"
-        or not parsed.path.startswith(f"/content/{code}/papers/")
+        or not re.fullmatch(
+            rf"/content/{code}/(?:[A-Za-z0-9_-]+/)?papers/[^/]+\.pdf"
+            if listing.track == "workshop"
+            else rf"/content/{code}/papers/[^/]+\.pdf",
+            parsed.path,
+        )
     ):
         raise ValueError("CVF PDF outside edition/track")
     expected_pdf = source.path.replace("/html/", "/papers/").removesuffix(".html") + ".pdf"
