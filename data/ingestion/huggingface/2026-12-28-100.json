@@ -1,0 +1,567 @@
+{
+  "contract_version": 2,
+  "day": "2026-12-28",
+  "entries": [
+    {
+      "paper": {
+        "ai_summary": "Uspace is a native multimodal large language model that unifies streaming spatial reasoning and 3D reconstruction by decoding per-frame depth and camera pose from hidden states while answering spatial questions and deciding when to respond, aided by a temporal vision encoder called StreamLink.",
+        "authors": [
+          {
+            "name": "Yiran Guan"
+          },
+          {
+            "name": "Cheng Wang"
+          },
+          {
+            "name": "Yuhan Liu"
+          },
+          {
+            "name": "Pei Fu"
+          },
+          {
+            "name": "Zhenbo Luo"
+          },
+          {
+            "name": "Jian Luan"
+          },
+          {
+            "name": "Dingkang Liang"
+          },
+          {
+            "name": "Xiang Bai"
+          }
+        ],
+        "githubRepo": "https://github.com/H-EmbodVis/Uspace",
+        "githubStars": 18,
+        "id": "2612.41456",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://h-embodvis.github.io/Uspace/",
+        "publishedAt": "2026-12-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while the model draws on the same states to answer questions and decide when to respond as frames arrive. Uspace thus requires no external geometry module, as the MLLM itself serves as the online 3D reconstructor. Since online geometry relies on correspondence across frames while standard ViTs process frames independently, we introduce StreamLink, which adds early temporal modeling to the vision encoder and links each frame to past frames before its tokens enter the LLM. We train Uspace on a mixture of geometric and spatial instruction data, and find that geometric supervision in turn improves spatial reasoning. Uspace-4B matches the streaming reconstruction model CUT3R in Co3Dv2 pose and surpasses it in KITTI video depth, while the same weights reach 74.2 on VSI-Bench, the best among the compared spatial MLLMs. It further attains an answer-timing accuracy of 96.1% on Stream3D-Bench and processes each streamed frame in about 33 ms on a single GPU. These results suggest that 3D reconstruction and spatial reasoning, long handled by separate models, can be served by one simple MLLM.",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "upvotes": 62
+      },
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Angle-Scheduled Muon replaces Muon's implicit step decay with an explicit angular-step schedule that scales updates relative to current weight norms, improving language modeling and image classification with minimal overhead.",
+        "authors": [
+          {
+            "name": "Chengxiang Huang"
+          },
+          {
+            "name": "Haopeng Zhang"
+          },
+          {
+            "name": "Rui Dai"
+          },
+          {
+            "name": "Kaikui Liu"
+          },
+          {
+            "name": "Xiangxiang Chu"
+          },
+          {
+            "name": "Piotr Koniusz"
+          }
+        ],
+        "githubRepo": "https://github.com/AMAP-ML/ASM",
+        "githubStars": 27,
+        "id": "2612.34357",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces implicit step decay with an explicit schedule. ASM keeps Muon's orthogonalized update direction and sets each update's length to a prescribed fraction of the current weight norm, so that every weight matrix follows the same angular-step schedule. Crucially, ASM is a drop-in modification of Muon that adds only norm computations, requiring no additional orthogonalization or gradient evaluations. Experiments on language modeling and image classification show that ASM consistently improves over Muon and recent Muon variants with limited overhead.",
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "upvotes": 48
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Talk2Switch and SHINE let robots respond to spoken task revisions without resetting the environment, using shared scene memory and self-improvement to raise instruction and interaction success.",
+        "authors": [
+          {
+            "name": "Geyi Fan"
+          },
+          {
+            "name": "Yuji Wang"
+          },
+          {
+            "name": "Yi Su"
+          },
+          {
+            "name": "Tong Zhang"
+          },
+          {
+            "name": "Shilin Ma"
+          },
+          {
+            "name": "Mu Lin"
+          },
+          {
+            "name": "Peilang Zou"
+          },
+          {
+            "name": "Yansong Tang"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.37610",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and all specified execution constraints are satisfied, and Interaction Success Rate (Inter. SR), measuring correct task-management actions or answers to spoken requests. We propose SHINE (Scene-memory Harness for Interaction and Non-reset Execution), an interactive agent harness whose wording, planning, verification, and recovery agents use role-specific prompts and shared time-indexed scene memory to guide a VLA executor. We further develop a recursive self-improvement (RSI) pipeline that refines demonstration collection through failure feedback, providing data to adapt the VLA executor to non-reset task switching. With a fine-tuned π_{0.5} executor, SHINE improves Instr. SR on LIBERO-Goal-Switch by 63.83% (absolute) over the original π_{0.5}. On Audio-Switch, SHINE improves Inter. SR by 41.19% (absolute) over the ASR+Agent baseline for spoken interaction.",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "upvotes": 21
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Xinyuan Xie"
+          },
+          {
+            "name": "Zheng Yu"
+          },
+          {
+            "name": "Ruijie Zhang"
+          },
+          {
+            "name": "Yibo Feng"
+          },
+          {
+            "name": "Peizheng Yuan"
+          },
+          {
+            "name": "Yexing Zhang"
+          },
+          {
+            "name": "Xinfei Deng"
+          },
+          {
+            "name": "Shuncai Wang"
+          },
+          {
+            "name": "Liang Zhang"
+          },
+          {
+            "name": "Tian Ding"
+          },
+          {
+            "name": "Xiang Li"
+          },
+          {
+            "name": "Bingyi Jing"
+          },
+          {
+            "name": "Benyou Wang"
+          }
+        ],
+        "githubRepo": "https://github.com/FreedomIntelligence/NumericBridge",
+        "githubStars": 18,
+        "id": "2612.41334",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://numericbridge.com/",
+        "publishedAt": "2026-12-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can autonomously adapt both environments, run experiments, identify the cause, implement and verify a fix, and draft an upstream pull request. We also establish an open community where developers extend shared cases with new measurements, tests, and fixes that agents can reuse in later investigations. By December 2026, the NumericBridge community had documented 1,109 cases, 677 issues, and 279 validated repairs. Contributors had also submitted 45 pull and merge requests to 21 upstream projects, with three already merged.",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "upvotes": 11
+      },
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "A declarative temporal policy language with precomputed checks and corrective feedback steers LLM agents toward policy-compliant task completion, improving accuracy on benchmarks.",
+        "authors": [
+          {
+            "name": "Debangshu Banerjee"
+          },
+          {
+            "name": "Hrishi Sunder"
+          },
+          {
+            "name": "Changming Xu"
+          },
+          {
+            "name": "Gagandeep Singh"
+          }
+        ],
+        "githubRepo": "https://github.com/uiuc-focal-lab/steergen",
+        "githubStars": 2,
+        "id": "2612.39241",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language, write-once temporal data logic (WO-TDL), for expressing rules about the order of actions and relationships between their data values. Our design builds on the observation that important facts, such as an authenticated user identity or an order price, often remain fixed throughout a transaction. We prove that, for every WO-TDL policy, we can decide whether a proposed action preserves the possibility of a policy-compliant completion. We precompute these checks to make online monitoring efficient. When an action is rejected, our algorithms generate actionable feedback, including alternative arguments, short sequences of prerequisite actions, and explanations of when a desired action is impossible. We also extend our approach to adversarial tool responses, deciding whether the agent can guarantee a compliant ending regardless of which tool responses the environment chooses. We implement these techniques in SteerGen and evaluate it on τ^2-bench and MANTRA using frontier GPT models and an open-weight model. SteerGen improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+        "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+        "upvotes": 11
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Language models can encode the meaning of traits like animal weight in internal representations that influence seemingly unrelated numerical outputs, with the effect shaped by existing knowledge and architecture.",
+        "authors": [
+          {
+            "name": "Keuntae Kim"
+          },
+          {
+            "name": "Beomseok Lee"
+          },
+          {
+            "name": "Yong Suk Choi"
+          }
+        ],
+        "githubRepo": "https://github.com/kkt94/trait-meaning",
+        "githubStars": 0,
+        "id": "2612.40074",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions, colours and weather were ordered by their warmth and intensity. A preference trained into the weights left a distinct trace for each animal but no order by weight. The order comes from knowledge that the models already hold. In their vocabulary, animal names lie by weight between the words for small and for big things. The sentence about the animal moves the model's state along this axis, and in the last layers the state turns toward large numbers. In Qwen this step passes through a few late attention heads, whereas in Llama the signal arrives by mid-network and the last MLP writes most of it. The same traits showed other sides in other symbols, the order from small to large in clothing sizes and the first letter of the name in DNA-like strings. Output that looks unrelated to a trait can thus say what the trait is about, in the terms that its symbols allow.",
+        "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+        "upvotes": 8
+      },
+      "publishedAt": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Qize Yu"
+          },
+          {
+            "name": "Ziteng Cui"
+          },
+          {
+            "name": "Yue Chen"
+          },
+          {
+            "name": "Hongming Chen"
+          },
+          {
+            "name": "Haojun Zhang"
+          },
+          {
+            "name": "Duyu Chen"
+          },
+          {
+            "name": "Jiarui Lu"
+          },
+          {
+            "name": "Wenxuan Song"
+          },
+          {
+            "name": "Yan Qin"
+          },
+          {
+            "name": "Minghua He"
+          },
+          {
+            "name": "Zetian Song"
+          },
+          {
+            "name": "Yuran Wang"
+          },
+          {
+            "name": "Jade Yang"
+          },
+          {
+            "name": "Bowen Ping"
+          },
+          {
+            "name": "Zeyu Zhu"
+          },
+          {
+            "name": "Xianming Liu"
+          },
+          {
+            "name": "Haoang Li"
+          },
+          {
+            "name": "Xiaofan Li"
+          },
+          {
+            "name": "Ping Luo"
+          },
+          {
+            "name": "Zijian Wang"
+          },
+          {
+            "name": "Yi Zou"
+          },
+          {
+            "name": "Shuchang Zhou"
+          }
+        ],
+        "githubRepo": "https://github.com/Skywalker-yqz/SkydiveDuo",
+        "githubStars": 4,
+        "id": "2612.27098",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://skywalker-yqz.github.io/SkydiveDuo/",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic prior across separate causal histories, we introduce Skydive Duo, a differentiable latent bridging framework. Skydive Duo couples a frozen LLM with a lightweight speech tower via layer-wise low-rank additive projections, and reuses that single frozen LLM and shared speech tower across four state-isolated lockstep streams trained on natural two-track dialogues with non-destructive silence gating. Across frozen 27B and 313B Mixture-of-Experts (MoE) backbones, it updates under 1% of parameters with zero text-path drift for 4.30x real-time unified speech understanding and synthesis, while full-duplex weight symmetry cuts trainable parameters by 44.7% and delivers 160 ms first-audible responses. Even with listening-stream text emission shut off, where text relays fail, latent bridging answers unseen spoken queries, composes frozen speech experts to surpass the 130B monolith Chimera-130B, and couples frozen Wan2.1 video diffusion with a 100% frozen pi0.5 policy (15.0% lower LIBERO error), showing that foundation models need not swallow every modality when differentiable latent bridging can grow specialist organs around drift-free anchors.",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "upvotes": 7
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Obs2Act co-evolves text-based strategic memory with self-checking executable perception tools via a shared Blackboard, improving long-horizon embodied manipulation success and efficiency without parameter updates.",
+        "authors": [
+          {
+            "name": "Weiyao Zhang"
+          },
+          {
+            "name": "Guojin Zhong"
+          },
+          {
+            "name": "Yue Han"
+          },
+          {
+            "name": "Qirong Wen"
+          },
+          {
+            "name": "Yunbo Tao"
+          },
+          {
+            "name": "Shikun Yang"
+          },
+          {
+            "name": "Conghan Yue"
+          },
+          {
+            "name": "Xingsong Ye"
+          },
+          {
+            "name": "Zhineng Chen"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.40783",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": null,
+        "publishedAt": "2026-12-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution framework that separates execution experience by function into a text memory for task strategies and validated, self-checking executable tools for perception. During execution, a shared Blackboard records the goal, key observations, decision, actions, and verification outcome of each subtask, forwarding compact state cues instead of multi-image histories. After each episode, a retrospective review traces across these records to distill planning shortfalls into text lessons and guide a tool maker to consolidate or repair perception tools. Across three real-robot tasks, three co-evolution rounds improve overall success by 40 percentage points and reduce amortized tokens per successful trial by 44.3% over a text-memory baseline. Once frozen, the evolved stores maintain robustness under camera and object shifts, transfer zero-shot to unseen visuotactile tasks, and raise Qwen3.8 Flash Next success by 60 percentage points on contact-rich insertion. Furthermore, structured Blackboard handoff reduces context input tokens by over 80% without losing failure-attribution or occluded-state accuracy. These findings indicate that coupling symbolic strategic memory with programmatic perception allows embodied agents to accumulate and generalize manipulation skills without parameter updates.",
+        "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+        "upvotes": 7
+      },
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Minghui Guo"
+          },
+          {
+            "name": "Linghao Liu"
+          },
+          {
+            "name": "Meng Luo"
+          },
+          {
+            "name": "Bobo Li"
+          },
+          {
+            "name": "Hao Fei"
+          }
+        ],
+        "githubRepo": "https://github.com/UniVA-Verse/Univa-Skill",
+        "githubStars": 9,
+        "id": "2612.37753",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://univa-verse.github.io/Univa-Skill/",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two mechanisms carry a creator's decisions from brief to film. Skill-to-Workflow Planning turns the brief into a storyboard for review, an execution contract with frozen prompts, and checks for the output. Approval-Bound Execution lets a media call run only if it matches the plan version that a person approved. In two paired Seedance 2.5 examples, the planned films meet 16 of 16 brief criteria and direct generations meet 11 of 16. Only the planned films show the pursuit across cuts and the camera entering a noodle bar. The same records also locate a failure. At 12.75 s, the chase film cuts within a camera move that the plan and the request both specify as continuous.",
+        "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "TRACER, a post-quantization K/V calibration method guided by causal attention sensitivity, reduces temporal error in quantized causal world models, improving visual quality while lowering latency and memory.",
+        "authors": [
+          {
+            "name": "Yufeng Yuan"
+          },
+          {
+            "name": "Shuaiting Li"
+          },
+          {
+            "name": "Jiahao Wang"
+          },
+          {
+            "name": "Jingye Chen"
+          },
+          {
+            "name": "Qiuyu Wang"
+          },
+          {
+            "name": "Hao Ouyang"
+          },
+          {
+            "name": "Yujun Shen"
+          },
+          {
+            "name": "Haibin Shen"
+          },
+          {
+            "name": "Yao Yao"
+          }
+        ],
+        "githubRepo": "https://github.com/robbyant-research/TRACER",
+        "githubStars": 7,
+        "id": "2612.35525",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://robbyant-research.github.io/TRACER/",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by subsequent chunks across multiple denoising steps while continuous latent rollouts progressively compound errors forward. Relying on local, chunk-independent reconstruction objectives, standard quantizers and uniform low-rank compensation overlook this cross-chunk propagation structure, reconstructing all channels equally. To address this, we propose TRACER (Temporal Response-Aware Calibration for Error Reduction), a post-quantization K/V calibration method guided by causal attention sensitivity. Specifically, TRACER quantifies how strongly future chunks' attention outputs respond to perturbations in each cached channel, leveraging this sensitivity to allocate a finite low-rank budget toward the most impactful error directions. Guided by causal attention sensitivity, the low-rank correction branch is calibrated in closed form against full-precision targets on self-generated quantized trajectories via two-pass recollection. Experiments across four world models and four quantizers show that TRACER consistently improves visual quality and visual plausibility. Under W4A8, TRACER reduces end-to-end latency by up to 30.7% and peak memory by 59.0% over BF16.",
+        "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+        "upvotes": 3
+      },
+      "publishedAt": "2026-12-20T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": "Basil 1B is a compute-efficient block diffusion language model that matches larger diffusion models and outperforms same-size autoregressive models on reasoning tasks while generating tokens rapidly.",
+        "authors": [
+          {
+            "name": "Andrea Miele"
+          },
+          {
+            "name": "Riccardo Tripodi"
+          },
+          {
+            "name": "Robin Faro"
+          },
+          {
+            "name": "Kimon Protopapas"
+          },
+          {
+            "name": "Aurelien Lucchi"
+          },
+          {
+            "name": "Ilija Bogunovic"
+          }
+        ],
+        "githubRepo": "https://github.com/Rhine-AI-Lab/basil",
+        "githubStars": 54,
+        "id": "2612.37545",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://basil.rhinelab.ai/",
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with reinforcement learning, train three domain experts and merge them, rescaling each merged update so that the sum does not break the model. On four reasoning benchmarks, Basil matches diffusion models of 1.7B to 8B parameters trained with 55 to 185 times more compute, and outperforms autoregressive models of its size. Self-speculative decoders and a dedicated inference engine let it commit several tokens per forward pass: it generates about 900 tokens per second on one H200 at its best accuracy, and more than 1,400 in FP8. We describe the full recipe: the training mixtures, what each stage cost, and the role of each component.",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-12-21T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Shaocong Dong"
+          },
+          {
+            "name": "Xiangjun Gao"
+          },
+          {
+            "name": "Lihe Ding"
+          },
+          {
+            "name": "Ping Yin"
+          },
+          {
+            "name": "Dan Xu"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.40423",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://wrmwcad.github.io/",
+        "publishedAt": "2026-12-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and returns one verdict per junction, stating where the scan cannot decide. To measure the effect we build TWJ: thin-walled parts with ground-truth junctions, a virtual scanner, and validated junction metrics. In paired tests fixed in advance, JunctionAgent makes 65% fewer junction errors than a frontier coding agent on 112 test parts (615 to 217) and raises the share of models with no junction error from 75% to 86%, at similar run time; existing reconstruction methods reach about 1%. The gain replicates on new parts and on nine part families written after the method was frozen. Controls separate the ingredients: generic measurement tools bring no detectable gain, the review removes the errors, and the evidence saves a quarter of the run time of an agent that reviews on its own. What such an agent lacks at junctions is neither skill nor tools, but a pointer to where its feedback is blind.",
+        "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    },
+    {
+      "paper": {
+        "ai_summary": null,
+        "authors": [
+          {
+            "name": "Shaocong Dong"
+          },
+          {
+            "name": "Lihe Ding"
+          },
+          {
+            "name": "Feiyu Yao"
+          },
+          {
+            "name": "Chenxiao Yang"
+          },
+          {
+            "name": "Li Yi"
+          },
+          {
+            "name": "Dan Xu"
+          }
+        ],
+        "githubRepo": null,
+        "githubStars": null,
+        "id": "2612.40471",
+        "linkedSpaces": null,
+        "numTotalSpaces": null,
+        "projectPage": "https://hoiworld4d.github.io/",
+        "publishedAt": "2026-12-24T00:00:00.000Z",
+        "submittedOnDailyAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and denoising video and geometry together in a unified latent space. We represent geometry as canonicalized 4D point clouds in which every point carries its current position, its position in the first frame, and a hand/object identity marker, enabling joint prediction of future RGB videos and aligned geometric states with built-in temporal correspondence. A lightweight post-processing stage further recovers structured interaction parameters, including rigid object motion and MANO hand parameters. Extensive experiments show that HOI-World improves contact consistency and reduces interpenetration over prior HOI motion generators. Starting from the same first frame, different prompts lead to different futures in both video and 3D.",
+        "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+        "upvotes": 0
+      },
+      "publishedAt": "2026-12-23T19:00:00.000Z"
+    }
+  ],
+  "fetched_at": "2026-12-28T09:24:09.298720+00:00",
+  "limit": 100
+}
