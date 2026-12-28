@@ -11,7 +11,7 @@ from pydantic import Field, model_validator
 
 from src.schema import PaperDatabase
 from src.storage import _atomic_write, _encode
-from src.workers.queue import ExtractionQueue, StrictModel
+from src.workers.queue import ExtractionQueue, StrictModel, job_key
 from src.workers.review import ReviewedExtractionStore
 
 
@@ -151,3 +151,89 @@ def scan_coverage(
         source_tasks=tasks,
         summary=dict(Counter(record["state"] for record in records.values())),
     )
+
+
+def retain_terminal_jobs(
+    current: ExtractionCoverage,
+    db: PaperDatabase,
+    *,
+    prior: ExtractionCoverage,
+    prior_db: PaperDatabase,
+    reviewed: ReviewedExtractionStore,
+) -> tuple[ExtractionCoverage, list[str]]:
+    """Keep previously acknowledged outcomes when the source and review still agree.
+
+    The caller verifies the prior inventory against a trusted digest. A retained row
+    is historical evidence, not a fresh verification of the original result bytes.
+    """
+    for inventory, catalog in ((prior, prior_db), (current, db)):
+        if (
+            inventory.source_content_sha256
+            != hashlib.sha256(_encode(catalog.model_dump(mode="json"))).hexdigest()
+            or inventory.records.keys() != {paper.id for paper in catalog.papers}
+            or Counter(row["state"] for row in inventory.records.values()) != inventory.summary
+        ):
+            raise ValueError("Coverage does not match its catalog or summary")
+    if current.extractor_version != prior.extractor_version:
+        raise ValueError("Different extractor versions require a new scan")
+
+    # Graph links are recomputed when unrelated papers enter the catalog.
+    graph_fields = {"db_citations", "db_citation_count", "db_references"}
+    previous = {paper.id: paper for paper in prior_db.papers}
+    active = {paper.id: paper for paper in db.papers}
+    records = current.records.copy()
+    tasks = current.source_tasks.copy()
+    retained = []
+    for paper_id, row in sorted(prior.records.items()):
+        if not row.get("job_key"):
+            if row["state"] not in {"queued", "unavailable"}:
+                raise ValueError("Prior outcome lacks job evidence")
+            continue
+        if row["state"] not in {"processed", "unsupported"}:
+            if records.get(paper_id, {}).get("job_key") != row["job_key"]:
+                raise ValueError("Pending parser job missing from current queues")
+            continue
+        if paper_id not in active or active[paper_id].model_dump(exclude=graph_fields) != previous[
+            paper_id
+        ].model_dump(exclude=graph_fields):
+            raise ValueError(f"Review changed or removed paper before retaining job: {paper_id}")
+        if (
+            row["paper_id"] != paper_id
+            or row["job_key"] != job_key(paper_id, row["pdf_sha256"], prior.extractor_version)
+            or row["source_task_id"] is not None
+            or row["extraction_state"]
+            not in (
+                {"failed"} if row["state"] == "unsupported" else {"review-required", "succeeded"}
+            )
+        ):
+            raise ValueError("Invalid terminal job binding")
+        fresh = records[paper_id]
+        if fresh["job_key"]:
+            if fresh["job_key"] != row["job_key"] or fresh["state"] != row["state"]:
+                raise ValueError("Conflicting current and historical job outcomes")
+            continue
+        decisions = [r for r in reviewed.records.values() if r.job_key == row["job_key"]]
+        if (
+            any(r.paper_id != paper_id or r.pdf_sha256 != row["pdf_sha256"] for r in decisions)
+            or len({r.result_sha256 for r in decisions}) > 1
+            or (decisions and row["state"] != "processed")
+            or row["accepted_cells"]
+            != sum(
+                r.decision.disposition == "accepted" and r.original.kind == "numeric_cell"
+                for r in decisions
+            )
+            or row["rejected_candidates"]
+            != sum(r.decision.disposition == "rejected" for r in decisions)
+        ):
+            raise ValueError("Historical job disagrees with reviewed decisions")
+        if fresh["source_task_id"] is not None:
+            del tasks[fresh["source_task_id"]]
+        records[paper_id] = row
+        retained.append(paper_id)
+    return ExtractionCoverage(
+        source_content_sha256=current.source_content_sha256,
+        extractor_version=current.extractor_version,
+        records=records,
+        source_tasks=tasks,
+        summary=dict(Counter(row["state"] for row in records.values())),
+    ), retained

@@ -361,6 +361,36 @@ the extractor/job digest. Context fields were empty in this canary, and the
 updated adapter is not deployed into the active worker. Live real-table quality,
 full-length context, warm performance and persistent model operation remain open.
 
+### Refreshing the extraction inventory
+
+`src.workers coverage` creates an offline inventory. A queued source task needs
+a PDF and identity verification before a parser can run. Point the scan at the
+active catalog and each available queue. Omit recovery-test copies of those
+queues. Keep all inputs and review decisions frozen for the scan.
+
+When the original worker queues are incomplete, supply the **previously
+approved** catalog, inventory digest and matching unchanged review ledger.
+For example, use the hashes in the previous reconciliation receipt and export
+the exact files from its source revision to the SSD.
+
+```sh
+uv run --frozen python -m src.workers coverage \
+  --data <current-catalog> --queue <worker-state> --queue <pilot-queue> \
+  --reviewed <approved-reviewed.json> --extractor-version pdfplumber-0.11.10-lines-v1 \
+  --prior-data <prior-catalog> --prior-coverage <prior-coverage.json> \
+  --prior-sha256 <approved-inventory-sha256> --prior-reviewed-sha256 <approved-ledger-sha256> \
+  --output <new-candidate.json>
+```
+
+Review `retained_historical_jobs` separately from results validated in live
+queues. Retention preserves previously recorded terminal outcomes. It cannot
+recover missing original result bytes. Only derived in-catalog citation links
+and their count may change on a retained paper without review. Changed source
+records, conflicting outcomes, absent pending jobs or a changed review ledger
+require reconciliation. Supply any local locator inventory again using
+`--local-sources`. Review the new coverage file and replay it to a second path
+before proposing the update. Neither command schedules work or publishes results.
+
 ## Citing software and catalog snapshots
 
 [CITATION.cff](CITATION.cff) describes the software. Include the release tag or
