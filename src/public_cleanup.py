@@ -15,6 +15,8 @@ from src.storage import _atomic_write, _encode
 # Cleanup may inspect an oversized historical cache without relaxing release limits.
 MAX_CLEANUP_BYTES = 500_000_000
 MAX_RECOVERY_BYTES = 1_500_000_000
+MAX_RECOVERY_DELETE_FILES = 3_000
+MAX_RECOVERY_DELETE_BYTES = 1_300_000_000
 
 OWNED = re.compile(
     r"(?:index|search|aliases|archive|signals|trending|"
@@ -51,18 +53,22 @@ def _target(root, name):
 
 def _limits(files, size, max_scan_bytes=None, recovery_feed_sha=None):
     ceiling = MAX_CLEANUP_BYTES
+    file_limit = MAX_FILES
+    delete_limit = MAX_CLEANUP_BYTES
     if recovery_feed_sha is not None:
         if not isinstance(recovery_feed_sha, str) or not re.fullmatch(
             r"[a-f0-9]{40}", recovery_feed_sha
         ):
             raise ValueError("Invalid recovery feed SHA")
         ceiling = MAX_RECOVERY_BYTES
+        file_limit = MAX_RECOVERY_DELETE_FILES
+        delete_limit = MAX_RECOVERY_DELETE_BYTES
     scan_limit = MAX_BYTES if max_scan_bytes is None else max_scan_bytes
-    if type(files) is not int or not 1 <= files <= MAX_FILES:
+    if type(files) is not int or not 1 <= files <= file_limit:
         raise ValueError("Invalid cleanup file budget")
     if type(scan_limit) is not int or not 1 <= scan_limit <= ceiling:
         raise ValueError("Invalid cleanup scan byte budget")
-    if type(size) is not int or not 1 <= size <= scan_limit:
+    if type(size) is not int or not 1 <= size <= min(scan_limit, delete_limit):
         raise ValueError("Invalid cleanup byte budget")
     return scan_limit
 

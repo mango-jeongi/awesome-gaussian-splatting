@@ -301,3 +301,56 @@ def test_invalid_recovery_limits_refuse_before_deletion(tmp_path, sha, scan_byte
     with pytest.raises(ValueError):
         plan_cleanup(root, [prior], recovery_feed_sha=sha, max_scan_bytes=scan_bytes)
     assert snapshot(root) == before
+
+
+@pytest.mark.parametrize(
+    ("field", "over_limit", "message"),
+    [
+        ("max_delete_files", 3_001, "file budget"),
+        ("max_delete_bytes", 1_300_000_001, "cleanup byte budget"),
+    ],
+)
+def test_recovery_caps_apply_to_cli_and_saved_plans(
+    tmp_path, monkeypatch, field, over_limit, message
+):
+    import sys
+
+    from src.releases import sha
+    from src.storage import _encode
+
+    root, prior = generations(tmp_path)
+    before = snapshot(root)
+    output = tmp_path / "plan.json"
+    feed = "a" * 40
+    monkeypatch.setattr(
+        sys,
+        "argv",
+        [
+            "cleanup",
+            "plan",
+            "--root",
+            str(root),
+            "--retain",
+            str(prior),
+            "--output",
+            str(output),
+            "--recovery-feed-sha",
+            feed,
+            "--max-scan-bytes",
+            "1500000000",
+            "--" + field.replace("_", "-"),
+            str(over_limit),
+        ],
+    )
+    with pytest.raises(ValueError, match=message):
+        cleanup.main()
+    assert not output.exists()
+
+    # Older planners could emit a valid plan digest with excessive deletion limits.
+    plan = plan_cleanup(root, [prior], recovery_feed_sha=feed, max_scan_bytes=1_500_000_000)
+    del plan["plan_id"]
+    plan[field] = over_limit
+    plan["plan_id"] = sha(_encode(plan))
+    with pytest.raises(ValueError, match=message):
+        apply_cleanup(root, plan)
+    assert snapshot(root) == before
